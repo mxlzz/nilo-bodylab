@@ -1,3 +1,3 @@
 # Estado operativo
 
-2026-11-28 — P1-M01 revisado, H1 apoyada y H2 rechazada; evidencia íntegra verificada. Próximo cribado de transferencia situada C02, reversibilidad diferida. G-P1 abierto; X condicional, sin integración ni bloqueo.
+2026-11-28 — P1-transfer-screen completado; P1-C01 candidato de transferencia situada con competencia material y energética, desgaste de nueva estructura y dos órdenes de intervención. Próximo preregistro; G-P1 abierto, sin ejecución ni integración, sin bloqueo.

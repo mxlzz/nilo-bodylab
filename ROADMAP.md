@@ -45,3 +45,5 @@ Dictamen [G3 inicial](audits/G3.md): E3.01–05 completas en alcance restringido
 P1-screen completado: [cribado](evidence/P1-screen.md). P1-M01: contrastar depósito funcional condicionado por historia mecánica local con plan fijo equivalente, incluyendo coste y cambio de historia. Preregistro primero; verificar transferencia situada antes de G-P1, no asumirla. Sin elección anatómica definitiva.
 
 P1-M01 revisado: H1 apoyada, H2 rechazada. Ver [revisión](evidence/P1-M01-review.md). Próxima P1-transfer-screen: evaluar transferencia situada acotada del mismo mecanismo a C02, con reparación y desarrollo competidores por recursos, o cierre/replanteo justificado. Diferir reversibilidad hasta demostrar pregunta discriminante; no retocar distribución M01. G-P1 sigue abierto.
+
+P1-transfer-screen completado: [cribado](evidence/P1-transfer-screen.md). P1-C01 contrastará transferencia situada de M01 a C02, con precursor y reserva comunes, desgaste de nuevas regiones y orden de eventos como intervención, no política de supervivencia. Preregistro → implementación → ejecución → revisión → G-P1. Reversibilidad diferida; H2 M01 negativa preservada.

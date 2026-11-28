@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
-  "current_task": "P1-transfer-screen",
+  "current_task": "P1-C01-preregistration",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -89,7 +89,8 @@
     "P1-preregistration",
     "P1-M01-implementation",
     "P1-M01-run",
-    "P1-M01-review"
+    "P1-M01-review",
+    "P1-transfer-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -107,18 +108,18 @@
   "pending_audit": "G-P1 after P1 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P1-transfer-screen",
+    "task": "P1-C01-preregistration",
     "plan": "ROADMAP.md",
-    "deliverable": "evidence/P1-transfer-screen.md",
-    "action": "Screen bounded situated transfer of material plasticity to C02 shared repair/development resources, retaining negative H2 and comparing stopping or reversibility.",
-    "acceptance": "Conservative compatible constitutive laws, fair controls and a discriminating question, or justified decision to stop/reframe; preregister before implementation.",
-    "on_acceptance": "P1 situated preregistration or justified G-P1 review"
+    "deliverable": "experiments/P1-C01/protocol.md and config.json",
+    "action": "Freeze bounded situated contrast of shared precursor and energy, alternative event orders, wear of new material, fixed and programmed controls; separate causal and utility outcomes.",
+    "acceptance": "Explicit conservative laws, preregistered discriminating predictions, references, tolerances, replay, reserved case and bounded CPU; no code/execution before protocol.",
+    "on_acceptance": "P1-C01-implementation"
   },
   "last_change": {
-    "id": "P1-M01-review",
+    "id": "P1-transfer-screen",
     "log": "LOG.md",
-    "parent_commit": "60b4d5b9a94581f4a1b3d218523aa28fcd73c477",
-    "note": "Verified H1 and H2 negative; analytic explanation, descriptive sensitivity; prioritize bounded situated transfer before reversible growth."
+    "parent_commit": "d2e2d34e2fd65f6f672eab572896ed4a2ce6a93d",
+    "note": "Compatible anisotropic material deposition and wear, shared repair/development budgets, explicit order contrasts; preregistration next."
   },
   "parallel_tracks": {
     "P": "active_P1",
