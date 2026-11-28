@@ -6,8 +6,8 @@
   "design": "approved",
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
-  "current_task": "P1-M01-run",
-  "status": "awaiting_run_result",
+  "current_task": "P1-M01-review",
+  "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -87,7 +87,8 @@
     "G3",
     "P1-screen",
     "P1-preregistration",
-    "P1-M01-implementation"
+    "P1-M01-implementation",
+    "P1-M01-run"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -105,18 +106,18 @@
   "pending_audit": "G-P1 after P1 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P1-M01-run",
+    "task": "P1-M01-review",
     "plan": "ROADMAP.md",
-    "deliverable": "P1-M01 raw output and summary",
-    "action": "Recover one-shot public CI execution, preserve raw data, evaluate criteria and H2 independently.",
-    "acceptance": "Collect C1–C9 and H2 separately, exact raw output and runtime.",
-    "on_acceptance": "P1-M01-review"
+    "deliverable": "evidence/P1-M01-review.md",
+    "action": "Verify raw readback, code/protocol integrity, analyze H1 supported/H2 rejected, determine bounded situated transfer or justified replanning.",
+    "acceptance": "Explicit scientific negative preserved; scope, opportunity cost and next discriminating unit justified.",
+    "on_acceptance": "P1 transfer screen or justified gate review"
   },
   "last_change": {
-    "id": "P1-M01-run-trigger",
+    "id": "P1-M01-run",
     "log": "LOG.md",
-    "parent_commit": "1f4075c7c76faa130bc201fe9868a51d4195f94f",
-    "note": "Public CPU runner, no dependencies, 60 s timeout."
+    "parent_commit": "ec39a5517d572349327823b5375a416ad421eff1",
+    "note": "C1–C9 pass, H1 supported, H2 rejected under equal match/switch mix; review pending."
   },
   "parallel_tracks": {
     "P": "active_P1",

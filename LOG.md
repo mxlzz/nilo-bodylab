@@ -283,3 +283,7 @@ Fuente propia stdlib, integración Euler y referencia exponencial, depósito loc
 ## P1-M01 disparo CI (2026-11-28)
 
 Runner público estándar, stdlib CPython3.12, timeout 60 s, hashes de fuente/config/protocolo. Base 1f4075c7c76faa130bc201fe9868a51d4195f94f.
+
+## P1-M01 ejecución (2026-11-28)
+
+Run 46196463674, 90 corridas, C1–C9 superados, H1 apoyada y H2 rechazada bajo distribución preregistrada. Negativo y salida íntegra registrados; próxima revisión. Base ec39a5517d572349327823b5375a416ad421eff1.
