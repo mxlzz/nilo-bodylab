@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
-  "current_task": "P1-preregistration",
+  "current_task": "P1-M01-implementation",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -85,7 +85,8 @@
     "E3.06",
     "G3-recheck",
     "G3",
-    "P1-screen"
+    "P1-screen",
+    "P1-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -103,18 +104,18 @@
   "pending_audit": "G-P1 after P1 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P1-preregistration",
+    "task": "P1-M01-implementation",
     "plan": "ROADMAP.md",
-    "deliverable": "experiments/P1-M01/protocol.md and config.json",
-    "action": "Preregister minimal material deposition by local mechanical history, fixed balanced and specialist controls, matched resources, energy/work reference and reserved history/probe.",
-    "acceptance": "Falsifiable causal and cost criteria, symmetric resource allocation, fixed fair controls, no resets, explicit scope and numerical/replay/cost limits before implementation.",
-    "on_acceptance": "P1-M01-implementation"
+    "deliverable": "experiments/P1-M01/run.py and controller.py",
+    "action": "Implement frozen material deposition, matched fixed controls, analytical reference, full cost accounting and replay; freeze source before execution.",
+    "acceptance": "Static consistency and protocol/source traceability; no post hoc threshold change.",
+    "on_acceptance": "P1-M01-run"
   },
   "last_change": {
-    "id": "P1-screen",
+    "id": "P1-preregistration",
     "log": "LOG.md",
-    "parent_commit": "925234e833f29c609c9c21139882925e7cbd0fa7",
-    "note": "Screened lifetime remodeling and selected bounded material-functional plasticity contrast, no implementation."
+    "parent_commit": "477635711cacb0ca30cba294e06ca62cd1a08b06",
+    "note": "Frozen causal and separate utility hypotheses, 30 cases x three dt, fair fixed controls."
   },
   "parallel_tracks": {
     "P": "active_P1",

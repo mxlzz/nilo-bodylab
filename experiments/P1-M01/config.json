@@ -1,0 +1,241 @@
+{
+  "mass": 2,
+  "radius": 0.25,
+  "base_gamma": 4,
+  "q": 10,
+  "eta": 0.5,
+  "capacity": 0.5,
+  "R": 0.5,
+  "P": 0.04,
+  "basal": 0.02,
+  "build_J_per_kg": 10,
+  "gain_Ns_per_m_per_kg": 100,
+  "max_deposit": 0.04,
+  "signal_threshold_J": 0.04,
+  "signal_gain_kg_per_J": 0.2,
+  "rest_speed_max": 0.001,
+  "history_end": 1,
+  "build_at": 5,
+  "probe_end": 5.5,
+  "end": 9.5,
+  "dt": [
+    0.004,
+    0.002,
+    0.001
+  ],
+  "command_speed": 0.4,
+  "history_vectors": {
+    "x": [
+      0.4,
+      0
+    ],
+    "y": [
+      0,
+      0.4
+    ],
+    "idle": [
+      0,
+      0
+    ],
+    "diagonal": [
+      0.24,
+      0.32
+    ]
+  },
+  "probe_vectors": {
+    "x": [
+      0.4,
+      0
+    ],
+    "y": [
+      0,
+      0.4
+    ]
+  },
+  "cases": [
+    {
+      "id": "x-x-plastic",
+      "history": "x",
+      "probe": "x",
+      "mode": "plastic"
+    },
+    {
+      "id": "x-x-fixed",
+      "history": "x",
+      "probe": "x",
+      "mode": "fixed"
+    },
+    {
+      "id": "x-x-balanced",
+      "history": "x",
+      "probe": "x",
+      "mode": "balanced"
+    },
+    {
+      "id": "x-x-specialist-x",
+      "history": "x",
+      "probe": "x",
+      "mode": "specialist-x"
+    },
+    {
+      "id": "x-x-specialist-y",
+      "history": "x",
+      "probe": "x",
+      "mode": "specialist-y"
+    },
+    {
+      "id": "x-y-plastic",
+      "history": "x",
+      "probe": "y",
+      "mode": "plastic"
+    },
+    {
+      "id": "x-y-fixed",
+      "history": "x",
+      "probe": "y",
+      "mode": "fixed"
+    },
+    {
+      "id": "x-y-balanced",
+      "history": "x",
+      "probe": "y",
+      "mode": "balanced"
+    },
+    {
+      "id": "x-y-specialist-x",
+      "history": "x",
+      "probe": "y",
+      "mode": "specialist-x"
+    },
+    {
+      "id": "x-y-specialist-y",
+      "history": "x",
+      "probe": "y",
+      "mode": "specialist-y"
+    },
+    {
+      "id": "y-x-plastic",
+      "history": "y",
+      "probe": "x",
+      "mode": "plastic"
+    },
+    {
+      "id": "y-x-fixed",
+      "history": "y",
+      "probe": "x",
+      "mode": "fixed"
+    },
+    {
+      "id": "y-x-balanced",
+      "history": "y",
+      "probe": "x",
+      "mode": "balanced"
+    },
+    {
+      "id": "y-x-specialist-x",
+      "history": "y",
+      "probe": "x",
+      "mode": "specialist-x"
+    },
+    {
+      "id": "y-x-specialist-y",
+      "history": "y",
+      "probe": "x",
+      "mode": "specialist-y"
+    },
+    {
+      "id": "y-y-plastic",
+      "history": "y",
+      "probe": "y",
+      "mode": "plastic"
+    },
+    {
+      "id": "y-y-fixed",
+      "history": "y",
+      "probe": "y",
+      "mode": "fixed"
+    },
+    {
+      "id": "y-y-balanced",
+      "history": "y",
+      "probe": "y",
+      "mode": "balanced"
+    },
+    {
+      "id": "y-y-specialist-x",
+      "history": "y",
+      "probe": "y",
+      "mode": "specialist-x"
+    },
+    {
+      "id": "y-y-specialist-y",
+      "history": "y",
+      "probe": "y",
+      "mode": "specialist-y"
+    },
+    {
+      "id": "idle",
+      "history": "idle",
+      "probe": "x",
+      "mode": "plastic"
+    },
+    {
+      "id": "idle-balanced",
+      "history": "idle",
+      "probe": "x",
+      "mode": "balanced"
+    },
+    {
+      "id": "signal-off",
+      "history": "x",
+      "probe": "x",
+      "mode": "plastic",
+      "signal_off": true
+    },
+    {
+      "id": "no-precursor",
+      "history": "x",
+      "probe": "x",
+      "mode": "plastic",
+      "P": 0
+    },
+    {
+      "id": "empty",
+      "history": "x",
+      "probe": "x",
+      "mode": "plastic",
+      "R": 0
+    },
+    {
+      "id": "limited-energy",
+      "history": "x",
+      "probe": "x",
+      "mode": "plastic",
+      "R": 0.08
+    },
+    {
+      "id": "reserved-diagonal",
+      "history": "diagonal",
+      "probe": "y",
+      "mode": "plastic"
+    },
+    {
+      "id": "reserved-diagonal-balanced",
+      "history": "diagonal",
+      "probe": "y",
+      "mode": "balanced"
+    },
+    {
+      "id": "reserved-diagonal-x",
+      "history": "diagonal",
+      "probe": "x",
+      "mode": "plastic"
+    },
+    {
+      "id": "reserved-diagonal-x-balanced",
+      "history": "diagonal",
+      "probe": "x",
+      "mode": "balanced"
+    }
+  ]
+}

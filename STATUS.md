@@ -1,3 +1,3 @@
 # Estado operativo
 
-2026-11-28 — P1 cribado completado; candidato mínimo de depósito material funcional condicionado por historia mecánica local, frente a controles fijos equivalentes. Próximo preregistro P1-M01. G-P1 abierto, X condicional; sin ejecución ni integración, sin bloqueo.
+2026-11-28 — P1-M01 preregistrado, 30 casos × 3 dt, hipótesis causal y utilidad separadas; próximo implementación. G-P1 abierto; sin ejecución ni integración.

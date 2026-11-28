@@ -271,3 +271,7 @@ G3 superado en dominio restringido: E3.06 cierra brecha de acoplamiento, no vida
 ## P1 cribado (2026-11-28)
 
 Antecedentes de crecimiento/remodelación y tracción anisótropa contrastados documentalmente; elegir depósito funcional en plan parcial con precursor finito y señal local, comparación justa con fijo equilibrado/especialistas. No software externo adoptado. Próximo P1-M01 preregistro. Base 925234e833f29c609c9c21139882925e7cbd0fa7.
+
+## P1-M01 preregistro (2026-11-28)
+
+30 casos, 3 dt, depósito por historia de disipación, controles fijos con coste equivalente, utilidad separada de causalidad, referencia analítica, replay y presupuesto. Sin ejecución. Base 477635711cacb0ca30cba294e06ca62cd1a08b06.
