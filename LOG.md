@@ -287,3 +287,7 @@ Runner público estándar, stdlib CPython3.12, timeout 60 s, hashes de fuente/co
 ## P1-M01 ejecución (2026-11-28)
 
 Run 46196463674, 90 corridas, C1–C9 superados, H1 apoyada y H2 rechazada bajo distribución preregistrada. Negativo y salida íntegra registrados; próxima revisión. Base ec39a5517d572349327823b5375a416ad421eff1.
+
+## P1-M01 revisión (2026-11-28)
+
+Readback idéntico de 91 registros, blobs congelados verificados. H1 causal aceptada en banco libre; H2 negativa preservada; explicación de concavidad y sensibilidad descriptiva sin cambiar criterios. Priorizar cribado de transferencia situada antes de reversibilidad. Base 60b4d5b9a94581f4a1b3d218523aa28fcd73c477.
