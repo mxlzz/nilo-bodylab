@@ -279,3 +279,7 @@ Antecedentes de crecimiento/remodelación y tracción anisótropa contrastados d
 ## P1-M01 implementación (2026-11-28)
 
 Fuente propia stdlib, integración Euler y referencia exponencial, depósito local, controles y métricas H1/H2 separados, replay anterior al evento. Sin ejecución. Base b6506d8f4c485eb530a8188bb8d3f946fe08fa3b.
+
+## P1-M01 disparo CI (2026-11-28)
+
+Runner público estándar, stdlib CPython3.12, timeout 60 s, hashes de fuente/config/protocolo. Base 1f4075c7c76faa130bc201fe9868a51d4195f94f.

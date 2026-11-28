@@ -7,7 +7,7 @@
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
   "current_task": "P1-M01-run",
-  "status": "ready_to_start",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -108,15 +108,15 @@
     "task": "P1-M01-run",
     "plan": "ROADMAP.md",
     "deliverable": "P1-M01 raw output and summary",
-    "action": "Execute frozen source in public CPU CI; preserve all outcomes.",
+    "action": "Recover one-shot public CI execution, preserve raw data, evaluate criteria and H2 independently.",
     "acceptance": "Collect C1–C9 and H2 separately, exact raw output and runtime.",
     "on_acceptance": "P1-M01-review"
   },
   "last_change": {
-    "id": "P1-M01-implementation",
+    "id": "P1-M01-run-trigger",
     "log": "LOG.md",
-    "parent_commit": "b6506d8f4c485eb530a8188bb8d3f946fe08fa3b",
-    "note": "Stdlib Euler, independent exponential reference, pre-event checkpoint, fair controls and separate H2."
+    "parent_commit": "1f4075c7c76faa130bc201fe9868a51d4195f94f",
+    "note": "Public CPU runner, no dependencies, 60 s timeout."
   },
   "parallel_tracks": {
     "P": "active_P1",
