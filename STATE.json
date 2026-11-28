@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
-  "current_task": "P1-M01-implementation",
+  "current_task": "P1-M01-run",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -86,7 +86,8 @@
     "G3-recheck",
     "G3",
     "P1-screen",
-    "P1-preregistration"
+    "P1-preregistration",
+    "P1-M01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -104,18 +105,18 @@
   "pending_audit": "G-P1 after P1 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P1-M01-implementation",
+    "task": "P1-M01-run",
     "plan": "ROADMAP.md",
-    "deliverable": "experiments/P1-M01/run.py and controller.py",
-    "action": "Implement frozen material deposition, matched fixed controls, analytical reference, full cost accounting and replay; freeze source before execution.",
-    "acceptance": "Static consistency and protocol/source traceability; no post hoc threshold change.",
-    "on_acceptance": "P1-M01-run"
+    "deliverable": "P1-M01 raw output and summary",
+    "action": "Execute frozen source in public CPU CI; preserve all outcomes.",
+    "acceptance": "Collect C1–C9 and H2 separately, exact raw output and runtime.",
+    "on_acceptance": "P1-M01-review"
   },
   "last_change": {
-    "id": "P1-preregistration",
+    "id": "P1-M01-implementation",
     "log": "LOG.md",
-    "parent_commit": "477635711cacb0ca30cba294e06ca62cd1a08b06",
-    "note": "Frozen causal and separate utility hypotheses, 30 cases x three dt, fair fixed controls."
+    "parent_commit": "b6506d8f4c485eb530a8188bb8d3f946fe08fa3b",
+    "note": "Stdlib Euler, independent exponential reference, pre-event checkpoint, fair controls and separate H2."
   },
   "parallel_tracks": {
     "P": "active_P1",

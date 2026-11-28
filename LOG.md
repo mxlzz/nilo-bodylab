@@ -275,3 +275,7 @@ Antecedentes de crecimiento/remodelación y tracción anisótropa contrastados d
 ## P1-M01 preregistro (2026-11-28)
 
 30 casos, 3 dt, depósito por historia de disipación, controles fijos con coste equivalente, utilidad separada de causalidad, referencia analítica, replay y presupuesto. Sin ejecución. Base 477635711cacb0ca30cba294e06ca62cd1a08b06.
+
+## P1-M01 implementación (2026-11-28)
+
+Fuente propia stdlib, integración Euler y referencia exponencial, depósito local, controles y métricas H1/H2 separados, replay anterior al evento. Sin ejecución. Base b6506d8f4c485eb530a8188bb8d3f946fe08fa3b.
