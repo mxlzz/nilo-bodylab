@@ -41,3 +41,5 @@ Dictamen [G3 inicial](audits/G3.md): E3.01–05 completas en alcance restringido
 ## P1 — continuidad tras G3 (2026-11-26)
 
 [G3 reevaluado](audits/G3-recheck.md): base fija C02 suficiente en dominio restringido. P1 inicia con cribado de desarrollo individual y plasticidad física, luego preregistro, implementación, ejecución, revisión y G-P1. Fijo conserva reparación, recursos y costes equivalentes; distinguir reparación de cambio funcional por historia. Evaluar crecimiento/redistribución con materia, energía y mecánica explícitas, sin asumir anatomía final ni utilidad adaptativa. X elegible solo por oportunidad justificada y acotada, no bloqueante.
+
+P1-screen completado: [cribado](evidence/P1-screen.md). P1-M01: contrastar depósito funcional condicionado por historia mecánica local con plan fijo equivalente, incluyendo coste y cambio de historia. Preregistro primero; verificar transferencia situada antes de G-P1, no asumirla. Sin elección anatómica definitiva.

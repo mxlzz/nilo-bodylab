@@ -1,3 +1,3 @@
 # Estado operativo
 
-2026-11-26 — G3 superado con alcance condicional tras C02 (9/9 y readback verificado). Base fija suficiente para P1; próxima criba de desarrollo individual y plasticidad física. X elegible solo si justificada, no bloqueante. Sin organismo completo ni integración; sin bloqueo.
+2026-11-28 — P1 cribado completado; candidato mínimo de depósito material funcional condicionado por historia mecánica local, frente a controles fijos equivalentes. Próximo preregistro P1-M01. G-P1 abierto, X condicional; sin ejecución ni integración, sin bloqueo.

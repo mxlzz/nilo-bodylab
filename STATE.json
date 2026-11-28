@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-11-26",
+  "date": "2026-11-28",
   "branch": "main",
   "design": "approved",
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
-  "current_task": "P1-screen",
+  "current_task": "P1-preregistration",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -84,7 +84,8 @@
     "E3-C02-review",
     "E3.06",
     "G3-recheck",
-    "G3"
+    "G3",
+    "P1-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -102,18 +103,18 @@
   "pending_audit": "G-P1 after P1 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P1-screen",
+    "task": "P1-preregistration",
     "plan": "ROADMAP.md",
-    "deliverable": "evidence/P1-screen.md",
-    "action": "Screen lifetime development and physical plasticity alternatives against fixed baseline; define minimal discriminating question and justify reusable mechanisms before preregistration.",
-    "acceptance": "Traceable alternatives, scope, material/energy/mechanical costs, fair fixed control, falsifiable question; no architecture commitment.",
-    "on_acceptance": "P1-preregistration"
+    "deliverable": "experiments/P1-M01/protocol.md and config.json",
+    "action": "Preregister minimal material deposition by local mechanical history, fixed balanced and specialist controls, matched resources, energy/work reference and reserved history/probe.",
+    "acceptance": "Falsifiable causal and cost criteria, symmetric resource allocation, fixed fair controls, no resets, explicit scope and numerical/replay/cost limits before implementation.",
+    "on_acceptance": "P1-M01-implementation"
   },
   "last_change": {
-    "id": "G3-recheck",
+    "id": "P1-screen",
     "log": "LOG.md",
-    "parent_commit": "73942bc3aedf3ff149e5b6906da67680d7156d63",
-    "note": "G3 conditionally passed after C02 closes coupling gap; P1 screen next."
+    "parent_commit": "925234e833f29c609c9c21139882925e7cbd0fa7",
+    "note": "Screened lifetime remodeling and selected bounded material-functional plasticity contrast, no implementation."
   },
   "parallel_tracks": {
     "P": "active_P1",

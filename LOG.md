@@ -267,3 +267,7 @@ Readback idéntico de 25 registros, fuentes congeladas verificadas; 9/9, recuper
 ## G3 reevaluación (2026-11-26)
 
 G3 superado en dominio restringido: E3.06 cierra brecha de acoplamiento, no vida autónoma ni validación empírica. Fijo C02 como control; P1-screen próximo, X condicional no bloqueante. Autoauditoría y límites en audits/G3-recheck.md. Base 73942bc3aedf3ff149e5b6906da67680d7156d63.
+
+## P1 cribado (2026-11-28)
+
+Antecedentes de crecimiento/remodelación y tracción anisótropa contrastados documentalmente; elegir depósito funcional en plan parcial con precursor finito y señal local, comparación justa con fijo equilibrado/especialistas. No software externo adoptado. Próximo P1-M01 preregistro. Base 925234e833f29c609c9c21139882925e7cbd0fa7.

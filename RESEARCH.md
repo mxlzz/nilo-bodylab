@@ -39,3 +39,6 @@ Nuevas referencias: [Robot metabolism 2025](https://pmc.ncbi.nlm.nih.gov/article
 
 ## E3.01 — Mecánica espacial
 [Cribado](evidence/E3.01.md): MuJoCo 4.0.1 candidato provisional por estado de integración/contactos/sensores; Box2D 3.2.0 incluye snapshot experimental; Pymunk 7.4.0 advierte caché de colisiones incompleta al restaurar; Rapier diferido. Referencia analítica restringida como control, no motor general. Versiones, licencias raíz, dependencias, disponibilidad y riesgos registrados. Sin instalación ni ejecución.
+
+## P1 — Plasticidad física intraindividual (2026-11-28)
+[Cribado P1](evidence/P1-screen.md): retroacción mecánica local (Huiskes/Ruimerman, Kriegman GECCO), crecimiento finito (Rodriguez), incorporación modular (Robot metabolism) y tracción anisótropa. Depósito de materia funcional dentro de plan parcial como candidato mínimo, con controles fijos equilibrado/especialistas, sin programa de metas. Sin ejecución ni adopción de software.
