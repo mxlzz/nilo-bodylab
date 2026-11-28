@@ -295,3 +295,7 @@ Readback idéntico de 91 registros, blobs congelados verificados. H1 causal acep
 ## P1 transferencia situada: cribado (2026-11-28)
 
 Compatibilidad C02/M01 derivada por componentes, precursor y energía comunes, durabilidad específica de módulos, escasez aislada y orden de eventos. Factibilidad estimada con C02 previo, no nueva simulación. Próximo preregistro P1-C01. Base d2e2d34e2fd65f6f672eab572896ed4a2ce6a93d.
+
+## P1-C01 preregistro (2026-11-28)
+
+26 casos, 52 corridas y 26 replay, escasez material/energética aisladas, órdenes experimentales, controles fijos/programados, desgaste y reserva, referencias y límites CPU. Sin ejecución. Base 5420de02098d4280f5943aeb9b68634ee1150ccb.

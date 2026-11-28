@@ -1,3 +1,3 @@
 # Estado operativo
 
-2026-11-28 — P1-transfer-screen completado; P1-C01 candidato de transferencia situada con competencia material y energética, desgaste de nueva estructura y dos órdenes de intervención. Próximo preregistro; G-P1 abierto, sin ejecución ni integración, sin bloqueo.
+2026-11-28 — P1-C01 preregistrado: 26 condiciones × 2 dt, tres bloques, reparación y crecimiento compiten por P/R; próximo implementación. G-P1 abierto; sin ejecución ni integración.

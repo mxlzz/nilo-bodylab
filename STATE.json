@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
-  "current_task": "P1-C01-preregistration",
+  "current_task": "P1-C01-implementation",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -90,7 +90,8 @@
     "P1-M01-implementation",
     "P1-M01-run",
     "P1-M01-review",
-    "P1-transfer-screen"
+    "P1-transfer-screen",
+    "P1-C01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -108,18 +109,18 @@
   "pending_audit": "G-P1 after P1 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P1-C01-preregistration",
+    "task": "P1-C01-implementation",
     "plan": "ROADMAP.md",
-    "deliverable": "experiments/P1-C01/protocol.md and config.json",
-    "action": "Freeze bounded situated contrast of shared precursor and energy, alternative event orders, wear of new material, fixed and programmed controls; separate causal and utility outcomes.",
-    "acceptance": "Explicit conservative laws, preregistered discriminating predictions, references, tolerances, replay, reserved case and bounded CPU; no code/execution before protocol.",
-    "on_acceptance": "P1-C01-implementation"
+    "deliverable": "experiments/P1-C01/run.py and controller.py",
+    "action": "Implement frozen C02/M01 coupled contrast with separate component fracture and event checks; review source before execution.",
+    "acceptance": "Source and protocol traceability, no change of criteria after execution; three fixed blocks.",
+    "on_acceptance": "P1-C01-run"
   },
   "last_change": {
-    "id": "P1-transfer-screen",
+    "id": "P1-C01-preregistration",
     "log": "LOG.md",
-    "parent_commit": "d2e2d34e2fd65f6f672eab572896ed4a2ce6a93d",
-    "note": "Compatible anisotropic material deposition and wear, shared repair/development budgets, explicit order contrasts; preregistration next."
+    "parent_commit": "5420de02098d4280f5943aeb9b68634ee1150ccb",
+    "note": "Frozen 26 cases, 52 runs, 26 replays, separate material/energy scarcity, component fracture, fair controls."
   },
   "parallel_tracks": {
     "P": "active_P1",
