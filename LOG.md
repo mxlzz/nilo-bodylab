@@ -397,3 +397,7 @@ Banco exacto Fraction y evaluador de referencias manuales independientes de func
 ## U0-E01 disparo CI (2026-11-30)
 
 Runner público, checkout exacto, stdlib, timeout20s por proceso, sin artefactos; raw y veredicto en log. Base ccb6b1d3d86e53798b8ff7e511ed57dd44700231.
+
+## U0-E01 ejecución/revisión y GU0 (2026-11-30)
+
+CI 46437476253/job 141913227892, 18 condiciones/18 replays, 8/8, .0213s y 17.57MiB. Raw y veredicto preservados. GU0 superado en composición discreta; U1-screen siguiente. Base bb8d43d9197158910bc94c908d8a0c314c45f787.

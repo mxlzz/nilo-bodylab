@@ -71,3 +71,5 @@ P2-C01 revisado ([revisión](evidence/P2-C01-review.md)); [G-P2](audits/G-P2.md)
 - U4 robustez y reducción: escenarios reservados nuevos, ablaciones, sensibilidad, coste, referencia y reproducción; comparar complejidad con fijo, no ajustar para garantizar supervivencia. GU4 decide candidato o cierre negativo.
 - U5 síntesis, auditoría y propuesta versionada de interfaz, no ABI impuesto ni conexión a otros labs. GU5 dictamina aptitud restringida/inaptitud, próximos riesgos y autorización separada para integración.
 Cada unidad exige protocolo congelado, presupuesto, negativos y dictamen; los detalles futuros son condicionales. X permanece elegible no iniciada.
+
+U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) superado restringidamente. U1-screen: inspeccionar fuentes congeladas P1/P2 y diseñar contraste situado con historia mecánica real, contacto y reserva compartida para los tres mecanismos. Preregistro nuevo antes de implementar.

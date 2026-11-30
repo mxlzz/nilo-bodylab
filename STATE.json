@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "U0",
-  "gate": "GU0_open",
-  "current_task": "U0-E01-run",
-  "status": "awaiting_run_result",
+  "phase": "U1",
+  "gate": "GU0_passed_GU1_open",
+  "current_task": "U1-screen",
+  "status": "ready",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -111,7 +111,10 @@
     "U-plan",
     "U0-screen",
     "U0-E01-preregistration",
-    "U0-E01-implementation"
+    "U0-E01-implementation",
+    "U0-E01-run",
+    "U0-E01-review",
+    "GU0"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -128,26 +131,27 @@
     "audits/G3-recheck.md",
     "audits/G-P1.md",
     "audits/G-P2.md",
-    "evidence/F-synthesis.md"
+    "evidence/F-synthesis.md",
+    "audits/GU0.md"
   ],
-  "pending_audit": "GU0 after U0-E01",
+  "pending_audit": "GU1 after situated unified candidate",
   "blocked_by": [],
   "next_action": {
-    "task": "U0-E01-run",
+    "task": "U1-screen",
     "plan": "ROADMAP.md",
-    "deliverable": "Raw exact event trajectories and frozen evaluator output",
-    "action": "Execute source in public CPU runner with limits; preserve hashes, raw and verdict.",
-    "acceptance": "All 18 cases and 18 replays retained, C1–C8 evaluated without modification.",
-    "on_acceptance": "U0-E01-review"
+    "deliverable": "Compatibility screen and physical scenario design for unified situated body",
+    "action": "Inspect frozen P1/P2 sources and choose minimum shared-state composition, precompute discriminating scenarios.",
+    "acceptance": "Traceable source reuse, shared ledger, physical feasibility of events, comparable baselines and budget; no execution.",
+    "on_acceptance": "U1-C01-preregistration"
   },
   "last_change": {
-    "task": "U0-E01-trigger",
+    "task": "GU0",
     "log": "LOG.md",
-    "parent_commit": "ccb6b1d3d86e53798b8ff7e511ed57dd44700231",
-    "note": "Public CPU CI triggered; no evaluation yet."
+    "parent_commit": "bb8d43d9197158910bc94c908d8a0c314c45f787",
+    "note": "18/18 replay, 8/8, exact composition supports transfer; no situated claim."
   },
   "parallel_tracks": {
-    "P": "active_U0",
+    "P": "active_U1",
     "X": "eligible_not_started_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment"
