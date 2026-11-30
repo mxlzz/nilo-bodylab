@@ -113,15 +113,15 @@
     "task": "P1-C01-run",
     "plan": "ROADMAP.md",
     "deliverable": "Three fixed blocks P1-C01, raw JSONL and aggregate evaluation",
-    "action": "Recover remaining blocks of CI run 46417129429, preserve raw, evaluate frozen aggregate criteria.",
+    "action": "Recover aggregate evaluator CI result; verify all raw hashes, source and criteria.",
     "acceptance": "All 52 trajectories, 26 replays and 3 block resource records, raw hashes/readback and separate scientific verdict; preserve failures.",
     "on_acceptance": "P1-C01-review"
   },
   "last_change": {
-    "id": "P1-C01-run-block-2",
+    "id": "P1-C01-run-block-3",
     "log": "LOG.md",
-    "parent_commit": "824e55c5877897ac495a2fb2f3ab5edf6ddb2493",
-    "note": "Blocks 1 and 2 preserved; block 3 and aggregate evaluation pending."
+    "parent_commit": "b89731df3f957c99c5d48a4d8cf4f77651080f93",
+    "note": "All 52 simulations and 26 replays persisted; trigger frozen aggregate evaluator."
   },
   "parallel_tracks": {
     "P": "active_P1",

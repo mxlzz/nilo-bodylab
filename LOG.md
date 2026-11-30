@@ -319,3 +319,7 @@ Run 46417129429/job 141842561828, 16 corridas, 8 replay, 43.109 s. Salida ínteg
 ## P1-C01 bloque 2 (2026-11-30)
 
 Run 46417129429/job 141842562362, 16 corridas, 8 replay, 72.010 s. Salida íntegra registrada; sin dictamen agregado. Base 824e55c5877897ac495a2fb2f3ab5edf6ddb2493.
+
+## P1-C01 bloque 3 (2026-11-30)
+
+Run 46417129429/job 141842562381, 20 corridas, 10 replay, 57.073 s. Salida íntegra registrada. Evaluador congelado disparado tras verificación de hashes. Base b89731df3f957c99c5d48a4d8cf4f77651080f93.
