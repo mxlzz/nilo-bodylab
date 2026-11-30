@@ -1,0 +1,37 @@
+{
+  "accepted": true,
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true
+  },
+  "details": {
+    "C1": {
+      "corotate": true,
+      "normal": true,
+      "rest": true,
+      "tangent": true,
+      "translate": true
+    },
+    "C2": {
+      "corotate": true,
+      "normal": true,
+      "rest": true,
+      "tangent": true,
+      "translate": true
+    },
+    "C3": {
+      "no-energy": true,
+      "remote": true,
+      "unavailable": true
+    },
+    "C4": {
+      "normal": true,
+      "rest": true,
+      "tangent": true,
+      "translate": true
+    }
+  }
+}

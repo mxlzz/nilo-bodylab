@@ -6,8 +6,8 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G03-A01-run",
-  "status": "awaiting_execution",
+  "current_task": "G.03-backend-screen",
+  "status": "active",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -148,7 +148,9 @@
     "G.01",
     "G.02-screen",
     "G03-A01-preregistration",
-    "G03-A01-implementation"
+    "G03-A01-implementation",
+    "G03-A01-run",
+    "G03-A01-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -179,18 +181,18 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G03-A01-run",
-    "plan": "experiments/G03-A01/protocol.md",
-    "deliverable": "CI raw.jsonl, replay hash, verdict, time and RSS",
-    "action": "Retrieve workflow for implementation commit; verify logs, hashes, criteria; preserve failures",
-    "acceptance": "C1–C5 preregistered; actual cost within declared envelope",
-    "on_acceptance": "G03-A01-review then backend screen"
+    "task": "G.03-backend-screen",
+    "plan": "evidence/G03-A01-review.md",
+    "deliverable": "backend feasibility and preregistered geometry/state-transfer contrast",
+    "action": "Verify runtime/edit APIs and alternatives; use analytical bank as reference, distinguish instantiation and physical transfer; preregister before execution.",
+    "acceptance": "Exact version, license, dependencies, reference and falsifiable conditions; no definitive backend.",
+    "on_acceptance": "G.03 backend test"
   },
   "last_change": {
-    "task": "G03-A01-implementation",
+    "task": "G03-A01-review",
     "log": "LOG.md",
-    "parent_commit": "edc9f8c2861eb47b9bdca154c0765683c179bad0",
-    "note": "Frozen stdlib code, separate evaluator and CPU public workflow; execution unverified."
+    "parent_commit": "4fc40f7eb6022fae2db7c71f61a48511c7badbea",
+    "note": "CI C1–C5 true; raw and verdict preserved; backend screen next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -290,5 +292,20 @@
     "142089618387": "success",
     "142089618352": "success",
     "142089618230": "success"
+  },
+  "g03_a01": {
+    "run": 46521782025,
+    "job": 142212173876,
+    "head": "4fc40f7eb6022fae2db7c71f61a48511c7badbea",
+    "raw_sha256": "c802d7a5010e12dcf641b63201f7736818bb198cdc09032fd266fbb2e54aa4b1",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true
+    },
+    "elapsed_s": 0.01,
+    "maxrss_KiB": 12180
   }
 }

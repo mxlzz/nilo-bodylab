@@ -1,0 +1,20 @@
+{
+  "run": 46521782025,
+  "job": 142212173876,
+  "head": "4fc40f7eb6022fae2db7c71f61a48511c7badbea",
+  "markers": [
+    "Python 3.14.4",
+    "Linux x86_64",
+    "ac6a6bea30b83ef999e9fdda08505284684b98e56924b89ff3580a37c4b16cb6  run.py",
+    "15e578bb52743d2d3b058468f758480dece928efef636b7fb642fdd7453de12d  evaluate.py",
+    "569c1736fe10d5b60f8e3efbdd3ada3217b0d8627694802e4bab42b303448f51  protocol.md",
+    "TIME_MAIN elapsed_s=0.01 maxrss_KiB=12180 cpu_user_s=0.01 cpu_sys_s=0.00",
+    "TIME_REPLAY elapsed_s=0.01 maxrss_KiB=11988 cpu_user_s=0.01 cpu_sys_s=0.00",
+    "RAW_SHA256=c802d7a5010e12dcf641b63201f7736818bb198cdc09032fd266fbb2e54aa4b1",
+    "REPLAY_SHA256=c802d7a5010e12dcf641b63201f7736818bb198cdc09032fd266fbb2e54aa4b1"
+  ],
+  "raw_hash": "c802d7a5010e12dcf641b63201f7736818bb198cdc09032fd266fbb2e54aa4b1",
+  "hash_status": "reported by CI; raw reconstructed verbatim from log; independent readback hash pending",
+  "replay": "exact bytes equality per C5, both hashes equal",
+  "cost": "both runs 0.01s; peak 12180 KiB; Python 3.14.4 Linux x86_64"
+}

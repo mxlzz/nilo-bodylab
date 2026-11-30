@@ -1,3 +1,3 @@
 # BodyLab — D003 activa
 
-G.02 y preregistro G03-A01 completos. Código y evaluador congelados; CI CPU público solicitado por workflow, ejecución pendiente de verificación. GG abierto, G.03 no cerrada. Sin integración ni pago.
+G.01/G.02 completas documentalmente. G03-A01 banco analítico C1–C5 true, 8 condiciones/8 replay; transferencia explícita de momento y disipación. Próximo G.03-backend-screen: geometría generable y edición física contrastadas. GG abierto. Sin integración, arquitectura definitiva ni gasto pago.
