@@ -1,3 +1,3 @@
 # BodyLab
 
-U3-C01 CI solicitado, cuatro bloques CPU seriales, 24 trayectorias/12 replay previstas. GU3 abierto.
+U3-C01 bloque 1 conservado (6 trayectorias/3 replay); bloques 2–4 y evaluación pendientes. GU3 abierto.

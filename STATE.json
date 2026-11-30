@@ -162,10 +162,10 @@
     "on_acceptance": "U3-C01-review"
   },
   "last_change": {
-    "task": "U3-C01-trigger",
+    "task": "U3-C01-block1",
     "log": "LOG.md",
-    "parent_commit": "00ee1cdcdf6fd5318a7201882a6afa35b72465c6",
-    "note": "Four serial CPU blocks, frozen source."
+    "parent_commit": "af872b2257f58ef2564addfe8aab672de1c2de8d",
+    "note": "Block1 preserved, aggregate pending."
   },
   "parallel_tracks": {
     "P": "active_U3",

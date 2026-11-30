@@ -463,3 +463,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U3-C01 implementación: adaptación U2, controlador y dependencias idénticos, referencia algebraica de disparo y transición, generaciones múltiples. Sin ejecución. Base cb172c8ab053ef30dc3a3f7eac6cf991df78585f.
 
 - U3-C01: CI CPU público disparado, checkout exacto, ruedas verificadas, 4 bloques seriales, timeout90s. Base 00ee1cdcdf6fd5318a7201882a6afa35b72465c6.
+
+- U3-C01 bloque 1: 6 trayectorias; raw/manifiesto; job 142078917577; SHA256 76f9cea414061112f647d3e06f65fc5d013ebc541a226a245d52a0a10fd9c570. Sin dictamen agregado.
