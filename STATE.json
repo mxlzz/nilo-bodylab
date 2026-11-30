@@ -7,7 +7,7 @@
   "phase": "P2",
   "gate": "GP1_passed_GP2_open",
   "current_task": "P2-C01-run",
-  "status": "awaiting_run_result",
+  "status": "awaiting_frozen_evaluation",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -125,15 +125,15 @@
     "task": "P2-C01-run",
     "plan": "ROADMAP.md",
     "deliverable": "Two P2-C01 blocks, raw data and frozen evaluator verdict",
-    "action": "Execute frozen source in two serial blocks, preserve results and assess all frozen criteria.",
+    "action": "Read frozen aggregate evaluator and verify raw readback before review.",
     "acceptance": "20 runs, 10 replays, two block manifests, raw hashes and independent event reference; preserve negatives.",
     "on_acceptance": "P2-C01-review"
   },
   "last_change": {
-    "id": "P2-C01-run-trigger",
+    "task": "P2-C01-run-data",
     "log": "LOG.md",
-    "parent_commit": "30fe088d5e5e649515dc98143f84734e174a6b0b",
-    "note": "Two serial preregistered blocks, frozen source and wheel hashes, 90s timeout each."
+    "parent_commit": "3bbd8b54c556c630d0e71d3dbbdc7a37bfded0a6",
+    "note": "Both serial blocks completed; 20 trajectories and 22 records preserved before evaluator."
   },
   "parallel_tracks": {
     "P": "active_P2",

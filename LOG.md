@@ -371,3 +371,5 @@ Adaptación C02/V01, puerto sujeto a desgaste, reparación y trabajo externo exp
 ## P2-C01 disparo CI (2026-11-30)
 
 Dos bloques preasignados max-parallel 1, 90s límite por bloque, ruedas y fuentes con hashes. Base 30fe088d5e5e649515dc98143f84734e174a6b0b.
+
+- 2026-11-30 — P2-C01: run 46421513727, both blocks successful, 20 trajectories, 537500 main steps, 68.800758301 s combined, 62.84375 MiB peak. Raw and manifests committed; frozen evaluation triggered, verdict pending.
