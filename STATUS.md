@@ -1,3 +1,3 @@
 # BodyLab
 
-GU3 superado. U4-C01 cribado y preregistro completados: 8 casos, oportunidad nueva, sondas x/y, trabajo externo limitado y fijo como control. GU4 abierto; implementación pendiente.
+U4-C01 driver/evaluador congelados, fuente U3 sin modificación. GU4 abierto; ejecución pendiente.

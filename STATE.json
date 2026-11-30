@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U4",
   "gate": "GU3_passed_restricted_GU4_open",
-  "current_task": "U4-C01-implementation",
+  "current_task": "U4-C01-run",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -137,7 +137,8 @@
     "U3-C01a-review",
     "GU3",
     "U4-screen",
-    "U4-C01-preregistration"
+    "U4-C01-preregistration",
+    "U4-C01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -163,18 +164,18 @@
   "pending_audit": "GU4 after reserved scenarios and reduction contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U4-C01-implementation",
+    "task": "U4-C01-run",
     "plan": "ROADMAP.md",
-    "deliverable": "Frozen U4 contrast driver and evaluator",
-    "action": "Reuse U3 source without changing physics; freeze U4 config/driver/evaluator and execute.",
-    "acceptance": "Preregistered contrasts and per-case output, no changes to closed U3.",
-    "on_acceptance": "U4-C01-run"
+    "deliverable": "Eight case results and frozen U4 verdict",
+    "action": "Run per-case CPU contrast and evaluate, preserving H1 and H2 separately.",
+    "acceptance": "16/8, raw and hashes, H1/H2 separately evaluated, no retrospective change.",
+    "on_acceptance": "U4-C01-review"
   },
   "last_change": {
-    "task": "U4-C01-preregistration",
+    "task": "U4-C01-implementation",
     "log": "LOG.md",
-    "parent_commit": "8e0dec0bfba30b27c9d40c653e2eec223d9e5c8c",
-    "note": "New holdout combination, resource-drive limit, reduction, 8 cases frozen."
+    "parent_commit": "ef660eef3fe5525d00e628ac0a86e27c3594a7aa",
+    "note": "Frozen driver and U4 evaluator; original transition source unchanged."
   },
   "parallel_tracks": {
     "P": "active_U4",

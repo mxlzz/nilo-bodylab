@@ -489,3 +489,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - GU3: evaluación combinada 46486251593, 24/12, C1–C8/C9a true, C9 original false preservado. U4-screen habilitado. Base 14875b5e6c1e1d42b0f315e553736577ebff7baa.
 
 - U4 cribado y preregistro: ocho casos nuevos, referencia, comparación de reducción y trabajo externo, H1/H2 separadas, sin ejecución. Base 8e0dec0bfba30b27c9d40c653e2eec223d9e5c8c.
+
+- U4-C01 implementación: driver importa U3 sin cambiar transición, config reservado, evaluación independiente H1/H2, salida por caso. Sin ejecución.
