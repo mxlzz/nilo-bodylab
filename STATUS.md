@@ -1,3 +1,3 @@
 # BodyLab
 
-U3-C01a driver y verificador congelados; fuente U3-C01 intacta. Próximo ejecutar seis casos faltantes por separado. GU3 abierto.
+U3-C01a CI solicitado: seis casos faltantes, límite45s por caso, sin alterar fuentes originales; GU3 abierto.

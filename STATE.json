@@ -7,7 +7,7 @@
   "phase": "U3",
   "gate": "GU2_passed_restricted_GU3_open",
   "current_task": "U3-C01a-run",
-  "status": "ready",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -165,10 +165,10 @@
     "on_acceptance": "U3-C01a-review"
   },
   "last_change": {
-    "task": "U3-C01a-implementation",
+    "task": "U3-C01a-trigger",
     "log": "LOG.md",
-    "parent_commit": "96c666ba94d799e7b1ef542046becb43f1e6f565",
-    "note": "Frozen driver and aggregate verifier, original source unchanged."
+    "parent_commit": "ccd3950d5f68879899fbbfc2f3359bcffa50f351",
+    "note": "Six per-case serial CPU jobs, original physics unchanged."
   },
   "parallel_tracks": {
     "P": "active_U3",

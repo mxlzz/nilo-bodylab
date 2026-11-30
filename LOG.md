@@ -471,3 +471,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U3-C01: bloque3 timeout90s exit124 sin raw; bloque4 cancelado. Log y negativo conservados, C9 original no satisfecho. U3-C01a preregistro instrumental, misma física/condiciones, presupuesto nuevo limitado. Base f409397bef2fdfdf87e138949dc3642460ac32fb.
 
 - U3-C01a implementación: driver reutiliza run original por caso y verifica hashes/tiempos; evaluación combinada separada de C9 original. Sin ejecución.
+
+- U3-C01a CI CPU público disparado, seis casos independientes seriales, fail-fast false, timeout45s. Base ccd3950d5f68879899fbbfc2f3359bcffa50f351.
