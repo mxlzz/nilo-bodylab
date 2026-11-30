@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U2",
   "gate": "GU1_passed_GU2_open",
-  "current_task": "U2-C01-implementation",
+  "current_task": "U2-C01-run",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -122,7 +122,8 @@
     "U1-C01-review",
     "GU1",
     "U2-screen",
-    "U2-C01-preregistration"
+    "U2-C01-preregistration",
+    "U2-C01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -146,18 +147,18 @@
   "pending_audit": "GU2 after persistent cycle contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U2-C01-implementation",
+    "task": "U2-C01-run",
     "plan": "ROADMAP.md",
-    "deliverable": "Frozen persistent-cycle body and evaluator",
-    "action": "Adapt U1 controller calendar and multi-event scheduler; preserve physical law and add per-window and generation ledger evaluation.",
-    "acceptance": "Provenance, frozen config/protocol/source before execution.",
-    "on_acceptance": "U2-C01-run"
+    "deliverable": "Four persistent-cycle simulation blocks and frozen verdict",
+    "action": "Run public CPU blocks serially, preserve raw and hashes; evaluate all criteria.",
+    "acceptance": "24 trajectories/12 replays, C1–C9 without modification, raw preserved.",
+    "on_acceptance": "U2-C01-review"
   },
   "last_change": {
-    "task": "U2-C01-preregistration",
+    "task": "U2-C01-implementation",
     "log": "LOG.md",
-    "parent_commit": "3f1ffac802e6f7645a4638c20d3df81382586fc4",
-    "note": "Analytic break-even and 12 scenarios frozen, no new execution."
+    "parent_commit": "8b5ae7c85cefd231b810f554501587cabbecf35b",
+    "note": "Adapt U1 source calendar and evaluator; add per-cycle and per-generation budgets, no run."
   },
   "parallel_tracks": {
     "P": "active_U2",

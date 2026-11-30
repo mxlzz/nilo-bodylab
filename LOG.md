@@ -437,3 +437,7 @@ Evaluación 46439334026/job 141919811363, cuatro bloques y fuentes SHA256 verifi
 ## U2 cribado y preregistro (2026-11-30)
 
 Límite analítico de recambio de puerto, durabilidad bajo/alto/equilibrio, tres exposiciones con retorno físico, recursos finitos y 12 condiciones, protocolo congelado. Sin ejecución. Base 3f1ffac802e6f7645a4638c20d3df81382586fc4.
+
+## U2-C01 implementación (2026-11-30)
+
+Adaptación U1-C01 sin cambiar física, nuevo calendario de comando/eventos y evaluación de continuidad, recambio y presupuesto por ventana y generación de puerto. Sin ejecución. Base 8b5ae7c85cefd231b810f554501587cabbecf35b.
