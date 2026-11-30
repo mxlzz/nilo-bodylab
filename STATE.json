@@ -167,7 +167,7 @@
   "last_change": {
     "task": "U3-C01a-case-evidence",
     "log": "LOG.md",
-    "parent_commit": "bb5492868f5b18b7af61f852d2fb5f6dea81d758",
+    "parent_commit": "d341d5a2f5bc5135e7c65ba5e1cfae684d5759fd",
     "note": "Preserved completed cases; aggregate pending."
   },
   "parallel_tracks": {
@@ -193,6 +193,12 @@
       "job": 142083547104,
       "sha": "cb60d275244f524ae48892b41887ea99de82d90a95a10f299a0baab2d2ae329d",
       "elapsed_s": 29.445796363
+    },
+    "scarce-growth-first": {
+      "conclusion": "success",
+      "job": 142083547453,
+      "sha": "ba6d3c85943e6522a9b280223d10af29510f4f184a11956247467f521b90e6e9",
+      "elapsed_s": 23.261160219999997
     }
   }
 }
