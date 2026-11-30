@@ -343,3 +343,7 @@ Antecedentes documentales DEB, fiabilidad, autopoiesis y viabilidad, alternativa
 ## P2-V01 aclaración previa (2026-11-30)
 
 No-wear/decoupled R0=0 como config congelado, no .25; corregida ambigüedad de frase, sin cambios de condiciones/criterios. Base a65c44e27d5c5f7f6f9b16678ce1065851d90ae1.
+
+## P2-V01 implementación (2026-11-30)
+
+Flujos por eventos y trabajo externo, fractura por dosis, reparación, replay, referencia analítica y evaluación independiente de transiciones. Sin etiqueta de muerte ni ejecución previa. Base f11a95ca756b81c817a8a7faffe538663230a07e.
