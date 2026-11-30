@@ -148,10 +148,10 @@
     "on_acceptance": "U1-C01-review"
   },
   "last_change": {
-    "task": "U1-C01-block2",
+    "task": "U1-C01-block3",
     "log": "LOG.md",
-    "parent_commit": "44cce143ee6f171412257e3998e4280b98d5ba9d",
-    "note": "Blocks1–2 24 trajectories, 12 fine replays; raw and manifests preserved, aggregate evaluation pending."
+    "parent_commit": "a976c10bc830b520a4e66ab1c6baae6bef815953",
+    "note": "Blocks1–3 36 trajectories, 18 fine replays; raw and manifests preserved, aggregate evaluation pending."
   },
   "parallel_tracks": {
     "P": "active_U1",

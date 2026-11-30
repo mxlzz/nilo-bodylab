@@ -421,3 +421,7 @@ CI 46438576545/job 141917123848, 12 trayectorias, 6 replay, 34.7968s y 64.92MiB.
 ## U1-C01 bloque 2 (2026-11-30)
 
 CI 46438576545/job 141917123484, 12 trayectorias, 6 replays, 46.10836710500001s y 64.74609375MiB. Raw/manifiesto preservados; falta dictamen global. Base 44cce143ee6f171412257e3998e4280b98d5ba9d.
+
+## U1-C01 bloque 3 (2026-11-30)
+
+CI 46438576545/job 141917123935, 12 trayectorias, 6 replays, 46.16447023700002s y 64.4765625MiB. Raw/manifiesto preservados; falta dictamen global. Base a976c10bc830b520a4e66ab1c6baae6bef815953.
