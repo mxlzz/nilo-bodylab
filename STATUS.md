@@ -1,3 +1,3 @@
 # BodyLab
 
-U2-C01: bloques 1–3 conservados; ejecución y evaluación agregada pendientes. GU2 abierto.
+U2-C01: 24 trayectorias conservadas; evaluación agregada congelada solicitada. GU2 abierto.

@@ -7,7 +7,7 @@
   "phase": "U2",
   "gate": "GU1_passed_GU2_open",
   "current_task": "U2-C01-run",
-  "status": "awaiting_run_result",
+  "status": "awaiting_frozen_evaluation",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -150,15 +150,15 @@
     "task": "U2-C01-run",
     "plan": "ROADMAP.md",
     "deliverable": "Four persistent-cycle simulation blocks and frozen verdict",
-    "action": "Run public CPU blocks serially, preserve raw and hashes; evaluate all criteria.",
+    "action": "Obtain frozen aggregate verdict; preserve and review all criteria.",
     "acceptance": "24 trajectories/12 replays, C1–C9 without modification, raw preserved.",
     "on_acceptance": "U2-C01-review"
   },
   "last_change": {
-    "task": "U2-C01-block3",
+    "task": "U2-C01-block4",
     "log": "LOG.md",
-    "parent_commit": "b41347f2200193d1c7ef2b252f18f31c4d40e081",
-    "note": "Blocks 1–3 preserved, aggregate pending"
+    "parent_commit": "0c72c820969c51caf86727606838e2c4daa15c0b",
+    "note": "All four blocks preserved; frozen aggregate workflow requested"
   },
   "parallel_tracks": {
     "P": "active_U2",

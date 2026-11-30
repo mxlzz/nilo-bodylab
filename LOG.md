@@ -453,3 +453,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U2-C01 bloque 2: 6 trayectorias; raw y manifest conservados; job 141924813741; SHA-256 06c89da982890a90e2796cbd57e64691f64f12b50e5a3c922eede66aab2b80ed. Sin dictamen agregado.
 
 - U2-C01 bloque 3: 6 trayectorias; raw y manifest conservados; job 141924813743; SHA-256 476622f6ef251b46a55f2171167aaf3c526462443ec2641792103223cdf3493e. Sin dictamen agregado.
+
+- U2-C01 bloque 4: 6 trayectorias; raw y manifest conservados; job 141924813855; SHA-256 f91d0ca13efb75f9d28a6b9e0b11b3699518faeb7d2e5f319cfd651d9132879f. Evaluación agregada solicitada sin alterar criterios.
