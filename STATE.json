@@ -165,14 +165,22 @@
     "on_acceptance": "U3-C01a-review"
   },
   "last_change": {
-    "task": "U3-C01a-trigger",
+    "task": "U3-C01a-case-evidence",
     "log": "LOG.md",
-    "parent_commit": "ccd3950d5f68879899fbbfc2f3359bcffa50f351",
-    "note": "Six per-case serial CPU jobs, original physics unchanged."
+    "parent_commit": "02fa6ab14c8e7ad974f014f4e741a181f9e4df66",
+    "note": "Preserved completed cases; aggregate pending."
   },
   "parallel_tracks": {
     "P": "active_U3",
     "X": "eligible_not_started_nonblocking"
   },
-  "budget": "free resources only; preregister limits per experiment"
+  "budget": "free resources only; preregister limits per experiment",
+  "diagnostic_cases": {
+    "local-fixed": {
+      "conclusion": "success",
+      "job": 142083547522,
+      "sha": "f20255df3bd083e271d41ad5933f65385063b199b212ca3f58795eddb02b5685",
+      "elapsed_s": 21.985259735
+    }
+  }
 }

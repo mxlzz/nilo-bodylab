@@ -1,3 +1,3 @@
 # BodyLab
 
-U3-C01a CI solicitado: seis casos faltantes, límite45s por caso, sin alterar fuentes originales; GU3 abierto.
+U3-C01a: 1/6 casos terminados y conservados. GU3 abierto; evaluación pendiente.
