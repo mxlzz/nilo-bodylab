@@ -7,7 +7,7 @@
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
   "current_task": "P1-C01-run",
-  "status": "ready_to_start",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -118,10 +118,10 @@
     "on_acceptance": "P1-C01-review"
   },
   "last_change": {
-    "id": "P1-C01-implementation",
+    "id": "P1-C01-run-trigger",
     "log": "LOG.md",
-    "parent_commit": "ac49efccf4011a93a03cb9db6b6f9369a2940634",
-    "note": "Adapted C02, diagonal tensor, component fracture, shared stocks, event orders, independent algebra/reference and aggregate evaluator; no simulation yet."
+    "parent_commit": "d38549d04392c71ee2bf7ee7528fd6d8dcab3597",
+    "note": "Three preregistered serial matrix blocks; frozen source, exact wheel hashes and 90 s timeout each."
   },
   "parallel_tracks": {
     "P": "active_P1",

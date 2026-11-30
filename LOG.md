@@ -307,3 +307,7 @@ Referencia libre: historia 1→.75s por velocidad analítica .01044>.01 m/s al d
 ## P1-C01 implementación (2026-11-30)
 
 Adaptación C02 conservando motor y contactos, tensor diagonal por componentes, desgaste de nuevos depósitos, competencia de stocks, trazas de orden, referencia analítica, replay y evaluador agregado. Sin ejecución. Base ac49efccf4011a93a03cb9db6b6f9369a2940634.
+
+## P1-C01 disparo CI (2026-11-30)
+
+Tres bloques preasignados, max-parallel 1, timeout 90s por proceso, hashes fuentes y ruedas, sin artefactos. Base d38549d04392c71ee2bf7ee7528fd6d8dcab3597.
