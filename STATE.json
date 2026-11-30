@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U3",
   "gate": "GU2_passed_restricted_GU3_open",
-  "current_task": "U3-C01a-implementation",
+  "current_task": "U3-C01a-run",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -131,7 +131,8 @@
     "U3-C01-preregistration",
     "U3-C01-implementation",
     "U3-C01-run-incomplete",
-    "U3-C01a-preregistration"
+    "U3-C01a-preregistration",
+    "U3-C01a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -156,18 +157,18 @@
   "pending_audit": "GU3 after local constitutive regulation contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U3-C01a-implementation",
+    "task": "U3-C01a-run",
     "plan": "ROADMAP.md",
-    "deliverable": "Frozen per-case diagnostic driver and workflow",
-    "action": "Reuse exact U3 run function and missing cases; record each case separately under fixed diagnostic budget.",
-    "acceptance": "Frozen protocol and driver, preserved original timeout and logs; no physics change.",
-    "on_acceptance": "U3-C01a-run"
+    "deliverable": "Six missing cases separately instrumented",
+    "action": "Run frozen driver under 45s/case, preserve each result and failure, then evaluate combined evidence.",
+    "acceptance": "6 cases, 12 trajectories/6 replay, no physics changes, separate C9a.",
+    "on_acceptance": "U3-C01a-review"
   },
   "last_change": {
-    "task": "U3-C01a-preregistration",
+    "task": "U3-C01a-implementation",
     "log": "LOG.md",
-    "parent_commit": "f409397bef2fdfdf87e138949dc3642460ac32fb",
-    "note": "Original run incomplete due timeout; new instrumentation-only protocol."
+    "parent_commit": "96c666ba94d799e7b1ef542046becb43f1e6f565",
+    "note": "Frozen driver and aggregate verifier, original source unchanged."
   },
   "parallel_tracks": {
     "P": "active_U3",

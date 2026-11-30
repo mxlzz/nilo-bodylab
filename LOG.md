@@ -469,3 +469,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U3-C01 bloque 2: 6 trayectorias; raw/manifiesto; job 142078918355; SHA256 218c486f7ca84cc81d421b5b7d86a2a86f383e514d5a39175b02108d42101c27. Sin dictamen agregado.
 
 - U3-C01: bloque3 timeout90s exit124 sin raw; bloque4 cancelado. Log y negativo conservados, C9 original no satisfecho. U3-C01a preregistro instrumental, misma física/condiciones, presupuesto nuevo limitado. Base f409397bef2fdfdf87e138949dc3642460ac32fb.
+
+- U3-C01a implementación: driver reutiliza run original por caso y verifica hashes/tiempos; evaluación combinada separada de C9 original. Sin ejecución.
