@@ -85,3 +85,5 @@ U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) s
 [U3-screen](evidence/U3-screen.md) y [U3-C01](experiments/U3-C01/protocol.md): comparación de reacciones disparadas por estado con agenda U2; oportunidad física desplazada y competencia. Implementar y congelar antes de ejecutar.
 
 [U3-C01 ejecución incompleta](evidence/U3-C01-incomplete.md); [U3-C01a](experiments/U3-C01a/protocol.md) corrección instrumental preregistrada para completar evidencia faltante sin retocar física ni criterios científicos. GU3 abierto.
+
+[Revisión U3-C01a](evidence/U3-C01a-review.md) y [GU3](audits/GU3.md): superado en dominio de reacciones disparadas por estado; timeout original preservado. U4-screen: perturbaciones reservadas y reducción, mantener controles fijo/plástico y negativos, sin imponer supervivencia.

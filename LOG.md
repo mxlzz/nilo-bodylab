@@ -485,3 +485,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U3-C01a casos conservados: [{"case":"dry-local","elapsed":23.070785526,"conclusion":"success"},{"case":"free-reference","elapsed":9.334323157,"conclusion":"success"}]. Base 55001697b7dc28c4577e13ca16862e756e9493d1.
 
 - U3-C01a seis casos completos y preservados; evaluación combinada congelada disparada, sin borrar timeout original.
+
+- GU3: evaluación combinada 46486251593, 24/12, C1–C8/C9a true, C9 original false preservado. U4-screen habilitado. Base 14875b5e6c1e1d42b0f315e553736577ebff7baa.

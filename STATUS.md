@@ -1,3 +1,3 @@
 # BodyLab
 
-U3-C01a: seis casos completados y preservados; 24 trayectorias totales con bloques originales, evaluación combinada solicitada. GU3 abierto.
+GU3 superado restringidamente con evidencia combinada U3-C01/U3-C01a: 24/12, C1–C8 y C9a. C9 original false por timeout. Próximo U4-screen; sin integración ni bloqueo de usuario.

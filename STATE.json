@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "U3",
-  "gate": "GU2_passed_restricted_GU3_open",
-  "current_task": "U3-C01a-run",
-  "status": "awaiting_frozen_evaluation",
+  "phase": "U4",
+  "gate": "GU3_passed_restricted_GU4_open",
+  "current_task": "U4-screen",
+  "status": "ready",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -132,7 +132,10 @@
     "U3-C01-implementation",
     "U3-C01-run-incomplete",
     "U3-C01a-preregistration",
-    "U3-C01a-implementation"
+    "U3-C01a-implementation",
+    "U3-C01a-run",
+    "U3-C01a-review",
+    "GU3"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -152,26 +155,27 @@
     "evidence/F-synthesis.md",
     "audits/GU0.md",
     "audits/GU1.md",
-    "audits/GU2.md"
+    "audits/GU2.md",
+    "audits/GU3.md"
   ],
-  "pending_audit": "GU3 after local constitutive regulation contrast",
+  "pending_audit": "GU4 after reserved scenarios and reduction contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U3-C01a-run",
+    "task": "U4-screen",
     "plan": "ROADMAP.md",
-    "deliverable": "Six missing cases separately instrumented",
-    "action": "Obtain combined frozen physical evaluation and diagnostic C9a; preserve original incomplete result.",
-    "acceptance": "6 cases, 12 trajectories/6 replay, no physics changes, separate C9a.",
-    "on_acceptance": "U3-C01a-review"
+    "deliverable": "Robustness and reduction design",
+    "action": "Choose discriminating reserved perturbations, compare fixed and plastic and local/scheduled, preserve negative and bounded resources.",
+    "acceptance": "Precomputed scenario criteria and meaningful minimal-complexity contrast, no change to closed U3.",
+    "on_acceptance": "U4 protocol"
   },
   "last_change": {
-    "task": "U3-C01a-evaluate",
+    "task": "GU3",
     "log": "LOG.md",
-    "parent_commit": "7bb6e40e708ca5d1136fc387b4c886b8cfec534a",
-    "note": "Six missing cases persisted; combined evaluation triggered."
+    "parent_commit": "14875b5e6c1e1d42b0f315e553736577ebff7baa",
+    "note": "Combined frozen C1–C8 and C9a passed, original C9 false; restricted GU3."
   },
   "parallel_tracks": {
-    "P": "active_U3",
+    "P": "active_U4",
     "X": "eligible_not_started_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment",
