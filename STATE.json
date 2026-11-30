@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P1",
   "gate": "G3_passed_GP1_open",
-  "current_task": "P1-C01-implementation",
+  "current_task": "P1-C01-run",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -91,7 +91,8 @@
     "P1-M01-run",
     "P1-M01-review",
     "P1-transfer-screen",
-    "P1-C01-preregistration"
+    "P1-C01-preregistration",
+    "P1-C01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -109,18 +110,18 @@
   "pending_audit": "G-P1 after P1 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P1-C01-implementation",
+    "task": "P1-C01-run",
     "plan": "ROADMAP.md",
-    "deliverable": "experiments/P1-C01/run.py and controller.py",
-    "action": "Implement frozen C02/M01 coupled contrast with separate component fracture and event checks; review source before execution.",
-    "acceptance": "Source and protocol traceability, no change of criteria after execution; three fixed blocks.",
-    "on_acceptance": "P1-C01-run"
+    "deliverable": "Three fixed blocks P1-C01, raw JSONL and aggregate evaluation",
+    "action": "Run frozen source on public CPU serially, preserve blocks even when scientific criteria fail; evaluate all frozen criteria from raw output.",
+    "acceptance": "All 52 trajectories, 26 replays and 3 block resource records, raw hashes/readback and separate scientific verdict; preserve failures.",
+    "on_acceptance": "P1-C01-review"
   },
   "last_change": {
-    "id": "P1-C01-preregistration-amendment",
+    "id": "P1-C01-implementation",
     "log": "LOG.md",
-    "parent_commit": "8dda1d7096e68637b015c4da2df8e84ba0f73db0",
-    "note": "Free reference drive 1→.75s to satisfy rest gate; analytical pre-run correction; all acceptance criteria unchanged."
+    "parent_commit": "ac49efccf4011a93a03cb9db6b6f9369a2940634",
+    "note": "Adapted C02, diagonal tensor, component fracture, shared stocks, event orders, independent algebra/reference and aggregate evaluator; no simulation yet."
   },
   "parallel_tracks": {
     "P": "active_P1",

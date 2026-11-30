@@ -1,3 +1,3 @@
 # Estado operativo
 
-2026-11-30 — Enmienda analítica previa a implementación P1-C01: estímulo de referencia libre .75 s para satisfacer reposo. Criterios intactos; próximo implementación, G-P1 abierto.
+2026-11-30 — P1-C01 implementación congelada; referencia libre corregida ex ante, 26 casos/3 bloques. Próximo ejecución; G-P1 abierto, sin resultados ni integración.
