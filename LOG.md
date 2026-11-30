@@ -339,3 +339,7 @@ Antecedentes documentales DEB, fiabilidad, autopoiesis y viabilidad, alternativa
 ## P2-V01 preregistro (2026-11-30)
 
 16 condiciones × tres subdivisiones, flujos por paquetes, trabajo externo, conductos reparables, reversibilidad/invariancia, bypass y reservado. Sin código ni ejecución. Base 1253cd9e19c1f4dbdd91a62995b6fce4aba14371.
+
+## P2-V01 aclaración previa (2026-11-30)
+
+No-wear/decoupled R0=0 como config congelado, no .25; corregida ambigüedad de frase, sin cambios de condiciones/criterios. Base a65c44e27d5c5f7f6f9b16678ce1065851d90ae1.

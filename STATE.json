@@ -124,10 +124,10 @@
     "on_acceptance": "P2-V01-run"
   },
   "last_change": {
-    "id": "P2-V01-preregistration",
+    "id": "P2-V01-protocol-clarification",
     "log": "LOG.md",
-    "parent_commit": "1253cd9e19c1f4dbdd91a62995b6fce4aba14371",
-    "note": "16 scenarios × three basal subdivisions; finite external flow work, repair, closed conductance, invariant and bypass controls."
+    "parent_commit": "a65c44e27d5c5f7f6f9b16678ce1065851d90ae1",
+    "note": "Clarified no-wear/decoupled R0=0 as already frozen in config; no experimental changes."
   },
   "parallel_tracks": {
     "P": "active_P2",
