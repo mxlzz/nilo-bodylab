@@ -459,3 +459,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U2-C01: evaluación congelada 46441790720, hashes verificados, H1 y C1–C9 aceptados, 24/12. Dictamen/revisión/auditoría GU2 persistidos; abrir U3-screen, sin autorregulación demostrada ni integración.
 
 - U3 cribado y U3-C01 preregistro: antecedentes de reparación por daño/realimentación, reacción local mínima sin agenda, 12 casos congelados; no ejecución. Base 3fe99b5ed7c462a544b8e49eb110a278909c093c.
+
+- U3-C01 implementación: adaptación U2, controlador y dependencias idénticos, referencia algebraica de disparo y transición, generaciones múltiples. Sin ejecución. Base cb172c8ab053ef30dc3a3f7eac6cf991df78585f.

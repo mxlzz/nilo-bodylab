@@ -1,3 +1,3 @@
 # BodyLab
 
-U3-C01 cribado y preregistro completados; GU3 abierto. 12 casos: regulación local frente a calendario, oportunidad desplazada y escasez. Sin ejecución. Próximo implementación.
+U3-C01 código/evaluador congelados. Reacciones disparadas por estado, sin calendario fisiológico local. GU3 abierto; ejecución pendiente.

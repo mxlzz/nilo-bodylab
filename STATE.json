@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U3",
   "gate": "GU2_passed_restricted_GU3_open",
-  "current_task": "U3-C01-implementation",
+  "current_task": "U3-C01-run",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -128,7 +128,8 @@
     "U2-C01-review",
     "GU2",
     "U3-screen",
-    "U3-C01-preregistration"
+    "U3-C01-preregistration",
+    "U3-C01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -153,18 +154,18 @@
   "pending_audit": "GU3 after local constitutive regulation contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U3-C01-implementation",
+    "task": "U3-C01-run",
     "plan": "ROADMAP.md",
-    "deliverable": "Frozen local regulation and evaluator",
-    "action": "Adapt U2 source, implement independent opportunity and transition reference, freeze before execution.",
-    "acceptance": "Provenance and protocol/code/config committed, no simulation before freeze.",
-    "on_acceptance": "U3-C01-run"
+    "deliverable": "Frozen U3-C01 four-block results and verdict",
+    "action": "Run four blocks serially and evaluate original criteria; preserve evidence.",
+    "acceptance": "24 trajectories, 12 replays and frozen verdict, raw and hashes verified.",
+    "on_acceptance": "U3-C01-review"
   },
   "last_change": {
-    "task": "U3-C01-preregistration",
+    "task": "U3-C01-implementation",
     "log": "LOG.md",
-    "parent_commit": "3fe99b5ed7c462a544b8e49eb110a278909c093c",
-    "note": "Literature and U2 screen, 12 frozen cases, no execution."
+    "parent_commit": "cb172c8ab053ef30dc3a3f7eac6cf991df78585f",
+    "note": "Source and independent evaluator frozen before simulation."
   },
   "parallel_tracks": {
     "P": "active_U3",
