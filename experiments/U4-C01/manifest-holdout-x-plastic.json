@@ -1,0 +1,38 @@
+{
+  "case": "holdout-x-plastic",
+  "run_id": 46487137831,
+  "job_id": 142089617755,
+  "head": "4a2737355d0c9c8bb85ca25d895bcb11780024ca",
+  "raw_sha256": "10d6193eda7cbfcc2dbb96508f497549a7a89712fca8fc158eb9af94d8bca4af",
+  "records": 3,
+  "bytes": 165737,
+  "summary": {
+    "block": 1,
+    "case": "holdout-x-plastic",
+    "cpu_s": 8.521952197,
+    "elapsed_s": 8.522492890999999,
+    "instrument_sha256": {
+      "aggregate.py": "66d34c0fa5146576e45f1dee90fdb3e393c87606e1089eac5fa33d5d83d0fe6f",
+      "config.json": "c2c3f5a1ce2f208d8850b5787b418e2b0b57951cb82025a04ee298aaa502a3a3",
+      "driver.py": "fa038fcff404bc041e3d154d94ce3cbb824fd84d39e7cf44efa8039775a71c79",
+      "evaluate.py": "7ddbc418abeaa496fd4d4edadec15798611c9dfcbcd6278b9ee7a4282077da29",
+      "protocol.md": "e5a5d985c75524ee33ab1e705b3c6375d3a2f5e26bde0081cd903c2a2561329a"
+    },
+    "mujoco": "4.0.1",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "rss_mib": 60.2109375,
+    "runs": 2,
+    "sha256": {
+      "config.json": "b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332",
+      "controller.py": "0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea",
+      "evaluate.py": "2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c",
+      "protocol.md": "bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197",
+      "requirements.txt": "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1",
+      "run.py": "662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015"
+    },
+    "steps": 60000,
+    "type": "case-summary"
+  }
+}

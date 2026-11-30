@@ -172,10 +172,10 @@
     "on_acceptance": "U4-C01-review"
   },
   "last_change": {
-    "task": "U4-C01-trigger",
+    "task": "U4-C01-case-evidence",
     "log": "LOG.md",
-    "parent_commit": "f60098081448cca2460d33627cbc55689ae6ed30",
-    "note": "Four serial blocks, two independent processes each, 45s per case."
+    "parent_commit": "4a2737355d0c9c8bb85ca25d895bcb11780024ca",
+    "note": "Preserved cases; aggregate pending."
   },
   "parallel_tracks": {
     "P": "active_U4",
@@ -219,5 +219,35 @@
       "sha": "7fe7f30f3057d9ec08b67fa23ddd0ee065f635a0056dc7d2463127d7e9e3bf5a",
       "elapsed_s": 9.334323157
     }
+  },
+  "u4_cases": {
+    "holdout-x-fixed": {
+      "conclusion": "success",
+      "job": 142089617755,
+      "elapsed_s": 8.595687053999995,
+      "sha": "117bf688504a901e2131af5da240d878bcc5a29d945c81a3454fe4671c64679c"
+    },
+    "holdout-x-plastic": {
+      "conclusion": "success",
+      "job": 142089617755,
+      "elapsed_s": 8.522492890999999,
+      "sha": "10d6193eda7cbfcc2dbb96508f497549a7a89712fca8fc158eb9af94d8bca4af"
+    },
+    "holdout-y-fixed": {
+      "conclusion": "success",
+      "job": 142089618387,
+      "elapsed_s": 8.111866198999998,
+      "sha": "2fd387704cd4bfff73938086db3432b74b93d9abea33365e78c9cf1de4de9a15"
+    },
+    "holdout-y-plastic": {
+      "conclusion": "success",
+      "job": 142089618387,
+      "elapsed_s": 8.139248769999995,
+      "sha": "b9b0591c160f1f8b16fb81aa6b532e369898b61fb05d2de5041fa042f8f72f9a"
+    }
+  },
+  "u4_jobs": {
+    "142089617755": "success",
+    "142089618387": "success"
   }
 }
