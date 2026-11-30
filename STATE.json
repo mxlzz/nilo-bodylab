@@ -5,9 +5,9 @@
   "branch": "main",
   "design": "approved",
   "phase": "F",
-  "gate": "GP2_passed_restricted_F_open",
-  "current_task": "F-synthesis",
-  "status": "ready",
+  "gate": "foundations_completed_restricted",
+  "current_task": "await-direction",
+  "status": "awaiting_user_scope_decision",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -106,7 +106,8 @@
     "P2-C01-implementation",
     "P2-C01-run",
     "P2-C01-review",
-    "G-P2"
+    "G-P2",
+    "F-synthesis"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -121,27 +122,30 @@
     "audits/G3.md",
     "audits/G3-recheck.md",
     "audits/G-P1.md",
-    "audits/G-P2.md"
+    "audits/G-P2.md",
+    "evidence/F-synthesis.md"
   ],
-  "pending_audit": "F final synthesis and disposition",
-  "blocked_by": [],
+  "pending_audit": null,
+  "blocked_by": [
+    "New experimental scope requires user approval; integration not authorized"
+  ],
   "next_action": {
-    "task": "F-synthesis",
+    "task": "await-direction",
     "plan": "ROADMAP.md",
-    "deliverable": "Synthesis of R1–R7 evidence, reusable mechanisms, gaps, transfer limits and final disposition",
-    "action": "Synthesize verified gates and negatives; distinguish family of tested models from integrated candidate.",
-    "acceptance": "Traceable requirements, tested scope, gaps, alternatives, costs and explicit final disposition; no integration.",
-    "on_acceptance": "Await user direction for new scope or integration"
+    "deliverable": "User decision on next BodyLab research scope",
+    "action": "Recommend experimental unified candidate in isolated BodyLab, or close/choose X with justified question; no new implementation before approval.",
+    "acceptance": "Explicit user direction on scope; separate preregistration and alternatives review before execution.",
+    "on_acceptance": "Define new approved roadmap or close"
   },
   "last_change": {
-    "task": "G-P2",
+    "task": "F-synthesis",
     "log": "LOG.md",
-    "parent_commit": "7df15228d04dc566fc0bdb3471a60c1f245c646d",
-    "note": "Frozen verdict 9/9 with verified raw and source hashes; restricted GP2 pass, F open."
+    "parent_commit": "08abb68631a980501f74c94d08b4d36baf21ff0a",
+    "note": "Restricted foundations synthesis completed; new candidate stage proposed, not approved."
   },
   "parallel_tracks": {
-    "P": "P2_completed_restricted",
-    "X": "eligible_if_justified_nonblocking"
+    "P": "foundations_completed_restricted",
+    "X": "eligible_not_started_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment"
 }

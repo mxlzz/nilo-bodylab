@@ -377,3 +377,7 @@ Dos bloques preasignados max-parallel 1, 90s límite por bloque, ruedas y fuente
 ## P2-C01 evaluación y revisión / G-P2 (2026-11-30)
 
 CI 46422180240, job 141859868112: ambos bloques y fuentes SHA256 verificados, 9/9, 20 corridas/10 replay, H1 apoyada. Negativos de coste de reparación y reservado preservados. G-P2 superado restringidamente; F-synthesis habilitada, sin muerte integral ni integración. Autoauditoría en audits/G-P2.md. Base 7df15228d04dc566fc0bdb3471a60c1f245c646d.
+
+## F — síntesis y disposición (2026-11-30)
+
+Matriz R1–R7, mecanismos reutilizables, negativos y limitaciones en evidence/F-synthesis.md. Fundamentos cerrados con alcance restringido, sin cuerpo unificado ni muerte integral. Recomendar nueva etapa aislada de candidato corporal, pendiente decisión de usuario. X elegible no iniciada; sin integración ni nuevos ensayos. Base 08abb68631a980501f74c94d08b4d36baf21ff0a.

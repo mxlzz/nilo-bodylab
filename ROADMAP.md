@@ -57,3 +57,7 @@ P2-screen completado: [cribado](evidence/P2-screen.md). P2-V01: banco de referen
 P2-V01 9/9 y revisado; [revisión](evidence/P2-V01-review.md). [Cribado transferencia](evidence/P2-transfer-screen.md): P2-C01 contrasta fallo de intercambio por desgaste en trayectoria situada con contacto real, C02 como base física, sin nueva química ni crecimiento obligatorio. Preregistro → implementación → ejecución → revisión → G-P2. No declarar muerte global.
 
 P2-C01 revisado ([revisión](evidence/P2-C01-review.md)); [G-P2](audits/G-P2.md) superado con alcance restringido. F-synthesis: matriz R1–R7 de suficiencia/insuficiencia, mecanismos reutilizables y controles, negativos, límites de transferencia y disposición explícita. No afirmar candidato integrado ni seleccionar arquitectura; X condicional no bloqueante. Nuevos ensayos solo si pregunta discriminante justificada y alcance aprobado.
+
+## F — disposición (2026-11-30)
+
+[F-synthesis](evidence/F-synthesis.md) completada: fundamentos positivos restringidos, familia de mecanismos y control fijo; no cuerpo integrado. Propuesta de segunda etapa: candidato corporal experimental unificado en BodyLab, con pregunta de competencia de flujos/reparación/desarrollo, controles y protocolo nuevo. No aprobada ni iniciada. X sigue elegible no bloqueante. STATE espera decisión de alcance; no modificar el plan aprobado retroactivamente.

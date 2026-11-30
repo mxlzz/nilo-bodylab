@@ -1,3 +1,3 @@
 # Estado operativo BodyLab — 2026-11-30
 
-G-P2 superado en dominio restringido tras P2-C01 (20 corridas, 10 replay, 9/9, hashes verificados). F-synthesis habilitada. No muerte global, cuerpo integrado ni elección definitiva. X condicional no bloqueante. Sin bloqueo técnico ni gasto pago.
+Fundamentos G0–G-P2 y F-synthesis concluidos en dominio restringido. Familia de mecanismos, no organismo integrado. P1 H2 negativa preservada; X elegible no iniciada, no bloqueante. Se recomienda nueva etapa de candidato corporal experimental unificado dentro de BodyLab. **Pendiente autorización de alcance**; ninguna integración ni gasto. Ver evidence/F-synthesis.md.
