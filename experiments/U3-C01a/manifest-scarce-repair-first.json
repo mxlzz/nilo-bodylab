@@ -1,0 +1,36 @@
+{
+  "case": "scarce-repair-first",
+  "run_id": 46485418643,
+  "job_id": 142083547104,
+  "head": "02fa6ab14c8e7ad974f014f4e741a181f9e4df66",
+  "raw_sha256": "cb60d275244f524ae48892b41887ea99de82d90a95a10f299a0baab2d2ae329d",
+  "records": 3,
+  "bytes": 416544,
+  "summary": {
+    "block": 3,
+    "case": "scarce-repair-first",
+    "cpu_s": 29.442211829999998,
+    "elapsed_s": 29.445796363,
+    "instrument_sha256": {
+      "aggregate.py": "91ad74e8bc43372f804ef2fc09c36256db37898a1a5505a26811ce67d81de4db",
+      "driver.py": "ffefff1bcce29166f29d1597b3b4d928f7ef4945a35e80299bf1cf668657eae9",
+      "protocol.md": "39f4fdf59524a305510f3c2335141a40466dabcab4c18b4d121ce38ce0af7d1c"
+    },
+    "mujoco": "4.0.1",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "rss_mib": 60.7578125,
+    "runs": 2,
+    "sha256": {
+      "config.json": "b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332",
+      "controller.py": "0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea",
+      "evaluate.py": "2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c",
+      "protocol.md": "bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197",
+      "requirements.txt": "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1",
+      "run.py": "662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015"
+    },
+    "steps": 140000,
+    "type": "case-summary"
+  }
+}

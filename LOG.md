@@ -477,3 +477,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U3-C01a casos conservados: [{"case":"local-fixed","elapsed":21.985259735,"conclusion":"success"}]. Base 02fa6ab14c8e7ad974f014f4e741a181f9e4df66.
 
 - U3-C01a casos conservados: [{"case":"signal-off","elapsed":36.547887833999994,"conclusion":"success"}]. Base fa222343766574af09db82d1ae2fa3c269df06dd.
+
+- U3-C01a casos conservados: [{"case":"scarce-repair-first","elapsed":29.445796363,"conclusion":"success"}]. Base bb5492868f5b18b7af61f852d2fb5f6dea81d758.
