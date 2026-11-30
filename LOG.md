@@ -351,3 +351,7 @@ Flujos por eventos y trabajo externo, fractura por dosis, reparación, replay, r
 ## P2-V01 disparo CI (2026-11-30)
 
 Runner público stdlib, timeout 30s, hashes de fuente/config/protocolo. Base 041d6147f1216f752616e48805f2b8eb8adce90b.
+
+## P2-V01 ejecución (2026-11-30)
+
+Run 46419994957, 48 corridas/16 replay, 9/9. Pérdida de intercambio por desgaste y recuperación dependiente de R/P, negativos y bypass preservados. Próxima revisión. Base 3de38ed724eae212830a5d037b13001b0a893268.
