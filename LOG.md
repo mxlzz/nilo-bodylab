@@ -335,3 +335,7 @@ Superado restringidamente. Plasticidad material candidata, no superioridad gener
 ## P2 cribado (2026-11-30)
 
 Antecedentes documentales DEB, fiabilidad, autopoiesis y viabilidad, alternativas HJ/Viabilitree inspeccionadas sin ejecución. Selección de dependencia mínima intercambio/desgaste/reparación, análisis externo de irreversibilidad. Próximo P2-V01 preregistro. Base b0ac9bf46f59b7751680244e897d46be04380e10.
+
+## P2-V01 preregistro (2026-11-30)
+
+16 condiciones × tres subdivisiones, flujos por paquetes, trabajo externo, conductos reparables, reversibilidad/invariancia, bypass y reservado. Sin código ni ejecución. Base 1253cd9e19c1f4dbdd91a62995b6fce4aba14371.
