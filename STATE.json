@@ -7,7 +7,7 @@
   "phase": "U1",
   "gate": "GU0_passed_GU1_open",
   "current_task": "U1-C01-run",
-  "status": "awaiting_run_result",
+  "status": "awaiting_frozen_evaluation",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -143,15 +143,15 @@
     "task": "U1-C01-run",
     "plan": "ROADMAP.md",
     "deliverable": "Four frozen simulation blocks and aggregate verdict",
-    "action": "Execute public CPU blocks sequentially, preserve raw, hashes and verdict.",
+    "action": "Verify four preserved blocks with frozen aggregate evaluator before review.",
     "acceptance": "38 trajectories/19 replays, C1–C9 evaluated without changes, raw preserved.",
     "on_acceptance": "U1-C01-review"
   },
   "last_change": {
-    "task": "U1-C01-block3",
+    "task": "U1-C01-block4",
     "log": "LOG.md",
-    "parent_commit": "a976c10bc830b520a4e66ab1c6baae6bef815953",
-    "note": "Blocks1–3 36 trajectories, 18 fine replays; raw and manifests preserved, aggregate evaluation pending."
+    "parent_commit": "4fcc72540c5a0700c4c526f9727e7b15d2fba81d",
+    "note": "All four simulation blocks complete, 38 trajectories and 19 replays; aggregate evaluation triggered."
   },
   "parallel_tracks": {
     "P": "active_U1",

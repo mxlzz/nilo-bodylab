@@ -1,0 +1,42 @@
+name: U1-C01 frozen aggregate evaluation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/u1-c01-evaluate.yml']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Verify exact checkout, raw blocks and frozen source
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          cd checkout/experiments/U1-C01
+          python3 - <<'PY'
+          import pathlib, json, hashlib
+          for i in (1,2,3,4):
+              m=json.loads(pathlib.Path(f'block-{i}-manifest.json').read_text())
+              raw=pathlib.Path(f'results-block-{i}.jsonl').read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==m['raw_sha256']
+              assert len(raw)==m['bytes'] and len(raw.splitlines())==m['records']
+              for p,h in m['summary']['sha256'].items():
+                  assert hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==h
+              print('VERIFIED_BLOCK',i,m['raw_sha256'])
+          PY
+          sha256sum ../U0-E01/raw.json
+      - name: Execute frozen aggregate evaluator
+        shell: bash
+        run: |
+          set -uo pipefail
+          cd checkout/experiments/U1-C01
+          timeout 20s python3 evaluate.py results-block-1.jsonl results-block-2.jsonl results-block-3.jsonl results-block-4.jsonl > verdict.json
+          code=$?
+          python3 -c 'import json; print("VERDICT="+json.dumps(json.load(open("verdict.json")),separators=(",",":"),sort_keys=True))'
+          exit "$code"
