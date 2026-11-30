@@ -393,3 +393,7 @@ Autorización usuario registrada, plan U0–U5, compatibilidad algebraica P1/P2 
 ## U0-E01 implementación (2026-11-30)
 
 Banco exacto Fraction y evaluador de referencias manuales independientes de funciones de transición. Sin ejecución. Base abf5072ce74da9a22e1a2655680f9f6f85318f2d.
+
+## U0-E01 disparo CI (2026-11-30)
+
+Runner público, checkout exacto, stdlib, timeout20s por proceso, sin artefactos; raw y veredicto en log. Base ccb6b1d3d86e53798b8ff7e511ed57dd44700231.

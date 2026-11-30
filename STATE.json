@@ -7,7 +7,7 @@
   "phase": "U0",
   "gate": "GU0_open",
   "current_task": "U0-E01-run",
-  "status": "ready",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -141,10 +141,10 @@
     "on_acceptance": "U0-E01-review"
   },
   "last_change": {
-    "task": "U0-E01-implementation",
+    "task": "U0-E01-trigger",
     "log": "LOG.md",
-    "parent_commit": "abf5072ce74da9a22e1a2655680f9f6f85318f2d",
-    "note": "Frozen Python stdlib source and evaluator, not executed."
+    "parent_commit": "ccb6b1d3d86e53798b8ff7e511ed57dd44700231",
+    "note": "Public CPU CI triggered; no evaluation yet."
   },
   "parallel_tracks": {
     "P": "active_U0",

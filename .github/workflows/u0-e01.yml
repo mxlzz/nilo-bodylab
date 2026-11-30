@@ -1,0 +1,41 @@
+name: U0-E01 exact composition
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/u0-e01.yml']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Checkout exact public revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Execute exact bank and frozen evaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd checkout/experiments/U0-E01
+          timeout 20s python3 run.py > raw.json
+          python3 - <<'PY'
+          import json,hashlib,pathlib
+          raw=pathlib.Path('raw.json').read_bytes()
+          p=json.loads(raw)
+          print('RAW_SHA256='+hashlib.sha256(raw).hexdigest())
+          print('RAW_ENV='+json.dumps(p['environment'],separators=(',',':')))
+          for r in p['rows']:
+              print('RAW_ROW='+json.dumps(r,separators=(',',':')))
+          PY
+          set +e
+          timeout 20s python3 evaluate.py raw.json > verdict.json
+          code=$?
+          cat verdict.json
+          python3 -c 'import json; print("VERDICT="+json.dumps(json.load(open("verdict.json")),separators=(",",":")))'
+          exit "$code"
