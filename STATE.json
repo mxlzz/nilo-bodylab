@@ -7,7 +7,7 @@
   "phase": "U3",
   "gate": "GU2_passed_restricted_GU3_open",
   "current_task": "U3-C01-run",
-  "status": "ready",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -162,10 +162,10 @@
     "on_acceptance": "U3-C01-review"
   },
   "last_change": {
-    "task": "U3-C01-implementation",
+    "task": "U3-C01-trigger",
     "log": "LOG.md",
-    "parent_commit": "cb172c8ab053ef30dc3a3f7eac6cf991df78585f",
-    "note": "Source and independent evaluator frozen before simulation."
+    "parent_commit": "00ee1cdcdf6fd5318a7201882a6afa35b72465c6",
+    "note": "Four serial CPU blocks, frozen source."
   },
   "parallel_tracks": {
     "P": "active_U3",

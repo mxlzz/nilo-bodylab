@@ -461,3 +461,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U3 cribado y U3-C01 preregistro: antecedentes de reparación por daño/realimentación, reacción local mínima sin agenda, 12 casos congelados; no ejecución. Base 3fe99b5ed7c462a544b8e49eb110a278909c093c.
 
 - U3-C01 implementación: adaptación U2, controlador y dependencias idénticos, referencia algebraica de disparo y transición, generaciones múltiples. Sin ejecución. Base cb172c8ab053ef30dc3a3f7eac6cf991df78585f.
+
+- U3-C01: CI CPU público disparado, checkout exacto, ruedas verificadas, 4 bloques seriales, timeout90s. Base 00ee1cdcdf6fd5318a7201882a6afa35b72465c6.

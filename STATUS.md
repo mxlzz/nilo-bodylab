@@ -1,3 +1,3 @@
 # BodyLab
 
-U3-C01 código/evaluador congelados. Reacciones disparadas por estado, sin calendario fisiológico local. GU3 abierto; ejecución pendiente.
+U3-C01 CI solicitado, cuatro bloques CPU seriales, 24 trayectorias/12 replay previstas. GU3 abierto.
