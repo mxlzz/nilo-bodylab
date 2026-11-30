@@ -417,3 +417,7 @@ Workflow adaptado de P2-C01: checkout exacto, ruedas verificadas, CPU público, 
 ## U1-C01 bloque 1 (2026-11-30)
 
 CI 46438576545/job 141917123848, 12 trayectorias, 6 replay, 34.7968s y 64.92MiB. Raw/manifiesto preservados; falta dictamen global. Base 3ab035b8a77ef7dc44d1cca430af3f2dce433de4.
+
+## U1-C01 bloque 2 (2026-11-30)
+
+CI 46438576545/job 141917123484, 12 trayectorias, 6 replays, 46.10836710500001s y 64.74609375MiB. Raw/manifiesto preservados; falta dictamen global. Base 44cce143ee6f171412257e3998e4280b98d5ba9d.
