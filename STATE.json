@@ -7,7 +7,7 @@
   "phase": "U1",
   "gate": "GU0_passed_GU1_open",
   "current_task": "U1-C01-run",
-  "status": "ready",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -148,10 +148,10 @@
     "on_acceptance": "U1-C01-review"
   },
   "last_change": {
-    "task": "U1-C01-implementation",
+    "task": "U1-C01-trigger",
     "log": "LOG.md",
-    "parent_commit": "73e9e627041e75d91ca08c7a57bb5e9191807ef2",
-    "note": "Adapt P1 mechanics with P2 material port, independent event evaluator; no run."
+    "parent_commit": "b721baf5a1d64080c1c1ba50efc5ff09e69bc07d",
+    "note": "Four public CPU blocks, serial, pinned verified wheels."
   },
   "parallel_tracks": {
     "P": "active_U1",

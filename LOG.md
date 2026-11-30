@@ -409,3 +409,7 @@ Inspección de fuentes y trazas P1/P2, estimaciones previas de factibilidad, 19 
 ## U1-C01 implementación (2026-11-30)
 
 Adaptación P1-C01 run.py con funciones de puerto P2-C01, contabilidad conjunta, operación ordenada y evaluador algebraico derivado de P2. Controlador P1 y requisitos P2 idénticos. Sin ejecución. Base 73e9e627041e75d91ca08c7a57bb5e9191807ef2.
+
+## U1-C01 disparo CI (2026-11-30)
+
+Workflow adaptado de P2-C01: checkout exacto, ruedas verificadas, CPU público, cuatro bloques seriales, 90s proceso por bloque. Base b721baf5a1d64080c1c1ba50efc5ff09e69bc07d.
