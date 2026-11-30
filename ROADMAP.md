@@ -77,3 +77,5 @@ U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) s
 [U1 cribado](evidence/U1-screen.md) y [U1-C01 preregistro](experiments/U1-C01/protocol.md): 19 casos, comparación por orden y presupuesto, historia y contacto real. Implementación congelada antes de corrida.
 
 [U1-C01 revisión](evidence/U1-C01-review.md) y [GU1](audits/GU1.md): superado en dominio situado restringido. U2-screen deberá distinguir sostenibilidad energética de la inversión en recambio, persistencia, acceso repetido y materia finita; no ajustar retrospectivamente U1 ni introducir supervivencia impuesta.
+
+[U2 cribado](evidence/U2-screen.md) y [U2-C01 preregistro](experiments/U2-C01/protocol.md): contraste de persistencia y coste de recambio alrededor del umbral energético .065J, tres ventanas, sin reset. Implementación próxima.

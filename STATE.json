@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U2",
   "gate": "GU1_passed_GU2_open",
-  "current_task": "U2-screen",
+  "current_task": "U2-C01-implementation",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -120,7 +120,9 @@
     "U1-C01-implementation",
     "U1-C01-run",
     "U1-C01-review",
-    "GU1"
+    "GU1",
+    "U2-screen",
+    "U2-C01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -144,18 +146,18 @@
   "pending_audit": "GU2 after persistent cycle contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U2-screen",
+    "task": "U2-C01-implementation",
     "plan": "ROADMAP.md",
-    "deliverable": "Screen recurring exposure and energetic viability limits",
-    "action": "Derive break-even bound and design persistent situated cycles without reset; compare baseline and alternatives.",
-    "acceptance": "Traceable physical question, controls and precomputed feasibility; no unregistered execution.",
-    "on_acceptance": "U2 protocol"
+    "deliverable": "Frozen persistent-cycle body and evaluator",
+    "action": "Adapt U1 controller calendar and multi-event scheduler; preserve physical law and add per-window and generation ledger evaluation.",
+    "acceptance": "Provenance, frozen config/protocol/source before execution.",
+    "on_acceptance": "U2-C01-run"
   },
   "last_change": {
-    "task": "GU1",
+    "task": "U2-C01-preregistration",
     "log": "LOG.md",
-    "parent_commit": "71c77de8b3530ee212543346670a1e4365971bfa",
-    "note": "Frozen U1 verdict 9/9, 38/19, raw hashes verified; GU1 restricted pass."
+    "parent_commit": "3f1ffac802e6f7645a4638c20d3df81382586fc4",
+    "note": "Analytic break-even and 12 scenarios frozen, no new execution."
   },
   "parallel_tracks": {
     "P": "active_U2",

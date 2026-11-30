@@ -1,3 +1,3 @@
 # Estado operativo BodyLab — 2026-11-30
 
-GU1 superado restringidamente: U1-C01 38/19, 9/9, hashes verificados. Candidato situado unificado en un episodio, no ciclo autónomo. U2-screen habilitado. Sin integración externa ni pago.
+U2 cribado y U2-C01 preregistro: 12 condiciones, tres ventanas persistentes, umbral de equilibrio calculado, 24 corridas/12 replay; GU2 abierto, sin ejecución. Próximo implementación.

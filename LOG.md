@@ -433,3 +433,7 @@ CI 46438576545/job 141917123925, 2 trayectorias, 1 replay, 9.155614639000078s y 
 ## U1-C01 revisión y GU1 (2026-11-30)
 
 Evaluación 46439334026/job 141919811363, cuatro bloques y fuentes SHA256 verificados, 38/19, 9/9, 136.225s/64.92MiB. GU1 superado restringidamente. Agotamiento incluso con restauración completa, negativo preservado. U2-screen siguiente. Base 71c77de8b3530ee212543346670a1e4365971bfa.
+
+## U2 cribado y preregistro (2026-11-30)
+
+Límite analítico de recambio de puerto, durabilidad bajo/alto/equilibrio, tres exposiciones con retorno físico, recursos finitos y 12 condiciones, protocolo congelado. Sin ejecución. Base 3f1ffac802e6f7645a4638c20d3df81382586fc4.
