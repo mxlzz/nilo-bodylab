@@ -1,3 +1,3 @@
 # Estado operativo BodyLab — 2026-11-30
 
-U1-C01 CI disparado: cuatro bloques seriales, 38 corridas/19 replays previstos. GU1 abierto, resultados pendientes. Sin integración externa.
+U1-C01 bloque 1 completado y preservado (12 corridas, 6 replays); bloques 2–4 y dictamen agregado pendientes. GU1 abierto.

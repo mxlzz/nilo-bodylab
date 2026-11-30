@@ -1,0 +1,28 @@
+{
+  "run_id": 46438576545,
+  "job_id": 141917123848,
+  "head": "3ab035b8a77ef7dc44d1cca430af3f2dce433de4",
+  "raw_sha256": "a72fd58b769d2bdc206f167e519370c0c61a3c8f616d228bc8b5ec62c48985c7",
+  "records": 13,
+  "bytes": 934959,
+  "summary": {
+    "block": 1,
+    "elapsed_s": 34.796798724,
+    "mujoco": "4.0.1",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "rss_mib": 64.921875,
+    "runs": 12,
+    "sha256": {
+      "config.json": "31ef5449c9a819e22a3bcc3108e7b6e149f244b1ca76baa716ed7fc363c33a97",
+      "controller.py": "a5a648c56ee4108dc8aac9986621653f97b47a82af8acf2594955faaea52dbfe",
+      "evaluate.py": "c8b1402ac5031d1d79cd21016c4d483b045e46922e8d78bee3b8c9925d6ec965",
+      "protocol.md": "63567f3dd1b84e01dbda6b71139e525f85b7c353bcc852b1baf61ee79f67253a",
+      "requirements.txt": "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1",
+      "run.py": "8a33aea4f11d206d2979a4fc3ee5291d779c147aab2e335211d5533010557ee4"
+    },
+    "steps": 345000,
+    "type": "block-summary"
+  }
+}

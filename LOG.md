@@ -413,3 +413,7 @@ Adaptación P1-C01 run.py con funciones de puerto P2-C01, contabilidad conjunta,
 ## U1-C01 disparo CI (2026-11-30)
 
 Workflow adaptado de P2-C01: checkout exacto, ruedas verificadas, CPU público, cuatro bloques seriales, 90s proceso por bloque. Base b721baf5a1d64080c1c1ba50efc5ff09e69bc07d.
+
+## U1-C01 bloque 1 (2026-11-30)
+
+CI 46438576545/job 141917123848, 12 trayectorias, 6 replay, 34.7968s y 64.92MiB. Raw/manifiesto preservados; falta dictamen global. Base 3ab035b8a77ef7dc44d1cca430af3f2dce433de4.

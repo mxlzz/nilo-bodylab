@@ -148,10 +148,10 @@
     "on_acceptance": "U1-C01-review"
   },
   "last_change": {
-    "task": "U1-C01-trigger",
+    "task": "U1-C01-block1",
     "log": "LOG.md",
-    "parent_commit": "b721baf5a1d64080c1c1ba50efc5ff09e69bc07d",
-    "note": "Four public CPU blocks, serial, pinned verified wheels."
+    "parent_commit": "3ab035b8a77ef7dc44d1cca430af3f2dce433de4",
+    "note": "Block1 12 trajectories, 6 fine replays; raw and manifest preserved, aggregate evaluation pending."
   },
   "parallel_tracks": {
     "P": "active_U1",
