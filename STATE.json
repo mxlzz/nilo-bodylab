@@ -6,8 +6,8 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G03-A01-implementation",
-  "status": "active",
+  "current_task": "G03-A01-run",
+  "status": "awaiting_execution",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -147,7 +147,8 @@
     "D003-approved",
     "G.01",
     "G.02-screen",
-    "G03-A01-preregistration"
+    "G03-A01-preregistration",
+    "G03-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -178,18 +179,18 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G03-A01-implementation",
+    "task": "G03-A01-run",
     "plan": "experiments/G03-A01/protocol.md",
-    "deliverable": "frozen implementation and execution evidence",
-    "action": "Implement reference bank without external dependencies, freeze, execute and review against preregistration",
-    "acceptance": "C1–C5, negatives and cost limitations recorded",
-    "on_acceptance": "G.03 backend feasibility/geometry screen"
+    "deliverable": "CI raw.jsonl, replay hash, verdict, time and RSS",
+    "action": "Retrieve workflow for implementation commit; verify logs, hashes, criteria; preserve failures",
+    "acceptance": "C1–C5 preregistered; actual cost within declared envelope",
+    "on_acceptance": "G03-A01-review then backend screen"
   },
   "last_change": {
-    "task": "G03-A01-preregistration",
+    "task": "G03-A01-implementation",
     "log": "LOG.md",
-    "parent_commit": "5c5fbbe5d80bc62a5ba71c08c3a9ace410796ba8",
-    "note": "G.02 screening and analytical reference protocol; G.03 open."
+    "parent_commit": "edc9f8c2861eb47b9bdca154c0765683c179bad0",
+    "note": "Frozen stdlib code, separate evaluator and CPU public workflow; execution unverified."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

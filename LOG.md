@@ -511,3 +511,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D003 aprobada explícitamente; informe recibido conservado, objetivos O1–O10 y ruta III–VI registrados, R1–R7 y GU5 preservados. G.01 matriz documental y criterios discriminantes completos; G.02 habilitado. Sin simulación ni selección de motor. Base 51fc6f9ac784f097241c72ba755192d4c325096b.
 
 - G.02 cribado documental/estático de fuentes versionadas, incompatibilidad EvoGym con entorno U, MuJoCo edición no equivale a conservación, Biomaker/Process-Bigraph diferidos; preregistro G03-A01 banco de unión rígida con momentos y ledger, sin ejecución. Base 5c5fbbe5d80bc62a5ba71c08c3a9ace410796ba8.
+
+- G03-A01 implementation frozen: stdlib reference, negative control and independent-formula evaluator (not independent author), CPU public CI trigger. No execution result yet. Base edc9f8c2861eb47b9bdca154c0765683c179bad0.

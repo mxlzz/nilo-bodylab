@@ -1,0 +1,40 @@
+name: G03-A01 attachment reference
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/g03-a01.yml']
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout exact commit without third-party actions
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          cd checkout
+          git remote add origin https://github.com/mxlzz/nilo-bodylab.git
+          git fetch --depth 1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - name: Run analytical bank and replay
+        shell: bash
+        working-directory: checkout/experiments/G03-A01
+        run: |
+          set -euo pipefail
+          export PYTHONHASHSEED=0
+          export OMP_NUM_THREADS=1
+          python3 --version
+          uname -sm
+          sha256sum run.py evaluate.py protocol.md
+          timeout 10s /usr/bin/time -f 'TIME_MAIN elapsed_s=%e maxrss_KiB=%M cpu_user_s=%U cpu_sys_s=%S' python3 run.py > raw.jsonl
+          timeout 10s /usr/bin/time -f 'TIME_REPLAY elapsed_s=%e maxrss_KiB=%M cpu_user_s=%U cpu_sys_s=%S' python3 run.py > replay.jsonl
+          printf 'RAW_SHA256='
+          sha256sum raw.jsonl | cut -d ' ' -f 1
+          printf 'REPLAY_SHA256='
+          sha256sum replay.jsonl | cut -d ' ' -f 1
+          while IFS= read -r line; do printf 'RESULT_CASE=%s\n' "$line"; done < raw.jsonl
+          timeout 10s python3 evaluate.py raw.jsonl replay.jsonl
