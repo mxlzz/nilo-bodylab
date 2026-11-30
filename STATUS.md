@@ -1,3 +1,3 @@
 # BodyLab
 
-U4-C01: 8/8 casos terminados, 16 trayectorias preservadas. Evaluación congelada solicitada, GU4 abierto.
+GU4 superado restringidamente: U4-C01 16/8, 9/9, H1/H2 funcional local; fijo como baseline y plástico opcional. Próximo U5-synthesis. Sin integración externa.

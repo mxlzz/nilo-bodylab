@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "U4",
-  "gate": "GU3_passed_restricted_GU4_open",
-  "current_task": "U4-C01-run",
-  "status": "awaiting_frozen_evaluation",
+  "phase": "U5",
+  "gate": "GU4_passed_restricted_GU5_open",
+  "current_task": "U5-synthesis",
+  "status": "ready",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -138,7 +138,10 @@
     "GU3",
     "U4-screen",
     "U4-C01-preregistration",
-    "U4-C01-implementation"
+    "U4-C01-implementation",
+    "U4-C01-run",
+    "U4-C01-review",
+    "GU4"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -159,26 +162,27 @@
     "audits/GU0.md",
     "audits/GU1.md",
     "audits/GU2.md",
-    "audits/GU3.md"
+    "audits/GU3.md",
+    "audits/GU4.md"
   ],
-  "pending_audit": "GU4 after reserved scenarios and reduction contrast",
+  "pending_audit": "GU5 synthesis, restricted candidate and interface proposal",
   "blocked_by": [],
   "next_action": {
-    "task": "U4-C01-run",
+    "task": "U5-synthesis",
     "plan": "ROADMAP.md",
-    "deliverable": "Eight case results and frozen U4 verdict",
-    "action": "Obtain frozen H1/H2 verdict and audit.",
-    "acceptance": "16/8, raw and hashes, H1/H2 separately evaluated, no retrospective change.",
-    "on_acceptance": "U4-C01-review"
+    "deliverable": "Traceable second-stage synthesis and versioned non-binding interface proposal",
+    "action": "Review U0-U4 and R1-R7, select reference family and minimal baseline, document known limitations, cost, negatives and integration prerequisites.",
+    "acceptance": "Explicit bounded candidate, no integration or final architecture, GU5 disposition and scope decision.",
+    "on_acceptance": "GU5"
   },
   "last_change": {
-    "task": "U4-C01-evaluate",
+    "task": "GU4",
     "log": "LOG.md",
-    "parent_commit": "1ab5576cb5e2a7b1122e8d5100a8019ce98612d9",
-    "note": "Eight cases complete and preserved; frozen evaluation requested."
+    "parent_commit": "0534ac3970d7195785d6de4b86456ca6f0d3447b",
+    "note": "Frozen U4 H1/H2 and 9/9, 16/8; restricted family with fixed control."
   },
   "parallel_tracks": {
-    "P": "active_U4",
+    "P": "active_U5",
     "X": "eligible_not_started_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment",

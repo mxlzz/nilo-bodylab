@@ -89,3 +89,5 @@ U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) s
 [Revisión U3-C01a](evidence/U3-C01a-review.md) y [GU3](audits/GU3.md): superado en dominio de reacciones disparadas por estado; timeout original preservado. U4-screen: perturbaciones reservadas y reducción, mantener controles fijo/plástico y negativos, sin imponer supervivencia.
 
 [U4-screen](evidence/U4-screen.md) y [U4-C01](experiments/U4-C01/protocol.md): robustez/reducción en condiciones reservadas y nueva restricción de trabajo de intercambio. H1 física y H2 funcional separadas. Implementación próxima.
+
+[U4-C01 revisión](evidence/U4-C01-review.md) y [GU4](audits/GU4.md): superado restringidamente; conservar fijo local como baseline y extensión plástica histórica. U5 síntesis y propuesta de interfaz versionada, sin integración.

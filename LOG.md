@@ -499,3 +499,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U4-C01 casos conservados: [{"case":"drive-limited-fixed","elapsed":8.085538864},{"case":"drive-limited-plastic","elapsed":8.134368137000003}]. Base c2f6fcb394013dc7d479713887ac990f9f443325.
 
 - U4-C01 casos finales [{"case":"calendar-miss","elapsed":13.692305717000004,"replay":true},{"case":"free-reference","elapsed":9.232454408000002,"replay":true}]; evaluación congelada solicitada.
+
+- GU4: evaluación 46487684892, 16/8, 9/9 H1/H2, hashes verificados, 72.514s/60.39MiB. Fijo como baseline mínimo, plástico extensión causal R7. U5 habilitado. Base 0534ac3970d7195785d6de4b86456ca6f0d3447b.
