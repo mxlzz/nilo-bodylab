@@ -311,3 +311,7 @@ Adaptación C02 conservando motor y contactos, tensor diagonal por componentes, 
 ## P1-C01 disparo CI (2026-11-30)
 
 Tres bloques preasignados, max-parallel 1, timeout 90s por proceso, hashes fuentes y ruedas, sin artefactos. Base d38549d04392c71ee2bf7ee7528fd6d8dcab3597.
+
+## P1-C01 bloque 1 (2026-11-30)
+
+Run 46417129429/job 141842561828, 16 corridas, 8 replay, 43.109 s. Salida íntegra del log registrada; sin dictamen agregado. Base 6597322304463e9e7027aaff24fbe078624aac18.
