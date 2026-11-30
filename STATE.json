@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U5",
   "gate": "GU4_passed_restricted_GU5_open",
-  "current_task": "U5-synthesis",
+  "current_task": "GU5",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -141,7 +141,8 @@
     "U4-C01-implementation",
     "U4-C01-run",
     "U4-C01-review",
-    "GU4"
+    "GU4",
+    "U5-synthesis"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -168,18 +169,18 @@
   "pending_audit": "GU5 synthesis, restricted candidate and interface proposal",
   "blocked_by": [],
   "next_action": {
-    "task": "U5-synthesis",
+    "task": "GU5",
     "plan": "ROADMAP.md",
-    "deliverable": "Traceable second-stage synthesis and versioned non-binding interface proposal",
-    "action": "Review U0-U4 and R1-R7, select reference family and minimal baseline, document known limitations, cost, negatives and integration prerequisites.",
-    "acceptance": "Explicit bounded candidate, no integration or final architecture, GU5 disposition and scope decision.",
-    "on_acceptance": "GU5"
+    "deliverable": "Final stage audit and scope decision",
+    "action": "Audit U5 against D002/R1–R7, verify files and verdicts, close or correct.",
+    "acceptance": "Traceable evidence, explicit limits and next authorization, no integration.",
+    "on_acceptance": "await user scope decision"
   },
   "last_change": {
-    "task": "GU4",
+    "task": "U5-synthesis",
     "log": "LOG.md",
-    "parent_commit": "0534ac3970d7195785d6de4b86456ca6f0d3447b",
-    "note": "Frozen U4 H1/H2 and 9/9, 16/8; restricted family with fixed control."
+    "parent_commit": "b690b50be6f8fe4679645da3ee3defe1bedb88b8",
+    "note": "Synthesis, candidate reference and nonbinding interface proposed, no new simulation."
   },
   "parallel_tracks": {
     "P": "active_U5",
