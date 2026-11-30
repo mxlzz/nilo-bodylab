@@ -445,3 +445,7 @@ Adaptación U1-C01 sin cambiar física, nuevo calendario de comando/eventos y ev
 ## U2-C01 disparo CI (2026-11-30)
 
 Workflow CPU público reutilizado de U1, checkout exacto, ruedas verificadas, cuatro bloques seriales, timeout90s proceso por bloque. Base c337df10b2644b0691cf339b8cc1976d56dbe551.
+
+## U2-C01 bloque 1 (2026-11-30)
+
+CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23046875MiB. Raw/manifiesto preservados; falta dictamen global. Base eab34d539c71b61f8289aca37600f0ed325bfd88.
