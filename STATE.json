@@ -7,7 +7,7 @@
   "phase": "U4",
   "gate": "GU3_passed_restricted_GU4_open",
   "current_task": "U4-C01-run",
-  "status": "awaiting_run_result",
+  "status": "awaiting_frozen_evaluation",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -167,15 +167,15 @@
     "task": "U4-C01-run",
     "plan": "ROADMAP.md",
     "deliverable": "Eight case results and frozen U4 verdict",
-    "action": "Run per-case CPU contrast and evaluate, preserving H1 and H2 separately.",
+    "action": "Obtain frozen H1/H2 verdict and audit.",
     "acceptance": "16/8, raw and hashes, H1/H2 separately evaluated, no retrospective change.",
     "on_acceptance": "U4-C01-review"
   },
   "last_change": {
-    "task": "U4-C01-case-evidence",
+    "task": "U4-C01-evaluate",
     "log": "LOG.md",
-    "parent_commit": "c2f6fcb394013dc7d479713887ac990f9f443325",
-    "note": "Preserved cases; aggregate pending."
+    "parent_commit": "1ab5576cb5e2a7b1122e8d5100a8019ce98612d9",
+    "note": "Eight cases complete and preserved; frozen evaluation requested."
   },
   "parallel_tracks": {
     "P": "active_U4",
@@ -256,11 +256,24 @@
       "job": 142089618352,
       "elapsed_s": 8.134368137000003,
       "sha": "c0b694bb6e91f91c4fb4a45f1213a9c352c2fc788b740928c9deca2af2923015"
+    },
+    "calendar-miss": {
+      "conclusion": "success",
+      "job": 142089618230,
+      "elapsed_s": 13.692305717000004,
+      "sha": "bff9af9822842c55dd4c360c1e32c3a4ebc3ac4289803ac25e61038b7e6bfa53"
+    },
+    "free-reference": {
+      "conclusion": "success",
+      "job": 142089618230,
+      "elapsed_s": 9.232454408000002,
+      "sha": "fb7e7156e38bb5df73975168fd5b86aa6e8f53bd5406b8673849e2230b264793"
     }
   },
   "u4_jobs": {
     "142089617755": "success",
     "142089618387": "success",
-    "142089618352": "success"
+    "142089618352": "success",
+    "142089618230": "success"
   }
 }

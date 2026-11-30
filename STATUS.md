@@ -1,3 +1,3 @@
 # BodyLab
 
-U4-C01: 6/8 casos terminados y conservados. GU4 abierto; evaluación pendiente.
+U4-C01: 8/8 casos terminados, 16 trayectorias preservadas. Evaluación congelada solicitada, GU4 abierto.
