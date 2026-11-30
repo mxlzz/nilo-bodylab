@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
   "phase": "P1",
@@ -117,10 +117,10 @@
     "on_acceptance": "P1-C01-run"
   },
   "last_change": {
-    "id": "P1-C01-preregistration",
+    "id": "P1-C01-preregistration-amendment",
     "log": "LOG.md",
-    "parent_commit": "5420de02098d4280f5943aeb9b68634ee1150ccb",
-    "note": "Frozen 26 cases, 52 runs, 26 replays, separate material/energy scarcity, component fracture, fair controls."
+    "parent_commit": "8dda1d7096e68637b015c4da2df8e84ba0f73db0",
+    "note": "Free reference drive 1→.75s to satisfy rest gate; analytical pre-run correction; all acceptance criteria unchanged."
   },
   "parallel_tracks": {
     "P": "active_P1",

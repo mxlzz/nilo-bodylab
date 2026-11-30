@@ -299,3 +299,7 @@ Compatibilidad C02/M01 derivada por componentes, precursor y energía comunes, d
 ## P1-C01 preregistro (2026-11-28)
 
 26 casos, 52 corridas y 26 replay, escasez material/energética aisladas, órdenes experimentales, controles fijos/programados, desgaste y reserva, referencias y límites CPU. Sin ejecución. Base 5420de02098d4280f5943aeb9b68634ee1150ccb.
+
+## P1-C01 enmienda ex ante (2026-11-30)
+
+Referencia libre: historia 1→.75s por velocidad analítica .01044>.01 m/s al depósito; .75s predice .00569. No se ejecutó P1-C01 ni se modificó criterio. Base 8dda1d7096e68637b015c4da2df8e84ba0f73db0.

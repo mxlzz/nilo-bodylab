@@ -1172,7 +1172,7 @@
         0
       ],
       "duration": 4.5,
-      "drive_until": 1,
+      "drive_until": 0.75,
       "retreat_at": 3,
       "exchange_at": [],
       "repair_at": [],
