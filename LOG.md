@@ -475,3 +475,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U3-C01a CI CPU público disparado, seis casos independientes seriales, fail-fast false, timeout45s. Base ccd3950d5f68879899fbbfc2f3359bcffa50f351.
 
 - U3-C01a casos conservados: [{"case":"local-fixed","elapsed":21.985259735,"conclusion":"success"}]. Base 02fa6ab14c8e7ad974f014f4e741a181f9e4df66.
+
+- U3-C01a casos conservados: [{"case":"signal-off","elapsed":36.547887833999994,"conclusion":"success"}]. Base fa222343766574af09db82d1ae2fa3c269df06dd.
