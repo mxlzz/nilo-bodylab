@@ -449,3 +449,5 @@ Workflow CPU público reutilizado de U1, checkout exacto, ruedas verificadas, cu
 ## U2-C01 bloque 1 (2026-11-30)
 
 CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23046875MiB. Raw/manifiesto preservados; falta dictamen global. Base eab34d539c71b61f8289aca37600f0ed325bfd88.
+
+- U2-C01 bloque 2: 6 trayectorias; raw y manifest conservados; job 141924813741; SHA-256 06c89da982890a90e2796cbd57e64691f64f12b50e5a3c922eede66aab2b80ed. Sin dictamen agregado.

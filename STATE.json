@@ -155,10 +155,10 @@
     "on_acceptance": "U2-C01-review"
   },
   "last_change": {
-    "task": "U2-C01-block1",
+    "task": "U2-C01-block2",
     "log": "LOG.md",
-    "parent_commit": "eab34d539c71b61f8289aca37600f0ed325bfd88",
-    "note": "Block1 6 trajectories, 3 fine replays; raw and manifest preserved, aggregate evaluation pending."
+    "parent_commit": "59a5db53f54d9fc1a30bb21d53a9b9a203e9229a",
+    "note": "Blocks 1–2 preserved, aggregate pending"
   },
   "parallel_tracks": {
     "P": "active_U2",

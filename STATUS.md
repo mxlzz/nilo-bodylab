@@ -1,3 +1,3 @@
-# Estado operativo BodyLab — 2026-11-30
+# BodyLab
 
-U2-C01 bloque 1 completado y preservado (6 corridas, 3 replays); bloques 2–4 y dictamen agregado pendientes. GU2 abierto.
+U2-C01: bloques 1–2 conservados; ejecución y evaluación agregada pendientes. GU2 abierto.

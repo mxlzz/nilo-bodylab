@@ -1,0 +1,28 @@
+{
+  "run_id": 46440757130,
+  "job_id": 141924813741,
+  "head": "eab34d539c71b61f8289aca37600f0ed325bfd88",
+  "raw_sha256": "06c89da982890a90e2796cbd57e64691f64f12b50e5a3c922eede66aab2b80ed",
+  "records": 7,
+  "bytes": 1121973,
+  "summary": {
+    "block": 2,
+    "elapsed_s": 64.66712249699998,
+    "mujoco": "4.0.1",
+    "numpy": "2.3.5",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "rss_mib": 65.125,
+    "runs": 6,
+    "sha256": {
+      "config.json": "d7ce639976f544d9118fde3f188614d3a19b9246c755a11d5bb3acaf5bee5066",
+      "controller.py": "0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea",
+      "evaluate.py": "b3bfeba626ae237f9110ff928282815fbf8d13cce557547ea8ef2f63833bfec6",
+      "protocol.md": "9181f0961fb9f4a4581b3c0e7d9d5ff5079b82017179fa17d7f700d9e0b3dd84",
+      "requirements.txt": "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1",
+      "run.py": "5aea7d9c77499c77d586c894bb2b3e665ae8f8c241266a09b125321b2718305b"
+    },
+    "steps": 420000,
+    "type": "block-summary"
+  }
+}
