@@ -7,7 +7,7 @@
   "phase": "P2",
   "gate": "GP1_passed_GP2_open",
   "current_task": "P2-V01-run",
-  "status": "ready_to_start",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -125,10 +125,10 @@
     "on_acceptance": "P2-V01-review"
   },
   "last_change": {
-    "id": "P2-V01-implementation",
+    "id": "P2-V01-run-trigger",
     "log": "LOG.md",
-    "parent_commit": "f11a95ca756b81c817a8a7faffe538663230a07e",
-    "note": "Exact discrete flow and basal, repair, independent evaluation and closed-form reference; source frozen, not yet run."
+    "parent_commit": "041d6147f1216f752616e48805f2b8eb8adce90b",
+    "note": "Public stdlib CPU runner, 30s timeout, frozen source."
   },
   "parallel_tracks": {
     "P": "active_P2",

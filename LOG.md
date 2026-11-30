@@ -347,3 +347,7 @@ No-wear/decoupled R0=0 como config congelado, no .25; corregida ambigüedad de f
 ## P2-V01 implementación (2026-11-30)
 
 Flujos por eventos y trabajo externo, fractura por dosis, reparación, replay, referencia analítica y evaluación independiente de transiciones. Sin etiqueta de muerte ni ejecución previa. Base f11a95ca756b81c817a8a7faffe538663230a07e.
+
+## P2-V01 disparo CI (2026-11-30)
+
+Runner público stdlib, timeout 30s, hashes de fuente/config/protocolo. Base 041d6147f1216f752616e48805f2b8eb8adce90b.
