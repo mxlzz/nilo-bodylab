@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "P1",
-  "gate": "G3_passed_GP1_open",
-  "current_task": "P1-C01-run",
-  "status": "awaiting_run_result",
+  "phase": "P2",
+  "gate": "GP1_passed_GP2_open",
+  "current_task": "P2-screen",
+  "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -92,7 +92,10 @@
     "P1-M01-review",
     "P1-transfer-screen",
     "P1-C01-preregistration",
-    "P1-C01-implementation"
+    "P1-C01-implementation",
+    "P1-C01-run",
+    "P1-C01-review",
+    "G-P1"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -105,26 +108,27 @@
     "audits/G1.md",
     "audits/G2.md",
     "audits/G3.md",
-    "audits/G3-recheck.md"
+    "audits/G3-recheck.md",
+    "audits/G-P1.md"
   ],
-  "pending_audit": "G-P1 after P1 evidence",
+  "pending_audit": "G-P2 after P2 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P1-C01-run",
+    "task": "P2-screen",
     "plan": "ROADMAP.md",
-    "deliverable": "Three fixed blocks P1-C01, raw JSONL and aggregate evaluation",
-    "action": "Recover aggregate evaluator CI result; verify all raw hashes, source and criteria.",
-    "acceptance": "All 52 trajectories, 26 replays and 3 block resource records, raw hashes/readback and separate scientific verdict; preserve failures.",
-    "on_acceptance": "P1-C01-review"
+    "deliverable": "evidence/P2-screen.md",
+    "action": "Screen minimal lifetime damage/recovery and operational irreversibility; compare viable existing mechanisms before a new preregistration.",
+    "acceptance": "Explicit separation of reversible depletion, persistent damage and irreversibility under admitted physical operations; justified minimal candidate or closure.",
+    "on_acceptance": "P2-preregistration or justified replanning"
   },
   "last_change": {
-    "id": "P1-C01-run-block-3",
+    "id": "G-P1",
     "log": "LOG.md",
-    "parent_commit": "b89731df3f957c99c5d48a4d8cf4f77651080f93",
-    "note": "All 52 simulations and 26 replays persisted; trigger frozen aggregate evaluator."
+    "parent_commit": "1a564a8725da02fc89cabe4a739b915b1b3235a4",
+    "note": "P1-C01 9/9 and raw verified, H2 negative/conditional preserved; GP1 restricted pass, P2 screen next."
   },
   "parallel_tracks": {
-    "P": "active_P1",
+    "P": "active_P2",
     "X": "eligible_if_justified_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment"

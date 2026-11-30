@@ -323,3 +323,11 @@ Run 46417129429/job 141842562362, 16 corridas, 8 replay, 72.010 s. Salida ínteg
 ## P1-C01 bloque 3 (2026-11-30)
 
 Run 46417129429/job 141842562381, 20 corridas, 10 replay, 57.073 s. Salida íntegra registrada. Evaluador congelado disparado tras verificación de hashes. Base b89731df3f957c99c5d48a4d8cf4f77651080f93.
+
+## P1-C01 ejecución y revisión (2026-11-30)
+
+52 corridas, 26 replay exactos, 172.192s, evaluación congelada 9/9, hashes recalculados y readback íntegro. Competencia causal verificada; resultados negativos de escasez y utilidad preservados. Base 1a564a8725da02fc89cabe4a739b915b1b3235a4.
+
+## G-P1 (2026-11-30)
+
+Superado restringidamente. Plasticidad material candidata, no superioridad general; fijo control permanente. P2-screen próximo; no integración. Autoauditoría en audits/G-P1.md.

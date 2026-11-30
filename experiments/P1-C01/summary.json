@@ -1,0 +1,78 @@
+{
+  "H1": true,
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true,
+    "C8": true,
+    "C9": true
+  },
+  "elapsed_s": 172.19191435700003,
+  "free_refinement": [
+    0.0001954696723240612,
+    0.00004886630590100749
+  ],
+  "issues": [],
+  "passed": true,
+  "reference_fine": {
+    "A": 0,
+    "G": 0,
+    "H": 0.00004449398905248536,
+    "R": 0.0000026842508045188396,
+    "W": 0.000013421257712309398,
+    "v": 0.000002539159355777025,
+    "x": 0.00004886630590100749
+  },
+  "replays": 26,
+  "rss_mib": 64.4921875,
+  "runs": 52,
+  "steps": 1170000,
+  "utility": {
+    "balanced": {
+      "efficiency025": 0.009065455544562638,
+      "efficiency15": 0.14302771087449118,
+      "mean_chemical": 3.273598433881703,
+      "mean_dx025": 0.02967666107310445,
+      "mean_dx15": 0.4682152903204193
+    },
+    "fixed": {
+      "efficiency025": 0.007488328059581962,
+      "efficiency15": 0.1439317035921383,
+      "mean_chemical": 2.848828821062596,
+      "mean_dx025": 0.021332964797708836,
+      "mean_dx15": 0.4100367854579224
+    },
+    "plastic": {
+      "efficiency025": 0.008906688853566474,
+      "efficiency15": 0.13944854186517958,
+      "mean_chemical": 3.264004099481319,
+      "mean_dx025": 0.02907146893084554,
+      "mean_dx15": 0.45516061231463845
+    },
+    "specialist-x": {
+      "efficiency025": 0.008906688853566474,
+      "efficiency15": 0.13944854186517958,
+      "mean_chemical": 3.264004099481319,
+      "mean_dx025": 0.02907146893084554,
+      "mean_dx15": 0.45516061231463845
+    },
+    "specialist-y": {
+      "efficiency025": 0.008909118483757198,
+      "efficiency15": 0.13945774567159766,
+      "mean_chemical": 3.2639626972254283,
+      "mean_dx025": 0.029079030396145063,
+      "mean_dx15": 0.45518487971124566
+    }
+  },
+  "simulation_run": 46417129429,
+  "simulation_head": "6597322304463e9e7027aaff24fbe078624aac18",
+  "evaluation_run": 46417897780,
+  "evaluation_job": 141845181928,
+  "evaluation_head": "1a564a8725da02fc89cabe4a739b915b1b3235a4",
+  "raw_readback_verified": true,
+  "raw_hashes_verified_in_ci": true
+}
