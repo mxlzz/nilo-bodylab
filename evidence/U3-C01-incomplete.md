@@ -1,0 +1,2 @@
+# U3-C01 — ejecución incompleta
+CI [46484106028](https://github.com/mxlzz/nilo-bodylab/actions/runs/46484106028), bloques 1/2 conservados, 12/6. Bloque3 job142078918242 timeout90s exit124, 0 RESULT_LINE, log íntegro; bloque4 job142078918201 cancelled por fail-fast. Sin evidencia para condiciones faltantes ni dictamen agregado; C9 original no cumplido por incompletitud. No conclusión fisiológica. Fuente original no modificada. U3-C01a diagnóstico de partición previo a reejecución, no rescate retrospectivo.

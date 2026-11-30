@@ -1,0 +1,137 @@
+﻿2026-11-30T18:28:13.5996157Z Current runner version: '2.338.2'
+2026-11-30T18:28:13.6033008Z ##[group]Runner Image Provisioner
+2026-11-30T18:28:13.6034446Z Hosted Compute Agent
+2026-11-30T18:28:13.6035570Z Version: 20261111.635
+2026-11-30T18:28:13.6037005Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-11-30T18:28:13.6038305Z Build Date: 2026-11-11T01:49:01Z
+2026-11-30T18:28:13.6040010Z Worker ID: {830981d0-ed4a-4627-b276-b44c58452b84}
+2026-11-30T18:28:13.6041317Z Region: northcentralus
+2026-11-30T18:28:13.6042408Z Cloud: Azure
+2026-11-30T18:28:13.6043402Z ##[endgroup]
+2026-11-30T18:28:13.6046222Z ##[group]Operating System
+2026-11-30T18:28:13.6047556Z Ubuntu
+2026-11-30T18:28:13.6048473Z 24.04.5
+2026-11-30T18:28:13.6049498Z LTS
+2026-11-30T18:28:13.6050462Z ##[endgroup]
+2026-11-30T18:28:13.6051477Z ##[group]Runner Image
+2026-11-30T18:28:13.6052621Z Image: ubuntu-24.04
+2026-11-30T18:28:13.6053705Z Version: 20261122.23.1
+2026-11-30T18:28:13.6056337Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261122.23/images/ubuntu/Ubuntu2404-Readme.md
+2026-11-30T18:28:13.6059263Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261122.23
+2026-11-30T18:28:13.6061158Z ##[endgroup]
+2026-11-30T18:28:13.6063017Z ##[group]GITHUB_TOKEN Permissions
+2026-11-30T18:28:13.6066489Z Metadata: read
+2026-11-30T18:28:13.6067532Z ##[endgroup]
+2026-11-30T18:28:13.6070945Z Secret source: Actions
+2026-11-30T18:28:13.6072551Z Cache mode: write
+2026-11-30T18:28:13.6074150Z Prepare workflow directory
+2026-11-30T18:28:13.6654234Z Prepare all required actions
+2026-11-30T18:28:13.6753112Z Complete job name: contrast (3)
+2026-11-30T18:28:13.8114842Z ##[group]Run set -euo pipefail
+2026-11-30T18:28:13.8115705Z [36;1mset -euo pipefail[0m
+2026-11-30T18:28:13.8116654Z [36;1mpython3 --version[0m
+2026-11-30T18:28:13.8117490Z [36;1mpython3 -c 'import sys; assert sys.version_info[:2]==(3,12)'[0m
+2026-11-30T18:28:13.8118374Z [36;1muname -sm[0m
+2026-11-30T18:28:13.8119099Z [36;1mgit init checkout[0m
+2026-11-30T18:28:13.8120217Z [36;1mgit -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"[0m
+2026-11-30T18:28:13.8121446Z [36;1mgit -C checkout checkout --detach FETCH_HEAD[0m
+2026-11-30T18:28:13.8122376Z [36;1mtest "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"[0m
+2026-11-30T18:28:13.8123216Z [36;1mcd checkout/experiments/U3-C01[0m
+2026-11-30T18:28:13.8124264Z [36;1msha256sum run.py controller.py evaluate.py config.json requirements.txt protocol.md[0m
+2026-11-30T18:28:13.8125317Z [36;1mpython3 -m venv "$RUNNER_TEMP/bodylab-venv"[0m
+2026-11-30T18:28:13.8126417Z [36;1mPY="$RUNNER_TEMP/bodylab-venv/bin/python"[0m
+2026-11-30T18:28:13.8127717Z [36;1m"$PY" -m pip download --no-deps --require-hashes --only-binary=:all: --retries 1 --timeout 15 --dest wheelhouse -r requirements.txt[0m
+2026-11-30T18:28:13.8128991Z [36;1msha256sum wheelhouse/*.whl[0m
+2026-11-30T18:28:13.8129683Z [36;1m"$PY" - <<'PY'[0m
+2026-11-30T18:28:13.8130348Z [36;1mimport zipfile, pathlib, email, json[0m
+2026-11-30T18:28:13.8131266Z [36;1mfiles=list(pathlib.Path("wheelhouse").glob("*.whl"))[0m
+2026-11-30T18:28:13.8132110Z [36;1massert len(files)==2[0m
+2026-11-30T18:28:13.8132808Z [36;1mexpected={"mujoco-core":"4.0.1","numpy":"2.3.5"}[0m
+2026-11-30T18:28:13.8133616Z [36;1mfor f in files:[0m
+2026-11-30T18:28:13.8134375Z [36;1m    assert "cp312-cp312" in f.name and "x86_64" in f.name[0m
+2026-11-30T18:28:13.8135247Z [36;1m    with zipfile.ZipFile(f) as z:[0m
+2026-11-30T18:28:13.8136190Z [36;1m        paths=z.namelist()[0m
+2026-11-30T18:28:13.8137653Z [36;1m        assert all(not pathlib.PurePosixPath(p).is_absolute() and ".." not in pathlib.PurePosixPath(p).parts and "\\" not in p and not p.lower().endswith(".pth") for p in paths)[0m
+2026-11-30T18:28:13.8139258Z [36;1m        assert sum(i.file_size for i in z.infolist())<300_000_000[0m
+2026-11-30T18:28:13.8140206Z [36;1m        md=[p for p in paths if p.endswith(".dist-info/METADATA")][0m
+2026-11-30T18:28:13.8141053Z [36;1m        assert len(md)==1[0m
+2026-11-30T18:28:13.8142124Z [36;1m        msg=email.message_from_bytes(z.read(md[0]))[0m
+2026-11-30T18:28:13.8142931Z [36;1m        name=msg["Name"].lower().replace("_","-")[0m
+2026-11-30T18:28:13.8143816Z [36;1m        assert expected.pop(name)==msg["Version"][0m
+2026-11-30T18:28:13.8144625Z [36;1m        deps=msg.get_all("Requires-Dist") or [][0m
+2026-11-30T18:28:13.8145567Z [36;1m        base=[d for d in deps if "extra ==" not in d and "extra==" not in d][0m
+2026-11-30T18:28:13.8146845Z [36;1m        assert base==(["numpy"] if name=="mujoco-core" else [])[0m
+2026-11-30T18:28:13.8148081Z [36;1m        notices=[p for p in paths if not p.endswith("/") and any(k in p.lower() for k in ("license","notice","copying"))][0m
+2026-11-30T18:28:13.8149226Z [36;1m        assert notices[0m
+2026-11-30T18:28:13.8149997Z [36;1m        assert any(z.getinfo(p).file_size>0 for p in notices)[0m
+2026-11-30T18:28:13.8152096Z [36;1m        print("WHEEL_METADATA="+json.dumps(dict(name=name,version=msg["Version"],requires_python=msg["Requires-Python"],base_dependencies=base,license_expression=msg["License-Expression"],license_files=msg.get_all("License-File"),notices=notices),sort_keys=True))[0m
+2026-11-30T18:28:13.8154100Z [36;1massert not expected[0m
+2026-11-30T18:28:13.8154726Z [36;1mPY[0m
+2026-11-30T18:28:13.8155701Z [36;1m"$PY" -m pip install --no-index --no-deps --require-hashes --find-links wheelhouse -r requirements.txt[0m
+2026-11-30T18:28:13.8156872Z [36;1m"$PY" -m pip check[0m
+2026-11-30T18:28:13.8752829Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-30T18:28:13.8754118Z env:
+2026-11-30T18:28:13.8754621Z   OPENBLAS_NUM_THREADS: 1
+2026-11-30T18:28:13.8755167Z   OMP_NUM_THREADS: 1
+2026-11-30T18:28:13.8755657Z   MKL_NUM_THREADS: 1
+2026-11-30T18:28:13.8756346Z   PIP_DISABLE_PIP_VERSION_CHECK: 1
+2026-11-30T18:28:13.8756928Z   PIP_NO_INPUT: 1
+2026-11-30T18:28:13.8757410Z ##[endgroup]
+2026-11-30T18:28:13.8956477Z Python 3.12.3
+2026-11-30T18:28:13.9116682Z Linux x86_64
+2026-11-30T18:28:13.9332119Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-11-30T18:28:13.9333522Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-11-30T18:28:13.9335004Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-11-30T18:28:13.9336294Z hint: call:
+2026-11-30T18:28:13.9336850Z hint:
+2026-11-30T18:28:13.9337649Z hint: 	git config --global init.defaultBranch <name>
+2026-11-30T18:28:13.9338509Z hint:
+2026-11-30T18:28:13.9339334Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-11-30T18:28:13.9340635Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-11-30T18:28:13.9341668Z hint:
+2026-11-30T18:28:13.9342323Z hint: 	git branch -m <name>
+2026-11-30T18:28:13.9342995Z hint:
+2026-11-30T18:28:13.9343781Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-11-30T18:28:13.9349707Z Initialized empty Git repository in /home/runner/work/nilo-bodylab/nilo-bodylab/checkout/.git/
+2026-11-30T18:28:15.6371870Z From https://github.com/mxlzz/nilo-bodylab
+2026-11-30T18:28:15.6373464Z  * branch            af872b2257f58ef2564addfe8aab672de1c2de8d -> FETCH_HEAD
+2026-11-30T18:28:15.6788734Z HEAD is now at af872b2 Trigger frozen U3-C01 physiological regulation contrast
+2026-11-30T18:28:15.6860255Z 662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015  run.py
+2026-11-30T18:28:15.6862098Z 0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea  controller.py
+2026-11-30T18:28:15.6865115Z 2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c  evaluate.py
+2026-11-30T18:28:15.6867225Z b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332  config.json
+2026-11-30T18:28:15.6869345Z e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1  requirements.txt
+2026-11-30T18:28:15.6871578Z bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197  protocol.md
+2026-11-30T18:28:18.8590295Z Collecting mujoco-core==4.0.1 (from -r requirements.txt (line 1))
+2026-11-30T18:28:18.8981535Z   Downloading mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.7 MB)
+2026-11-30T18:28:19.0076656Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.7/9.7 MB 98.9 MB/s eta 0:00:00
+2026-11-30T18:28:19.2718307Z Collecting numpy==2.3.5 (from -r requirements.txt (line 2))
+2026-11-30T18:28:19.2761421Z   Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+2026-11-30T18:28:19.3811280Z      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 143.8 MB/s eta 0:00:00
+2026-11-30T18:28:19.4129191Z Saved ./wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+2026-11-30T18:28:19.4186954Z Saved ./wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+2026-11-30T18:28:19.4508193Z Successfully downloaded mujoco-core numpy
+2026-11-30T18:28:19.5306602Z efbfb6e8f2bd63c5f19473f8093f01696937ef453d647b3c7a92620f5873b845  wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+2026-11-30T18:28:19.5424359Z 0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+2026-11-30T18:28:19.5987059Z WHEEL_METADATA={"base_dependencies": ["numpy"], "license_expression": "Apache-2.0", "license_files": ["LICENSE", "LICENSES_THIRD_PARTY.md"], "name": "mujoco-core", "notices": ["mujoco_core-4.0.1.dist-info/licenses/LICENSES_THIRD_PARTY.md", "mujoco_core-4.0.1.dist-info/licenses/LICENSE"], "requires_python": ">=3.11", "version": "4.0.1"}
+2026-11-30T18:28:19.5990440Z WHEEL_METADATA={"base_dependencies": [], "license_expression": null, "license_files": null, "name": "numpy", "notices": ["numpy/_core/include/numpy/random/LICENSE.txt", "numpy/ma/LICENSE", "numpy/random/LICENSE.md", "numpy-2.3.5.dist-info/LICENSE.txt"], "requires_python": ">=3.11", "version": "2.3.5"}
+2026-11-30T18:28:19.8969531Z Looking in links: wheelhouse
+2026-11-30T18:28:19.9090519Z Processing ./wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r requirements.txt (line 1))
+2026-11-30T18:28:19.9382373Z Processing ./wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (from -r requirements.txt (line 2))
+2026-11-30T18:28:19.9792507Z Installing collected packages: numpy, mujoco-core
+2026-11-30T18:28:22.1154313Z Successfully installed mujoco-core-4.0.1 numpy-2.3.5
+2026-11-30T18:28:22.4642616Z No broken requirements found.
+2026-11-30T18:28:22.5251798Z ##[group]Run set -euo pipefail
+2026-11-30T18:28:22.5252430Z [36;1mset -euo pipefail[0m
+2026-11-30T18:28:22.5252878Z [36;1mcd checkout/experiments/U3-C01[0m
+2026-11-30T18:28:22.5253442Z [36;1mtimeout 90s "$RUNNER_TEMP/bodylab-venv/bin/python" -u run.py --block 3[0m
+2026-11-30T18:28:22.5297612Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-11-30T18:28:22.5298207Z env:
+2026-11-30T18:28:22.5298533Z   OPENBLAS_NUM_THREADS: 1
+2026-11-30T18:28:22.5298903Z   OMP_NUM_THREADS: 1
+2026-11-30T18:28:22.5299238Z   MKL_NUM_THREADS: 1
+2026-11-30T18:28:22.5299622Z   PIP_DISABLE_PIP_VERSION_CHECK: 1
+2026-11-30T18:28:22.5300048Z   PIP_NO_INPUT: 1
+2026-11-30T18:28:22.5300359Z ##[endgroup]
+2026-11-30T18:29:52.5439948Z ##[error]Process completed with exit code 124.
+2026-11-30T18:29:52.5558542Z Cleaning up orphan processes

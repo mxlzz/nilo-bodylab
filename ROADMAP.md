@@ -83,3 +83,5 @@ U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) s
 [U2-C01 revisión](evidence/U2-C01-review.md) y [GU2](audits/GU2.md) superado restringidamente. U3-screen: comparar regulación constitutiva local con calendarios y examinar reposición estructural solo ante pregunta discriminante. Mantener controles, negativos y frontera de agencia.
 
 [U3-screen](evidence/U3-screen.md) y [U3-C01](experiments/U3-C01/protocol.md): comparación de reacciones disparadas por estado con agenda U2; oportunidad física desplazada y competencia. Implementar y congelar antes de ejecutar.
+
+[U3-C01 ejecución incompleta](evidence/U3-C01-incomplete.md); [U3-C01a](experiments/U3-C01a/protocol.md) corrección instrumental preregistrada para completar evidencia faltante sin retocar física ni criterios científicos. GU3 abierto.
