@@ -1,0 +1,3432 @@
+{
+  "H1": true,
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true,
+    "C8": true,
+    "C9": true
+  },
+  "elapsed_s": 222.12335814,
+  "free_refinement": [
+    0.0001954696723240612,
+    0.00004886630590100749
+  ],
+  "issues": [],
+  "metrics": {
+    "dry": {
+      "B": 0.2719324999996646,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": 0.05999999999999999,
+      "R": 0,
+      "W": 1.3390337500038665,
+      "X": 0,
+      "accepted": 0,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.05999999999999999,
+          "P_start": 0.12,
+          "R_end": 0.10286787059776012,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 1.0316192344816955e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 0,
+          "contact_steps": 23131,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0.4,
+          "motor_cost_J": 0.2905267680733741,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0.65,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.020320379344138273,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": 0.05999999999999999,
+          "P_start": 0.05999999999999999,
+          "R_end": 0.041823845334887595,
+          "R_start": 0.10286787059776012,
+          "balance_error_J": 7.12874204111813e-13,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0,
+          "contact_steps": 23126,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.5304402526298022,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.020420526083877122,
+          "start_tick": 26
+        },
+        {
+          "I_end": false,
+          "P_end": 0.05999999999999999,
+          "P_start": 0.05999999999999999,
+          "R_end": 0,
+          "R_start": 0.041823845334887595,
+          "balance_error_J": 1.700473095667121e-12,
+          "basal_deficit_J": 0.008067500000038363,
+          "basal_paid_J": 0.06193249999996164,
+          "chemical_J": 0,
+          "contact_steps": 16538,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.35630595335061477,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.05522592806533233,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0.008067499999999802,
+      "drive": 1.2,
+      "empty": 13.596625000019415,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "energy": 0.65,
+          "kind": "repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        }
+      ],
+      "first_invariant": null,
+      "generations": [
+        {
+          "broken_tick": null,
+          "chemical_J": 0,
+          "dose": 0,
+          "generation": 0,
+          "max_chemical_J": 0.15,
+          "net_observed_J": 0,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": null,
+          "chemical_J": 0,
+          "dose": 0,
+          "generation": 0,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": 0,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        -0.5,
+        -0.3
+      ],
+      "irreversible": false,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5942142819105367,
+      "motor_repair": 0.65,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0,
+      "port_fract": 0,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.05515492302286412
+    },
+    "durable-fixed": {
+      "B": 0.2799999999997175,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": 0.01999999999999998,
+      "R": 0.2511763628475765,
+      "W": 1.0791181857744199,
+      "X": 0.17999999999999972,
+      "accepted": 0.42000000000000015,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.07999999999999999,
+          "P_start": 0.12,
+          "R_end": 0.24777525876307613,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 4.8580028888522975e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 1.6,
+          "contact_steps": 22621,
+          "dose_kg": 0.16,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0,
+          "motor_cost_J": 0.19145288642404057,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0.65,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0.65,
+          "sampled_path_m": 0.016202978799777723,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": 0.03999999999999998,
+          "P_start": 0.07999999999999999,
+          "R_end": 0.18263309522527685,
+          "R_start": 0.24777525876307613,
+          "balance_error_J": 7.73159314348959e-12,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0.9999999999999999,
+          "contact_steps": 22615,
+          "dose_kg": 0.09999999999999999,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.2714216353860881,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 1.3000000000000003,
+          "sampled_path_m": 0.01624459255312105,
+          "start_tick": 26
+        },
+        {
+          "I_end": false,
+          "P_end": 0.01999999999999998,
+          "P_start": 0.03999999999999998,
+          "R_end": 0.2511763628475765,
+          "R_start": 0.18263309522527685,
+          "balance_error_J": 7.779998867363247e-12,
+          "basal_deficit_J": -1.4488410471358293e-14,
+          "basal_paid_J": 0.0700000000000145,
+          "chemical_J": 1.6,
+          "contact_steps": 16521,
+          "dose_kg": 0.16,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.19456732378476915,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0.6499999999999999,
+          "sampled_path_m": 0.05685187868848518,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0,
+      "drive": 0.35999999999999943,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 12
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 14
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 15
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 16
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 17
+        },
+        {
+          "kind": "refill",
+          "mass": 0.019999999999999997,
+          "tick": 17
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "energy": 0.65,
+          "kind": "repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "demand": 0,
+          "energy": 0,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0,
+          "reason": "no-demand",
+          "tick": 18,
+          "weights": [
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 26
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 28
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 29
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 30
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 31
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 32
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 33
+        },
+        {
+          "kind": "refill",
+          "mass": 0.009999999999999995,
+          "tick": 33
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 34
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 35
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 42
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 43
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 44
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 45
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 46
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 47
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 48
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 49
+        },
+        {
+          "kind": "refill",
+          "mass": 0.019999999999999997,
+          "tick": 49
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 50
+        }
+      ],
+      "first_invariant": null,
+      "generations": [
+        {
+          "broken_tick": 17,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 0,
+          "max_chemical_J": 0.8,
+          "net_observed_J": 0.8,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 27,
+          "chemical_J": 0.9999999999999999,
+          "dose": 0.09999999999999999,
+          "generation": 0,
+          "max_chemical_J": 1,
+          "net_observed_J": 0.9999999999999999,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 33,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 1,
+          "max_chemical_J": 0.8,
+          "net_observed_J": 0.15000000000000002,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 18
+        },
+        {
+          "broken_tick": 49,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 2,
+          "max_chemical_J": 0.8,
+          "net_observed_J": 0.15000000000000002,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 34
+        },
+        {
+          "broken_tick": null,
+          "chemical_J": 0,
+          "dose": 0,
+          "generation": 3,
+          "max_chemical_J": 0.8,
+          "net_observed_J": -0.65,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 50
+        },
+        {
+          "broken_tick": null,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 1,
+          "max_chemical_J": 1,
+          "net_observed_J": 0.15000000000000002,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 1,
+          "start_tick": 35
+        }
+      ],
+      "growth_energy": 0,
+      "growth_mass": 0,
+      "ideal_net_per_repair_J": [
+        0.15000000000000002,
+        0.35
+      ],
+      "irreversible": false,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.46322008876002096,
+      "motor_repair": 0.65,
+      "new_mass": [
+        0,
+        0
+      ],
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0.08,
+      "port_fract": 0.42000000000000004,
+      "repair_energy": 2.6,
+      "repair_mass": 0.08,
+      "retreat": 0.05680164755904388
+    },
+    "durable-no-repair": {
+      "B": 0.2799999999997175,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": 0.07999999999999999,
+      "R": 0.26969218530616407,
+      "W": 1.2115390734818912,
+      "X": 0.4199999999999998,
+      "accepted": 0.18000000000000002,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.07999999999999999,
+          "P_start": 0.12,
+          "R_end": 0.33270277339035154,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 5.594080754178776e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 1.6,
+          "contact_steps": 22910,
+          "dose_kg": 0.16,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0.4,
+          "motor_cost_J": 0.24217774015202265,
+          "motor_end": [
+            false,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.01919788074406581,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": 0.07999999999999999,
+          "P_start": 0.07999999999999999,
+          "R_end": 0.3044910434717706,
+          "R_start": 0.33270277339035154,
+          "balance_error_J": 9.786227384012136e-12,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0.2,
+          "contact_steps": 22904,
+          "dose_kg": 0.02,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.40211729919595984,
+          "motor_end": [
+            false,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.01929188607081278,
+          "start_tick": 26
+        },
+        {
+          "I_end": false,
+          "P_end": 0.07999999999999999,
+          "P_start": 0.07999999999999999,
+          "R_end": 0.26969218530616407,
+          "R_start": 0.3044910434717706,
+          "balance_error_J": 5.807243574906806e-12,
+          "basal_deficit_J": -1.4488410471358293e-14,
+          "basal_paid_J": 0.0700000000000145,
+          "chemical_J": 0,
+          "contact_steps": 16530,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.2779885816618579,
+          "motor_end": [
+            false,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.06841748175536011,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0,
+      "drive": 0.8399999999999996,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 12
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 14
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 15
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 16
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 17
+        },
+        {
+          "kind": "refill",
+          "mass": 0.019999999999999997,
+          "tick": 17
+        },
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 26
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 27
+        }
+      ],
+      "first_invariant": null,
+      "generations": [
+        {
+          "broken_tick": 17,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 0,
+          "max_chemical_J": 0.8,
+          "net_observed_J": 0.8,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 27,
+          "chemical_J": 0.9999999999999999,
+          "dose": 0.09999999999999999,
+          "generation": 0,
+          "max_chemical_J": 1,
+          "net_observed_J": 0.9999999999999999,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        0.15000000000000002,
+        0.35
+      ],
+      "irreversible": false,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5272845304836425,
+      "motor_repair": 0,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.04,
+      "port_fract": 0.18,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.06835472004524978
+    },
+    "durable-plastic": {
+      "B": 0.2799999999997175,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": -1.3877787807814457e-17,
+      "R": 0.2238988321887919,
+      "W": 1.3405058390584648,
+      "X": 0.17999999999999972,
+      "accepted": 0.42000000000000015,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.03999999999999999,
+          "P_start": 0.12,
+          "R_end": 0.19786787059773583,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 7.885914143912487e-13,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 1.6,
+          "contact_steps": 23131,
+          "dose_kg": 0.16,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0.4,
+          "motor_cost_J": 0.2905267680733741,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0.65,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0.65,
+          "sampled_path_m": 0.020320379344138273,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": -1.3877787807814457e-17,
+          "P_start": 0.03999999999999999,
+          "R_end": 0.10682384533477922,
+          "R_start": 0.19786787059773583,
+          "balance_error_J": 1.27675647831893e-13,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0.9999999999999999,
+          "contact_steps": 23126,
+          "dose_kg": 0.09999999999999999,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.5304402526298022,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 1.3000000000000003,
+          "sampled_path_m": 0.020420526083877122,
+          "start_tick": 26
+        },
+        {
+          "I_end": false,
+          "P_end": -1.3877787807814457e-17,
+          "P_start": -1.3877787807814457e-17,
+          "R_end": 0.2238988321887919,
+          "R_start": 0.10682384533477922,
+          "balance_error_J": 4.75175454539567e-14,
+          "basal_deficit_J": -1.4488410471358293e-14,
+          "basal_paid_J": 0.0700000000000145,
+          "chemical_J": 1.6,
+          "contact_steps": 16538,
+          "dose_kg": 0.16,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.35925013145981133,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.0755519385474791,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0,
+      "drive": 0.35999999999999943,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 12
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 14
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 15
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 16
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 17
+        },
+        {
+          "kind": "refill",
+          "mass": 0.019999999999999997,
+          "tick": 17
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "energy": 0.65,
+          "kind": "repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 26
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 28
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 29
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 30
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 31
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 32
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 33
+        },
+        {
+          "kind": "refill",
+          "mass": 0.009999999999999995,
+          "tick": 33
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 34
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 35
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 42
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 43
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 44
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 45
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 46
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 47
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 48
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 49
+        },
+        {
+          "kind": "refill",
+          "mass": 0.019999999999999997,
+          "tick": 49
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "material"
+          ],
+          "reason": "material",
+          "slot": 0,
+          "tick": 50
+        }
+      ],
+      "first_invariant": null,
+      "generations": [
+        {
+          "broken_tick": 17,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 0,
+          "max_chemical_J": 0.8,
+          "net_observed_J": 0.8,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 27,
+          "chemical_J": 0.9999999999999999,
+          "dose": 0.09999999999999999,
+          "generation": 0,
+          "max_chemical_J": 1,
+          "net_observed_J": 0.9999999999999999,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 33,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 1,
+          "max_chemical_J": 0.8,
+          "net_observed_J": 0.15000000000000002,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 18
+        },
+        {
+          "broken_tick": 49,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 2,
+          "max_chemical_J": 0.8,
+          "net_observed_J": 0.15000000000000002,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 34
+        },
+        {
+          "broken_tick": null,
+          "chemical_J": 0.8,
+          "dose": 0.08,
+          "generation": 1,
+          "max_chemical_J": 1,
+          "net_observed_J": 0.15000000000000002,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 1,
+          "start_tick": 35
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        0.15000000000000002,
+        0.35
+      ],
+      "irreversible": false,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5902940286909574,
+      "motor_repair": 0.65,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        false,
+        true
+      ],
+      "port_debris": 0.08,
+      "port_fract": 0.42000000000000004,
+      "repair_energy": 1.9500000000000002,
+      "repair_mass": 0.06,
+      "retreat": 0.0754809335050109
+    },
+    "free-reference": {
+      "B": 0.09000000000005481,
+      "H": [
+        0.24861044903452822,
+        0
+      ],
+      "P": 0.019999999999999997,
+      "R": 0.33710210804145824,
+      "W": 0.5694894597963983,
+      "X": 0,
+      "accepted": 0,
+      "cycles": [],
+      "deficit": 0,
+      "drive": 0.4,
+      "empty": null,
+      "events": [
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 11,
+          "weights": [
+            1,
+            0
+          ]
+        }
+      ],
+      "first_invariant": null,
+      "generations": [
+        {
+          "broken_tick": null,
+          "chemical_J": 0,
+          "dose": 0,
+          "generation": 0,
+          "max_chemical_J": 0.15,
+          "net_observed_J": 0,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": null,
+          "chemical_J": 0,
+          "dose": 0,
+          "generation": 0,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": 0,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        -0.5,
+        -0.3
+      ],
+      "irreversible": false,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0,
+      "motor_fract": 0,
+      "motor_repair": 0,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0,
+      "port_fract": 0,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": null
+    },
+    "low-fixed": {
+      "B": 0.2799999999997175,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": 0.03999999999999998,
+      "R": 0.011176362846071163,
+      "W": 1.0791181857744199,
+      "X": 0.4849999999999999,
+      "accepted": 0.115,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.059999999999999984,
+          "P_start": 0.12,
+          "R_end": 0.07277525876287663,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 2.8632651805082787e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 0.5,
+          "contact_steps": 22621,
+          "dose_kg": 0.05,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0,
+          "motor_cost_J": 0.19145288642404057,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0.65,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 1.3,
+          "sampled_path_m": 0.016202978799777723,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": 0.03999999999999998,
+          "P_start": 0.059999999999999984,
+          "R_end": 0.022633095224464935,
+          "R_start": 0.07277525876287663,
+          "balance_error_J": 1.6071588504473766e-12,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0.5,
+          "contact_steps": 22615,
+          "dose_kg": 0.05,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.2714216353860881,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            false
+          ],
+          "port_repair_J": 0.6500000000000001,
+          "sampled_path_m": 0.01624459255312105,
+          "start_tick": 26
+        },
+        {
+          "I_end": true,
+          "P_end": 0.03999999999999998,
+          "P_start": 0.03999999999999998,
+          "R_end": 0.011176362846071163,
+          "R_start": 0.022633095224464935,
+          "balance_error_J": 8.45934433613138e-13,
+          "basal_deficit_J": -1.4488410471358293e-14,
+          "basal_paid_J": 0.0700000000000145,
+          "chemical_J": 0.15,
+          "contact_steps": 16521,
+          "dose_kg": 0.015,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.19456732378476915,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.05685187868848518,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0,
+      "drive": 0.9699999999999998,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 13
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "energy": 0.65,
+          "kind": "repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "demand": 0,
+          "energy": 0,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0,
+          "reason": "no-demand",
+          "tick": 18,
+          "weights": [
+            0,
+            0
+          ]
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 19
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 26
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 28
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 29
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 29
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 34
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 1,
+          "tick": 35
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 42
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 43
+        },
+        {
+          "kind": "refill",
+          "mass": 0.004999999999999999,
+          "tick": 43
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 0,
+          "tick": 50
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 1,
+          "tick": 51
+        }
+      ],
+      "first_invariant": 43,
+      "generations": [
+        {
+          "broken_tick": 11,
+          "chemical_J": 0.15,
+          "dose": 0.015,
+          "generation": 0,
+          "max_chemical_J": 0.15,
+          "net_observed_J": 0.15,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 13,
+          "chemical_J": 0.35000000000000003,
+          "dose": 0.035,
+          "generation": 0,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": 0.35000000000000003,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 27,
+          "chemical_J": 0.15,
+          "dose": 0.015,
+          "generation": 1,
+          "max_chemical_J": 0.15,
+          "net_observed_J": -0.5,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 18
+        },
+        {
+          "broken_tick": 29,
+          "chemical_J": 0.35000000000000003,
+          "dose": 0.035,
+          "generation": 1,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": -0.3,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 1,
+          "start_tick": 19
+        },
+        {
+          "broken_tick": 43,
+          "chemical_J": 0.15,
+          "dose": 0.015,
+          "generation": 2,
+          "max_chemical_J": 0.15,
+          "net_observed_J": -0.5,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 34
+        }
+      ],
+      "growth_energy": 0,
+      "growth_mass": 0,
+      "ideal_net_per_repair_J": [
+        -0.5,
+        -0.3
+      ],
+      "irreversible": true,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.46322008876002096,
+      "motor_repair": 0.65,
+      "new_mass": [
+        0,
+        0
+      ],
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.1,
+      "port_fract": 0.115,
+      "repair_energy": 1.9500000000000002,
+      "repair_mass": 0.06,
+      "retreat": 0.05680164755904388
+    },
+    "low-no-motor-wear": {
+      "B": 0.23990749999956687,
+      "H": [
+        0.8991834164178186,
+        0
+      ],
+      "P": 0.039999999999999994,
+      "R": 0,
+      "W": 1.5300462500030068,
+      "X": 0.4999999999999999,
+      "accepted": 0.1,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.039999999999999994,
+          "P_start": 0.12,
+          "R_end": 0.037959821054305495,
+          "R_start": 0.2030113917155522,
+          "balance_error_J": 4.4142467459096224e-13,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 0.5,
+          "contact_steps": 23129,
+          "dose_kg": 0.05,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0.4,
+          "motor_cost_J": 0.3705157066119735,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 1.3,
+          "sampled_path_m": 0.020372530020075885,
+          "start_tick": 10
+        },
+        {
+          "I_end": true,
+          "P_end": 0.039999999999999994,
+          "P_start": 0.039999999999999994,
+          "R_end": 0.02691579579134409,
+          "R_start": 0.037959821054305495,
+          "balance_error_J": 2.1411206141408456e-12,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0.5,
+          "contact_steps": 23126,
+          "dose_kg": 0.05,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.5304402526321192,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.02042052608387701,
+          "start_tick": 26
+        },
+        {
+          "I_end": true,
+          "P_end": 0.039999999999999994,
+          "P_start": 0.039999999999999994,
+          "R_end": 0,
+          "R_start": 0.02691579579134409,
+          "balance_error_J": 1.1679546219056647e-12,
+          "basal_deficit_J": 0.040092500000136116,
+          "basal_paid_J": 0.02990749999986389,
+          "chemical_J": 0,
+          "contact_steps": 12501,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 7,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.23925045791474497,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.00008241558968102858,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0.0400925000000049,
+      "drive": 0.9999999999999998,
+      "empty": 11.99537500001177,
+      "events": [
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 13
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 19
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 26
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 28
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 29
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 29
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 0,
+          "tick": 34
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 1,
+          "tick": 35
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 0,
+          "tick": 50
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 1,
+          "tick": 51
+        }
+      ],
+      "first_invariant": 32,
+      "generations": [
+        {
+          "broken_tick": 11,
+          "chemical_J": 0.15,
+          "dose": 0.015,
+          "generation": 0,
+          "max_chemical_J": 0.15,
+          "net_observed_J": 0.15,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 13,
+          "chemical_J": 0.35000000000000003,
+          "dose": 0.035,
+          "generation": 0,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": 0.35000000000000003,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 27,
+          "chemical_J": 0.15,
+          "dose": 0.015,
+          "generation": 1,
+          "max_chemical_J": 0.15,
+          "net_observed_J": -0.5,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 18
+        },
+        {
+          "broken_tick": 29,
+          "chemical_J": 0.35000000000000003,
+          "dose": 0.035,
+          "generation": 1,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": -0.3,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 1,
+          "start_tick": 19
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        -0.5,
+        -0.3
+      ],
+      "irreversible": true,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0,
+      "motor_fract": 0,
+      "motor_repair": 0,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.08,
+      "port_fract": 0.1,
+      "repair_energy": 1.3,
+      "repair_mass": 0.04,
+      "retreat": 0.0000014908730773810497
+    },
+    "low-no-repair": {
+      "B": 0.2799999999997175,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": 0.07999999999999999,
+      "R": 0.13969218530402946,
+      "W": 1.2115390734818912,
+      "X": 0.5499999999999999,
+      "accepted": 0.05000000000000001,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.07999999999999999,
+          "P_start": 0.12,
+          "R_end": 0.22270277338989558,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 1.0346723477994146e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 0.5,
+          "contact_steps": 22910,
+          "dose_kg": 0.05,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0.4,
+          "motor_cost_J": 0.24217774015202265,
+          "motor_end": [
+            false,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.01919788074406581,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": 0.07999999999999999,
+          "P_start": 0.07999999999999999,
+          "R_end": 0.17449104347041453,
+          "R_start": 0.22270277338989558,
+          "balance_error_J": 7.85205234166142e-13,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0,
+          "contact_steps": 22904,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.40211729919595984,
+          "motor_end": [
+            false,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.01929188607081278,
+          "start_tick": 26
+        },
+        {
+          "I_end": false,
+          "P_end": 0.07999999999999999,
+          "P_start": 0.07999999999999999,
+          "R_end": 0.13969218530402946,
+          "R_start": 0.17449104347041453,
+          "balance_error_J": 1.978195385277104e-12,
+          "basal_deficit_J": -1.4488410471358293e-14,
+          "basal_paid_J": 0.0700000000000145,
+          "chemical_J": 0,
+          "contact_steps": 16530,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.2779885816618579,
+          "motor_end": [
+            false,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.06841748175536011,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0,
+      "drive": 1.0999999999999999,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 13
+        },
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        }
+      ],
+      "first_invariant": null,
+      "generations": [
+        {
+          "broken_tick": 11,
+          "chemical_J": 0.15,
+          "dose": 0.015,
+          "generation": 0,
+          "max_chemical_J": 0.15,
+          "net_observed_J": 0.15,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 13,
+          "chemical_J": 0.35000000000000003,
+          "dose": 0.035,
+          "generation": 0,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": 0.35000000000000003,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        -0.5,
+        -0.3
+      ],
+      "irreversible": false,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5272845304836425,
+      "motor_repair": 0,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.04,
+      "port_fract": 0.05,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.06835472004524978
+    },
+    "low-plastic": {
+      "B": 0.22313845334786062,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": 0.019999999999999987,
+      "R": 0,
+      "W": 1.2134307733289034,
+      "X": 0.4999999999999999,
+      "accepted": 0.1,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.019999999999999987,
+          "P_start": 0.12,
+          "R_end": 0.022867870597859448,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 2.0246027077064355e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 0.5,
+          "contact_steps": 23131,
+          "dose_kg": 0.05,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0.4,
+          "motor_cost_J": 0.2905267680733741,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0.65,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 1.3,
+          "sampled_path_m": 0.020320379344138273,
+          "start_tick": 10
+        },
+        {
+          "I_end": true,
+          "P_end": 0.019999999999999987,
+          "P_start": 0.019999999999999987,
+          "R_end": 0.011823845334832953,
+          "R_start": 0.022867870597859448,
+          "balance_error_J": 8.268247198017775e-13,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0.5,
+          "contact_steps": 23126,
+          "dose_kg": 0.05,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.5304402526298022,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.020420526083877122,
+          "start_tick": 26
+        },
+        {
+          "I_end": true,
+          "P_end": 0.019999999999999987,
+          "P_start": 0.019999999999999987,
+          "R_end": 0,
+          "R_start": 0.011823845334832953,
+          "balance_error_J": 5.166422845093166e-13,
+          "basal_deficit_J": 0.05686154665184237,
+          "basal_paid_J": 0.013138453348157636,
+          "chemical_J": 0,
+          "contact_steps": 5793,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 3,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.10510000000068853,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.00008244242746285879,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0.056861546651804255,
+      "drive": 0.9999999999999998,
+      "empty": 11.156875000007766,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 13
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "energy": 0.65,
+          "kind": "repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 19
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 26
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 28
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 29
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 29
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 0,
+          "tick": 34
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 1,
+          "tick": 35
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 0,
+          "tick": 50
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 1,
+          "tick": 51
+        }
+      ],
+      "first_invariant": 29,
+      "generations": [
+        {
+          "broken_tick": 11,
+          "chemical_J": 0.15,
+          "dose": 0.015,
+          "generation": 0,
+          "max_chemical_J": 0.15,
+          "net_observed_J": 0.15,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 13,
+          "chemical_J": 0.35000000000000003,
+          "dose": 0.035,
+          "generation": 0,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": 0.35000000000000003,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 27,
+          "chemical_J": 0.15,
+          "dose": 0.015,
+          "generation": 1,
+          "max_chemical_J": 0.15,
+          "net_observed_J": -0.5,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 18
+        },
+        {
+          "broken_tick": 29,
+          "chemical_J": 0.35000000000000003,
+          "dose": 0.035,
+          "generation": 1,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": -0.3,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 1,
+          "start_tick": 19
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        -0.5,
+        -0.3
+      ],
+      "irreversible": true,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5315740300005787,
+      "motor_repair": 0.65,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.08,
+      "port_fract": 0.1,
+      "repair_energy": 1.3,
+      "repair_mass": 0.04,
+      "retreat": 5.206105324617738e-8
+    },
+    "no-port-wear": {
+      "B": 0.2799999999997175,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": 0.05999999999999999,
+      "R": 0.4788988321905966,
+      "W": 1.3405058390584648,
+      "X": 0.11999999999999973,
+      "accepted": 0.48000000000000015,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.05999999999999999,
+          "P_start": 0.12,
+          "R_end": 0.2628678705981815,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 5.245304190992783e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 1.6,
+          "contact_steps": 23131,
+          "dose_kg": 0.16,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0.4,
+          "motor_cost_J": 0.2905267680733741,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0.65,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.020320379344138273,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": 0.05999999999999999,
+          "P_start": 0.05999999999999999,
+          "R_end": 0.36182384533582507,
+          "R_start": 0.2628678705981815,
+          "balance_error_J": 5.873634911779391e-12,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 1.6,
+          "contact_steps": 23126,
+          "dose_kg": 0.16,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.5304402526298022,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.020420526083877122,
+          "start_tick": 26
+        },
+        {
+          "I_end": false,
+          "P_end": 0.05999999999999999,
+          "P_start": 0.05999999999999999,
+          "R_end": 0.4788988321905966,
+          "R_start": 0.36182384533582507,
+          "balance_error_J": 7.541078872463913e-12,
+          "basal_deficit_J": -1.4488410471358293e-14,
+          "basal_paid_J": 0.0700000000000145,
+          "chemical_J": 1.6,
+          "contact_steps": 16538,
+          "dose_kg": 0.16,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.35925013145981133,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.0755519385474791,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0,
+      "drive": 0.23999999999999946,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 12
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 14
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 15
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 16
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 17
+        },
+        {
+          "energy": 0.65,
+          "kind": "repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 26
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 28
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 29
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 30
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 31
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 32
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 33
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 42
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 43
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 44
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 45
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 46
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 47
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 48
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 49
+        }
+      ],
+      "first_invariant": null,
+      "generations": [
+        {
+          "broken_tick": null,
+          "chemical_J": 2.400000000000001,
+          "dose": 0.24000000000000007,
+          "generation": 0,
+          "max_chemical_J": null,
+          "net_observed_J": 2.400000000000001,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": null,
+          "chemical_J": 2.400000000000001,
+          "dose": 0.24000000000000007,
+          "generation": 0,
+          "max_chemical_J": null,
+          "net_observed_J": 2.400000000000001,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        null,
+        null
+      ],
+      "irreversible": false,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5902940286909574,
+      "motor_repair": 0.65,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0,
+      "port_fract": 0,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.0754809335050109
+    },
+    "remote": {
+      "B": 0.2799999999997175,
+      "H": [
+        0.24838532914285252,
+        0
+      ],
+      "P": 0.12,
+      "R": 0.29152007997393425,
+      "W": 0.40239960014184956,
+      "X": 0.6,
+      "accepted": 0,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.12,
+          "P_start": 0.12,
+          "R_end": 0.3169935194281472,
+          "R_start": 0.33143095912978043,
+          "balance_error_J": 6.6030514389581185e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 0,
+          "contact_steps": 0,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 0,
+          "end_tick": 25,
+          "growth_J": 0,
+          "motor_cost_J": 0.06437439702288328,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.4533672742120348,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": 0.12,
+          "P_start": 0.12,
+          "R_end": 0.30216936166310077,
+          "R_start": 0.3169935194281472,
+          "balance_error_J": 6.215472581061476e-12,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 0,
+          "contact_steps": 0,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 0,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.06824157765704375,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.30005139755698274,
+          "start_tick": 26
+        },
+        {
+          "I_end": false,
+          "P_end": 0.12,
+          "P_start": 0.12,
+          "R_end": 0.29152007997393425,
+          "R_start": 0.30216936166310077,
+          "balance_error_J": 5.8021365489935306e-12,
+          "basal_deficit_J": -1.4488410471358293e-14,
+          "basal_paid_J": 0.0700000000000145,
+          "chemical_J": 0,
+          "contact_steps": 662,
+          "dose_kg": 0,
+          "eligible_exposure_ticks": 0,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.03649281689745276,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.25802929331338764,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0,
+      "drive": 1.2,
+      "empty": null,
+      "events": [
+        {
+          "demand": 0.04,
+          "energy": 0,
+          "kind": "growth",
+          "limits": [
+            "motion"
+          ],
+          "mass": 0,
+          "reason": "motion",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        }
+      ],
+      "first_invariant": null,
+      "generations": [
+        {
+          "broken_tick": null,
+          "chemical_J": 0,
+          "dose": 0,
+          "generation": 0,
+          "max_chemical_J": 0.15,
+          "net_observed_J": 0,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": null,
+          "chemical_J": 0,
+          "dose": 0,
+          "generation": 0,
+          "max_chemical_J": 0.35000000000000003,
+          "net_observed_J": 0,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        }
+      ],
+      "growth_energy": 0,
+      "growth_mass": 0,
+      "ideal_net_per_repair_J": [
+        -0.5,
+        -0.3
+      ],
+      "irreversible": false,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0,
+      "motor_fract": 0.16341758128148592,
+      "motor_repair": 0,
+      "new_mass": [
+        0,
+        0
+      ],
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0,
+      "port_fract": 0,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.05911411119431542
+    },
+    "reserved-break-even": {
+      "B": 0.2799999999997175,
+      "H": [
+        0.6496358338663794,
+        0
+      ],
+      "P": -1.3877787807814457e-17,
+      "R": 0.12889883218885323,
+      "W": 1.3405058390584648,
+      "X": 0.2749999999999997,
+      "accepted": 0.325,
+      "cycles": [
+        {
+          "I_end": false,
+          "P_end": 0.019999999999999987,
+          "P_start": 0.12,
+          "R_end": 0.10286787059788657,
+          "R_start": 0.2449205474049996,
+          "balance_error_J": 2.2959412149248237e-12,
+          "basal_deficit_J": -5.224987109642143e-14,
+          "basal_paid_J": 0.08000000000005225,
+          "chemical_J": 1.3,
+          "contact_steps": 23131,
+          "dose_kg": 0.13,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 25,
+          "growth_J": 0.4,
+          "motor_cost_J": 0.2905267680733741,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0.65,
+          "port_end": [
+            true,
+            true
+          ],
+          "port_repair_J": 1.3,
+          "sampled_path_m": 0.020320379344138273,
+          "start_tick": 10
+        },
+        {
+          "I_end": false,
+          "P_end": -1.3877787807814457e-17,
+          "P_start": 0.019999999999999987,
+          "R_end": 0.10682384533479115,
+          "R_start": 0.10286787059788657,
+          "balance_error_J": 1.5159817845500356e-12,
+          "basal_deficit_J": 3.6408376313801227e-13,
+          "basal_paid_J": 0.07999999999963592,
+          "chemical_J": 1.3,
+          "contact_steps": 23126,
+          "dose_kg": 0.13,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 41,
+          "growth_J": 0,
+          "motor_cost_J": 0.5304402526298022,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            true,
+            false
+          ],
+          "port_repair_J": 0.6500000000000001,
+          "sampled_path_m": 0.020420526083877122,
+          "start_tick": 26
+        },
+        {
+          "I_end": true,
+          "P_end": -1.3877787807814457e-17,
+          "P_start": -1.3877787807814457e-17,
+          "R_end": 0.12889883218885323,
+          "R_start": 0.10682384533479115,
+          "balance_error_J": 4.465594560798536e-13,
+          "basal_deficit_J": -1.4488410471358293e-14,
+          "basal_paid_J": 0.0700000000000145,
+          "chemical_J": 0.65,
+          "contact_steps": 16538,
+          "dose_kg": 0.065,
+          "eligible_exposure_ticks": 8,
+          "end_tick": 55,
+          "growth_J": 0,
+          "motor_cost_J": 0.35925013145981133,
+          "motor_end": [
+            true,
+            true
+          ],
+          "motor_repair_J": 0,
+          "port_end": [
+            false,
+            false
+          ],
+          "port_repair_J": 0,
+          "sampled_path_m": 0.0755519385474791,
+          "start_tick": 42
+        }
+      ],
+      "deficit": 0,
+      "drive": 0.5499999999999994,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 12
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 14
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 15
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 16
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 16
+        },
+        {
+          "kind": "refill",
+          "mass": 0.009999999999999995,
+          "tick": 16
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "energy": 0.65,
+          "kind": "repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 18
+        },
+        {
+          "demand": 0.04,
+          "energy": 0.4,
+          "kind": "growth",
+          "limits": [],
+          "mass": 0.04,
+          "reason": "full",
+          "tick": 18,
+          "weights": [
+            1,
+            0
+          ]
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 19
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 26
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 27
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 28
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 29
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 30
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 31
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 32
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 32
+        },
+        {
+          "kind": "refill",
+          "mass": 0.009999999999999995,
+          "tick": 32
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 34
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "material"
+          ],
+          "reason": "material",
+          "slot": 1,
+          "tick": 35
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 42
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 43
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 44
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 45
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 46
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 47
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 48
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0049999999999999975,
+          "tick": 48
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "material"
+          ],
+          "reason": "material",
+          "slot": 0,
+          "tick": 50
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "material"
+          ],
+          "reason": "material",
+          "slot": 1,
+          "tick": 51
+        }
+      ],
+      "first_invariant": 48,
+      "generations": [
+        {
+          "broken_tick": 16,
+          "chemical_J": 0.65,
+          "dose": 0.065,
+          "generation": 0,
+          "max_chemical_J": 0.65,
+          "net_observed_J": 0.65,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 0,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 16,
+          "chemical_J": 0.65,
+          "dose": 0.065,
+          "generation": 0,
+          "max_chemical_J": 0.65,
+          "net_observed_J": 0.65,
+          "repair_cost_J": 0,
+          "restored": false,
+          "slot": 1,
+          "start_tick": 0
+        },
+        {
+          "broken_tick": 32,
+          "chemical_J": 0.65,
+          "dose": 0.065,
+          "generation": 1,
+          "max_chemical_J": 0.65,
+          "net_observed_J": 0,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 18
+        },
+        {
+          "broken_tick": 32,
+          "chemical_J": 0.65,
+          "dose": 0.065,
+          "generation": 1,
+          "max_chemical_J": 0.65,
+          "net_observed_J": 0,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 1,
+          "start_tick": 19
+        },
+        {
+          "broken_tick": 48,
+          "chemical_J": 0.65,
+          "dose": 0.065,
+          "generation": 2,
+          "max_chemical_J": 0.65,
+          "net_observed_J": 0,
+          "repair_cost_J": 0.65,
+          "restored": true,
+          "slot": 0,
+          "start_tick": 34
+        }
+      ],
+      "growth_energy": 0.4,
+      "growth_mass": 0.04,
+      "ideal_net_per_repair_J": [
+        0,
+        0
+      ],
+      "irreversible": true,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5902940286909574,
+      "motor_repair": 0.65,
+      "new_mass": [
+        0.04,
+        0
+      ],
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.1,
+      "port_fract": 0.325,
+      "repair_energy": 1.9500000000000002,
+      "repair_mass": 0.06,
+      "retreat": 0.0754809335050109
+    }
+  },
+  "passed": true,
+  "reference_fine": {
+    "A": 0,
+    "G": 0,
+    "H": 0.00004449398905248536,
+    "R": 0.0000026842508045188396,
+    "W": 0.000013421257712309398,
+    "v": 0.000002539159355777025,
+    "x": 0.00004886630590100749
+  },
+  "replays": 12,
+  "rss_mib": 65.23046875,
+  "runs": 24,
+  "steps": 1585000
+}
