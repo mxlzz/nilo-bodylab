@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U4",
   "gate": "GU3_passed_restricted_GU4_open",
-  "current_task": "U4-screen",
+  "current_task": "U4-C01-implementation",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -135,7 +135,9 @@
     "U3-C01a-implementation",
     "U3-C01a-run",
     "U3-C01a-review",
-    "GU3"
+    "GU3",
+    "U4-screen",
+    "U4-C01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -161,18 +163,18 @@
   "pending_audit": "GU4 after reserved scenarios and reduction contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U4-screen",
+    "task": "U4-C01-implementation",
     "plan": "ROADMAP.md",
-    "deliverable": "Robustness and reduction design",
-    "action": "Choose discriminating reserved perturbations, compare fixed and plastic and local/scheduled, preserve negative and bounded resources.",
-    "acceptance": "Precomputed scenario criteria and meaningful minimal-complexity contrast, no change to closed U3.",
-    "on_acceptance": "U4 protocol"
+    "deliverable": "Frozen U4 contrast driver and evaluator",
+    "action": "Reuse U3 source without changing physics; freeze U4 config/driver/evaluator and execute.",
+    "acceptance": "Preregistered contrasts and per-case output, no changes to closed U3.",
+    "on_acceptance": "U4-C01-run"
   },
   "last_change": {
-    "task": "GU3",
+    "task": "U4-C01-preregistration",
     "log": "LOG.md",
-    "parent_commit": "14875b5e6c1e1d42b0f315e553736577ebff7baa",
-    "note": "Combined frozen C1–C8 and C9a passed, original C9 false; restricted GU3."
+    "parent_commit": "8e0dec0bfba30b27c9d40c653e2eec223d9e5c8c",
+    "note": "New holdout combination, resource-drive limit, reduction, 8 cases frozen."
   },
   "parallel_tracks": {
     "P": "active_U4",

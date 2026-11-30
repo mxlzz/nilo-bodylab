@@ -1,0 +1,777 @@
+{
+  "radius": 0.25,
+  "capacity": 0.5,
+  "q": 10,
+  "eta": 0.5,
+  "basal": 0.02,
+  "period": 0.25,
+  "dt": [
+    0.0005,
+    0.000125
+  ],
+  "solref": "0.02 1",
+  "solimp": "0.9 0.95 0.001 0.5 2",
+  "range": 1,
+  "speed_limit": 0.5,
+  "exchange_limit": 0.16,
+  "dock_speed": 0.01,
+  "patch_mass": 0.02,
+  "patch_gamma": 2,
+  "repair_cost": 0.65,
+  "growth_cost_J_per_kg": 10,
+  "growth_gain_Ns_per_m_per_kg": 100,
+  "growth_max_kg": 0.04,
+  "signal_threshold_J": 0.04,
+  "signal_gain_kg_per_J": 0.2,
+  "blocks": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "cases": [
+    {
+      "m": 2,
+      "R": 0.45,
+      "X": 0.16,
+      "P": 0.1,
+      "grip": 1,
+      "wear": 0.5,
+      "E": [
+        0.1,
+        0.5
+      ],
+      "repair": true,
+      "wall": {
+        "name": "dock",
+        "face": 0.65
+      },
+      "u": [
+        0.4,
+        0
+      ],
+      "duration": 6,
+      "drive_until": 3.75,
+      "retreat_at": 4.25,
+      "exchange_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "repair_at": [],
+      "controller": "contact",
+      "id": "holdout-x-fixed",
+      "mode": "fixed",
+      "order": "pmg",
+      "probe": [
+        -0.4,
+        0
+      ],
+      "new_specific_fracture": 5,
+      "signal_off": false,
+      "build_at": [],
+      "block": 1,
+      "port_mass": [
+        0.02,
+        0.02
+      ],
+      "port_threshold": [
+        0.015,
+        0.035
+      ],
+      "port_rate": [
+        0.01,
+        0.01
+      ],
+      "port_wear": 0.5,
+      "drive_energy": 0.4,
+      "port_repair": [],
+      "decoupled": false,
+      "segments": [
+        {
+          "tick": 0,
+          "u": [
+            0.4,
+            0
+          ]
+        },
+        {
+          "tick": 10,
+          "u": [
+            0.1,
+            0
+          ]
+        },
+        {
+          "tick": 14,
+          "u": [
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 16,
+          "u": [
+            -0.4,
+            0
+          ]
+        }
+      ],
+      "event_order": {},
+      "regulation": "local",
+      "local_order": "pmgs"
+    },
+    {
+      "m": 2,
+      "R": 0.45,
+      "X": 0.16,
+      "P": 0.1,
+      "grip": 1,
+      "wear": 0.5,
+      "E": [
+        0.1,
+        0.5
+      ],
+      "repair": true,
+      "wall": {
+        "name": "dock",
+        "face": 0.65
+      },
+      "u": [
+        0.4,
+        0
+      ],
+      "duration": 6,
+      "drive_until": 3.75,
+      "retreat_at": 4.25,
+      "exchange_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "repair_at": [],
+      "controller": "contact",
+      "id": "holdout-x-plastic",
+      "mode": "plastic",
+      "order": "pmg",
+      "probe": [
+        -0.4,
+        0
+      ],
+      "new_specific_fracture": 5,
+      "signal_off": false,
+      "build_at": [],
+      "block": 1,
+      "port_mass": [
+        0.02,
+        0.02
+      ],
+      "port_threshold": [
+        0.015,
+        0.035
+      ],
+      "port_rate": [
+        0.01,
+        0.01
+      ],
+      "port_wear": 0.5,
+      "drive_energy": 0.4,
+      "port_repair": [],
+      "decoupled": false,
+      "segments": [
+        {
+          "tick": 0,
+          "u": [
+            0.4,
+            0
+          ]
+        },
+        {
+          "tick": 10,
+          "u": [
+            0.1,
+            0
+          ]
+        },
+        {
+          "tick": 14,
+          "u": [
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 16,
+          "u": [
+            -0.4,
+            0
+          ]
+        }
+      ],
+      "event_order": {},
+      "regulation": "local",
+      "local_order": "pmgs"
+    },
+    {
+      "m": 2,
+      "R": 0.45,
+      "X": 0.16,
+      "P": 0.1,
+      "grip": 1,
+      "wear": 0.5,
+      "E": [
+        0.1,
+        0.5
+      ],
+      "repair": true,
+      "wall": {
+        "name": "dock",
+        "face": 0.65
+      },
+      "u": [
+        0.4,
+        0
+      ],
+      "duration": 6,
+      "drive_until": 3.75,
+      "retreat_at": 4.25,
+      "exchange_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "repair_at": [],
+      "controller": "contact",
+      "id": "holdout-y-fixed",
+      "mode": "fixed",
+      "order": "pmg",
+      "probe": [
+        -0.4,
+        0
+      ],
+      "new_specific_fracture": 5,
+      "signal_off": false,
+      "build_at": [],
+      "block": 2,
+      "port_mass": [
+        0.02,
+        0.02
+      ],
+      "port_threshold": [
+        0.015,
+        0.035
+      ],
+      "port_rate": [
+        0.01,
+        0.01
+      ],
+      "port_wear": 0.5,
+      "drive_energy": 0.4,
+      "port_repair": [],
+      "decoupled": false,
+      "segments": [
+        {
+          "tick": 0,
+          "u": [
+            0.4,
+            0
+          ]
+        },
+        {
+          "tick": 10,
+          "u": [
+            0.1,
+            0
+          ]
+        },
+        {
+          "tick": 14,
+          "u": [
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 16,
+          "u": [
+            0,
+            0.4
+          ]
+        }
+      ],
+      "event_order": {},
+      "regulation": "local",
+      "local_order": "pmgs"
+    },
+    {
+      "m": 2,
+      "R": 0.45,
+      "X": 0.16,
+      "P": 0.1,
+      "grip": 1,
+      "wear": 0.5,
+      "E": [
+        0.1,
+        0.5
+      ],
+      "repair": true,
+      "wall": {
+        "name": "dock",
+        "face": 0.65
+      },
+      "u": [
+        0.4,
+        0
+      ],
+      "duration": 6,
+      "drive_until": 3.75,
+      "retreat_at": 4.25,
+      "exchange_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "repair_at": [],
+      "controller": "contact",
+      "id": "holdout-y-plastic",
+      "mode": "plastic",
+      "order": "pmg",
+      "probe": [
+        -0.4,
+        0
+      ],
+      "new_specific_fracture": 5,
+      "signal_off": false,
+      "build_at": [],
+      "block": 2,
+      "port_mass": [
+        0.02,
+        0.02
+      ],
+      "port_threshold": [
+        0.015,
+        0.035
+      ],
+      "port_rate": [
+        0.01,
+        0.01
+      ],
+      "port_wear": 0.5,
+      "drive_energy": 0.4,
+      "port_repair": [],
+      "decoupled": false,
+      "segments": [
+        {
+          "tick": 0,
+          "u": [
+            0.4,
+            0
+          ]
+        },
+        {
+          "tick": 10,
+          "u": [
+            0.1,
+            0
+          ]
+        },
+        {
+          "tick": 14,
+          "u": [
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 16,
+          "u": [
+            0,
+            0.4
+          ]
+        }
+      ],
+      "event_order": {},
+      "regulation": "local",
+      "local_order": "pmgs"
+    },
+    {
+      "m": 2,
+      "R": 0.45,
+      "X": 0.16,
+      "P": 0.1,
+      "grip": 1,
+      "wear": 0.5,
+      "E": [
+        0.1,
+        0.5
+      ],
+      "repair": true,
+      "wall": {
+        "name": "dock",
+        "face": 0.65
+      },
+      "u": [
+        0.4,
+        0
+      ],
+      "duration": 6,
+      "drive_until": 3.75,
+      "retreat_at": 4.25,
+      "exchange_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "repair_at": [],
+      "controller": "contact",
+      "id": "drive-limited-fixed",
+      "mode": "fixed",
+      "order": "pmg",
+      "probe": [
+        -0.4,
+        0
+      ],
+      "new_specific_fracture": 5,
+      "signal_off": false,
+      "build_at": [],
+      "block": 3,
+      "port_mass": [
+        0.02,
+        0.02
+      ],
+      "port_threshold": [
+        0.015,
+        0.035
+      ],
+      "port_rate": [
+        0.01,
+        0.01
+      ],
+      "port_wear": 0.5,
+      "drive_energy": 0.06,
+      "port_repair": [],
+      "decoupled": false,
+      "segments": [
+        {
+          "tick": 0,
+          "u": [
+            0.4,
+            0
+          ]
+        },
+        {
+          "tick": 10,
+          "u": [
+            0.1,
+            0
+          ]
+        },
+        {
+          "tick": 14,
+          "u": [
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 16,
+          "u": [
+            -0.4,
+            0
+          ]
+        }
+      ],
+      "event_order": {},
+      "regulation": "local",
+      "local_order": "pmgs"
+    },
+    {
+      "m": 2,
+      "R": 0.45,
+      "X": 0.16,
+      "P": 0.1,
+      "grip": 1,
+      "wear": 0.5,
+      "E": [
+        0.1,
+        0.5
+      ],
+      "repair": true,
+      "wall": {
+        "name": "dock",
+        "face": 0.65
+      },
+      "u": [
+        0.4,
+        0
+      ],
+      "duration": 6,
+      "drive_until": 3.75,
+      "retreat_at": 4.25,
+      "exchange_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "repair_at": [],
+      "controller": "contact",
+      "id": "drive-limited-plastic",
+      "mode": "plastic",
+      "order": "pmg",
+      "probe": [
+        -0.4,
+        0
+      ],
+      "new_specific_fracture": 5,
+      "signal_off": false,
+      "build_at": [],
+      "block": 3,
+      "port_mass": [
+        0.02,
+        0.02
+      ],
+      "port_threshold": [
+        0.015,
+        0.035
+      ],
+      "port_rate": [
+        0.01,
+        0.01
+      ],
+      "port_wear": 0.5,
+      "drive_energy": 0.06,
+      "port_repair": [],
+      "decoupled": false,
+      "segments": [
+        {
+          "tick": 0,
+          "u": [
+            0.4,
+            0
+          ]
+        },
+        {
+          "tick": 10,
+          "u": [
+            0.1,
+            0
+          ]
+        },
+        {
+          "tick": 14,
+          "u": [
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 16,
+          "u": [
+            -0.4,
+            0
+          ]
+        }
+      ],
+      "event_order": {},
+      "regulation": "local",
+      "local_order": "pmgs"
+    },
+    {
+      "m": 2,
+      "R": 0.45,
+      "X": 0.16,
+      "P": 0.1,
+      "grip": 1,
+      "wear": 0.5,
+      "E": [
+        0.1,
+        0.5
+      ],
+      "repair": true,
+      "wall": {
+        "name": "dock",
+        "face": 0.65
+      },
+      "u": [
+        0.4,
+        0
+      ],
+      "duration": 6,
+      "drive_until": 3.75,
+      "retreat_at": 4.25,
+      "exchange_at": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "repair_at": [
+        18
+      ],
+      "controller": "contact",
+      "id": "calendar-miss",
+      "mode": "plastic",
+      "order": "pmg",
+      "probe": [
+        -0.4,
+        0
+      ],
+      "new_specific_fracture": 5,
+      "signal_off": false,
+      "build_at": [
+        18
+      ],
+      "block": 4,
+      "port_mass": [
+        0.02,
+        0.02
+      ],
+      "port_threshold": [
+        0.015,
+        0.035
+      ],
+      "port_rate": [
+        0.01,
+        0.01
+      ],
+      "port_wear": 0.5,
+      "drive_energy": 0.4,
+      "port_repair": [
+        {
+          "tick": 18,
+          "slot": 0
+        },
+        {
+          "tick": 19,
+          "slot": 1
+        }
+      ],
+      "decoupled": false,
+      "segments": [
+        {
+          "tick": 0,
+          "u": [
+            0.4,
+            0
+          ]
+        },
+        {
+          "tick": 10,
+          "u": [
+            0.1,
+            0
+          ]
+        },
+        {
+          "tick": 14,
+          "u": [
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 16,
+          "u": [
+            -0.4,
+            0
+          ]
+        }
+      ],
+      "event_order": {
+        "18": "pmg",
+        "19": "p"
+      },
+      "regulation": "scheduled",
+      "local_order": "pmgs"
+    },
+    {
+      "m": 2,
+      "R": 0.5,
+      "X": 0,
+      "P": 0.06,
+      "grip": 1,
+      "wear": 0,
+      "E": [
+        0.1,
+        0.5
+      ],
+      "repair": true,
+      "wall": null,
+      "u": [
+        0.4,
+        0
+      ],
+      "duration": 4.5,
+      "drive_until": 0.75,
+      "retreat_at": 3,
+      "exchange_at": [],
+      "repair_at": [],
+      "controller": "contact",
+      "id": "free-reference",
+      "mode": "plastic",
+      "order": "pmg",
+      "probe": [
+        -0.4,
+        0
+      ],
+      "new_specific_fracture": 5,
+      "signal_off": false,
+      "build_at": [
+        11
+      ],
+      "block": 4,
+      "port_mass": [
+        0.02,
+        0.02
+      ],
+      "port_threshold": [
+        0.015,
+        0.035
+      ],
+      "port_rate": [
+        0.01,
+        0.01
+      ],
+      "port_wear": 0.5,
+      "drive_energy": 0.4,
+      "port_repair": [],
+      "decoupled": false,
+      "segments": [
+        {
+          "tick": 0,
+          "u": [
+            0.4,
+            0
+          ]
+        },
+        {
+          "tick": 3,
+          "u": [
+            0,
+            0
+          ]
+        },
+        {
+          "tick": 12,
+          "u": [
+            -0.4,
+            0
+          ]
+        }
+      ],
+      "event_order": {
+        "11": "g"
+      },
+      "regulation": "scheduled",
+      "local_order": "pmgs"
+    }
+  ],
+  "work_per_kg": 2,
+  "port_repair_J_per_kg": 32.5
+}
