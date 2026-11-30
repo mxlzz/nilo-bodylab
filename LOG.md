@@ -503,3 +503,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - GU4: evaluación 46487684892, 16/8, 9/9 H1/H2, hashes verificados, 72.514s/60.39MiB. Fijo como baseline mínimo, plástico extensión causal R7. U5 habilitado. Base 0534ac3970d7195785d6de4b86456ca6f0d3447b.
 
 - U5 síntesis documental: familia F-local/P-local, R1–R7, límites, negativos, ficha reproducible y propuesta no vinculante de interfaz. No nueva simulación. Base b690b50be6f8fe4679645da3ee3defe1bedb88b8.
+
+- GU5: auditoría final documental, readback de síntesis/ficha/interfaz y fuentes/veredictos; D002 U0–U5 cerrada con candidato restringido. STATE espera nueva decisión de alcance, sin integración ni pago. Base e5e99ab5c93210dc923d78bd16cc6a96ff36b753.

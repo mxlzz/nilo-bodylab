@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "U5",
-  "gate": "GU4_passed_restricted_GU5_open",
-  "current_task": "GU5",
-  "status": "ready",
+  "phase": "U_complete",
+  "gate": "GU5_passed_restricted",
+  "current_task": "scope-decision-after-U",
+  "status": "awaiting_user_scope_decision",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -142,7 +142,8 @@
     "U4-C01-run",
     "U4-C01-review",
     "GU4",
-    "U5-synthesis"
+    "U5-synthesis",
+    "GU5"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -164,26 +165,29 @@
     "audits/GU1.md",
     "audits/GU2.md",
     "audits/GU3.md",
-    "audits/GU4.md"
+    "audits/GU4.md",
+    "audits/GU5.md"
   ],
-  "pending_audit": "GU5 synthesis, restricted candidate and interface proposal",
-  "blocked_by": [],
+  "pending_audit": null,
+  "blocked_by": [
+    "D002 U0–U5 completed; further research scope or external transfer/integration requires explicit direction approval."
+  ],
   "next_action": {
-    "task": "GU5",
-    "plan": "ROADMAP.md",
-    "deliverable": "Final stage audit and scope decision",
-    "action": "Audit U5 against D002/R1–R7, verify files and verdicts, close or correct.",
-    "acceptance": "Traceable evidence, explicit limits and next authorization, no integration.",
-    "on_acceptance": "await user scope decision"
+    "task": "scope-decision-after-U",
+    "plan": "evidence/U5-synthesis.md",
+    "deliverable": "User decision on next stage or closure",
+    "action": "Recommend controlled interface/transfer feasibility with independent substitutes; alternative research on material replenishment, or pause. No implementation before scope approval.",
+    "acceptance": "Explicit new scope; preserve reference and negative results.",
+    "on_acceptance": "Plan approved new stage"
   },
   "last_change": {
-    "task": "U5-synthesis",
+    "task": "GU5",
     "log": "LOG.md",
-    "parent_commit": "b690b50be6f8fe4679645da3ee3defe1bedb88b8",
-    "note": "Synthesis, candidate reference and nonbinding interface proposed, no new simulation."
+    "parent_commit": "e5e99ab5c93210dc923d78bd16cc6a96ff36b753",
+    "note": "Final restricted candidate audit; U0–U5 complete. Await explicit new scope."
   },
   "parallel_tracks": {
-    "P": "active_U5",
+    "P": "stage_U_completed_candidate_restricted",
     "X": "eligible_not_started_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment",

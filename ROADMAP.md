@@ -93,3 +93,5 @@ U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) s
 [U4-C01 revisión](evidence/U4-C01-review.md) y [GU4](audits/GU4.md): superado restringidamente; conservar fijo local como baseline y extensión plástica histórica. U5 síntesis y propuesta de interfaz versionada, sin integración.
 
 [U5 síntesis](evidence/U5-synthesis.md), [candidato 0.1](docs/CANDIDATE_BODY_0.1.md) y [propuesta interfaz 0.1](docs/BODY_INTERFACE_PROPOSAL_0.1.md) completados. GU5 auditoría final antes de cerrar D002.
+
+[GU5](audits/GU5.md) superado restringidamente: D002 U0–U5 cerrada. Estado espera nueva decisión de dirección según [U5-synthesis](evidence/U5-synthesis.md). No iniciar etapa adicional o integración sin aprobación.
