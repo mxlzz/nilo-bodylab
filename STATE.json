@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P2",
   "gate": "GP1_passed_GP2_open",
-  "current_task": "P2-V01-review",
+  "current_task": "P2-C01-preregistration",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -99,7 +99,9 @@
     "P2-screen",
     "P2-V01-preregistration",
     "P2-V01-implementation",
-    "P2-V01-run"
+    "P2-V01-run",
+    "P2-V01-review",
+    "P2-transfer-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -118,18 +120,18 @@
   "pending_audit": "G-P2 after P2 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P2-V01-review",
+    "task": "P2-C01-preregistration",
     "plan": "ROADMAP.md",
-    "deliverable": "evidence/P2-V01-review.md",
-    "action": "Verify raw and frozen source; evaluate operational invariance, history and limitations; decide bounded situated transfer or justified replanning.",
-    "acceptance": "Preserve restricted result, examine alternatives and transfer value, no global death claim.",
-    "on_acceptance": "P2-transfer-screen or G-P2 review"
+    "deliverable": "experiments/P2-C01/protocol.md and config.json",
+    "action": "Freeze situated exchange-channel degradation contrast using C02/P1-C01 geometry, actual contact, work ledger and operational invariant.",
+    "acceptance": "Fair fixed controls, explicit contact gate, conservative packet transfer, ex ante margin and thresholds, reserved case, reference, replay, budget; no new code before protocol.",
+    "on_acceptance": "P2-C01-implementation"
   },
   "last_change": {
-    "id": "P2-V01-run",
+    "id": "P2-transfer-screen",
     "log": "LOG.md",
-    "parent_commit": "3de38ed724eae212830a5d037b13001b0a893268",
-    "note": "48 cases and 16 exact replays, 9/9, operational loss of uptake with available external stock; review pending."
+    "parent_commit": "5521d7d089e1a272d510f4a9f9b6153bf06a7298",
+    "note": "V01 reviewed; bounded real-contact transfer selected, explicit resource margins and failure hypothesis."
   },
   "parallel_tracks": {
     "P": "active_P2",

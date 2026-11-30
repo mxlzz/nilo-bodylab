@@ -355,3 +355,7 @@ Runner público stdlib, timeout 30s, hashes de fuente/config/protocolo. Base 041
 ## P2-V01 ejecución (2026-11-30)
 
 Run 46419994957, 48 corridas/16 replay, 9/9. Pérdida de intercambio por desgaste y recuperación dependiente de R/P, negativos y bypass preservados. Próxima revisión. Base 3de38ed724eae212830a5d037b13001b0a893268.
+
+## P2-V01 revisión y P2 transferencia situada (2026-11-30)
+
+Readback íntegro, fuente por blob, 9/9; irreversibilidad relativa a operaciones, no muerte global. Cribado de acople con C02 y contacto real, estimaciones de margen ex ante, conservar reservado V01. Próximo preregistro P2-C01. Base 5521d7d089e1a272d510f4a9f9b6153bf06a7298.
