@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U1",
   "gate": "GU0_passed_GU1_open",
-  "current_task": "U1-C01-implementation",
+  "current_task": "U1-C01-run",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -116,7 +116,8 @@
     "U0-E01-review",
     "GU0",
     "U1-screen",
-    "U1-C01-preregistration"
+    "U1-C01-preregistration",
+    "U1-C01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -139,18 +140,18 @@
   "pending_audit": "GU1 after situated unified candidate",
   "blocked_by": [],
   "next_action": {
-    "task": "U1-C01-implementation",
+    "task": "U1-C01-run",
     "plan": "ROADMAP.md",
-    "deliverable": "Frozen situated composition source and evaluator",
-    "action": "Adapt verified P1/P2 functions with explicit shared ledger; implement independent reference and freeze before execution.",
-    "acceptance": "Exact prior-source provenance and new protocol/config/source committed; no execution before freeze.",
-    "on_acceptance": "U1-C01-run"
+    "deliverable": "Four frozen simulation blocks and aggregate verdict",
+    "action": "Execute public CPU blocks sequentially, preserve raw, hashes and verdict.",
+    "acceptance": "38 trajectories/19 replays, C1–C9 evaluated without changes, raw preserved.",
+    "on_acceptance": "U1-C01-review"
   },
   "last_change": {
-    "task": "U1-C01-preregistration",
+    "task": "U1-C01-implementation",
     "log": "LOG.md",
-    "parent_commit": "3bdd46647f5c114d74f5e2fde133b1df141dff73",
-    "note": "Physical screening and preregistration 19 cases, 38 trajectories and 19 replays."
+    "parent_commit": "73e9e627041e75d91ca08c7a57bb5e9191807ef2",
+    "note": "Adapt P1 mechanics with P2 material port, independent event evaluator; no run."
   },
   "parallel_tracks": {
     "P": "active_U1",

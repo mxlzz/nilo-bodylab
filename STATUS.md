@@ -1,3 +1,3 @@
 # Estado operativo BodyLab — 2026-11-30
 
-GU0 superado. U1-C01 cribado y preregistrado, 19 casos/38 corridas/19 replay; composición situada pendiente de implementación, GU1 abierto.
+U1-C01 implementado y congelado (adaptación P1/P2), sin ejecución. GU1 abierto. Próximo corrida CPU en cuatro bloques.

@@ -405,3 +405,7 @@ CI 46437476253/job 141913227892, 18 condiciones/18 replays, 8/8, .0213s y 17.57M
 ## U1 cribado y U1-C01 preregistro (2026-11-30)
 
 Inspección de fuentes y trazas P1/P2, estimaciones previas de factibilidad, 19 casos en cuatro bloques, criterios C1–C9 congelados, sin ejecución. Base 3bdd46647f5c114d74f5e2fde133b1df141dff73.
+
+## U1-C01 implementación (2026-11-30)
+
+Adaptación P1-C01 run.py con funciones de puerto P2-C01, contabilidad conjunta, operación ordenada y evaluador algebraico derivado de P2. Controlador P1 y requisitos P2 idénticos. Sin ejecución. Base 73e9e627041e75d91ca08c7a57bb5e9191807ef2.
