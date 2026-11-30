@@ -495,3 +495,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U4-C01 CI CPU público disparado: cuatro bloques seriales, 45s por caso, fail-fast false, salida independiente. Base f60098081448cca2460d33627cbc55689ae6ed30.
 
 - U4-C01 casos conservados: [{"case":"holdout-x-fixed","elapsed":8.595687053999995},{"case":"holdout-x-plastic","elapsed":8.522492890999999},{"case":"holdout-y-fixed","elapsed":8.111866198999998},{"case":"holdout-y-plastic","elapsed":8.139248769999995}]. Base 4a2737355d0c9c8bb85ca25d895bcb11780024ca.
+
+- U4-C01 casos conservados: [{"case":"drive-limited-fixed","elapsed":8.085538864},{"case":"drive-limited-plastic","elapsed":8.134368137000003}]. Base c2f6fcb394013dc7d479713887ac990f9f443325.
