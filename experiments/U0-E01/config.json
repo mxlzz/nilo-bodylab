@@ -1,0 +1,221 @@
+{
+  "units": {
+    "mass": "g",
+    "energy": "mJ",
+    "time": "s"
+  },
+  "q": 10,
+  "basal": 5,
+  "repair_mass": 20,
+  "repair_energy": 650,
+  "deposit_cost": 10,
+  "deposit_max": 40,
+  "history": 200,
+  "port_rate": 10,
+  "port_threshold": [
+    15,
+    35
+  ],
+  "drive_per_g": 2,
+  "ticks": 6,
+  "cases": [
+    {
+      "id": "joint-pmg",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "pmg",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "joint-pgm",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "pgm",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "joint-mpg",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "mpg",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "joint-mgp",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "mgp",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "joint-gpm",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "gpm",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "joint-gmp",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "gmp",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "energy-pmg",
+      "P": 80,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "pmg",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "energy-mpg",
+      "P": 80,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "mpg",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "energy-gpm",
+      "P": 80,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "gpm",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "energy-gmp",
+      "P": 80,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "gmp",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "fixed-pm",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "pm",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "fixed-mp",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "mp",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "ample",
+      "P": 100,
+      "E": 2600,
+      "X": 60,
+      "drive": 120,
+      "order": "pmg",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "dry",
+      "P": 100,
+      "E": 2600,
+      "X": 0,
+      "drive": 120,
+      "order": "pmg",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "remote",
+      "P": 100,
+      "E": 2600,
+      "X": 60,
+      "drive": 120,
+      "order": "pmg",
+      "contact": false,
+      "wear": true,
+      "signal": true
+    },
+    {
+      "id": "no-wear",
+      "P": 100,
+      "E": 2600,
+      "X": 60,
+      "drive": 120,
+      "order": "pmg",
+      "contact": true,
+      "wear": false,
+      "signal": true
+    },
+    {
+      "id": "signal-off",
+      "P": 40,
+      "E": 1100,
+      "X": 60,
+      "drive": 120,
+      "order": "pmg",
+      "contact": true,
+      "wear": true,
+      "signal": false
+    },
+    {
+      "id": "reserved",
+      "P": 75,
+      "E": 1800,
+      "X": 60,
+      "drive": 120,
+      "order": "pmg",
+      "contact": true,
+      "wear": true,
+      "signal": true
+    }
+  ]
+}

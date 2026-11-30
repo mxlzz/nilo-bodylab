@@ -385,3 +385,7 @@ Matriz R1–R7, mecanismos reutilizables, negativos y limitaciones en evidence/F
 ## D002 y U0 cribado (2026-11-30)
 
 Autorización usuario registrada, plan U0–U5, compatibilidad algebraica P1/P2 y elección de referencia por eventos antes de cuerpo situado. No simulación nueva. Base 98d59eefd79985f1a4c9fbb46ca9516154616c16.
+
+## U0-E01 preregistro (2026-11-30)
+
+18 condiciones, competencia triple y reentrada, referencias manuales C1–C8, unidades exactas. Sin código ni ejecución. Base b0d9699b2124c0f48baa1642eac087d47d37c150.

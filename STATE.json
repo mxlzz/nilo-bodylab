@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U0",
   "gate": "GU0_open",
-  "current_task": "U0-E01-preregistration",
+  "current_task": "U0-E01-implementation",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -109,7 +109,8 @@
     "G-P2",
     "F-synthesis",
     "U-plan",
-    "U0-screen"
+    "U0-screen",
+    "U0-E01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -131,18 +132,18 @@
   "pending_audit": "GU0 after U0-E01",
   "blocked_by": [],
   "next_action": {
-    "task": "U0-E01-preregistration",
+    "task": "U0-E01-implementation",
     "plan": "ROADMAP.md",
-    "deliverable": "Frozen event-composition experiment",
-    "action": "Specify triple competition, exact references and controls before implementation.",
-    "acceptance": "Falsifiable criteria, scenario matrix, conserved stocks, explicit limits and CPU budget.",
-    "on_acceptance": "U0-E01-implementation"
+    "deliverable": "Frozen stdlib event bank and evaluator",
+    "action": "Implement exact rational transitions and compare independent manual reference; no execution before source commit.",
+    "acceptance": "Code, config and protocol committed prior to execution.",
+    "on_acceptance": "U0-E01-run"
   },
   "last_change": {
-    "task": "U0-screen",
+    "task": "U0-E01-preregistration",
     "log": "LOG.md",
-    "parent_commit": "98d59eefd79985f1a4c9fbb46ca9516154616c16",
-    "note": "D002 authorized; U plan and compatibility screen complete; no new execution."
+    "parent_commit": "b0d9699b2124c0f48baa1642eac087d47d37c150",
+    "note": "18 conditions, exact manual reference, C1–C8 frozen."
   },
   "parallel_tracks": {
     "P": "active_U0",
