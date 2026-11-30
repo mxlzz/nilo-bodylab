@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U3",
   "gate": "GU2_passed_restricted_GU3_open",
-  "current_task": "U3-screen",
+  "current_task": "U3-C01-implementation",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -126,7 +126,9 @@
     "U2-C01-implementation",
     "U2-C01-run",
     "U2-C01-review",
-    "GU2"
+    "GU2",
+    "U3-screen",
+    "U3-C01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -151,18 +153,18 @@
   "pending_audit": "GU3 after local constitutive regulation contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U3-screen",
+    "task": "U3-C01-implementation",
     "plan": "ROADMAP.md",
-    "deliverable": "Evidence-based local regulation contrast design",
-    "action": "Compare constitutive local repair/development mechanisms against scheduled events; assess whether structural replenishment warrants a separate contrast. Preserve deliberate-action boundary.",
-    "acceptance": "Mechanism/alternatives, causal inputs, reference and exclusion of survival objectives; preregister next discriminating test.",
-    "on_acceptance": "U3 preregistration"
+    "deliverable": "Frozen local regulation and evaluator",
+    "action": "Adapt U2 source, implement independent opportunity and transition reference, freeze before execution.",
+    "acceptance": "Provenance and protocol/code/config committed, no simulation before freeze.",
+    "on_acceptance": "U3-C01-run"
   },
   "last_change": {
-    "task": "GU2",
+    "task": "U3-C01-preregistration",
     "log": "LOG.md",
-    "parent_commit": "a3d70bff62f5cf030a8a64fc41ade71ef509c183",
-    "note": "Frozen verdict 9/9, 24 runs/12 replays; review and restricted GU2 decision persisted."
+    "parent_commit": "3fe99b5ed7c462a544b8e49eb110a278909c093c",
+    "note": "Literature and U2 screen, 12 frozen cases, no execution."
   },
   "parallel_tracks": {
     "P": "active_U3",

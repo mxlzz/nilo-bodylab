@@ -1,3 +1,3 @@
 # BodyLab
 
-GU2 superado en dominio restringido. U2-C01: 24 trayectorias, 12 replays, 9/9; persistencia, coste de recambio y límites materiales contrastados. Próximo U3-screen (regulación involuntaria). Sin integración externa ni bloqueo de usuario.
+U3-C01 cribado y preregistro completados; GU3 abierto. 12 casos: regulación local frente a calendario, oportunidad desplazada y escasez. Sin ejecución. Próximo implementación.

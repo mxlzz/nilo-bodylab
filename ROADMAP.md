@@ -81,3 +81,5 @@ U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) s
 [U2 cribado](evidence/U2-screen.md) y [U2-C01 preregistro](experiments/U2-C01/protocol.md): contraste de persistencia y coste de recambio alrededor del umbral energético .065J, tres ventanas, sin reset. Implementación próxima.
 
 [U2-C01 revisión](evidence/U2-C01-review.md) y [GU2](audits/GU2.md) superado restringidamente. U3-screen: comparar regulación constitutiva local con calendarios y examinar reposición estructural solo ante pregunta discriminante. Mantener controles, negativos y frontera de agencia.
+
+[U3-screen](evidence/U3-screen.md) y [U3-C01](experiments/U3-C01/protocol.md): comparación de reacciones disparadas por estado con agenda U2; oportunidad física desplazada y competencia. Implementar y congelar antes de ejecutar.

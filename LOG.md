@@ -457,3 +457,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U2-C01 bloque 4: 6 trayectorias; raw y manifest conservados; job 141924813855; SHA-256 f91d0ca13efb75f9d28a6b9e0b11b3699518faeb7d2e5f319cfd651d9132879f. Evaluación agregada solicitada sin alterar criterios.
 
 - U2-C01: evaluación congelada 46441790720, hashes verificados, H1 y C1–C9 aceptados, 24/12. Dictamen/revisión/auditoría GU2 persistidos; abrir U3-screen, sin autorregulación demostrada ni integración.
+
+- U3 cribado y U3-C01 preregistro: antecedentes de reparación por daño/realimentación, reacción local mínima sin agenda, 12 casos congelados; no ejecución. Base 3fe99b5ed7c462a544b8e49eb110a278909c093c.
