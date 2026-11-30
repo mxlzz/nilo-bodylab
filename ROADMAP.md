@@ -61,3 +61,13 @@ P2-C01 revisado ([revisión](evidence/P2-C01-review.md)); [G-P2](audits/G-P2.md)
 ## F — disposición (2026-11-30)
 
 [F-synthesis](evidence/F-synthesis.md) completada: fundamentos positivos restringidos, familia de mecanismos y control fijo; no cuerpo integrado. Propuesta de segunda etapa: candidato corporal experimental unificado en BodyLab, con pregunta de competencia de flujos/reparación/desarrollo, controles y protocolo nuevo. No aprobada ni iniciada. X sigue elegible no bloqueante. STATE espera decisión de alcance; no modificar el plan aprobado retroactivamente.
+
+## Segunda etapa U — aprobada 2026-11-30
+[D002](decisions/D002.md) autoriza candidato corporal unificado aislado, no integración externa. Objetivo R1–R7 intacto. F histórico cerrado.
+- U0 compatibilidad: cribado de C02/P1-C01/P2-C01, banco de referencia de composición (competencia triple, orden, balances, invariancia y reentrada), preregistro/implementación/ejecución/revisión; GU0 exige compatibilidad de stocks/eventos y límites explícitos o replanteo.
+- U1 cuerpo situado unificado mínimo: reutilizar control C02 y mecanismos justificados, contrastar ablaciones fijas y plásticas, contacto, balances físicos, orden y referencias; GU1 exige trayectoria única persistente con coexistencia causal, no ventaja plástica obligatoria.
+- U2 ciclos persistentes: actividad/recarga/privación, perturbación y reparación repetidas sin reset; recursos externos finitos, comparar historia y condiciones reservadas. Evaluar si reposición/reciclaje estructural es pregunta discriminante, no agregar por defecto; GU2 distingue agotamiento recuperable, pérdida estructural y límites de automantenimiento.
+- U3 regulación involuntaria y capacidad de automantenimiento: contrastar leyes locales constitutivas vs calendarios de eventos, coste y perturbaciones; no política de supervivencia ni metas. Reabrir calor/agua únicamente si necesaria dependencia causal (referencias E2). GU3 decide suficiencia o límites.
+- U4 robustez y reducción: escenarios reservados nuevos, ablaciones, sensibilidad, coste, referencia y reproducción; comparar complejidad con fijo, no ajustar para garantizar supervivencia. GU4 decide candidato o cierre negativo.
+- U5 síntesis, auditoría y propuesta versionada de interfaz, no ABI impuesto ni conexión a otros labs. GU5 dictamina aptitud restringida/inaptitud, próximos riesgos y autorización separada para integración.
+Cada unidad exige protocolo congelado, presupuesto, negativos y dictamen; los detalles futuros son condicionales. X permanece elegible no iniciada.

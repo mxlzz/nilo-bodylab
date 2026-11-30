@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "F",
-  "gate": "foundations_completed_restricted",
-  "current_task": "await-direction",
-  "status": "awaiting_user_scope_decision",
+  "phase": "U0",
+  "gate": "GU0_open",
+  "current_task": "U0-E01-preregistration",
+  "status": "ready",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -107,10 +107,13 @@
     "P2-C01-run",
     "P2-C01-review",
     "G-P2",
-    "F-synthesis"
+    "F-synthesis",
+    "U-plan",
+    "U0-screen"
   ],
   "approved_decisions": [
-    "decisions/D001.md"
+    "decisions/D001.md",
+    "decisions/D002.md"
   ],
   "initial_evidence": [
     "RESEARCH.md"
@@ -125,26 +128,24 @@
     "audits/G-P2.md",
     "evidence/F-synthesis.md"
   ],
-  "pending_audit": null,
-  "blocked_by": [
-    "New experimental scope requires user approval; integration not authorized"
-  ],
+  "pending_audit": "GU0 after U0-E01",
+  "blocked_by": [],
   "next_action": {
-    "task": "await-direction",
+    "task": "U0-E01-preregistration",
     "plan": "ROADMAP.md",
-    "deliverable": "User decision on next BodyLab research scope",
-    "action": "Recommend experimental unified candidate in isolated BodyLab, or close/choose X with justified question; no new implementation before approval.",
-    "acceptance": "Explicit user direction on scope; separate preregistration and alternatives review before execution.",
-    "on_acceptance": "Define new approved roadmap or close"
+    "deliverable": "Frozen event-composition experiment",
+    "action": "Specify triple competition, exact references and controls before implementation.",
+    "acceptance": "Falsifiable criteria, scenario matrix, conserved stocks, explicit limits and CPU budget.",
+    "on_acceptance": "U0-E01-implementation"
   },
   "last_change": {
-    "task": "F-synthesis",
+    "task": "U0-screen",
     "log": "LOG.md",
-    "parent_commit": "08abb68631a980501f74c94d08b4d36baf21ff0a",
-    "note": "Restricted foundations synthesis completed; new candidate stage proposed, not approved."
+    "parent_commit": "98d59eefd79985f1a4c9fbb46ca9516154616c16",
+    "note": "D002 authorized; U plan and compatibility screen complete; no new execution."
   },
   "parallel_tracks": {
-    "P": "foundations_completed_restricted",
+    "P": "active_U0",
     "X": "eligible_not_started_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment"

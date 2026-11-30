@@ -381,3 +381,7 @@ CI 46422180240, job 141859868112: ambos bloques y fuentes SHA256 verificados, 9/
 ## F — síntesis y disposición (2026-11-30)
 
 Matriz R1–R7, mecanismos reutilizables, negativos y limitaciones en evidence/F-synthesis.md. Fundamentos cerrados con alcance restringido, sin cuerpo unificado ni muerte integral. Recomendar nueva etapa aislada de candidato corporal, pendiente decisión de usuario. X elegible no iniciada; sin integración ni nuevos ensayos. Base 08abb68631a980501f74c94d08b4d36baf21ff0a.
+
+## D002 y U0 cribado (2026-11-30)
+
+Autorización usuario registrada, plan U0–U5, compatibilidad algebraica P1/P2 y elección de referencia por eventos antes de cuerpo situado. No simulación nueva. Base 98d59eefd79985f1a4c9fbb46ca9516154616c16.

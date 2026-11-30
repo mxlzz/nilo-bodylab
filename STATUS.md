@@ -1,3 +1,3 @@
 # Estado operativo BodyLab — 2026-11-30
 
-Fundamentos G0–G-P2 y F-synthesis concluidos en dominio restringido. Familia de mecanismos, no organismo integrado. P1 H2 negativa preservada; X elegible no iniciada, no bloqueante. Se recomienda nueva etapa de candidato corporal experimental unificado dentro de BodyLab. **Pendiente autorización de alcance**; ninguna integración ni gasto. Ver evidence/F-synthesis.md.
+D002 aprobada. Segunda etapa U0–U5 iniciada; U0 cribado completo, GU0 abierto. Próximo U0-E01 preregistro. Sin ejecución nueva, integración ni pago.
