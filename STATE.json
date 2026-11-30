@@ -162,10 +162,10 @@
     "on_acceptance": "U3-C01-review"
   },
   "last_change": {
-    "task": "U3-C01-block1",
+    "task": "U3-C01-block2",
     "log": "LOG.md",
-    "parent_commit": "af872b2257f58ef2564addfe8aab672de1c2de8d",
-    "note": "Block1 preserved, aggregate pending."
+    "parent_commit": "e60d4c2f550d25140a412fd30f025930e0aa8ec1",
+    "note": "Blocks 1–2 preserved, aggregate pending."
   },
   "parallel_tracks": {
     "P": "active_U3",
