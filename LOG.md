@@ -389,3 +389,7 @@ Autorización usuario registrada, plan U0–U5, compatibilidad algebraica P1/P2 
 ## U0-E01 preregistro (2026-11-30)
 
 18 condiciones, competencia triple y reentrada, referencias manuales C1–C8, unidades exactas. Sin código ni ejecución. Base b0d9699b2124c0f48baa1642eac087d47d37c150.
+
+## U0-E01 implementación (2026-11-30)
+
+Banco exacto Fraction y evaluador de referencias manuales independientes de funciones de transición. Sin ejecución. Base abf5072ce74da9a22e1a2655680f9f6f85318f2d.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U0",
   "gate": "GU0_open",
-  "current_task": "U0-E01-implementation",
+  "current_task": "U0-E01-run",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -110,7 +110,8 @@
     "F-synthesis",
     "U-plan",
     "U0-screen",
-    "U0-E01-preregistration"
+    "U0-E01-preregistration",
+    "U0-E01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -132,18 +133,18 @@
   "pending_audit": "GU0 after U0-E01",
   "blocked_by": [],
   "next_action": {
-    "task": "U0-E01-implementation",
+    "task": "U0-E01-run",
     "plan": "ROADMAP.md",
-    "deliverable": "Frozen stdlib event bank and evaluator",
-    "action": "Implement exact rational transitions and compare independent manual reference; no execution before source commit.",
-    "acceptance": "Code, config and protocol committed prior to execution.",
-    "on_acceptance": "U0-E01-run"
+    "deliverable": "Raw exact event trajectories and frozen evaluator output",
+    "action": "Execute source in public CPU runner with limits; preserve hashes, raw and verdict.",
+    "acceptance": "All 18 cases and 18 replays retained, C1–C8 evaluated without modification.",
+    "on_acceptance": "U0-E01-review"
   },
   "last_change": {
-    "task": "U0-E01-preregistration",
+    "task": "U0-E01-implementation",
     "log": "LOG.md",
-    "parent_commit": "b0d9699b2124c0f48baa1642eac087d47d37c150",
-    "note": "18 conditions, exact manual reference, C1–C8 frozen."
+    "parent_commit": "abf5072ce74da9a22e1a2655680f9f6f85318f2d",
+    "note": "Frozen Python stdlib source and evaluator, not executed."
   },
   "parallel_tracks": {
     "P": "active_U0",
