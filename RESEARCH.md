@@ -42,3 +42,6 @@ Nuevas referencias: [Robot metabolism 2025](https://pmc.ncbi.nlm.nih.gov/article
 
 ## P1 — Plasticidad física intraindividual (2026-11-28)
 [Cribado P1](evidence/P1-screen.md): retroacción mecánica local (Huiskes/Ruimerman, Kriegman GECCO), crecimiento finito (Rodriguez), incorporación modular (Robot metabolism) y tracción anisótropa. Depósito de materia funcional dentro de plan parcial como candidato mínimo, con controles fijos equilibrado/especialistas, sin programa de metas. Sin ejecución ni adopción de software.
+
+## P2 — Ciclo vital y viabilidad (2026-11-30)
+[Cribado](evidence/P2-screen.md): DEB/fiabilidad, autopoiesis/protocélulas y teoría de viabilidad. HJ 0.7.0 MIT y Viabilitree 2.1-SNAPSHOT licencia declarada AGPLv3 descartados por complejidad/innecesariedad; no ejecutados. Candidato mínimo de conductos de intercambio sujetos a desgaste y reparación costeada por reserva común; analizar invariancia, no reloj de muerte.

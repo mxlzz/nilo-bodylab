@@ -331,3 +331,7 @@ Run 46417129429/job 141842562381, 20 corridas, 10 replay, 57.073 s. Salida ínte
 ## G-P1 (2026-11-30)
 
 Superado restringidamente. Plasticidad material candidata, no superioridad general; fijo control permanente. P2-screen próximo; no integración. Autoauditoría en audits/G-P1.md.
+
+## P2 cribado (2026-11-30)
+
+Antecedentes documentales DEB, fiabilidad, autopoiesis y viabilidad, alternativas HJ/Viabilitree inspeccionadas sin ejecución. Selección de dependencia mínima intercambio/desgaste/reparación, análisis externo de irreversibilidad. Próximo P2-V01 preregistro. Base b0ac9bf46f59b7751680244e897d46be04380e10.

@@ -51,3 +51,5 @@ P1-transfer-screen completado: [cribado](evidence/P1-transfer-screen.md). P1-C01
 ## P2 — continuidad tras G-P1 (2026-11-30)
 
 [G-P1](audits/G-P1.md) superado en dominio restringido. P1-C01 causalidad situada aceptada, utilidad condicionada y H2 M01 negativa. C02 fijo y C01 depósito opcional como controles; no selección definitiva. P2-screen: pérdida funcional acumulada, reversibilidad de agotamiento, irreversibilidad operacional bajo acciones físicamente admitidas; comparar mecanismos y alternativas, preregistro, contraste y G-P2. No muerte por contador, no suponer locomoción como función esencial única. X condicional no bloqueante.
+
+P2-screen completado: [cribado](evidence/P2-screen.md). P2-V01: banco de referencia de intercambio pasivo, desgaste por trabajo de flujo, reparación común, estados recuperables e invariantes de pérdida de automantenimiento; preregistro → implementación → ejecución → revisión, transferencia situada condicional antes de G-P2. Sin criterio de muerte impuesto.

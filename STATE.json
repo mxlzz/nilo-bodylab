@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P2",
   "gate": "GP1_passed_GP2_open",
-  "current_task": "P2-screen",
+  "current_task": "P2-V01-preregistration",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -95,7 +95,8 @@
     "P1-C01-implementation",
     "P1-C01-run",
     "P1-C01-review",
-    "G-P1"
+    "G-P1",
+    "P2-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -114,18 +115,18 @@
   "pending_audit": "G-P2 after P2 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P2-screen",
+    "task": "P2-V01-preregistration",
     "plan": "ROADMAP.md",
-    "deliverable": "evidence/P2-screen.md",
-    "action": "Screen minimal lifetime damage/recovery and operational irreversibility; compare viable existing mechanisms before a new preregistration.",
-    "acceptance": "Explicit separation of reversible depletion, persistent damage and irreversibility under admitted physical operations; justified minimal candidate or closure.",
-    "on_acceptance": "P2-preregistration or justified replanning"
+    "deliverable": "experiments/P2-V01/protocol.md and config.json",
+    "action": "Freeze minimal exchange-channel wear and self-repair loop, reversible depletion vs invariant loss of uptake/maintenance; explicit external flow work, fair controls and recovery/bypass.",
+    "acceptance": "Falsifiable predictions, material and energy ledger, analytic reference, admissible-operation invariant, sensitivity/reserved and bounded CPU; no death latch or timer.",
+    "on_acceptance": "P2-V01-implementation"
   },
   "last_change": {
-    "id": "G-P1",
+    "id": "P2-screen",
     "log": "LOG.md",
-    "parent_commit": "1a564a8725da02fc89cabe4a739b915b1b3235a4",
-    "note": "P1-C01 9/9 and raw verified, H2 negative/conditional preserved; GP1 restricted pass, P2 screen next."
+    "parent_commit": "b0ac9bf46f59b7751680244e897d46be04380e10",
+    "note": "Screened aging/reliability/autopoiesis/viability tools; choose minimal worn passive exchange channel and repair dependency."
   },
   "parallel_tracks": {
     "P": "active_P2",
