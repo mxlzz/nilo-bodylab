@@ -367,3 +367,7 @@ Readback íntegro, fuente por blob, 9/9; irreversibilidad relativa a operaciones
 ## P2-C01 implementación (2026-11-30)
 
 Adaptación C02/V01, puerto sujeto a desgaste, reparación y trabajo externo explícito, contacto real y evaluador algebraico separado. Sin ejecución. Base 4df60ec567b32047c34eeaeb95852ebd9c19777e.
+
+## P2-C01 disparo CI (2026-11-30)
+
+Dos bloques preasignados max-parallel 1, 90s límite por bloque, ruedas y fuentes con hashes. Base 30fe088d5e5e649515dc98143f84734e174a6b0b.

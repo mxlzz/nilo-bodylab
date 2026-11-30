@@ -7,7 +7,7 @@
   "phase": "P2",
   "gate": "GP1_passed_GP2_open",
   "current_task": "P2-C01-run",
-  "status": "ready_to_start",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -130,10 +130,10 @@
     "on_acceptance": "P2-C01-review"
   },
   "last_change": {
-    "id": "P2-C01-implementation",
+    "id": "P2-C01-run-trigger",
     "log": "LOG.md",
-    "parent_commit": "4df60ec567b32047c34eeaeb95852ebd9c19777e",
-    "note": "C02 contact and locomotor ledger, V01 port wear and repair, separate work source, event reference, no latch, freeze source."
+    "parent_commit": "30fe088d5e5e649515dc98143f84734e174a6b0b",
+    "note": "Two serial preregistered blocks, frozen source and wheel hashes, 90s timeout each."
   },
   "parallel_tracks": {
     "P": "active_P2",
