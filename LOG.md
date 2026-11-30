@@ -505,3 +505,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - U5 síntesis documental: familia F-local/P-local, R1–R7, límites, negativos, ficha reproducible y propuesta no vinculante de interfaz. No nueva simulación. Base b690b50be6f8fe4679645da3ee3defe1bedb88b8.
 
 - GU5: auditoría final documental, readback de síntesis/ficha/interfaz y fuentes/veredictos; D002 U0–U5 cerrada con candidato restringido. STATE espera nueva decisión de alcance, sin integración ni pago. Base e5e99ab5c93210dc923d78bd16cc6a96ff36b753.
+
+- Aclaración de finalidad por usuario (2026-11-30): corporalidad para Nilo y los demás seres de su mundo; registrada en OBJECTIVE.md. No se altera el alcance experimental vigente ni se abre etapa nueva. GU5 y espera de decisión permanecen. Base 2e25bdc07cb80282eaa78da77504da82c3db56fd.

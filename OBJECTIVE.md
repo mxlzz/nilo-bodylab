@@ -16,3 +16,7 @@ Entorno experimental suministra recursos/estímulos y recibe residuos/trabajo; c
 
 ## Éxito
 Evidencia reproducible sobre suficiencia/insuficiencia de mecanismos para R1–R7 bajo condiciones definidas; candidato corporal físico con límites y costes comprobables si resultados lo permiten; incertidumbres y límites de transferencia. Resultado negativo o cierre razonado válido, no imponer organismo funcional como resultado científico inevitable.
+
+## Destino del resultado — aclaración del usuario (2026-11-30)
+
+La finalidad de BodyLab es aportar corporalidad tanto a Nilo como a los demás seres de su mundo. El usuario lo explicitó en conversación: «el objetivo final de esta investigacion es crear un cuerpo tanto para nilo, como para los seres del mundo de nilo». El candidato individual actual es una referencia experimental, no una anatomía universal. Implicación a evaluar en futuras etapas: mecanismos corporales reutilizables y posibilidad de diversidad física y funcional, sin imponer una fisiología común exhaustiva ni comprometer especies, motor, anatomía, reproducción o evolución poblacional. Se conservan R1–R7, D001, D002, los gates y las fronteras entre labs. Esta aclaración no aprueba una etapa nueva, integración ni modificación del candidato.
