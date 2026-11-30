@@ -315,3 +315,7 @@ Tres bloques preasignados, max-parallel 1, timeout 90s por proceso, hashes fuent
 ## P1-C01 bloque 1 (2026-11-30)
 
 Run 46417129429/job 141842561828, 16 corridas, 8 replay, 43.109 s. Salida íntegra del log registrada; sin dictamen agregado. Base 6597322304463e9e7027aaff24fbe078624aac18.
+
+## P1-C01 bloque 2 (2026-11-30)
+
+Run 46417129429/job 141842562362, 16 corridas, 8 replay, 72.010 s. Salida íntegra registrada; sin dictamen agregado. Base 824e55c5877897ac495a2fb2f3ab5edf6ddb2493.

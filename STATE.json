@@ -118,10 +118,10 @@
     "on_acceptance": "P1-C01-review"
   },
   "last_change": {
-    "id": "P1-C01-run-block-1",
+    "id": "P1-C01-run-block-2",
     "log": "LOG.md",
-    "parent_commit": "6597322304463e9e7027aaff24fbe078624aac18",
-    "note": "Block 1 completed and raw preserved; blocks 2/3 and aggregate evaluation pending."
+    "parent_commit": "824e55c5877897ac495a2fb2f3ab5edf6ddb2493",
+    "note": "Blocks 1 and 2 preserved; block 3 and aggregate evaluation pending."
   },
   "parallel_tracks": {
     "P": "active_P1",
