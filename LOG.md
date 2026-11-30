@@ -441,3 +441,7 @@ Límite analítico de recambio de puerto, durabilidad bajo/alto/equilibrio, tres
 ## U2-C01 implementación (2026-11-30)
 
 Adaptación U1-C01 sin cambiar física, nuevo calendario de comando/eventos y evaluación de continuidad, recambio y presupuesto por ventana y generación de puerto. Sin ejecución. Base 8b5ae7c85cefd231b810f554501587cabbecf35b.
+
+## U2-C01 disparo CI (2026-11-30)
+
+Workflow CPU público reutilizado de U1, checkout exacto, ruedas verificadas, cuatro bloques seriales, timeout90s proceso por bloque. Base c337df10b2644b0691cf339b8cc1976d56dbe551.

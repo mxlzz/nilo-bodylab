@@ -7,7 +7,7 @@
   "phase": "U2",
   "gate": "GU1_passed_GU2_open",
   "current_task": "U2-C01-run",
-  "status": "ready",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -155,10 +155,10 @@
     "on_acceptance": "U2-C01-review"
   },
   "last_change": {
-    "task": "U2-C01-implementation",
+    "task": "U2-C01-trigger",
     "log": "LOG.md",
-    "parent_commit": "8b5ae7c85cefd231b810f554501587cabbecf35b",
-    "note": "Adapt U1 source calendar and evaluator; add per-cycle and per-generation budgets, no run."
+    "parent_commit": "c337df10b2644b0691cf339b8cc1976d56dbe551",
+    "note": "Four public CPU blocks, serial, pinned verified wheels."
   },
   "parallel_tracks": {
     "P": "active_U2",
