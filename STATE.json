@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "P2",
-  "gate": "GP1_passed_GP2_open",
-  "current_task": "P2-C01-run",
-  "status": "awaiting_frozen_evaluation",
+  "phase": "F",
+  "gate": "GP2_passed_restricted_F_open",
+  "current_task": "F-synthesis",
+  "status": "ready",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -103,7 +103,10 @@
     "P2-V01-review",
     "P2-transfer-screen",
     "P2-C01-preregistration",
-    "P2-C01-implementation"
+    "P2-C01-implementation",
+    "P2-C01-run",
+    "P2-C01-review",
+    "G-P2"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -117,26 +120,27 @@
     "audits/G2.md",
     "audits/G3.md",
     "audits/G3-recheck.md",
-    "audits/G-P1.md"
+    "audits/G-P1.md",
+    "audits/G-P2.md"
   ],
-  "pending_audit": "G-P2 after P2 evidence",
+  "pending_audit": "F final synthesis and disposition",
   "blocked_by": [],
   "next_action": {
-    "task": "P2-C01-run",
+    "task": "F-synthesis",
     "plan": "ROADMAP.md",
-    "deliverable": "Two P2-C01 blocks, raw data and frozen evaluator verdict",
-    "action": "Read frozen aggregate evaluator and verify raw readback before review.",
-    "acceptance": "20 runs, 10 replays, two block manifests, raw hashes and independent event reference; preserve negatives.",
-    "on_acceptance": "P2-C01-review"
+    "deliverable": "Synthesis of R1–R7 evidence, reusable mechanisms, gaps, transfer limits and final disposition",
+    "action": "Synthesize verified gates and negatives; distinguish family of tested models from integrated candidate.",
+    "acceptance": "Traceable requirements, tested scope, gaps, alternatives, costs and explicit final disposition; no integration.",
+    "on_acceptance": "Await user direction for new scope or integration"
   },
   "last_change": {
-    "task": "P2-C01-run-data",
+    "task": "G-P2",
     "log": "LOG.md",
-    "parent_commit": "3bbd8b54c556c630d0e71d3dbbdc7a37bfded0a6",
-    "note": "Both serial blocks completed; 20 trajectories and 22 records preserved before evaluator."
+    "parent_commit": "7df15228d04dc566fc0bdb3471a60c1f245c646d",
+    "note": "Frozen verdict 9/9 with verified raw and source hashes; restricted GP2 pass, F open."
   },
   "parallel_tracks": {
-    "P": "active_P2",
+    "P": "P2_completed_restricted",
     "X": "eligible_if_justified_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment"

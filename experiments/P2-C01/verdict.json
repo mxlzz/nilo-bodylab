@@ -1,0 +1,691 @@
+{
+  "H1": true,
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true,
+    "C8": true,
+    "C9": true
+  },
+  "elapsed_s": 68.80075830099999,
+  "free_refinement": [
+    0.000043314508516412165,
+    0.000010827273777491708
+  ],
+  "issues": [],
+  "metrics": {
+    "decoupled": {
+      "B": 0.11500000000007982,
+      "P": 0.04,
+      "R": 0.028723460507589896,
+      "W": 1.3988826974623345,
+      "X": 0.04999999999999999,
+      "accepted": 0.11000000000000001,
+      "deficit": 0,
+      "drive": 0.18000000000000005,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015000000000000005,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 14
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 15
+        }
+      ],
+      "first_invariant": null,
+      "irreversible": false,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.580754164884904,
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.04,
+      "port_fract": 0.05,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.2894320327429146
+    },
+    "dry": {
+      "B": 0.06664500000003146,
+      "P": 0.04,
+      "R": 0,
+      "W": 1.016677499999973,
+      "X": 0,
+      "accepted": 0,
+      "deficit": 0.048355000000013165,
+      "drive": 0.4,
+      "empty": 3.3322500000011996,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        }
+      ],
+      "first_invariant": null,
+      "irreversible": false,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.437944902832876,
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0,
+      "port_fract": 0,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.00009843038474921517
+    },
+    "free": {
+      "B": 0.04000000000000481,
+      "P": 0.04,
+      "R": 0.440659292672717,
+      "W": 0.27670353663806146,
+      "X": 0,
+      "accepted": 0,
+      "deficit": 0,
+      "drive": 0.4,
+      "empty": null,
+      "events": [],
+      "first_invariant": null,
+      "irreversible": false,
+      "motor_active": [
+        true,
+        true
+      ],
+      "motor_debris": 0,
+      "motor_fract": 0,
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0,
+      "port_fract": 0,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": null
+    },
+    "high-no-precursor": {
+      "B": 0.11500000000007982,
+      "P": 0,
+      "R": 0.10872346050766618,
+      "W": 1.3988826974623345,
+      "X": 0.11,
+      "accepted": 0.05000000000000001,
+      "deficit": 0,
+      "drive": 0.30000000000000004,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 13
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "material"
+          ],
+          "reason": "material",
+          "slot": 0,
+          "tick": 15
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "material"
+          ],
+          "reason": "material",
+          "slot": 1,
+          "tick": 16
+        }
+      ],
+      "first_invariant": 13,
+      "irreversible": true,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.580754164884904,
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.04,
+      "port_fract": 0.05,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.2894320327429146
+    },
+    "high-no-repair": {
+      "B": 0.11500000000007982,
+      "P": 0.04,
+      "R": 0.10872346050766618,
+      "W": 1.3988826974623345,
+      "X": 0.11,
+      "accepted": 0.05000000000000001,
+      "deficit": 0,
+      "drive": 0.30000000000000004,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 13
+        }
+      ],
+      "first_invariant": null,
+      "irreversible": false,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.580754164884904,
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.04,
+      "port_fract": 0.05,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.2894320327429146
+    },
+    "high-repair": {
+      "B": 0.10421801757254025,
+      "P": 0,
+      "R": 0,
+      "W": 1.3478909912146704,
+      "X": 0.1,
+      "accepted": 0.06000000000000001,
+      "deficit": 0.010781982427529412,
+      "drive": 0.28,
+      "empty": 5.210874999999193,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 13
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 15
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 15
+        },
+        {
+          "energy": 0.65,
+          "kind": "port-repair",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 16
+        }
+      ],
+      "first_invariant": null,
+      "irreversible": false,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5931755262977135,
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0.04,
+      "port_fract": 0.060000000000000005,
+      "repair_energy": 1.3,
+      "repair_mass": 0.04,
+      "retreat": 0.24046570433397932
+    },
+    "loss": {
+      "B": 0.0927925000000576,
+      "P": 0.04,
+      "R": 0,
+      "W": 1.2536037500000774,
+      "X": 0.11,
+      "accepted": 0.05000000000000001,
+      "deficit": 0.022207499999999564,
+      "drive": 0.30000000000000004,
+      "empty": 4.639625000000525,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.015,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.0050000000000000044,
+          "tick": 13
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 0,
+          "tick": 15
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 1,
+          "tick": 16
+        }
+      ],
+      "first_invariant": 13,
+      "irreversible": true,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5555054504830624,
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.04,
+      "port_fract": 0.05,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.11347816261792709
+    },
+    "no-wear": {
+      "B": 0.11500000000007982,
+      "P": 0.04,
+      "R": 0.03872346050760277,
+      "W": 1.3988826974623345,
+      "X": 0.039999999999999994,
+      "accepted": 0.12000000000000001,
+      "deficit": 0,
+      "drive": 0.16000000000000006,
+      "empty": null,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 12
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 14
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 15
+        }
+      ],
+      "first_invariant": null,
+      "irreversible": false,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.580754164884904,
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0,
+      "port_fract": 0,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.2894320327429146
+    },
+    "remote": {
+      "B": 0.11500000000007982,
+      "P": 0.04,
+      "R": 0.06460835862945155,
+      "W": 0.6694582068518682,
+      "X": 0.16,
+      "accepted": 0,
+      "deficit": 0,
+      "drive": 0.4,
+      "empty": null,
+      "events": [
+        {
+          "contact": false,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 4.353875
+        }
+      ],
+      "first_invariant": null,
+      "irreversible": false,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.2927106766658947,
+      "port_active": [
+        true,
+        true
+      ],
+      "port_debris": 0,
+      "port_fract": 0,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.2143273357162505
+    },
+    "reserved": {
+      "B": 0.09774500000006256,
+      "P": 0.04,
+      "R": -8.470329472543003e-22,
+      "W": 1.301127500000069,
+      "X": 0.10000000000000002,
+      "accepted": 0.060000000000000005,
+      "deficit": 0.017255000000001484,
+      "drive": 0.28,
+      "empty": 4.8872499999999475,
+      "events": [
+        {
+          "contact": true,
+          "kind": "fracture",
+          "slot": 0,
+          "time": 1.8451250000000001
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 10
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 0,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.02,
+          "tick": 11
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 12
+        },
+        {
+          "kind": "port-fracture",
+          "mass": 0.02,
+          "slot": 1,
+          "tick": 13
+        },
+        {
+          "kind": "refill",
+          "mass": 0.01,
+          "tick": 13
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 0,
+          "tick": 15
+        },
+        {
+          "kind": "port-reject",
+          "limits": [
+            "energy"
+          ],
+          "reason": "energy",
+          "slot": 1,
+          "tick": 16
+        }
+      ],
+      "first_invariant": 14,
+      "irreversible": true,
+      "motor_active": [
+        false,
+        true
+      ],
+      "motor_debris": 0.02,
+      "motor_fract": 0.5770072892532118,
+      "port_active": [
+        false,
+        false
+      ],
+      "port_debris": 0.04,
+      "port_fract": 0.06,
+      "repair_energy": 0,
+      "repair_mass": 0,
+      "retreat": 0.17550934980220556
+    }
+  },
+  "passed": true,
+  "reference_fine": {
+    "R": 0.0000021654544262172948,
+    "W": 0.000010827273777491708,
+    "v": 0.000009871269741369704,
+    "x": 0.000010785383178002483
+  },
+  "replays": 10,
+  "rss_mib": 62.84375,
+  "runs": 20,
+  "steps": 537500
+}
