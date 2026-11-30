@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G.02",
+  "current_task": "G03-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -145,7 +145,9 @@
     "U5-synthesis",
     "GU5",
     "D003-approved",
-    "G.01"
+    "G.01",
+    "G.02-screen",
+    "G03-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -176,18 +178,18 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G.02",
-    "plan": "evidence/G01.md",
-    "deliverable": "evidence/G02-screen.md and preregistration for first minimal contrast",
-    "action": "Verify alternatives and feasibility, choose bounded tests for G.03–05; no definitive motor; preregister before implementation.",
-    "acceptance": "Traceable primary sources, versions/licenses/limitations, comparability, baseline and falsifiable protocol before execution",
-    "on_acceptance": "G.03–05 as justified"
+    "task": "G03-A01-implementation",
+    "plan": "experiments/G03-A01/protocol.md",
+    "deliverable": "frozen implementation and execution evidence",
+    "action": "Implement reference bank without external dependencies, freeze, execute and review against preregistration",
+    "acceptance": "C1–C5, negatives and cost limitations recorded",
+    "on_acceptance": "G.03 backend feasibility/geometry screen"
   },
   "last_change": {
-    "task": "G.01",
+    "task": "G03-A01-preregistration",
     "log": "LOG.md",
-    "parent_commit": "51fc6f9ac784f097241c72ba755192d4c325096b",
-    "note": "D003 approved; G.01 documentary matrix complete; G.02 enabled."
+    "parent_commit": "5c5fbbe5d80bc62a5ba71c08c3a9ace410796ba8",
+    "note": "G.02 screening and analytical reference protocol; G.03 open."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

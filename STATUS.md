@@ -1,3 +1,3 @@
 # BodyLab — D003 activa
 
-I y II cerradas restringidamente (GU5). D003 aprobada: sistema generativo hacia BodyLab 1.0. Informe conservado y G.01 documental completa. GG abierto, G.02 cribado de alternativas y preregistro de contraste mínimo. F-local/P-local congelados, P principal, X acotada no bloqueante. Sin integración ni gasto pago. Sin bloqueo de intervención.
+G.01 y G.02 cribado completados; G03-A01 preregistrado, GG abierto. Próximo: implementar y ejecutar banco analítico de incorporación material/momento. Sin selección definitiva, sin integración ni gasto. X no bloqueante.
