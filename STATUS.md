@@ -1,3 +1,3 @@
-# BodyLab — estado final de segunda etapa
+# BodyLab — D003 activa
 
-GU5 superado en dominio restringido. D002 U0–U5 completada. Candidato experimental unificado 0.1: fijo local como baseline, plástico local como extensión R7. Sin integración, autonomía deliberada ni vida indefinida demostradas. Pendiente decisión explícita de dirección: transferencia controlada con sustitutos (recomendada), autonomía material/recambio, o pausa. No ejecutar etapa nueva sin aprobación.
+I y II cerradas restringidamente (GU5). D003 aprobada: sistema generativo hacia BodyLab 1.0. Informe conservado y G.01 documental completa. GG abierto, G.02 cribado de alternativas y preregistro de contraste mínimo. F-local/P-local congelados, P principal, X acotada no bloqueante. Sin integración ni gasto pago. Sin bloqueo de intervención.

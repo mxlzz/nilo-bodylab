@@ -45,3 +45,6 @@ Nuevas referencias: [Robot metabolism 2025](https://pmc.ncbi.nlm.nih.gov/article
 
 ## P2 — Ciclo vital y viabilidad (2026-11-30)
 [Cribado](evidence/P2-screen.md): DEB/fiabilidad, autopoiesis/protocélulas y teoría de viabilidad. HJ 0.7.0 MIT y Viabilitree 2.1-SNAPSHOT licencia declarada AGPLv3 descartados por complejidad/innecesariedad; no ejecutados. Candidato mínimo de conductos de intercambio sujetos a desgaste y reparación costeada por reserva común; analizar invariancia, no reloj de muerte.
+
+## D003 — investigación avanzada
+[Informe recibido, 2026-11-30](evidence/D003-deep-research-report.md) conservado íntegro como texto recuperado del adjunto, con marcadores de citas de la sesión original (no portables). [G.01](evidence/G01.md) evalúa brechas y criterios. G.02 debe comprobar directamente fuentes decisivas, versiones y licencias; el informe no equivale a réplica ni inspección propia.

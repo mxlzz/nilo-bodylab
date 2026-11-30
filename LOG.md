@@ -507,3 +507,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - GU5: auditoría final documental, readback de síntesis/ficha/interfaz y fuentes/veredictos; D002 U0–U5 cerrada con candidato restringido. STATE espera nueva decisión de alcance, sin integración ni pago. Base e5e99ab5c93210dc923d78bd16cc6a96ff36b753.
 
 - Aclaración de finalidad por usuario (2026-11-30): corporalidad para Nilo y los demás seres de su mundo; registrada en OBJECTIVE.md. No se altera el alcance experimental vigente ni se abre etapa nueva. GU5 y espera de decisión permanecen. Base 2e25bdc07cb80282eaa78da77504da82c3db56fd.
+
+- D003 aprobada explícitamente; informe recibido conservado, objetivos O1–O10 y ruta III–VI registrados, R1–R7 y GU5 preservados. G.01 matriz documental y criterios discriminantes completos; G.02 habilitado. Sin simulación ni selección de motor. Base 51fc6f9ac784f097241c72ba755192d4c325096b.

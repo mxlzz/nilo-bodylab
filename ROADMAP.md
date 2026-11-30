@@ -95,3 +95,14 @@ U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) s
 [U5 síntesis](evidence/U5-synthesis.md), [candidato 0.1](docs/CANDIDATE_BODY_0.1.md) y [propuesta interfaz 0.1](docs/BODY_INTERFACE_PROPOSAL_0.1.md) completados. GU5 auditoría final antes de cerrar D002.
 
 [GU5](audits/GU5.md) superado restringidamente: D002 U0–U5 cerrada. Estado espera nueva decisión de dirección según [U5-synthesis](evidence/U5-synthesis.md). No iniciar etapa adicional o integración sin aprobación.
+
+## D003 — Ruta aprobada hacia BodyLab 1.0 (2026-11-30)
+I E0–E3/P1/P2/F cerrada; II U0–U5 cerrada (GU5 restringido). No repetir salvo necesidad de transferencia. Los siguientes gates son nuevos, no sustituyen G0–G3 históricos; detalles condicionales al contraste.
+| Etapa | Unidades | Gate |
+|---|---|---|
+| III representación generativa | G.01 requisitos/incertidumbres/criterios; G.02 herramientas y representaciones; G.03 modular/articulada; G.04 deformable/voxelada; G.05 factibilidad celular/local; G.06 selección provisional; G.07 generador; G.08 transferencia 0.1 | GG: cuerpos estructural y funcionalmente distintos sin código por organismo, balances, coste y contraste con controles |
+| IV organismos dinámicos | D.01 incorporación/transformación materia; D.02 distribución recursos/energía; D.03 crecimiento/remodelación; D.04 desarrollo histórico; D.05 percepción/actuación; D.06 mantenimiento/daño/recuperación; D.07 regulación involuntaria; D.08 envejecimiento/pérdida de viabilidad/muerte; D.09 consolidación | GD: transformaciones materiales y fisiología causal, persistencia y muerte operacional integral contrastadas |
+| V generalización y coexistencia | V.01 diversidad; V.02 morfologías reservadas; V.03 interacción física; V.04 competencia por recursos finitos; V.05 persistencia; V.06 rendimiento; V.07 optimización si necesaria | GV: generalización y coexistencia con balances y dominio de coste medido |
+| VI BodyLab 1.0 | T.01 consolidación runtime; T.02 especificación/generador; T.03 biblioteca; T.04 candidato Nilo; T.05 interfaces y sustitutos; T.06 empaquetado/documentación; T.07 auditoría | GT: criterios OBJECTIVE D003 completos, instalación limpia y evidencia reproducible, o declarar brechas/inaptitud |
+G.03–05 pueden explorarse independientemente con presupuesto acotado tras G.02; no obligación de ejecutar todas si cribado suficiente. G.06 selecciona, combina o descarta, no garantiza arquitectura. P principal, fijo permanente, X no bloqueante: G.05 factibilidad, X2 tras referencia parcial si justificado; no retrasar IV–VI por X. Medir tiempo/RAM por componente/contacto/proceso desde primeras pruebas. Revisar hitos y coste de oportunidad. No anticipar optimización, interfaces obligatorias ni motor final.
+G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; siguiente G.02 cribado dirigido y protocolo antes de experimentar. 

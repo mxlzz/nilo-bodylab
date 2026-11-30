@@ -20,3 +20,6 @@ Entorno sintético con stocks/flujos, condiciones térmicas, superficies/obstác
 
 ## Integridad y recursos
 Guardar protocolo, config, código, logs, resultados y hash/enlace de artefactos. CPU/gratuito primero; pruebas pequeñas; revisar licencia, scripts y dependencias antes de ejecutar código externo. Recursos pagos, cambios sustantivos, integraciones, borrados/permisos requieren aprobación. No guardar secretos. Si no puede ejecutar, registrar bloqueo. STATE canónico, STATUS derivado. Preferir commit atómico con evidencia y estado final; si escritura parcial, no avanzar STATE, reconciliar por diff/HEAD antes de continuar.
+
+## D003 — exploración discriminante y producto
+Explorar en amplitud a baja definición, profundizar solo por evidencia. Separar representación física, materialidad y arquitectura; comparar alternativas bajo fronteras y recursos equivalentes. Registrar imposibilidad de comparación, no inventar equivalencias. Medir coste temprano. En cambios de masa/configuración contabilizar transferencias de momento, energía, restricciones y trabajo de unión/reacción; remodelación puede conservar masa. Muerte integral operacional requiere más que fallo parcial; definir conjunto y operaciones admisibles por protocolo, sin contador ni supervivencia impuesta. Validar morfologías reservadas y producto; no confundir cierre negativo con producto apto.
