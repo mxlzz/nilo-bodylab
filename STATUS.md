@@ -1,3 +1,3 @@
 # Estado operativo
 
-2026-11-30 — P2-V01 revisado 9/9, transferencia situada P2-C01 cribada; próximo preregistro. G-P2 abierto, sin integración ni bloqueo.
+2026-11-30 — P2-C01 preregistrado, 10 condiciones × dos dt en dos bloques; transferencia situada de desgaste de puerto. Próxima implementación, G-P2 abierto.

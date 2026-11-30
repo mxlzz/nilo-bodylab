@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P2",
   "gate": "GP1_passed_GP2_open",
-  "current_task": "P2-C01-preregistration",
+  "current_task": "P2-C01-implementation",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -101,7 +101,8 @@
     "P2-V01-implementation",
     "P2-V01-run",
     "P2-V01-review",
-    "P2-transfer-screen"
+    "P2-transfer-screen",
+    "P2-C01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -120,18 +121,18 @@
   "pending_audit": "G-P2 after P2 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P2-C01-preregistration",
+    "task": "P2-C01-implementation",
     "plan": "ROADMAP.md",
-    "deliverable": "experiments/P2-C01/protocol.md and config.json",
-    "action": "Freeze situated exchange-channel degradation contrast using C02/P1-C01 geometry, actual contact, work ledger and operational invariant.",
-    "acceptance": "Fair fixed controls, explicit contact gate, conservative packet transfer, ex ante margin and thresholds, reserved case, reference, replay, budget; no new code before protocol.",
-    "on_acceptance": "P2-C01-implementation"
+    "deliverable": "experiments/P2-C01/run.py, controller.py, evaluate.py",
+    "action": "Adapt C02 with V01 port wear, separate ledger, repair and reference checks, freeze source before run.",
+    "acceptance": "Static source/protocol traceability, independent evaluator, two fixed blocks, no outcome tuning.",
+    "on_acceptance": "P2-C01-run"
   },
   "last_change": {
-    "id": "P2-transfer-screen",
+    "id": "P2-C01-preregistration",
     "log": "LOG.md",
-    "parent_commit": "5521d7d089e1a272d510f4a9f9b6153bf06a7298",
-    "note": "V01 reviewed; bounded real-contact transfer selected, explicit resource margins and failure hypothesis."
+    "parent_commit": "d0414a7bba85af36984c97a42d32250fd2402bc4",
+    "note": "Frozen 10 cases, 20 runs, 10 replays; actual contact, port wear and constrained recovery; reserved sensitivity."
   },
   "parallel_tracks": {
     "P": "active_P2",

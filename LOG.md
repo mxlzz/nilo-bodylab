@@ -359,3 +359,7 @@ Run 46419994957, 48 corridas/16 replay, 9/9. Pérdida de intercambio por desgast
 ## P2-V01 revisión y P2 transferencia situada (2026-11-30)
 
 Readback íntegro, fuente por blob, 9/9; irreversibilidad relativa a operaciones, no muerte global. Cribado de acople con C02 y contacto real, estimaciones de margen ex ante, conservar reservado V01. Próximo preregistro P2-C01. Base 5521d7d089e1a272d510f4a9f9b6153bf06a7298.
+
+## P2-C01 preregistro (2026-11-30)
+
+10 casos, 20 corridas/10 replay; puerto degradable, contacto real, recuperación con holgura y controles, fuente de trabajo explícita. Sin ejecución. Base d0414a7bba85af36984c97a42d32250fd2402bc4.
