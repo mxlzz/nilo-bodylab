@@ -1,0 +1,25 @@
+name: U3-C01a combined frozen evaluation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/u3-c01a-evaluate.yml']
+  workflow_dispatch:
+permissions: {}
+jobs:
+  evaluate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Checkout exact revision and evaluate
+        shell: bash
+        run: |
+          set -uo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA" || exit 1
+          git -C checkout checkout --detach FETCH_HEAD || exit 1
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA" || exit 1
+          cd checkout/experiments/U3-C01a
+          timeout 20s python3 aggregate.py > verdict.json
+          code=$?
+          python3 -c 'import json; print("VERDICT="+json.dumps(json.load(open("verdict.json")),separators=(",",":"),sort_keys=True))' || exit 1
+          exit "$code"

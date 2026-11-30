@@ -7,7 +7,7 @@
   "phase": "U3",
   "gate": "GU2_passed_restricted_GU3_open",
   "current_task": "U3-C01a-run",
-  "status": "awaiting_run_result",
+  "status": "awaiting_frozen_evaluation",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -160,15 +160,15 @@
     "task": "U3-C01a-run",
     "plan": "ROADMAP.md",
     "deliverable": "Six missing cases separately instrumented",
-    "action": "Run frozen driver under 45s/case, preserve each result and failure, then evaluate combined evidence.",
+    "action": "Obtain combined frozen physical evaluation and diagnostic C9a; preserve original incomplete result.",
     "acceptance": "6 cases, 12 trajectories/6 replay, no physics changes, separate C9a.",
     "on_acceptance": "U3-C01a-review"
   },
   "last_change": {
-    "task": "U3-C01a-case-evidence",
+    "task": "U3-C01a-evaluate",
     "log": "LOG.md",
-    "parent_commit": "55001697b7dc28c4577e13ca16862e756e9493d1",
-    "note": "Preserved completed cases; aggregate pending."
+    "parent_commit": "7bb6e40e708ca5d1136fc387b4c886b8cfec534a",
+    "note": "Six missing cases persisted; combined evaluation triggered."
   },
   "parallel_tracks": {
     "P": "active_U3",

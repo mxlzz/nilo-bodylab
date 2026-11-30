@@ -1,3 +1,3 @@
 # BodyLab
 
-U3-C01a: 6/6 casos terminados y conservados. GU3 abierto; evaluación pendiente.
+U3-C01a: seis casos completados y preservados; 24 trayectorias totales con bloques originales, evaluación combinada solicitada. GU3 abierto.
