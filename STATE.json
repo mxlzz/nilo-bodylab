@@ -7,7 +7,7 @@
   "phase": "U4",
   "gate": "GU3_passed_restricted_GU4_open",
   "current_task": "U4-C01-run",
-  "status": "ready",
+  "status": "awaiting_run_result",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -172,10 +172,10 @@
     "on_acceptance": "U4-C01-review"
   },
   "last_change": {
-    "task": "U4-C01-implementation",
+    "task": "U4-C01-trigger",
     "log": "LOG.md",
-    "parent_commit": "ef660eef3fe5525d00e628ac0a86e27c3594a7aa",
-    "note": "Frozen driver and U4 evaluator; original transition source unchanged."
+    "parent_commit": "f60098081448cca2460d33627cbc55689ae6ed30",
+    "note": "Four serial blocks, two independent processes each, 45s per case."
   },
   "parallel_tracks": {
     "P": "active_U4",
