@@ -401,3 +401,7 @@ Runner público, checkout exacto, stdlib, timeout20s por proceso, sin artefactos
 ## U0-E01 ejecución/revisión y GU0 (2026-11-30)
 
 CI 46437476253/job 141913227892, 18 condiciones/18 replays, 8/8, .0213s y 17.57MiB. Raw y veredicto preservados. GU0 superado en composición discreta; U1-screen siguiente. Base bb8d43d9197158910bc94c908d8a0c314c45f787.
+
+## U1 cribado y U1-C01 preregistro (2026-11-30)
+
+Inspección de fuentes y trazas P1/P2, estimaciones previas de factibilidad, 19 casos en cuatro bloques, criterios C1–C9 congelados, sin ejecución. Base 3bdd46647f5c114d74f5e2fde133b1df141dff73.

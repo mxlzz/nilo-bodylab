@@ -73,3 +73,5 @@ P2-C01 revisado ([revisión](evidence/P2-C01-review.md)); [G-P2](audits/G-P2.md)
 Cada unidad exige protocolo congelado, presupuesto, negativos y dictamen; los detalles futuros son condicionales. X permanece elegible no iniciada.
 
 U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) superado restringidamente. U1-screen: inspeccionar fuentes congeladas P1/P2 y diseñar contraste situado con historia mecánica real, contacto y reserva compartida para los tres mecanismos. Preregistro nuevo antes de implementar.
+
+[U1 cribado](evidence/U1-screen.md) y [U1-C01 preregistro](experiments/U1-C01/protocol.md): 19 casos, comparación por orden y presupuesto, historia y contacto real. Implementación congelada antes de corrida.

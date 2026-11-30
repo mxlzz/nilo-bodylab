@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "U1",
   "gate": "GU0_passed_GU1_open",
-  "current_task": "U1-screen",
+  "current_task": "U1-C01-implementation",
   "status": "ready",
   "completed_research_tasks": [
     "E0.01",
@@ -114,7 +114,9 @@
     "U0-E01-implementation",
     "U0-E01-run",
     "U0-E01-review",
-    "GU0"
+    "GU0",
+    "U1-screen",
+    "U1-C01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -137,18 +139,18 @@
   "pending_audit": "GU1 after situated unified candidate",
   "blocked_by": [],
   "next_action": {
-    "task": "U1-screen",
+    "task": "U1-C01-implementation",
     "plan": "ROADMAP.md",
-    "deliverable": "Compatibility screen and physical scenario design for unified situated body",
-    "action": "Inspect frozen P1/P2 sources and choose minimum shared-state composition, precompute discriminating scenarios.",
-    "acceptance": "Traceable source reuse, shared ledger, physical feasibility of events, comparable baselines and budget; no execution.",
-    "on_acceptance": "U1-C01-preregistration"
+    "deliverable": "Frozen situated composition source and evaluator",
+    "action": "Adapt verified P1/P2 functions with explicit shared ledger; implement independent reference and freeze before execution.",
+    "acceptance": "Exact prior-source provenance and new protocol/config/source committed; no execution before freeze.",
+    "on_acceptance": "U1-C01-run"
   },
   "last_change": {
-    "task": "GU0",
+    "task": "U1-C01-preregistration",
     "log": "LOG.md",
-    "parent_commit": "bb8d43d9197158910bc94c908d8a0c314c45f787",
-    "note": "18/18 replay, 8/8, exact composition supports transfer; no situated claim."
+    "parent_commit": "3bdd46647f5c114d74f5e2fde133b1df141dff73",
+    "note": "Physical screening and preregistration 19 cases, 38 trajectories and 19 replays."
   },
   "parallel_tracks": {
     "P": "active_U1",
