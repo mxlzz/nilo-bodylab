@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "P2",
   "gate": "GP1_passed_GP2_open",
-  "current_task": "P2-C01-implementation",
+  "current_task": "P2-C01-run",
   "status": "ready_to_start",
   "completed_research_tasks": [
     "E0.01",
@@ -102,7 +102,8 @@
     "P2-V01-run",
     "P2-V01-review",
     "P2-transfer-screen",
-    "P2-C01-preregistration"
+    "P2-C01-preregistration",
+    "P2-C01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md"
@@ -121,18 +122,18 @@
   "pending_audit": "G-P2 after P2 evidence",
   "blocked_by": [],
   "next_action": {
-    "task": "P2-C01-implementation",
+    "task": "P2-C01-run",
     "plan": "ROADMAP.md",
-    "deliverable": "experiments/P2-C01/run.py, controller.py, evaluate.py",
-    "action": "Adapt C02 with V01 port wear, separate ledger, repair and reference checks, freeze source before run.",
-    "acceptance": "Static source/protocol traceability, independent evaluator, two fixed blocks, no outcome tuning.",
-    "on_acceptance": "P2-C01-run"
+    "deliverable": "Two P2-C01 blocks, raw data and frozen evaluator verdict",
+    "action": "Execute frozen source in two serial blocks, preserve results and assess all frozen criteria.",
+    "acceptance": "20 runs, 10 replays, two block manifests, raw hashes and independent event reference; preserve negatives.",
+    "on_acceptance": "P2-C01-review"
   },
   "last_change": {
-    "id": "P2-C01-preregistration",
+    "id": "P2-C01-implementation",
     "log": "LOG.md",
-    "parent_commit": "d0414a7bba85af36984c97a42d32250fd2402bc4",
-    "note": "Frozen 10 cases, 20 runs, 10 replays; actual contact, port wear and constrained recovery; reserved sensitivity."
+    "parent_commit": "4df60ec567b32047c34eeaeb95852ebd9c19777e",
+    "note": "C02 contact and locomotor ledger, V01 port wear and repair, separate work source, event reference, no latch, freeze source."
   },
   "parallel_tracks": {
     "P": "active_P2",

@@ -363,3 +363,7 @@ Readback íntegro, fuente por blob, 9/9; irreversibilidad relativa a operaciones
 ## P2-C01 preregistro (2026-11-30)
 
 10 casos, 20 corridas/10 replay; puerto degradable, contacto real, recuperación con holgura y controles, fuente de trabajo explícita. Sin ejecución. Base d0414a7bba85af36984c97a42d32250fd2402bc4.
+
+## P2-C01 implementación (2026-11-30)
+
+Adaptación C02/V01, puerto sujeto a desgaste, reparación y trabajo externo explícito, contacto real y evaluador algebraico separado. Sin ejecución. Base 4df60ec567b32047c34eeaeb95852ebd9c19777e.
