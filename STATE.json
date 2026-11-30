@@ -4,10 +4,10 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "U1",
-  "gate": "GU0_passed_GU1_open",
-  "current_task": "U1-C01-run",
-  "status": "awaiting_frozen_evaluation",
+  "phase": "U2",
+  "gate": "GU1_passed_GU2_open",
+  "current_task": "U2-screen",
+  "status": "ready",
   "completed_research_tasks": [
     "E0.01",
     "E0.02",
@@ -117,7 +117,10 @@
     "GU0",
     "U1-screen",
     "U1-C01-preregistration",
-    "U1-C01-implementation"
+    "U1-C01-implementation",
+    "U1-C01-run",
+    "U1-C01-review",
+    "GU1"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -135,26 +138,27 @@
     "audits/G-P1.md",
     "audits/G-P2.md",
     "evidence/F-synthesis.md",
-    "audits/GU0.md"
+    "audits/GU0.md",
+    "audits/GU1.md"
   ],
-  "pending_audit": "GU1 after situated unified candidate",
+  "pending_audit": "GU2 after persistent cycle contrast",
   "blocked_by": [],
   "next_action": {
-    "task": "U1-C01-run",
+    "task": "U2-screen",
     "plan": "ROADMAP.md",
-    "deliverable": "Four frozen simulation blocks and aggregate verdict",
-    "action": "Verify four preserved blocks with frozen aggregate evaluator before review.",
-    "acceptance": "38 trajectories/19 replays, C1–C9 evaluated without changes, raw preserved.",
-    "on_acceptance": "U1-C01-review"
+    "deliverable": "Screen recurring exposure and energetic viability limits",
+    "action": "Derive break-even bound and design persistent situated cycles without reset; compare baseline and alternatives.",
+    "acceptance": "Traceable physical question, controls and precomputed feasibility; no unregistered execution.",
+    "on_acceptance": "U2 protocol"
   },
   "last_change": {
-    "task": "U1-C01-block4",
+    "task": "GU1",
     "log": "LOG.md",
-    "parent_commit": "4fcc72540c5a0700c4c526f9727e7b15d2fba81d",
-    "note": "All four simulation blocks complete, 38 trajectories and 19 replays; aggregate evaluation triggered."
+    "parent_commit": "71c77de8b3530ee212543346670a1e4365971bfa",
+    "note": "Frozen U1 verdict 9/9, 38/19, raw hashes verified; GU1 restricted pass."
   },
   "parallel_tracks": {
-    "P": "active_U1",
+    "P": "active_U2",
     "X": "eligible_not_started_nonblocking"
   },
   "budget": "free resources only; preregister limits per experiment"

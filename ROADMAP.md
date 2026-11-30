@@ -75,3 +75,5 @@ Cada unidad exige protocolo congelado, presupuesto, negativos y dictamen; los de
 U0-E01 revisado ([evidencia](evidence/U0-E01-review.md)); [GU0](audits/GU0.md) superado restringidamente. U1-screen: inspeccionar fuentes congeladas P1/P2 y diseñar contraste situado con historia mecánica real, contacto y reserva compartida para los tres mecanismos. Preregistro nuevo antes de implementar.
 
 [U1 cribado](evidence/U1-screen.md) y [U1-C01 preregistro](experiments/U1-C01/protocol.md): 19 casos, comparación por orden y presupuesto, historia y contacto real. Implementación congelada antes de corrida.
+
+[U1-C01 revisión](evidence/U1-C01-review.md) y [GU1](audits/GU1.md): superado en dominio situado restringido. U2-screen deberá distinguir sostenibilidad energética de la inversión en recambio, persistencia, acceso repetido y materia finita; no ajustar retrospectivamente U1 ni introducir supervivencia impuesta.

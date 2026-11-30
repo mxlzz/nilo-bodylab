@@ -429,3 +429,7 @@ CI 46438576545/job 141917123935, 12 trayectorias, 6 replays, 46.16447023700002s 
 ## U1-C01 bloque 4 y evaluación agregada (2026-11-30)
 
 CI 46438576545/job 141917123925, 2 trayectorias, 1 replay, 9.155614639000078s y 61.87109375MiB. Los cuatro bloques completos, raw/manifiestos preservados; verificación SHA256 y evaluación congelada disparadas. Base 4fcc72540c5a0700c4c526f9727e7b15d2fba81d.
+
+## U1-C01 revisión y GU1 (2026-11-30)
+
+Evaluación 46439334026/job 141919811363, cuatro bloques y fuentes SHA256 verificados, 38/19, 9/9, 136.225s/64.92MiB. GU1 superado restringidamente. Agotamiento incluso con restauración completa, negativo preservado. U2-screen siguiente. Base 71c77de8b3530ee212543346670a1e4365971bfa.
