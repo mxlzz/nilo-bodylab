@@ -192,3 +192,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V.03 screen](evidence/V03-screen.md), [V03-A01](experiments/V03-A01/protocol.md): shared native collision and independent physiological stores; implementation next.
 
 [V03-A01 review](evidence/V03-A01-review.md): shared native physical interaction accepted restrictedly; V.04 shared finite resource competition next.
+
+[V.04 screen](evidence/V04-screen.md), [V04-A01](experiments/V04-A01/protocol.md): physical resource competition, shared finite donor; implementation next.

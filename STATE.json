@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V.04-screen",
+  "current_task": "V04-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -267,7 +267,9 @@
     "V03-A01-implementation",
     "V03-A01-run",
     "V03-A01-review",
-    "V.03"
+    "V.03",
+    "V.04-screen",
+    "V04-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -299,17 +301,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V.04-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Shared finite resource competition screen and discriminating protocol",
-    "acceptance": "Distinct bodies, physical port eligibility, shared donor, exact global balances and no duplicated stock; controls and arbitration dependence",
-    "on_acceptance": "V.04 experiment"
+    "task": "V04-A01-implementation",
+    "plan": "experiments/V04-A01/protocol.md",
+    "deliverable": "frozen shared donor transaction adapter and evaluator",
+    "acceptance": "C1-C7",
+    "on_acceptance": "V04-A01-run"
   },
   "last_change": {
-    "task": "V03-A01-review",
-    "parent_commit": "7e55632605e72514c8fc554a7677d7d693edaa33",
+    "task": "V04-A01-preregistration",
+    "parent_commit": "8ae1db4fa906039390aaa158bd7c17aed9e7ed94",
     "log": "LOG.md",
-    "note": "7/7 native pair contact and independent basal stores; V.04 next."
+    "note": "Shared finite donor, actual local contact, explicit allocation priority."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
