@@ -208,3 +208,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V06-B01 review](evidence/V06-B01-review.md), [V06-A02](experiments/V06-A02/protocol.md): contact onset diagnosis and explicit impact-only activation band; full scale verification next.
 
 [V06-A02 review](evidence/V06-A02-review.md): corrected scale contrast accepted, original A01 negative retained; V.07 optimization necessity review next.
+
+[V.07 review](evidence/V07-review.md): optimization not justified for tested workload; reopen upon new measured need. GV audit pending.

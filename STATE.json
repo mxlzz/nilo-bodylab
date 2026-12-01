@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V.07-review",
+  "current_task": "GV-audit",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -293,7 +293,9 @@
     "V06-A02-implementation",
     "V06-A02-run",
     "V06-A02-review",
-    "V.06"
+    "V.06",
+    "V.07-review",
+    "V.07"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -322,20 +324,20 @@
     "audits/GU5.md",
     "audits/GG.md"
   ],
-  "pending_audit": null,
+  "pending_audit": "GV",
   "blocked_by": [],
   "next_action": {
-    "task": "V.07-review",
+    "task": "GV-audit",
     "plan": "ROADMAP.md",
-    "deliverable": "Optimization necessity decision based on measured costs, preservation of correctness",
-    "acceptance": "Justify optimization or defer explicitly, identify measured bottlenecks and product-scale validation limits",
-    "on_acceptance": "GV-audit"
+    "deliverable": "Stage V gate audit",
+    "acceptance": "Review V01–V07, coexistence, persistence, generalized configurations, performance and failures; conditional transition to T.01",
+    "on_acceptance": "T.01-screen"
   },
   "last_change": {
-    "task": "V06-A02-review",
-    "parent_commit": "bb33e99c45ca291c9d89cd84443e0582816cd680",
+    "task": "V.07-review",
+    "parent_commit": "700ec864f156cc265564f69877818b391bb5fd7e",
     "log": "LOG.md",
-    "note": "7/7 corrected scale contrast, original failure retained, resource signatures identical; V.07 review next."
+    "note": "Optimization not needed for current reference, preserve instrumentation/cost limits and reopen conditions; GV audit pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
