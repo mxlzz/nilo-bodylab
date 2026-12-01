@@ -709,3 +709,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V06-B01 CI trigger; pinned wheels and replay. Parent f611d0cc6624e15c9439cb1362d4fe47f169c9cf.
 
 - V06-B01 CI 46636708340/job 142604997721, 7/7, one-step contact onset difference isolated, offset/margin interventions remove it, islands-off does not. A02 preregistered. Parent 144a914163cf12f80d858bcb18b4df9efc034791.
+
+- V06-A02 implementation frozen; no execution, resource law and benchmark unchanged. Parent ca4330195abac6107e305d8e273fa02bba61db22.

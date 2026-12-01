@@ -1,0 +1,62 @@
+[
+  {
+    "id": "resource-2",
+    "kind": "resource",
+    "N": 2,
+    "instrumented": false
+  },
+  {
+    "id": "resource-16",
+    "kind": "resource",
+    "N": 16,
+    "instrumented": false
+  },
+  {
+    "id": "resource-64",
+    "kind": "resource",
+    "N": 64,
+    "instrumented": false
+  },
+  {
+    "id": "resource-128",
+    "kind": "resource",
+    "N": 128,
+    "instrumented": false
+  },
+  {
+    "id": "impact-2",
+    "kind": "impact",
+    "N": 2,
+    "instrumented": false
+  },
+  {
+    "id": "impact-16",
+    "kind": "impact",
+    "N": 16,
+    "instrumented": false
+  },
+  {
+    "id": "impact-64",
+    "kind": "impact",
+    "N": 64,
+    "instrumented": false
+  },
+  {
+    "id": "impact-128",
+    "kind": "impact",
+    "N": 128,
+    "instrumented": false
+  },
+  {
+    "id": "resource-16-instrumented",
+    "kind": "resource",
+    "N": 16,
+    "instrumented": true
+  },
+  {
+    "id": "impact-16-instrumented",
+    "kind": "impact",
+    "N": 16,
+    "instrumented": true
+  }
+]

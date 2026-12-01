@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V06-A02-implementation",
+  "current_task": "V06-A02-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -289,7 +289,8 @@
     "V06-B01-implementation",
     "V06-B01-run",
     "V06-B01-review",
-    "V06-A02-preregistration"
+    "V06-A02-preregistration",
+    "V06-A02-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -321,17 +322,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V06-A02-implementation",
+    "task": "V06-A02-run",
     "plan": "experiments/V06-A02/protocol.md",
-    "deliverable": "frozen impact margin intervention and unchanged resource benchmark",
-    "acceptance": "C1-C7 against matching isolated reference and original resource signature equality",
-    "on_acceptance": "V06-A02-run"
+    "deliverable": "exact full scale CI evidence",
+    "acceptance": "C1-C7 and original resource signature identity",
+    "on_acceptance": "V06-A02-review"
   },
   "last_change": {
-    "task": "V06-B01-review",
-    "parent_commit": "144a914163cf12f80d858bcb18b4df9efc034791",
+    "task": "V06-A02-implementation",
+    "parent_commit": "ca4330195abac6107e305d8e273fa02bba61db22",
     "log": "LOG.md",
-    "note": "7/7 causal contact onset diagnostic; explicit impact margin intervention A02 preregistered."
+    "note": "Frozen single impact margin change, exact same resource code and matching isolated reference."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
