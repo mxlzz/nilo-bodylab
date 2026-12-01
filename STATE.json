@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D03-A01-run",
+  "current_task": "D03-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -229,17 +229,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D03-A01-run",
+    "task": "D03-A01-ci-pending",
     "plan": "experiments/D03-A01/protocol.md",
-    "deliverable": "CI evidence and frozen verdict",
+    "deliverable": "exact revision CI evidence",
     "acceptance": "C1-C7",
     "on_acceptance": "D03-A01-review"
   },
   "last_change": {
-    "task": "D03-A01-implementation",
-    "parent_commit": "b6944bfc4391a32651a6c7453ea14844c9136975",
+    "task": "D03-A01-trigger",
+    "parent_commit": "c6436de191ee3867183b55e1d73ae3a0919b9c0e",
     "log": "LOG.md",
-    "note": "Reuses immutable D01 build/snapshot, repeated attachment and external state preservation; no execution."
+    "note": "Pinned public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
