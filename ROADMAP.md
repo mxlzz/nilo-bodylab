@@ -178,3 +178,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D09-A01 review](evidence/D09-A01-review.md): common persistent moving body and physiological ledger restricted acceptance; GD audit pending.
 
 [GD audit](audits/GD.md): restricted stage IV acceptance; V.01 diversity and generalization screen next. Preserve limits and unresolved composition requirements for V/T.
+
+[V.01 screen](evidence/V01-screen.md), [V01-A01](experiments/V01-A01/protocol.md), [V02 reservation](experiments/V02-A01/reservation.md): common graph-local runtime, reserved shapes before implementation; no execution.

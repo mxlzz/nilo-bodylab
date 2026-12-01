@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V.01-screen",
+  "current_task": "V01-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -245,7 +245,10 @@
     "D09-A01-run",
     "D09-A01-review",
     "D.09",
-    "GD-audit"
+    "GD-audit",
+    "V.01-screen",
+    "V01-A01-preregistration",
+    "V02-reservation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -277,17 +280,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V.01-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Diversity screen and common graph-local runtime contrast; preregister held-out descriptions for V.02",
-    "acceptance": "Structurally/functionally distinct data-defined bodies using same transitions and physics, controls and balances; reserved morphologies",
-    "on_acceptance": "V.01 experiment"
+    "task": "V01-A01-implementation",
+    "plan": "experiments/V01-A01/protocol.md",
+    "deliverable": "frozen generic graph interpreter and independent evaluator, reserved V02 plan",
+    "acceptance": "matches C1-C7 before execution",
+    "on_acceptance": "V01-A01-run"
   },
   "last_change": {
-    "task": "GD-audit",
-    "parent_commit": "f179715addb3e44f3f702135d30ef2931c78bbad",
+    "task": "V01-A01-preregistration",
+    "parent_commit": "d0545567ac9a7e341fc7da160270b9e22e8f1b27",
     "log": "LOG.md",
-    "note": "GD restricted pass, stage V open, limits and original D08 failure preserved."
+    "note": "Generic role/graph local physiology; held-out V02 descriptions reserved."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
