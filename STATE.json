@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-C01-review",
+  "current_task": "T01-D01-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -316,7 +316,9 @@
     "T01-C01-screen",
     "T01-C01-preregistration",
     "T01-C01-implementation",
-    "T01-C01-ci-trigger"
+    "T01-C01-ci-trigger",
+    "T01-C01-run",
+    "T01-C01-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -350,17 +352,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-C01-review",
-    "plan": "experiments/T01-C01/protocol.md",
-    "deliverable": "Read exact growth and fresh-process checkpoint CI verdict; preserve evidence",
-    "acceptance": "C1–C7 original protocol, all actual/rejected transactions and restart checks",
-    "on_acceptance": "T01-history-remodeling-screen"
+    "task": "T01-D01-screen",
+    "plan": "evidence/T01-screen.md",
+    "deliverable": "History-conditioned paid remodeling compatibility and preregistration",
+    "acceptance": "Same Scene and clock, actual mass-neutral physical reconfiguration, history contrast and fixed controls, work ledger and persistence",
+    "on_acceptance": "T01-D01-implementation"
   },
   "last_change": {
-    "task": "T01-C01-ci-trigger",
-    "parent_commit": "fe132a8e946c394335a75f60b01facaf13f7b3e8",
+    "task": "T01-C01-review",
+    "parent_commit": "18ab4a43849959f7d35cd8ab842c2ec7faded1e2",
     "log": "LOG.md",
-    "note": "Pre-execution clarification: remote first rejection also unchanged topology at checkpoint; CI trigger, result pending"
+    "note": "7/7 growth and dynamic topology checkpoint, signed roundoff retained; history/remodeling next"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1567,6 +1569,31 @@
     "evaluator": [
       0.25,
       46056
+    ]
+  },
+  "t01_c01": {
+    "run": 46644348264,
+    "job": 142631484219,
+    "head": "18ab4a43849959f7d35cd8ab842c2ec7faded1e2",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "raw_sha256": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "prior_hash": "fa25ebeb8da9faa95562a0087189cce0ba5eb4c138e10601055d6d48361756bf",
+    "elapsed_s": [
+      5.59,
+      5.57
+    ],
+    "maxrss_KiB": 66368,
+    "evaluator": [
+      0.06,
+      27000
     ]
   }
 }

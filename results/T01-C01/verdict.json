@@ -1,0 +1,359 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "prior_hash": "fa25ebeb8da9faa95562a0087189cce0ba5eb4c138e10601055d6d48361756bf",
+  "summary": [
+    {
+      "B_E": 12,
+      "E": 8,
+      "I": 0.850000000000005,
+      "Q": 22,
+      "checkpoint_nodes": 3,
+      "counts": {
+        "A": 6,
+        "B": 6
+      },
+      "dt": 0.001,
+      "events": [
+        true,
+        true
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "repeated",
+      "loss": 0,
+      "mass": 4,
+      "maxE": 0,
+      "maxL": 6.93889390390727e-18,
+      "maxP": 1.1102230246251565e-16,
+      "reasons": [
+        null,
+        null
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 8,
+      "I": 0.850000000000005,
+      "Q": 22,
+      "checkpoint_nodes": 3,
+      "counts": {
+        "A": 6,
+        "B": 6
+      },
+      "dt": 0.0005,
+      "events": [
+        true,
+        true
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "repeated",
+      "loss": 0,
+      "mass": 4,
+      "maxE": 0,
+      "maxL": 6.93889390390727e-18,
+      "maxP": 1.1102230246251565e-16,
+      "reasons": [
+        null,
+        null
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 12,
+      "I": 0.17500000000000093,
+      "Q": 18,
+      "checkpoint_nodes": 2,
+      "counts": {
+        "A": 6,
+        "B": 6
+      },
+      "dt": 0.001,
+      "events": [
+        false,
+        false
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "fixed",
+      "loss": 0,
+      "mass": 2,
+      "maxE": 0,
+      "maxL": 0,
+      "maxP": 0,
+      "reasons": [
+        "disabled",
+        "disabled"
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 12,
+      "I": 0.17500000000000093,
+      "Q": 18,
+      "checkpoint_nodes": 2,
+      "counts": {
+        "A": 6,
+        "B": 6
+      },
+      "dt": 0.0005,
+      "events": [
+        false,
+        false
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "fixed",
+      "loss": 0,
+      "mass": 2,
+      "maxE": 0,
+      "maxL": 0,
+      "maxP": 0,
+      "reasons": [
+        "disabled",
+        "disabled"
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 0,
+      "E": 0,
+      "I": 0.40833333333333577,
+      "Q": 3,
+      "checkpoint_nodes": 3,
+      "counts": {
+        "A": 0,
+        "B": 0
+      },
+      "dt": 0.001,
+      "events": [
+        true,
+        false
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "energy-limited",
+      "loss": -6.938893903907228e-18,
+      "mass": 3,
+      "maxE": 0,
+      "maxL": 6.938893903907228e-18,
+      "maxP": 0,
+      "reasons": [
+        null,
+        "energy"
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 0,
+      "E": 0,
+      "I": 0.40833333333333577,
+      "Q": 3,
+      "checkpoint_nodes": 3,
+      "counts": {
+        "A": 0,
+        "B": 0
+      },
+      "dt": 0.0005,
+      "events": [
+        true,
+        false
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "energy-limited",
+      "loss": -6.938893903907228e-18,
+      "mass": 3,
+      "maxE": 0,
+      "maxL": 6.938893903907228e-18,
+      "maxP": 0,
+      "reasons": [
+        null,
+        "energy"
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 10,
+      "I": 0.4083333333333357,
+      "Q": 20,
+      "checkpoint_nodes": 2,
+      "counts": {
+        "A": 6,
+        "B": 6
+      },
+      "dt": 0.001,
+      "events": [
+        false,
+        true
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "remote",
+      "loss": -6.938893903907228e-18,
+      "mass": 3,
+      "maxE": 0,
+      "maxL": 6.938893903907228e-18,
+      "maxP": 0,
+      "reasons": [
+        "remote",
+        null
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 10,
+      "I": 0.4083333333333357,
+      "Q": 20,
+      "checkpoint_nodes": 2,
+      "counts": {
+        "A": 6,
+        "B": 6
+      },
+      "dt": 0.0005,
+      "events": [
+        false,
+        true
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "remote",
+      "loss": -6.938893903907228e-18,
+      "mass": 3,
+      "maxE": 0,
+      "maxL": 6.938893903907228e-18,
+      "maxP": 0,
+      "reasons": [
+        "remote",
+        null
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 10,
+      "I": 0.40833333333333577,
+      "Q": 20,
+      "checkpoint_nodes": 3,
+      "counts": {
+        "A": 6,
+        "B": 6
+      },
+      "dt": 0.001,
+      "events": [
+        true,
+        false
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "duplicate",
+      "loss": -6.938893903907228e-18,
+      "mass": 3,
+      "maxE": 0,
+      "maxL": 6.938893903907228e-18,
+      "maxP": 0,
+      "reasons": [
+        null,
+        "owned"
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 10,
+      "I": 0.40833333333333577,
+      "Q": 20,
+      "checkpoint_nodes": 3,
+      "counts": {
+        "A": 6,
+        "B": 6
+      },
+      "dt": 0.0005,
+      "events": [
+        true,
+        false
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "duplicate",
+      "loss": -6.938893903907228e-18,
+      "mass": 3,
+      "maxE": 0,
+      "maxL": 6.938893903907228e-18,
+      "maxP": 0,
+      "reasons": [
+        null,
+        "owned"
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 0,
+      "I": 0.4083333333333356,
+      "Q": 5,
+      "checkpoint_nodes": 3,
+      "counts": {
+        "A": 1,
+        "B": 6
+      },
+      "dt": 0.001,
+      "events": [
+        true
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "approach",
+      "loss": 0.0029931972789115635,
+      "mass": 3,
+      "maxE": 0,
+      "maxL": 1.3877787807814457e-16,
+      "maxP": 0,
+      "reasons": [
+        null
+      ],
+      "replay": true
+    },
+    {
+      "B_E": 12,
+      "E": 0,
+      "I": 0.4083333333333356,
+      "Q": 5,
+      "checkpoint_nodes": 3,
+      "counts": {
+        "A": 1,
+        "B": 6
+      },
+      "dt": 0.0005,
+      "events": [
+        true
+      ],
+      "exact": true,
+      "fresh": true,
+      "id": "approach",
+      "loss": 0.0029931972789115635,
+      "mass": 3,
+      "maxE": 0,
+      "maxL": 1.3877787807814457e-16,
+      "maxP": 0,
+      "reasons": [
+        null
+      ],
+      "replay": true
+    }
+  ]
+}
