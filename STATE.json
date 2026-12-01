@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-A02-run",
+  "current_task": "T01-A02-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -309,7 +309,8 @@
     "T01-B01-run",
     "T01-B01-review",
     "T01-A02-preregistration",
-    "T01-A02-implementation"
+    "T01-A02-implementation",
+    "T01-A02-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -343,17 +344,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-A02-run",
+    "task": "T01-A02-review",
     "plan": "experiments/T01-A02/protocol.md",
-    "deliverable": "Pinned CPU full joint/scale contrast and replay",
-    "acceptance": "Original thresholds, candidate-specific guard and preserved negative variants",
-    "on_acceptance": "T01-A02-review"
+    "deliverable": "Read joint and scale CI verdict, preserve raw and all failed variants",
+    "acceptance": "One candidate passes all original joint and historical scale criteria; no threshold change",
+    "on_acceptance": "T01-growth-screen"
   },
   "last_change": {
-    "task": "T01-A02-implementation",
-    "parent_commit": "0dfac2b9f81a74b8d1817e2c33b8e600276c0ab4",
+    "task": "T01-A02-ci-trigger",
+    "parent_commit": "d55afca9ab051a7b4c8d3b98e819bbc6a3d015b9",
     "log": "LOG.md",
-    "note": "Frozen global parameter adapter, original joint evaluator and historical scale reference; no execution"
+    "note": "Pinned CPU CI trigger; pending verdict"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
