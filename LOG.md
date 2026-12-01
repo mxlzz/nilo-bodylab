@@ -523,3 +523,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G03-B01: workflow CPU público solicitado, ruedas U3 verificadas según U4, checkout exacto, 10s por proceso. Resultado pendiente. Base 51b7159186848e7b74cf69a01930a144ebb3a689.
 
 - G03-B01: CI 46548989427/job 142307119114, 7/7 criterios, 7 casos/7 replay, .13s/57304KiB; raw/veredicto/manifiesto preservados; G.03 restringida, G.04-screen habilitado. Base 9ac70c013061cb32589ece69804851b35a2c7869.
+
+- G04-A01: cribado deformable/voxel y preregistro contraste de enlace elástico vs rígido, 5 casos x2 dt, sin ejecución. Base 35a07831abde0dc07f4700062b5e92af9806bd28.

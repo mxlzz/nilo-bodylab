@@ -114,3 +114,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G.03 backend screen](evidence/G03-backend-screen.md) y [G03-B01](experiments/G03-B01/protocol.md): contraste de reconstrucción y transferencia física; implementar antes de ejecutar. API nativa sólo sondeo.
 
 [G03-B01 revisión](evidence/G03-B01-review.md): C1–C7 aceptados; G.03 factibilidad rígida restringida completada, no backend definitivo. G.04 cribado deformable/voxel y pregunta discriminante siguiente.
+
+[G.04 cribado](evidence/G04-screen.md) y [G04-A01](experiments/G04-A01/protocol.md): enlace elástico axial mínimo frente a unión rígida, referencia independiente y refinamiento. No voxel/continuum completo; implementar antes de ejecutar.
