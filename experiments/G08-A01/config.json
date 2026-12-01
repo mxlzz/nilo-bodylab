@@ -1,0 +1,62 @@
+{
+  "radius": 0.25,
+  "mass": 0.6666666666666666,
+  "q": 10,
+  "w": 2,
+  "rate": 0.01,
+  "threshold": 0.02,
+  "port_mass": 0.02,
+  "repair_energy": 0.65,
+  "default": {
+    "R": 0.1,
+    "S": 0.4,
+    "X": 0.1,
+    "Z": 0,
+    "drive": 0.2,
+    "P": 0.04,
+    "wear": 0.5,
+    "face": 0.24999,
+    "request": true
+  },
+  "cases": [
+    {
+      "id": "line",
+      "shape": "line"
+    },
+    {
+      "id": "elbow",
+      "shape": "elbow"
+    },
+    {
+      "id": "remote-elbow",
+      "shape": "elbow",
+      "face": 1
+    },
+    {
+      "id": "no-drive-elbow",
+      "shape": "elbow",
+      "drive": 0
+    },
+    {
+      "id": "no-precursor-elbow",
+      "shape": "elbow",
+      "P": 0
+    },
+    {
+      "id": "no-fuel-elbow",
+      "shape": "elbow",
+      "R": 0,
+      "S": 0.5
+    },
+    {
+      "id": "no-wear-elbow",
+      "shape": "elbow",
+      "wear": 0
+    },
+    {
+      "id": "no-request-elbow",
+      "shape": "elbow",
+      "request": false
+    }
+  ]
+}
