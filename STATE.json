@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D.02-screen",
+  "current_task": "D02-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -188,7 +188,9 @@
     "D01-A01-implementation",
     "D01-A01-run",
     "D01-A01-review",
-    "D.01"
+    "D.01",
+    "D.02-screen",
+    "D02-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -220,17 +222,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D.02-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Resource/energy distribution screen and preregistered discriminating contrast",
-    "acceptance": "Explicit local stores, finite flux, capacities, costs and controls; no resource creation",
-    "on_acceptance": "D.02 experiment"
+    "task": "D02-A01-implementation",
+    "plan": "experiments/D02-A01/protocol.md",
+    "deliverable": "frozen transport bank and evaluator",
+    "acceptance": "match C1-C7 before execution",
+    "on_acceptance": "D02-A01-run"
   },
   "last_change": {
-    "task": "D01-A01-review",
-    "parent_commit": "28dc8eaf79c43ec8b0a51355113654b0d3395d80",
+    "task": "D02-A01-preregistration",
+    "parent_commit": "845bf7b3562367f952e229e4087f1c916ddeb33f",
     "log": "LOG.md",
-    "note": "C1-C7 true; restricted actual dynamic material incorporation; D.02 next."
+    "note": "Finite local counter-exchange vs shared pool; exact integer bank."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

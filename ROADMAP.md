@@ -138,3 +138,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D.01 screen](evidence/D01-screen.md) and [D01-A01](experiments/D01-A01/protocol.md): dynamic approach and ideal conservative attachment, physical material conversion and rejection, continuous clock. Implement before executing; D.02 dependent.
 
 [D01-A01 review](evidence/D01-A01-review.md): D.01 restricted acceptance; D.02 resource/energy distribution screen next.
+
+[D.02 screen](evidence/D02-screen.md), [D02-A01](experiments/D02-A01/protocol.md): local finite counter-exchange versus common pool, exact resource/energy ledger; implementation next.

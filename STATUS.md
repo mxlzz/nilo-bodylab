@@ -1,3 +1,3 @@
 # BodyLab status
 
-D.01 restricted pass, D01-A01 C1–C7 true, dynamic material incorporation and continuous clock. D.02 screen next; GD open. No integration or final architecture.
+Stage IV / GD open. D02-A01 preregistered: finite local counter-exchange and work versus common pool, 8 cases. Implementation next, no results.
