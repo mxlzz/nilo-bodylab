@@ -1,3 +1,3 @@
 # BodyLab status
 
-V05-A01 checkpoint persistence preregistered; implementation next, GV open.
+V05-A01 frozen; fresh-process CPU checkpoint contrast next, GV open.

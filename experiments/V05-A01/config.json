@@ -1,0 +1,57 @@
+[
+  {
+    "id": "collision",
+    "kind": "collision",
+    "organisms": [
+      {
+        "id": "A",
+        "E": 5,
+        "offsets": [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "B",
+        "E": 9,
+        "offsets": [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "scarce",
+    "kind": "donor",
+    "x": 3
+  },
+  {
+    "id": "worn",
+    "kind": "donor",
+    "x": 3,
+    "wear": true
+  },
+  {
+    "id": "remote",
+    "kind": "donor",
+    "x": 3,
+    "remote": true
+  }
+]

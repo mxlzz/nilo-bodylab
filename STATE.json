@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V05-A01-implementation",
+  "current_task": "V05-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -275,7 +275,8 @@
     "V04-A01-review",
     "V.04",
     "V.05-screen",
-    "V05-A01-preregistration"
+    "V05-A01-preregistration",
+    "V05-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -307,17 +308,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V05-A01-implementation",
+    "task": "V05-A01-run",
     "plan": "experiments/V05-A01/protocol.md",
-    "deliverable": "frozen checkpoint/restore across process and reference evaluator",
+    "deliverable": "exact fresh-process checkpoint CI evidence",
     "acceptance": "C1-C7",
-    "on_acceptance": "V05-A01-run"
+    "on_acceptance": "V05-A01-review"
   },
   "last_change": {
-    "task": "V05-A01-preregistration",
-    "parent_commit": "27efb6f26776d142f6e38504da26f61d1d1bf2ec",
+    "task": "V05-A01-implementation",
+    "parent_commit": "d41554e314fb1631a11e518d6cab008a1a035717",
     "log": "LOG.md",
-    "note": "Versioned full native integration state + physiology/donor cursor, fresh process restore, malformed rejection."
+    "note": "Frozen complete checkpoint envelope, native readback, child process, six rejection controls, step digest comparison."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
