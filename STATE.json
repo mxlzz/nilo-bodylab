@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-B01-run",
+  "current_task": "T01-B01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -304,7 +304,8 @@
     "T01-A01-run",
     "T01-A01-review",
     "T01-B01-preregistration",
-    "T01-B01-implementation"
+    "T01-B01-implementation",
+    "T01-B01-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -338,17 +339,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-B01-run",
+    "task": "T01-B01-review",
     "plan": "experiments/T01-B01/protocol.md",
-    "deliverable": "Pinned CPU CI diagnostic results and replay",
-    "acceptance": "Original raw equality and margin/gap causal interventions, no threshold change",
-    "on_acceptance": "T01-B01-review"
+    "deliverable": "Read diagnostic CI results and preserve evidence",
+    "acceptance": "Frozen criteria, exact original hash, raw/replay and evaluator resource cap; select only verified candidate",
+    "on_acceptance": "T01-A02-preregistration"
   },
   "last_change": {
-    "task": "T01-B01-implementation",
-    "parent_commit": "ddc85e37d93e97422277fafeb889c962ffd7dedb",
+    "task": "T01-B01-ci-trigger",
+    "parent_commit": "86c9115cb0d5b207f36060fc596cf5ba0b2c9938",
     "log": "LOG.md",
-    "note": "Frozen parameter-only diagnostic and separate reference; no execution"
+    "note": "CPU CI trigger, pending result; no acceptance"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

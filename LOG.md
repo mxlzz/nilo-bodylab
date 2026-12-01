@@ -729,3 +729,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-A01 CI 46641958750/job142623131841 C1/C3/C4 false, C2/C5/C6/C7 true; original raw and verdict preserved. Tangency activation repulsion suspected; T01-B01 preregistered. Parent 059b6a017481917af1390f1cc236c6fedcf0f49e.
 
 - T01-B01 implementation frozen; parameter-only margin/gap adapter, initial native contact instrumentation, original-equality reference. No execution. Parent ddc85e37d93e97422277fafeb889c962ffd7dedb.
+
+- T01-B01 CPU CI trigger; exact revision, pinned wheels, 30s/process, compressed lossless raw and replay, evaluator cap. Parent 86c9115cb0d5b207f36060fc596cf5ba0b2c9938.
