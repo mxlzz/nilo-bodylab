@@ -140,3 +140,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D01-A01 review](evidence/D01-A01-review.md): D.01 restricted acceptance; D.02 resource/energy distribution screen next.
 
 [D.02 screen](evidence/D02-screen.md), [D02-A01](experiments/D02-A01/protocol.md): local finite counter-exchange versus common pool, exact resource/energy ledger; implementation next.
+
+[D02-A01 review](evidence/D02-A01-review.md): finite local transport restricted acceptance; D.03 growth/remodeling screen next.

@@ -1,0 +1,26 @@
+{
+  "run": 46559741608,
+  "job": 142343832080,
+  "head": "3b73673a549d9be43440017df507a7fb7cf7d12e",
+  "raw_sha256": "5a2333efed749036aa1fad5ad02d3fce2523901cccba0c835b4b7b7a6e7d70db",
+  "replay_sha256": "5a2333efed749036aa1fad5ad02d3fce2523901cccba0c835b4b7b7a6e7d70db",
+  "hashes_reported": [
+    "e2936efeee08bbeb637a851e280193065237b59af120d7eab37623b6581267e4  run.py",
+    "9d3667472a59f314c06dfdae7d8f6a95bd3c9a3cf8d839f3f497e870f1f3d54a  evaluate.py",
+    "a3316b0fdc3d7a2b62837a16b17e85b11ad2bfa74af826ddff5455a01d2a801a  config.json",
+    "037692054f0bb92c9986c778cb2fe93ff146940c825b4697079940d8f6bddd6c  protocol.md"
+  ],
+  "timing": [
+    [
+      0.02,
+      12136
+    ],
+    [
+      0.02,
+      12136
+    ]
+  ],
+  "python": "3.14.4",
+  "os": "Linux x86_64",
+  "note": "Raw from CI stdout, CI hash, byte equality checked by runner."
+}

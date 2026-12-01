@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D02-A01-ci-pending",
+  "current_task": "D.03-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -191,7 +191,10 @@
     "D.01",
     "D.02-screen",
     "D02-A01-preregistration",
-    "D02-A01-implementation"
+    "D02-A01-implementation",
+    "D02-A01-run",
+    "D02-A01-review",
+    "D.02"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -223,17 +226,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D02-A01-ci-pending",
-    "plan": "experiments/D02-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "D02-A01-review"
+    "task": "D.03-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Growth/remodeling screen and discriminating preregistration",
+    "acceptance": "Explicit physical geometry/mass/inertia change, resource debit, repeated or reversible history without reset, fixed control",
+    "on_acceptance": "D.03 experiment"
   },
   "last_change": {
-    "task": "D02-A01-trigger",
-    "parent_commit": "c018b2b5ca9bc20926adbf8985cce49bba4df142",
+    "task": "D02-A01-review",
+    "parent_commit": "3b73673a549d9be43440017df507a7fb7cf7d12e",
     "log": "LOG.md",
-    "note": "Public CPU CI requested."
+    "note": "C1-C7 true; finite local transport with bottlenecks; D.03 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -462,5 +465,25 @@
       0.29
     ],
     "maxrss_KiB": 57672
+  },
+  "d02_a01": {
+    "run": 46559741608,
+    "job": 142343832080,
+    "head": "3b73673a549d9be43440017df507a7fb7cf7d12e",
+    "raw_sha256": "5a2333efed749036aa1fad5ad02d3fce2523901cccba0c835b4b7b7a6e7d70db",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.02,
+      0.02
+    ],
+    "maxrss_KiB": 12136
   }
 }
