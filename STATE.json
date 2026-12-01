@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-C01-run",
+  "current_task": "T01-C01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -315,7 +315,8 @@
     "T01-A02-review",
     "T01-C01-screen",
     "T01-C01-preregistration",
-    "T01-C01-implementation"
+    "T01-C01-implementation",
+    "T01-C01-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -349,17 +350,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-C01-run",
+    "task": "T01-C01-review",
     "plan": "experiments/T01-C01/protocol.md",
-    "deliverable": "Pinned CPU shared Scene growth/checkpoint contrast",
-    "acceptance": "C1–C7, actual topology and fresh-process replay, no threshold changes",
-    "on_acceptance": "T01-C01-review"
+    "deliverable": "Read exact growth and fresh-process checkpoint CI verdict; preserve evidence",
+    "acceptance": "C1–C7 original protocol, all actual/rejected transactions and restart checks",
+    "on_acceptance": "T01-history-remodeling-screen"
   },
   "last_change": {
-    "task": "T01-C01-implementation",
-    "parent_commit": "b48dceb6a63c251288a41c5b3fdac4fc75b5791e",
+    "task": "T01-C01-ci-trigger",
+    "parent_commit": "fe132a8e946c394335a75f60b01facaf13f7b3e8",
     "log": "LOG.md",
-    "note": "Frozen Scene runtime, data-defined fixtures, separate reference, fresh subprocess driver; no execution"
+    "note": "Pre-execution clarification: remote first rejection also unchanged topology at checkpoint; CI trigger, result pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

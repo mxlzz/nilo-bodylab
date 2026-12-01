@@ -743,3 +743,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-C01 screen and preregistration: stable IDs, material growth in shared scene and topology-aware checkpoint, no execution. Parent 6ed69bc96cbc73bf89eabc8da0bd4ba29c736b8b.
 
 - T01-C01 implementation frozen: reusable Scene runtime and topology transaction, fresh-process checkpoint, separate evaluator. No execution. Parent b48dceb6a63c251288a41c5b3fdac4fc75b5791e.
+
+- T01-C01 CI trigger; pre-execution clarification of remote-first checkpoint topology, existing frozen schedule/criteria unchanged. Exact revision, pinned wheels, 30s/process, replay. Parent fe132a8e946c394335a75f60b01facaf13f7b3e8.
