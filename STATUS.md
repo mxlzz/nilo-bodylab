@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T01-A01 frozen implementation; common native collision/uptake CI next. No new execution or product acceptance.
+Stage VI / GT open. T01-A01 CI triggered; exact run and verdict pending readback. T.01 not accepted.

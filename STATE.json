@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-A01-run",
+  "current_task": "T01-A01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -299,7 +299,8 @@
     "GV-audit",
     "T.01-screen",
     "T01-A01-preregistration",
-    "T01-A01-implementation"
+    "T01-A01-implementation",
+    "T01-A01-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -333,17 +334,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-A01-run",
+    "task": "T01-A01-review",
     "plan": "experiments/T01-A01/protocol.md",
-    "deliverable": "CPU CI raw contrast and replay",
-    "acceptance": "C1–C7 frozen criteria, independent-formula evaluator and provenance, preserve negatives",
-    "on_acceptance": "T01-A01-review"
+    "deliverable": "Read exact CI run, preserve raw/replay, machine verdict and resource use",
+    "acceptance": "All frozen criteria plus evaluator cap; diagnose negatives before dependent work",
+    "on_acceptance": "T01-A02-screen"
   },
   "last_change": {
-    "task": "T01-A01-implementation",
-    "parent_commit": "2e1bfce24bef026299d5cfb0f339ee46cd76d7db",
+    "task": "T01-A01-ci-trigger",
+    "parent_commit": "3ff3665a88bbe032ff20798b49bd44c095d5795f",
     "log": "LOG.md",
-    "note": "Frozen data-defined common scene/physiology runtime, fixtures and evaluator; no execution"
+    "note": "CPU CI trigger commit, pending result; no claim of execution success"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
