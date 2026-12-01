@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G.05-screen",
+  "current_task": "G05-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -162,7 +162,9 @@
     "G04-A01-implementation",
     "G04-A01-run",
     "G04-A01-review",
-    "G.04"
+    "G.04",
+    "G.05-screen",
+    "G05-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -193,17 +195,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G.05-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "bounded local/cellular feasibility screen and discriminating test or justified defer",
-    "acceptance": "compare with P baseline; resource and local causality explicit; preregister if executed",
-    "on_acceptance": "G.05 test or justified defer"
+    "task": "G05-A01-implementation",
+    "plan": "experiments/G05-A01/protocol.md",
+    "deliverable": "frozen local event bank and evaluator",
+    "acceptance": "matches frozen cases and criteria",
+    "on_acceptance": "G05-A01-run"
   },
   "last_change": {
-    "task": "G04-A01-review",
-    "parent_commit": "b551d53cd8f6e4eecaae8082b3002133b67380c9",
+    "task": "G05-A01-preregistration",
+    "parent_commit": "cdf15d35a809dfbb69d503d8437422c7caf0c36d",
     "log": "LOG.md",
-    "note": "C1-C7 true; limited axial compliance feasibility; G.05 next."
+    "note": "Local discrete bounded test, not physical morphogenesis."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

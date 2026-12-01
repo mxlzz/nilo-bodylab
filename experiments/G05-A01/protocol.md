@@ -1,0 +1,17 @@
+# G05-A01 — preregistration: bounded local assembly accounting
+2026-11-30 local. H1: one adjacency-based rule yields distinct connected component graphs/embeddings, bounded by local energy and existing neighboring matter, without final shape or double spending. H0 any criterion fails. Abstract feasibility only, not physical morphogenesis.
+## Model
+Integer 2D lattice coordinates, 1kg component per occupied site, all positions fixed (ideal supports, zero motion/work). Seed at (0,0), body initially contains seed only. Environmental components have finite integer chemical reserve E per component, already included in total energy. Local rule in synchronous rounds: bonded parents inspect only own reserve and von Neumann adjacent unbonded available components in snapshot. Propose candidates; deterministic ascending (target,parent) coordinate priority resolves conflicts; each parent can spend at most its own reserve and each target can accept one proposal. On attachment, target moves ownership environment→body at same site, creates one ideal bond, parent's E decreases 1J, heat increases 1J, target E unchanged. New children only propose next round. No resource creation, no refund, no transfer among components, no hidden rescue, no objective, no organism-specific rule. Scheduler global arbitration only, not physical kinetics; coordinate bias declared. Bond strength/mass not modeled; components themselves have mass. Five rounds sufficient for all frozen cases; exact integer ledger and graph audit after each round.
+## Cases (E=1 for env unless indicated; seed E=3 except depleted)
+chain: env (1,0),(2,0),(3,0), attach 3, final four nodes path; round counts [1,1,1,0,0].
+elbow: (1,0),(1,1),(1,2), same counts and size, different embedding, path.
+branch: (-1,0),(1,0),(0,1), attach 3 first round, seed degree3, [3,0,0,0,0].
+gap: (1,0),(3,0),(4,0), attach 1, [1,0,0,0,0].
+depleted: chain env, seed E=0, [0,0,0,0,0].
+dead-end: chain env but (1,0) E=0, [1,0,0,0,0].
+conflict: (0,1),(1,0),(1,1), [2,1,0,0,0], shared target (1,1) attaches to (0,1), not twice; same run with reversed input iteration order.
+fixed: branch env and E as branch, attachment disabled, [0,0,0,0,0].
+## Criteria
+C1 mass exact at every round, body/env partition no duplication or missing component, all coords unchanged; E total + heat initial invariant and nonnegative integer E; each attachment exact 1J debit, no cost on rejection. C2 every accepted target previously environment and distance1 from previous-round parent; no parent overspend or target reuse; connected tree, no nonlocal information in proposals. C3 exact counts per case and final edges/shape from manual refs, chain vs elbow different embedding, branch degree3 vs path2. C4 gap/depleted/dead-end/fixed controls exact. C5 conflict one accepted event, parent (0,1), reversed enumeration identical scientific output (exclude label). C6 deterministic byte replay of 9 cases (8 + conflict reorder), not independent samples. C7 CPU <=10s/process <=128MiB RSS. Separate evaluator checks from initial config and trace, same author, no threshold tuning. 
+## Execution
+Python stdlib public CI, exact checkout, timeout10s/process, workflow3min. Store each round full state, accepted edges and rejected proposals, raw, hashes, environment, timing and verdict. No physical motion, actual material connection mechanics, functional diversity, sustained growth or life. Even success cannot select architecture or claim morphology emerges independent of environment.
