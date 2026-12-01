@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D07-A01-implementation",
+  "current_task": "D07-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -224,7 +224,8 @@
     "D06-A01-review",
     "D.06",
     "D.07-screen",
-    "D07-A01-preregistration"
+    "D07-A01-preregistration",
+    "D07-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -256,17 +257,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D07-A01-implementation",
+    "task": "D07-A01-run",
     "plan": "experiments/D07-A01/protocol.md",
-    "deliverable": "frozen state-triggered repair contrast and evaluator",
-    "acceptance": "match C1-C7 before execution",
-    "on_acceptance": "D07-A01-run"
+    "deliverable": "exact revision CI evidence",
+    "acceptance": "C1-C7",
+    "on_acceptance": "D07-A01-review"
   },
   "last_change": {
-    "task": "D07-A01-preregistration",
-    "parent_commit": "034a0868e3219d4ceeb602f381e7b7f016f5f989",
+    "task": "D07-A01-implementation",
+    "parent_commit": "1737c32ec553ee741ee88fcd1579c3a221015df4",
     "log": "LOG.md",
-    "note": "Local defect reaction vs calendar/ablation; basal competition and repeated fracture."
+    "note": "Frozen D06 mechanics reused with local defect reaction and basal debit; separate evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

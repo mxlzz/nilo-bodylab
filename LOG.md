@@ -619,3 +619,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D06-A01 CI 46565368551/job 142362822721, 7/7, 14 trajectories/14 replay, .23s and 57100KiB; raw/review preserved. D.07 next. Base e0807d51d92b86e2aa1d1b9e60890c94b167788b.
 
 - D07-A01 screen/preregistration: local repair vs calendar, defect timer, basal competition, 28 trajectories. Analytical design sizing only, no native execution. Parent 034a0868e3219d4ceeb602f381e7b7f016f5f989.
+
+- D07-A01 implementation frozen; D06 source reused, separate evaluator; no execution. Parent 1737c32ec553ee741ee88fcd1579c3a221015df4.
