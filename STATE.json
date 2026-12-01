@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V01-A01-run",
+  "current_task": "V01-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -281,17 +281,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V01-A01-run",
+    "task": "V01-A01-ci-pending",
     "plan": "experiments/V01-A01/protocol.md",
-    "deliverable": "exact revision generic runtime CI evidence",
-    "acceptance": "C1-C7, evaluator cost cap",
+    "deliverable": "exact revision CI evidence",
+    "acceptance": "C1-C7 and evaluator cap",
     "on_acceptance": "V01-A01-review"
   },
   "last_change": {
-    "task": "V01-A01-implementation",
-    "parent_commit": "2bce9fb74c8ff3444992952133ee19662416935e",
+    "task": "V01-A01-trigger",
+    "parent_commit": "89e4a8757a3c38687630daf4f309f7a36fac8788",
     "log": "LOG.md",
-    "note": "Frozen generic data-described role/transport runtime and independent evaluator; V02 not accessed."
+    "note": "Pinned public CPU CI requested; V02 reserved not used."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

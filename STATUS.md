@@ -1,3 +1,3 @@
 # BodyLab status
 
-V01-A01 generic role interpreter frozen; V02 reserve not executed. CPU contrast next, GV open.
+V01-A01 frozen; public CPU CI requested; result pending. V02 reserved; GV open.
