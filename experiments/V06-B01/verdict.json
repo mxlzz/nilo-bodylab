@@ -1,0 +1,736 @@
+{
+  "contrasts": [
+    {
+      "dt": 0.001,
+      "onset_equal": true,
+      "variant": "offset",
+      "velocity_error": 0
+    },
+    {
+      "dt": 0.001,
+      "onset_equal": true,
+      "variant": "margin",
+      "velocity_error": 0
+    },
+    {
+      "dt": 0.001,
+      "onset_equal": false,
+      "supported": true,
+      "variant": "island-off",
+      "velocity_error": 0.008004696299362762
+    },
+    {
+      "dt": 0.0005,
+      "onset_equal": true,
+      "variant": "offset",
+      "velocity_error": 0
+    },
+    {
+      "dt": 0.0005,
+      "onset_equal": true,
+      "variant": "margin",
+      "velocity_error": 0
+    },
+    {
+      "dt": 0.0005,
+      "onset_equal": false,
+      "supported": true,
+      "variant": "island-off",
+      "velocity_error": 0.003964223848981985
+    }
+  ],
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "summary": [
+    {
+      "K_per_pair": 0.034059825055623646,
+      "N": 2,
+      "dt": 0.001,
+      "onset": [
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 2.7,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666672,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.006604499228864746,
+      "variant": "baseline",
+      "velocity": [
+        -0.17372852252265863,
+        -0.05084765165156101
+      ]
+    },
+    {
+      "K_per_pair": 0.03490867021225131,
+      "N": 2,
+      "dt": 0.0005,
+      "onset": [
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 2.7,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666672,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.006937206690568465,
+      "variant": "baseline",
+      "velocity": [
+        -0.17710513684152798,
+        -0.04859657543898167
+      ]
+    },
+    {
+      "K_per_pair": 0.03613386509834737,
+      "N": 16,
+      "dt": 0.001,
+      "onset": [
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 28.5,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666676,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.007321549490245216,
+      "variant": "baseline",
+      "velocity": [
+        -0.18173321882202123,
+        -0.04551118745198607
+      ]
+    },
+    {
+      "K_per_pair": 0.03595373540461337,
+      "N": 16,
+      "dt": 0.0005,
+      "onset": [
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 28.5,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666676,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.007293870636521649,
+      "variant": "baseline",
+      "velocity": [
+        -0.18106936069051005,
+        -0.04595375953966004
+      ]
+    },
+    {
+      "K_per_pair": 0.03562569269819229,
+      "N": 2,
+      "dt": 0.001,
+      "onset": [
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 2.7,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666672,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.0071507755811094365,
+      "variant": "offset",
+      "velocity": [
+        -0.17984619977754351,
+        -0.046769200148304144
+      ]
+    },
+    {
+      "K_per_pair": 0.035464920128580504,
+      "N": 2,
+      "dt": 0.0005,
+      "onset": [
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 2.7,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666672,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.007129112821235628,
+      "variant": "offset",
+      "velocity": [
+        -0.17923983895205933,
+        -0.04717344069862715
+      ]
+    },
+    {
+      "K_per_pair": 0.03562569269819229,
+      "N": 16,
+      "dt": 0.001,
+      "onset": [
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 28.5,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666676,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.0071507755811094365,
+      "variant": "offset",
+      "velocity": [
+        -0.17984619977754351,
+        -0.046769200148304144
+      ]
+    },
+    {
+      "K_per_pair": 0.035464920128580504,
+      "N": 16,
+      "dt": 0.0005,
+      "onset": [
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 28.5,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666676,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.007129112821235628,
+      "variant": "offset",
+      "velocity": [
+        -0.17923983895205933,
+        -0.04717344069862715
+      ]
+    },
+    {
+      "K_per_pair": 0.03405986460874031,
+      "N": 2,
+      "dt": 0.001,
+      "onset": [
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 2.7,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 1e-8,
+        "meaninertia": 1.7916666666666672,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.006604493796720401,
+      "variant": "margin",
+      "velocity": [
+        -0.17372868346338619,
+        -0.05084754435774246
+      ]
+    },
+    {
+      "K_per_pair": 0.03490871084464407,
+      "N": 2,
+      "dt": 0.0005,
+      "onset": [
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 2.7,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 1e-8,
+        "meaninertia": 1.7916666666666672,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.006937200844360114,
+      "variant": "margin",
+      "velocity": [
+        -0.17710529493352858,
+        -0.04859647004431445
+      ]
+    },
+    {
+      "K_per_pair": 0.03405986460874031,
+      "N": 16,
+      "dt": 0.001,
+      "onset": [
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 28.5,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 1e-8,
+        "meaninertia": 1.7916666666666676,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.006604493796720401,
+      "variant": "margin",
+      "velocity": [
+        -0.17372868346338619,
+        -0.05084754435774246
+      ]
+    },
+    {
+      "K_per_pair": 0.03490871084464407,
+      "N": 16,
+      "dt": 0.0005,
+      "onset": [
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        },
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 0,
+        "extent": 28.5,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 1e-8,
+        "meaninertia": 1.7916666666666676,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.006937200844360114,
+      "variant": "margin",
+      "velocity": [
+        -0.17710529493352858,
+        -0.04859647004431445
+      ]
+    },
+    {
+      "K_per_pair": 0.034059825055623646,
+      "N": 2,
+      "dt": 0.001,
+      "onset": [
+        {
+          "step": 200,
+          "t": 0.20000000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 262144,
+        "extent": 2.7,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666672,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.006604499228864746,
+      "variant": "island-off",
+      "velocity": [
+        -0.17372852252265863,
+        -0.05084765165156101
+      ]
+    },
+    {
+      "K_per_pair": 0.03490867021225131,
+      "N": 2,
+      "dt": 0.0005,
+      "onset": [
+        {
+          "step": 400,
+          "t": 0.20000000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 262144,
+        "extent": 2.7,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666672,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.006937206690568465,
+      "variant": "island-off",
+      "velocity": [
+        -0.17710513684152798,
+        -0.04859657543898167
+      ]
+    },
+    {
+      "K_per_pair": 0.036133865098347456,
+      "N": 16,
+      "dt": 0.001,
+      "onset": [
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        },
+        {
+          "step": 201,
+          "t": 0.20100000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 262144,
+        "extent": 28.5,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666676,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.007321549490245216,
+      "variant": "island-off",
+      "velocity": [
+        -0.1817332188220214,
+        -0.045511187451986235
+      ]
+    },
+    {
+      "K_per_pair": 0.03595373540461333,
+      "N": 16,
+      "dt": 0.0005,
+      "onset": [
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        },
+        {
+          "step": 401,
+          "t": 0.20050000000000015
+        }
+      ],
+      "options": {
+        "disableflags": 262144,
+        "extent": 28.5,
+        "island_supported": true,
+        "iterations": 100,
+        "jacobian": 2,
+        "margin": 0,
+        "meaninertia": 1.7916666666666676,
+        "solver": 2,
+        "tolerance": 1e-8
+      },
+      "penetration": 0.007293870636521649,
+      "variant": "island-off",
+      "velocity": [
+        -0.18106936069050997,
+        -0.04595375953965996
+      ]
+    }
+  ],
+  "timing": [
+    [
+      1.64,
+      61740
+    ],
+    [
+      1.62,
+      61468
+    ]
+  ]
+}

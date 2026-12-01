@@ -204,3 +204,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V.06 screen](evidence/V06-screen.md), [V06-A01](experiments/V06-A01/protocol.md): measured scale and instrumentation cost, explicit CPU reference target; implementation next.
 
 [V06-A01 negative](evidence/V06-A01-review.md) and [V06-B01 diagnostic](experiments/V06-B01/protocol.md): performance reference met; contact scale dependence requires causal diagnosis before closing V.06.
+
+[V06-B01 review](evidence/V06-B01-review.md), [V06-A02](experiments/V06-A02/protocol.md): contact onset diagnosis and explicit impact-only activation band; full scale verification next.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V06-B01-ci-pending",
+  "current_task": "V06-A02-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -286,7 +286,10 @@
     "V06-A01-run",
     "V06-A01-review",
     "V06-B01-preregistration",
-    "V06-B01-implementation"
+    "V06-B01-implementation",
+    "V06-B01-run",
+    "V06-B01-review",
+    "V06-A02-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -318,17 +321,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V06-B01-ci-pending",
-    "plan": "experiments/V06-B01/protocol.md",
-    "deliverable": "exact CI evidence",
-    "acceptance": "C1-C7 and evaluator cap",
-    "on_acceptance": "V06-B01-review"
+    "task": "V06-A02-implementation",
+    "plan": "experiments/V06-A02/protocol.md",
+    "deliverable": "frozen impact margin intervention and unchanged resource benchmark",
+    "acceptance": "C1-C7 against matching isolated reference and original resource signature equality",
+    "on_acceptance": "V06-A02-run"
   },
   "last_change": {
-    "task": "V06-B01-trigger",
-    "parent_commit": "f611d0cc6624e15c9439cb1362d4fe47f169c9cf",
+    "task": "V06-B01-review",
+    "parent_commit": "144a914163cf12f80d858bcb18b4df9efc034791",
     "log": "LOG.md",
-    "note": "Pinned public CPU diagnostic CI requested."
+    "note": "7/7 causal contact onset diagnostic; explicit impact margin intervention A02 preregistered."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1167,6 +1170,75 @@
         "realtime": 2.259051888196716,
         "signature": "89c569510dc44e112702bd76f8c5a1ac6dc6f732733ef151d04e3177b5467ef4"
       }
+    ]
+  },
+  "v06_b01": {
+    "run": 46636708340,
+    "job": 142604997721,
+    "head": "144a914163cf12f80d858bcb18b4df9efc034791",
+    "raw_sha256": "c22c9d5a38cc565362855668c1a001be6e893ee3c9d4a6539fc2657cc31d9efd",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "timing": [
+      [
+        1.64,
+        61740
+      ],
+      [
+        1.62,
+        61468
+      ]
+    ],
+    "contrasts": [
+      {
+        "dt": 0.001,
+        "onset_equal": true,
+        "variant": "offset",
+        "velocity_error": 0
+      },
+      {
+        "dt": 0.001,
+        "onset_equal": true,
+        "variant": "margin",
+        "velocity_error": 0
+      },
+      {
+        "dt": 0.001,
+        "onset_equal": false,
+        "supported": true,
+        "variant": "island-off",
+        "velocity_error": 0.008004696299362762
+      },
+      {
+        "dt": 0.0005,
+        "onset_equal": true,
+        "variant": "offset",
+        "velocity_error": 0
+      },
+      {
+        "dt": 0.0005,
+        "onset_equal": true,
+        "variant": "margin",
+        "velocity_error": 0
+      },
+      {
+        "dt": 0.0005,
+        "onset_equal": false,
+        "supported": true,
+        "variant": "island-off",
+        "velocity_error": 0.003964223848981985
+      }
+    ],
+    "evaluator": [
+      0.02,
+      12972
     ]
   }
 }
