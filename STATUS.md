@@ -1,3 +1,3 @@
 # BodyLab status
 
-D.01–D.06 restricted pass; D06-A01 7/7, physical fracture and finite repair. D.07 involuntary regulation screen next, GD open. No final architecture/integration.
+D07-A01 preregistered: state-triggered repair, schedule/ablation, repeated fracture and basal energy competition. Implementation next, GD open.

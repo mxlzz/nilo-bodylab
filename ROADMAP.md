@@ -162,3 +162,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D.06 screen](evidence/D06-screen.md), [D06-A01](experiments/D06-A01/protocol.md): native fracture and finite repair, preserve pose/clock/ownership and energy; implementation next.
 
 [D06-A01 review](evidence/D06-A01-review.md): physical damage and finite repair accepted in restricted domain; D.07 screen next.
+
+[D.07 screen](evidence/D07-screen.md), [D07-A01](experiments/D07-A01/protocol.md): local involuntary repair and basal competition, implementation next.

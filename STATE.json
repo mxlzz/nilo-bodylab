@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D.07-screen",
+  "current_task": "D07-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -222,7 +222,9 @@
     "D06-A01-implementation",
     "D06-A01-run",
     "D06-A01-review",
-    "D.06"
+    "D.06",
+    "D.07-screen",
+    "D07-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -254,17 +256,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D.07-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Involuntary regulation alternatives and discriminating protocol",
-    "acceptance": "Local causal state-triggered maintenance versus schedule/ablation, finite resources, persistent physical dynamics; no deliberate policy",
-    "on_acceptance": "D.07 experiment"
+    "task": "D07-A01-implementation",
+    "plan": "experiments/D07-A01/protocol.md",
+    "deliverable": "frozen state-triggered repair contrast and evaluator",
+    "acceptance": "match C1-C7 before execution",
+    "on_acceptance": "D07-A01-run"
   },
   "last_change": {
-    "task": "D06-A01-review",
-    "parent_commit": "e0807d51d92b86e2aa1d1b9e60890c94b167788b",
+    "task": "D07-A01-preregistration",
+    "parent_commit": "034a0868e3219d4ceeb602f381e7b7f016f5f989",
     "log": "LOG.md",
-    "note": "7/7; physical damage and finite structural repair restricted pass; D.07 next."
+    "note": "Local defect reaction vs calendar/ablation; basal competition and repeated fracture."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
