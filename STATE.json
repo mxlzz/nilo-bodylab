@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G04-A01-run",
+  "current_task": "G04-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -190,17 +190,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G04-A01-run",
+    "task": "G04-A01-ci-pending",
     "plan": "experiments/G04-A01/protocol.md",
-    "deliverable": "CI raw, replay, verdict and timing",
-    "acceptance": "frozen C1-C7; preserve failures",
+    "deliverable": "preserve raw, replay, verdict, timing and review",
+    "acceptance": "verify exact CI SHA and criteria; preserve failures",
     "on_acceptance": "G04-A01-review"
   },
   "last_change": {
-    "task": "G04-A01-implementation",
-    "parent_commit": "b61843b6c262bee3186792da681ce17a93fb310f",
+    "task": "G04-A01-ci-trigger",
+    "parent_commit": "6aa0b366381c816c309888fdbf9d6f2995bc4eda",
     "log": "LOG.md",
-    "note": "Frozen native tendon contrast and evaluator."
+    "note": "CI requested via workflow push; result pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

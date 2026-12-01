@@ -527,3 +527,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G04-A01: cribado deformable/voxel y preregistro contraste de enlace elástico vs rígido, 5 casos x2 dt, sin ejecución. Base 35a07831abde0dc07f4700062b5e92af9806bd28.
 
 - G04-A01: implementación congelada de contraste de enlace elástico, rígido y controles, evaluador separado; sin ejecución. Base b61843b6c262bee3186792da681ce17a93fb310f.
+
+- G04-A01: workflow público CPU solicitado, ruedas U3 verificadas, checkout exacto, 10s por proceso. Resultado pendiente. Base 6aa0b366381c816c309888fdbf9d6f2995bc4eda.

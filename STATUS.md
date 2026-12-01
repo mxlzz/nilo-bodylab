@@ -1,3 +1,3 @@
 # BodyLab — D003 activa
 
-G04-A01 implementado y congelado; próximo contraste CI con dos resoluciones, controles rígido/sin enlace/reposo. Sin resultado nuevo, integración ni motor definitivo.
+G04-A01 congelado; CI CPU público solicitado, resultado pendiente. Verificar run y recuperar evidencia. GG abierto; sin integración, motor definitivo ni pago.
