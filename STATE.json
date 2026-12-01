@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V.06-screen",
+  "current_task": "V06-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -279,7 +279,9 @@
     "V05-A01-implementation",
     "V05-A01-run",
     "V05-A01-review",
-    "V.05"
+    "V.05",
+    "V.06-screen",
+    "V06-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -311,17 +313,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V.06-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Performance screen and preregistered scale benchmark",
-    "acceptance": "Measured throughput and memory for declared workloads and hardware, correctness checks, distinguish runtime from instrumentation and cost of scaling; no unmeasured PC claim",
-    "on_acceptance": "V.06 experiment"
+    "task": "V06-A01-implementation",
+    "plan": "experiments/V06-A01/protocol.md",
+    "deliverable": "frozen scaling benchmark and timing-separated evaluator",
+    "acceptance": "C1-C7, report target miss without tuning",
+    "on_acceptance": "V06-A01-run"
   },
   "last_change": {
-    "task": "V05-A01-review",
-    "parent_commit": "41ac57924a23a5ad0e1b895a258a17a515f31c4f",
+    "task": "V06-A01-preregistration",
+    "parent_commit": "51285ddc9cc2a91ba8d8cd2cd956518ddf3d6060",
     "log": "LOG.md",
-    "note": "7/7 exact fresh-process checkpoint resume, 48 malformed controls rejected; V.06 next."
+    "note": "CPU scaling benchmark 2–128 bodies, provisional 64-body real-time target, instrumented comparator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage V / GV open; V.01–V.05 restricted pass. Exact fresh-process restart verified. V.06 performance screen next.
+V06-A01 performance benchmark preregistered; 2–128 bodies, CPU target and instrumentation contrast. Implementation next, GV open.
