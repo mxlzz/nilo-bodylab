@@ -563,3 +563,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - GG audit: six machine verdicts reread, all criteria true; structural and functional diversity accepted in restricted domain. Static G08 and abstract G05 limits retained. Stage IV D.01 screen next under D003. Parent ba76c9bb5fcb2b95ed0e03477a0e87875af3a645.
 
 - D01-A01: screen and preregistration, dynamic approach and actual mass/inertia transfer, eight conditions with controls. No execution. Parent 187036c4cdcd6b79e510f88f4b75efbf542000af.
+
+- D01-A01 implementation frozen; no execution. Parent 9a9bef4801f8628841243a3762d43e6f76b420f2.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D01-A01-implementation",
+  "current_task": "D01-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -184,7 +184,8 @@
     "G.08",
     "GG",
     "D.01-screen",
-    "D01-A01-preregistration"
+    "D01-A01-preregistration",
+    "D01-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -216,17 +217,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D01-A01-implementation",
+    "task": "D01-A01-run",
     "plan": "experiments/D01-A01/protocol.md",
-    "deliverable": "frozen physical incorporation bank and evaluator",
-    "acceptance": "matches C1-C7 prior to execution",
-    "on_acceptance": "D01-A01-run"
+    "deliverable": "CI raw replay verdict and cost",
+    "acceptance": "C1-C7 frozen",
+    "on_acceptance": "D01-A01-review"
   },
   "last_change": {
-    "task": "D01-A01-preregistration",
-    "parent_commit": "187036c4cdcd6b79e510f88f4b75efbf542000af",
+    "task": "D01-A01-implementation",
+    "parent_commit": "9a9bef4801f8628841243a3762d43e6f76b420f2",
     "log": "LOG.md",
-    "note": "Dynamic approach and actual ownership/material transfer, explicit mechanical changes, preregistered."
+    "note": "Frozen native approach, conservative reconstruction, separate manual evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

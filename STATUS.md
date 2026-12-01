@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage IV / GD open. D01-A01 preregistered: physical approach, conservative material incorporation/transform, continuing time; implementation next. No new execution, integration or final architecture.
+D01-A01 implemented and frozen; next public CPU contrast, no result yet. GD open.
