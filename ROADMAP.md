@@ -164,3 +164,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D06-A01 review](evidence/D06-A01-review.md): physical damage and finite repair accepted in restricted domain; D.07 screen next.
 
 [D.07 screen](evidence/D07-screen.md), [D07-A01](experiments/D07-A01/protocol.md): local involuntary repair and basal competition, implementation next.
+
+[D07-A01 review](evidence/D07-A01-review.md): local involuntary repair accepted in restricted domain; fast/ scarce negative preserved. D.08 aging/viability/death screen next.

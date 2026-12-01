@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D07-A01-ci-pending",
+  "current_task": "D.08-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -225,7 +225,10 @@
     "D.06",
     "D.07-screen",
     "D07-A01-preregistration",
-    "D07-A01-implementation"
+    "D07-A01-implementation",
+    "D07-A01-run",
+    "D07-A01-review",
+    "D.07"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -257,17 +260,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D07-A01-ci-pending",
-    "plan": "experiments/D07-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "D07-A01-review"
+    "task": "D.08-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Aging, recoverability and operational integral death screen/protocol",
+    "acceptance": "Explicit loss of jointly necessary automaintenance operations, physical/energy/material causes, recovery controls and invariant irreversibility under admitted operations; no arbitrary death flag",
+    "on_acceptance": "D.08 experiment"
   },
   "last_change": {
-    "task": "D07-A01-trigger",
-    "parent_commit": "72b679b7b86836daf04fffe5a368ce903c8a9c08",
+    "task": "D07-A01-review",
+    "parent_commit": "1286f52d581dc1428444ef9e078d6b1944b3722e",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested."
+    "note": "7/7; state-triggered physical repair and negative scarce-resource result; D.08 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -616,5 +619,25 @@
       0.23
     ],
     "maxrss_KiB": 57100
+  },
+  "d07_a01": {
+    "run": 46565842631,
+    "job": 142364433256,
+    "head": "1286f52d581dc1428444ef9e078d6b1944b3722e",
+    "raw_sha256": "3450ad28277a7f9311b57733ed16fd2a1afccea1546f9b7c023935a992a89977",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.37,
+      0.38
+    ],
+    "maxrss_KiB": 57544
   }
 }
