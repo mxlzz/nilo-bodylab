@@ -210,10 +210,10 @@
     "on_acceptance": "G07-A01-review"
   },
   "last_change": {
-    "task": "G07-A01-implementation",
-    "parent_commit": "d9d195fceb5ae744edd61929904886ba3f5a46c8",
+    "task": "G07-A01-static-correction",
+    "parent_commit": "32b18b0c16a497be2903b083f76f52d7ac1d5949",
     "log": "LOG.md",
-    "note": "Frozen graph compiler, fixture and separate evaluator."
+    "note": "Before execution: cast impulse direction to float before in-place normalization; no protocol/fixture/criterion change."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

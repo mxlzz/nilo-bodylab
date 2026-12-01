@@ -17,7 +17,7 @@ def valid(id,graph):
     before=json.dumps(graph,sort_keys=True)
     m,d,nodes,groups,mapping,es=c.compile_graph(graph)
     initial=snap(m,d,nodes,groups,es)
-    a,b=graph['pulse'];axis=np.array(nodes[b]['p'])-nodes[a]['p'];axis/=np.linalg.norm(axis)
+    a,b=graph['pulse'];axis=np.array(nodes[b]['p'],dtype=float)-nodes[a]['p'];axis/=np.linalg.norm(axis)
     J=np.zeros((len(groups),3))
     for n,force in ((a,-axis),(b,axis)):
         i=mapping[n];J[i,:2]+=force;J[i,2]+=cross(np.array(nodes[n]['p'])-d.xipos[i+1,:2],force)
