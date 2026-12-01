@@ -645,3 +645,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D09-A01 implementation frozen; D01 and G07 native primitives reused; no execution. Parent 1dcaf3d1bb5037f12fc936b9f4e0e3790dc36d09.
 
 - D09-A01 CI trigger; exact revision, pinned wheels, 10s/process and replay/evaluator cap. Parent 180403ec1407691ebe549ed89b0a9b79c9f69fef.
+
+- D09-A01 CI 46578420162/job 142406622484, 7/7, 22 trajectories/22 replay, .98/.96s, 58460KiB; evaluator .04s. Raw/review preserved. GD audit pending. Base 6ba1986d5e96c6d02d922a0873df7a11c5cf63ce.

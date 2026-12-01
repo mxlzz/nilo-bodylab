@@ -174,3 +174,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D08-A01a review](evidence/D08-A01a-review.md): joint renewal and structural trap accepted in bounded abstract domain; original C5 false preserved. D.09 common runtime contrast and GD audit next.
 
 [D.09 screen](evidence/D09-screen.md), [D09-A01](experiments/D09-A01/protocol.md): common moving body and joint physiological ledger; implementation next, GD pending.
+
+[D09-A01 review](evidence/D09-A01-review.md): common persistent moving body and physiological ledger restricted acceptance; GD audit pending.

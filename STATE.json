@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D09-A01-ci-pending",
+  "current_task": "GD-audit",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -241,7 +241,10 @@
     "D.08",
     "D.09-screen",
     "D09-A01-preregistration",
-    "D09-A01-implementation"
+    "D09-A01-implementation",
+    "D09-A01-run",
+    "D09-A01-review",
+    "D.09"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -270,20 +273,20 @@
     "audits/GU5.md",
     "audits/GG.md"
   ],
-  "pending_audit": null,
+  "pending_audit": "GD",
   "blocked_by": [],
   "next_action": {
-    "task": "D09-A01-ci-pending",
-    "plan": "experiments/D09-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7 and evaluator cap",
-    "on_acceptance": "D09-A01-review"
+    "task": "GD-audit",
+    "plan": "ROADMAP.md",
+    "deliverable": "Stage IV gate audit",
+    "acceptance": "Review D01–D09 evidence, corrected failure, common runtime limits, conditional gate and next-stage requirements",
+    "on_acceptance": "V.01-screen"
   },
   "last_change": {
-    "task": "D09-A01-trigger",
-    "parent_commit": "180403ec1407691ebe549ed89b0a9b79c9f69fef",
+    "task": "D09-A01-review",
+    "parent_commit": "6ba1986d5e96c6d02d922a0873df7a11c5cf63ce",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested."
+    "note": "7/7 common moving body contrast; D.09 restricted acceptance; GD audit pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -713,6 +716,30 @@
     "compare": [
       0.02,
       12268
+    ]
+  },
+  "d09_a01": {
+    "run": 46578420162,
+    "job": 142406622484,
+    "head": "6ba1986d5e96c6d02d922a0873df7a11c5cf63ce",
+    "raw_sha256": "e614cf628981019c079cd814d9046afd2a57dc491fb552868a2217462febbb63",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.98,
+      0.96
+    ],
+    "maxrss_KiB": 58460,
+    "evaluator": [
+      0.04,
+      15024
     ]
   }
 }
