@@ -609,3 +609,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D05-A01 CI trigger; exact revision, pinned wheels, 10s/process and replay. Parent 24b2d93354f95aa0903ebfcc1d4a312f7e9c11aa.
 
 - D05-A01 CI 46564855978/job 142361173178, 7/7, 26 trajectories/26 replay, .67s and 56296KiB; raw/review preserved. D.06 next. Base 03595cf74e9254cb35a37fbb12def76239ba0f84.
+
+- D06-A01 screen/preregistration: measured elastic damage, mechanical disconnection, finite local repair, controls. No execution. Parent a6e14e70e0f67aee746d75d70fcec2e0a708d81d.

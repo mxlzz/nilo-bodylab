@@ -158,3 +158,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D.05 screen](evidence/D05-screen.md), [D05-A01](experiments/D05-A01/protocol.md): bounded native range, limited observation/command and resource-limited force pair. Implementation next.
 
 [D05-A01 review](evidence/D05-A01-review.md): physical sensory boundary and paid actuation accepted in restricted domain; D.06 screen next.
+
+[D.06 screen](evidence/D06-screen.md), [D06-A01](experiments/D06-A01/protocol.md): native fracture and finite repair, preserve pose/clock/ownership and energy; implementation next.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D.06-screen",
+  "current_task": "D06-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -216,7 +216,9 @@
     "D05-A01-implementation",
     "D05-A01-run",
     "D05-A01-review",
-    "D.05"
+    "D.05",
+    "D.06-screen",
+    "D06-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -248,17 +250,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D.06-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Physical maintenance/damage/recovery alternatives and discriminating protocol",
-    "acceptance": "Causal finite structural damage, material/energy-conserving repair and functional recovery controls; no state reset",
-    "on_acceptance": "D.06 experiment"
+    "task": "D06-A01-implementation",
+    "plan": "experiments/D06-A01/protocol.md",
+    "deliverable": "frozen physical damage and repair contrast",
+    "acceptance": "match C1-C7 before execution",
+    "on_acceptance": "D06-A01-run"
   },
   "last_change": {
-    "task": "D05-A01-review",
-    "parent_commit": "03595cf74e9254cb35a37fbb12def76239ba0f84",
+    "task": "D06-A01-preregistration",
+    "parent_commit": "a6e14e70e0f67aee746d75d70fcec2e0a708d81d",
     "log": "LOG.md",
-    "note": "7/7; graph-local finite sensory boundary and paid actuation restricted acceptance; D.06 next."
+    "note": "Measured elastic threshold, physical detachment/reconnection, finite reach and precursor/energy."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
