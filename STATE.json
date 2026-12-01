@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V06-A02-run",
+  "current_task": "V06-A02-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -322,17 +322,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V06-A02-run",
+    "task": "V06-A02-ci-pending",
     "plan": "experiments/V06-A02/protocol.md",
     "deliverable": "exact full scale CI evidence",
-    "acceptance": "C1-C7 and original resource signature identity",
+    "acceptance": "C1-C7 and evaluator cap",
     "on_acceptance": "V06-A02-review"
   },
   "last_change": {
-    "task": "V06-A02-implementation",
-    "parent_commit": "ca4330195abac6107e305d8e273fa02bba61db22",
+    "task": "V06-A02-trigger",
+    "parent_commit": "a760c7d0c3b7b0d4a99197dab2ac994df5acd618",
     "log": "LOG.md",
-    "note": "Frozen single impact margin change, exact same resource code and matching isolated reference."
+    "note": "Pinned public CPU corrected benchmark requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
