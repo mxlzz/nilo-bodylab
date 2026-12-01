@@ -217,3 +217,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [T.01 screen](evidence/T01-screen.md), [T01-A01](experiments/T01-A01/protocol.md): common contact/uptake contrast, conditional sequence; implementation next. T.01 open.
 
 [T01-A01 original negative](evidence/T01-A01-review.md), [T01-B01](experiments/T01-B01/protocol.md): global margin/gap intervention diagnostic, no acceptance or relaxed threshold.
+
+[T01-B01 review](evidence/T01-B01-review.md), [T01-A02](experiments/T01-A02/protocol.md): full joint acceptance and historical scale regression; no threshold change, T.01 open.

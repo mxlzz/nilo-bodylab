@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-B01-review",
+  "current_task": "T01-A02-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -305,7 +305,10 @@
     "T01-A01-review",
     "T01-B01-preregistration",
     "T01-B01-implementation",
-    "T01-B01-ci-trigger"
+    "T01-B01-ci-trigger",
+    "T01-B01-run",
+    "T01-B01-review",
+    "T01-A02-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -339,17 +342,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-B01-review",
-    "plan": "experiments/T01-B01/protocol.md",
-    "deliverable": "Read diagnostic CI results and preserve evidence",
-    "acceptance": "Frozen criteria, exact original hash, raw/replay and evaluator resource cap; select only verified candidate",
-    "on_acceptance": "T01-A02-preregistration"
+    "task": "T01-A02-implementation",
+    "plan": "experiments/T01-A02/protocol.md",
+    "deliverable": "Frozen full joint and historical scale contrast adapter/evaluator",
+    "acceptance": "Same source and geometry, three global parameter pairs, original thresholds",
+    "on_acceptance": "T01-A02-run"
   },
   "last_change": {
-    "task": "T01-B01-ci-trigger",
-    "parent_commit": "86c9115cb0d5b207f36060fc596cf5ba0b2c9938",
+    "task": "T01-B01-review/T01-A02-preregistration",
+    "parent_commit": "c8e1a5ac80c1a7da8982640958352e22bb9d5b55",
     "log": "LOG.md",
-    "note": "CPU CI trigger, pending result; no acceptance"
+    "note": "7/7 diagnostic, zero candidates restore joint subset; full scale guard plus tiny activation candidate preregistered"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1488,5 +1491,34 @@
     ],
     "maxrss_KiB": 57440,
     "evaluator_s": 0.04
+  },
+  "t01_b01": {
+    "run": 46642412324,
+    "job": 142624714137,
+    "head": "c8e1a5ac80c1a7da8982640958352e22bb9d5b55",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "candidates": [
+      "zero",
+      "detection"
+    ],
+    "raw_sha256": "2c9ec9eac5173e15e1acd58516fad1905661b44d9d91e2e76c7b2fc3a8343e5f",
+    "original_hash": "4e8480a75d158692a95de4986745e3b789f9bbb4cf5d5349f4a1eeee534a8b9a",
+    "elapsed_s": [
+      6.19,
+      6.14
+    ],
+    "maxrss_KiB": 61616,
+    "evaluator": [
+      0.1,
+      36172
+    ]
   }
 }

@@ -1,0 +1,5938 @@
+{
+  "candidates": [
+    "zero",
+    "detection"
+  ],
+  "cases": [
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "AP",
+                  "AC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "AP": {
+                "geometric": 4.9469716101313566e-9,
+                "native": 4.9469716101313566e-9
+              }
+            },
+            "relative_speed": {
+              "AP": 3.443630376132045e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "AP": false
+            }
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": -1.1102230246251565e-16,
+                "native": -1.1102230246251565e-16
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 4.9469716101313566e-9,
+                "native": 4.9469716101313566e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.443630366278816e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "impulse": [
+        [
+          -6.913243389822803e-7,
+          0
+        ],
+        [
+          6.913243550031721e-7,
+          0
+        ],
+        [
+          -1.6020891759871575e-14,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "AP",
+            "donor"
+          ]
+        },
+        {
+          "dist": 0,
+          "efc_address": 1,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        -0.00008159153866547012,
+        0,
+        0,
+        0.00008159153866547012,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 3.951293692239233e-8,
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "AP",
+                  "AC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "AP": {
+                "geometric": 4.806872122564698e-9,
+                "native": 4.806872122564698e-9
+              }
+            },
+            "relative_speed": {
+              "AP": 3.4245049852776877e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "AP": false
+            }
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": -1.1102230246251565e-16,
+                "native": -1.1102230246251565e-16
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 4.806872122564698e-9,
+                "native": 4.806872122564698e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.424504986943022e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "impulse": [
+        [
+          -6.884722791714275e-7,
+          0
+        ],
+        [
+          6.8847228022798e-7,
+          0
+        ],
+        [
+          -1.0565525067461662e-15,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "AP",
+            "donor"
+          ]
+        },
+        {
+          "dist": 0,
+          "efc_address": 1,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        -0.00008159153866547012,
+        0,
+        0,
+        0.00008159153866547012,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 3.922964364466708e-8,
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.305710426561916e-9,
+                "native": 5.305710426561916e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.5431473298761227e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "impulse": [
+        [
+          -0.37439142353440485,
+          4.993419995860707e-8
+        ],
+        [
+          0.37439142353440485,
+          -2.4071905618270614e-7
+        ],
+        [
+          0,
+          1.9078485622409898e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.133688301376766e-10,
+      "maxP": 6.661338147750987e-16,
+      "maxfree": 0.0716686102767277,
+      "maxpen": 0.0033101047990024,
+      "onset": 0,
+      "peak": 32.66790753752671,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.156736593292521e-9,
+                "native": 5.156736593292521e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.527263622119929e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "impulse": [
+        [
+          -0.3762596991464664,
+          4.9992266214660596e-8
+        ],
+        [
+          0.3762596991464664,
+          -2.3992184586727245e-7
+        ],
+        [
+          0,
+          1.899295796526117e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 4.329554888905561e-10,
+      "maxP": 1.1102230246252828e-16,
+      "maxfree": 0.07186612530223314,
+      "maxpen": 0.0034758890108959606,
+      "onset": 0,
+      "peak": 32.66790753752671,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.305710426561916e-9,
+                "native": 5.305710426561916e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.5431473298761227e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "stationary",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1.9078485622409898e-7
+        ],
+        [
+          0,
+          1.9078485622409898e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.293955920339377e-23,
+      "maxP": 1.3234889800848443e-23,
+      "maxfree": 1.1351213757837542e-7,
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.156736593292521e-9,
+                "native": 5.156736593292521e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.527263622119929e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "stationary",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1.899295796526117e-7
+        ],
+        [
+          0,
+          1.899295796526117e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.293955920339377e-23,
+      "maxP": 1.6543612251060553e-24,
+      "maxfree": 1.1293586055227678e-7,
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.305710426561916e-9,
+                "native": 5.305710426561916e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.5431473298761227e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "masked",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1.9078485622409898e-7
+        ],
+        [
+          0,
+          1.9078485622409898e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.293955920339377e-23,
+      "maxP": 1.3234889800848443e-23,
+      "maxfree": 1.1351213757837542e-7,
+      "maxpen": 0.0999999999999851,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.156736593292521e-9,
+                "native": 5.156736593292521e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.527263622119929e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "masked",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1.899295796526117e-7
+        ],
+        [
+          0,
+          1.899295796526117e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.293955920339377e-23,
+      "maxP": 1.6543612251060553e-24,
+      "maxfree": 1.1293586055227678e-7,
+      "maxpen": 0.09999999999997977,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0.19999999999999996,
+                "native": 0.19999999999999996
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "impulse": [
+        [
+          -0.3743914235344901,
+          0
+        ],
+        [
+          0.3743914235344901,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 4.440892098500626e-16,
+      "maxfree": 0.07166861027674393,
+      "maxpen": 0.00331010479900673,
+      "onset": 0.4000000000000003,
+      "peak": 32.667907537538106,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0.19999999999999996,
+                "native": 0.19999999999999996
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "impulse": [
+        [
+          -0.37625969914655016,
+          0
+        ],
+        [
+          0.37625969914655016,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 0.07186612530225389,
+      "maxpen": 0.003475889010900235,
+      "onset": 0.4000000000000003,
+      "peak": 32.667907537538106,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "positive"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          2,
+          6
+        ],
+        "B": [
+          1,
+          3
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "AP",
+                  "AC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "AP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "AP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "AP": true
+            }
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "impulse": [
+        [
+          -3.48751498594163e-14,
+          0
+        ],
+        [
+          3.9857314125047205e-14,
+          0
+        ],
+        [
+          -4.9821642656309e-15,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "AP",
+            "donor"
+          ]
+        },
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 2.220446049250313e-16,
+      "maxpen": 5.551115123125783e-17,
+      "onset": null,
+      "peak": 1.2455410664077248e-12,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 0,
+        "x": 0,
+        "z": 3
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          2,
+          6
+        ],
+        "B": [
+          1,
+          3
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "AP",
+                  "AC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "AP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "AP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "AP": true
+            }
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "impulse": [
+        [
+          -3.425237932621243e-14,
+          0
+        ],
+        [
+          3.798900252543559e-14,
+          0
+        ],
+        [
+          -3.7366231992231745e-15,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "AP",
+            "donor"
+          ]
+        },
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 2.220446049250313e-16,
+      "maxpen": 5.551115123125783e-17,
+      "onset": null,
+      "peak": 1.2455410664077248e-12,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 0,
+        "x": 0,
+        "z": 3
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 30
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          20,
+          30
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "impulse": [
+        [
+          -0.3743912495031458,
+          0
+        ],
+        [
+          0.3743912495031458,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 6.661338147750939e-16,
+      "maxfree": 0.07166857406949076,
+      "maxpen": 0.0033101106168417216,
+      "onset": 0.4000000000000003,
+      "peak": 32.66787658802214,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 40,
+        "x": 40,
+        "z": 20
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 30
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          20,
+          30
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "impulse": [
+        [
+          -0.3762595233656875,
+          0
+        ],
+        [
+          0.3762595233656875,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 0.07186608889219226,
+      "maxpen": 0.0034758948473146423,
+      "onset": 0.4000000000000003,
+      "peak": 32.66787658802214,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 40,
+        "x": 40,
+        "z": 20
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 60
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          30,
+          30
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "id": "stationary",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 0,
+      "maxpen": 0,
+      "onset": null,
+      "peak": 0,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 30,
+        "x": 30,
+        "z": 30
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 60
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          30,
+          30
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "id": "stationary",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 0,
+      "maxpen": 0,
+      "onset": null,
+      "peak": 0,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 30,
+        "x": 30,
+        "z": 30
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 60
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          30,
+          30
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "id": "masked",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 0,
+      "maxpen": 0.10000000000000026,
+      "onset": null,
+      "peak": 0,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 30,
+        "x": 30,
+        "z": 30
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 60
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          30,
+          30
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "id": "masked",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 0,
+      "maxpen": 0.0999999999999947,
+      "onset": null,
+      "peak": 0,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 30,
+        "x": 30,
+        "z": 30
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0.19999999999999996,
+                "native": 0.19999999999999996
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "impulse": [
+        [
+          -0.3743912495031458,
+          0
+        ],
+        [
+          0.3743912495031458,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 6.661338147750939e-16,
+      "maxfree": 0.07166857406949076,
+      "maxpen": 0.0033101106168417216,
+      "onset": 0.4000000000000003,
+      "peak": 32.66787658802214,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0.19999999999999996,
+                "native": 0.19999999999999996
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "impulse": [
+        [
+          -0.3762595233656875,
+          0
+        ],
+        [
+          0.3762595233656875,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 0.07186608889219226,
+      "maxpen": 0.0034758948473146423,
+      "onset": 0.4000000000000003,
+      "peak": 32.66787658802214,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "zero"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          2,
+          6
+        ],
+        "B": [
+          1,
+          3
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "AP",
+                  "AC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "AP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "AP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "AP": true
+            }
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "impulse": [
+        [
+          -3.48751498594163e-14,
+          0
+        ],
+        [
+          3.9857314125047205e-14,
+          0
+        ],
+        [
+          -4.9821642656309e-15,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "AP",
+            "donor"
+          ]
+        },
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 2.220446049250313e-16,
+      "maxpen": 5.551115123125783e-17,
+      "onset": null,
+      "peak": 1.2455410664077248e-12,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 0,
+        "x": 0,
+        "z": 3
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          2,
+          6
+        ],
+        "B": [
+          1,
+          3
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "AP",
+                  "AC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "AP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "AP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "AP": true
+            }
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "impulse": [
+        [
+          -3.425237932621243e-14,
+          0
+        ],
+        [
+          3.798900252543559e-14,
+          0
+        ],
+        [
+          -3.7366231992231745e-15,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "AP",
+            "donor"
+          ]
+        },
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 2.220446049250313e-16,
+      "maxpen": 5.551115123125783e-17,
+      "onset": null,
+      "peak": 1.2455410664077248e-12,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 0,
+        "x": 0,
+        "z": 3
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 30
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          20,
+          30
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "impulse": [
+        [
+          -0.3743912495031458,
+          0
+        ],
+        [
+          0.3743912495031458,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 6.661338147750939e-16,
+      "maxfree": 0.07166857406949076,
+      "maxpen": 0.0033101106168417216,
+      "onset": 0.4000000000000003,
+      "peak": 32.66787658802214,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 40,
+        "x": 40,
+        "z": 20
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 30
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          20,
+          30
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "impulse": [
+        [
+          -0.3762595233656875,
+          0
+        ],
+        [
+          0.3762595233656875,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 0.07186608889219226,
+      "maxpen": 0.0034758948473146423,
+      "onset": 0.4000000000000003,
+      "peak": 32.66787658802214,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 40,
+        "x": 40,
+        "z": 20
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 60
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          30,
+          30
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "id": "stationary",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 0,
+      "maxpen": 0,
+      "onset": null,
+      "peak": 0,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 30,
+        "x": 30,
+        "z": 30
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 60
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          30,
+          30
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "id": "stationary",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 0,
+      "maxpen": 0,
+      "onset": null,
+      "peak": 0,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 30,
+        "x": 30,
+        "z": 30
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 60
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          30,
+          30
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "id": "masked",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 0,
+      "maxpen": 0.10000000000000026,
+      "onset": null,
+      "peak": 0,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 30,
+        "x": 30,
+        "z": 30
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 60
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          30,
+          30
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0,
+                "native": 0
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": true
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "id": "masked",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": -1,
+          "includemargin": 0,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 0,
+      "maxfree": 0,
+      "maxpen": 0.0999999999999947,
+      "onset": null,
+      "peak": 0,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 30,
+        "x": 30,
+        "z": 30
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0.19999999999999996,
+                "native": 0.19999999999999996
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "impulse": [
+        [
+          -0.3743912495031458,
+          0
+        ],
+        [
+          0.3743912495031458,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 6.661338147750939e-16,
+      "maxfree": 0.07166857406949076,
+      "maxpen": 0.0033101106168417216,
+      "onset": 0.4000000000000003,
+      "peak": 32.66787658802214,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0.19999999999999996,
+                "native": 0.19999999999999996
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "impulse": [
+        [
+          -0.3762595233656875,
+          0
+        ],
+        [
+          0.3762595233656875,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 0.07186608889219226,
+      "maxpen": 0.0034758948473146423,
+      "onset": 0.4000000000000003,
+      "peak": 32.66787658802214,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "detection"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "AP",
+                  "AC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "AP": {
+                "geometric": 4.9469716101313566e-9,
+                "native": 4.9469716101313566e-9
+              }
+            },
+            "relative_speed": {
+              "AP": 3.443630376132045e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "AP": false
+            }
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": -1.1102230246251565e-16,
+                "native": -1.1102230246251565e-16
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 4.9469716101313566e-9,
+                "native": 4.9469716101313566e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.443630366278816e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "impulse": [
+        [
+          -6.913243389822803e-7,
+          0
+        ],
+        [
+          6.913243550031721e-7,
+          0
+        ],
+        [
+          -1.6020891759871575e-14,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "AP",
+            "donor"
+          ]
+        },
+        {
+          "dist": 0,
+          "efc_address": 1,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        -0.00008159153866547012,
+        0,
+        0,
+        0.00008159153866547012,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 3.951293692239233e-8,
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "AP",
+                  "AC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "AP": {
+                "geometric": 4.806872122564698e-9,
+                "native": 4.806872122564698e-9
+              }
+            },
+            "relative_speed": {
+              "AP": 3.4245049852776877e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "AP": false
+            }
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": -1.1102230246251565e-16,
+                "native": -1.1102230246251565e-16
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 4.806872122564698e-9,
+                "native": 4.806872122564698e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.424504986943022e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "impulse": [
+        [
+          -6.884722791714275e-7,
+          0
+        ],
+        [
+          6.8847228022798e-7,
+          0
+        ],
+        [
+          -1.0565525067461662e-15,
+          0
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "AP",
+            "donor"
+          ]
+        },
+        {
+          "dist": 0,
+          "efc_address": 1,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        -0.00008159153866547012,
+        0,
+        0,
+        0.00008159153866547012,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 3.922964364466708e-8,
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.305710426561916e-9,
+                "native": 5.305710426561916e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.5431473298761227e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "impulse": [
+        [
+          -0.37439142353440485,
+          4.993419995860707e-8
+        ],
+        [
+          0.37439142353440485,
+          -2.4071905618270614e-7
+        ],
+        [
+          0,
+          1.9078485622409898e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.133688301376766e-10,
+      "maxP": 6.661338147750987e-16,
+      "maxfree": 0.0716686102767277,
+      "maxpen": 0.0033101047990024,
+      "onset": 0,
+      "peak": 32.66790753752671,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.156736593292521e-9,
+                "native": 5.156736593292521e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.527263622119929e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "impulse": [
+        [
+          -0.3762596991464664,
+          4.9992266214660596e-8
+        ],
+        [
+          0.3762596991464664,
+          -2.3992184586727245e-7
+        ],
+        [
+          0,
+          1.899295796526117e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 4.329554888905561e-10,
+      "maxP": 1.1102230246252828e-16,
+      "maxfree": 0.07186612530223314,
+      "maxpen": 0.0034758890108959606,
+      "onset": 0,
+      "peak": 32.66790753752671,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.305710426561916e-9,
+                "native": 5.305710426561916e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.5431473298761227e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "stationary",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1.9078485622409898e-7
+        ],
+        [
+          0,
+          1.9078485622409898e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.293955920339377e-23,
+      "maxP": 1.3234889800848443e-23,
+      "maxfree": 1.1351213757837542e-7,
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.156736593292521e-9,
+                "native": 5.156736593292521e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.527263622119929e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "stationary",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1.899295796526117e-7
+        ],
+        [
+          0,
+          1.899295796526117e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.293955920339377e-23,
+      "maxP": 1.6543612251060553e-24,
+      "maxfree": 1.1293586055227678e-7,
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.305710426561916e-9,
+                "native": 5.305710426561916e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.5431473298761227e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "masked",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1.9078485622409898e-7
+        ],
+        [
+          0,
+          1.9078485622409898e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.293955920339377e-23,
+      "maxP": 1.3234889800848443e-23,
+      "maxfree": 1.1351213757837542e-7,
+      "maxpen": 0.0999999999999851,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 5.156736593292521e-9,
+                "native": 5.156736593292521e-9
+              }
+            },
+            "relative_speed": {
+              "BP": 3.527263622119929e-7
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "masked",
+      "impulse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1.899295796526117e-7
+        ],
+        [
+          0,
+          1.899295796526117e-7
+        ]
+      ],
+      "initial_contacts": [
+        {
+          "dist": 0,
+          "efc_address": 0,
+          "includemargin": 2e-8,
+          "names": [
+            "BP",
+            "donor"
+          ]
+        }
+      ],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        -0.000025332856761657758,
+        0.0000063332141904144395,
+        0,
+        0.000025332856761657758,
+        0
+      ],
+      "maxL": 5.293955920339377e-23,
+      "maxP": 1.6543612251060553e-24,
+      "maxfree": 1.1293586055227678e-7,
+      "maxpen": 0.09999999999997977,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0.19999999999999996,
+                "native": 0.19999999999999996
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "impulse": [
+        [
+          -0.3743914235344901,
+          0
+        ],
+        [
+          0.3743914235344901,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 4.440892098500626e-16,
+      "maxfree": 0.07166861027674393,
+      "maxpen": 0.00331010479900673,
+      "onset": 0.4000000000000003,
+      "peak": 32.667907537538106,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "both"
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "first": [
+        {
+          "geometry": {
+            "links": [],
+            "ports": {},
+            "relative_speed": {}
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {}
+          },
+          "owner": "A"
+        },
+        {
+          "geometry": {
+            "links": [
+              {
+                "edge": [
+                  "BP",
+                  "BC"
+                ],
+                "geometric": 0,
+                "native": 0
+              }
+            ],
+            "ports": {
+              "BP": {
+                "geometric": 0.19999999999999996,
+                "native": 0.19999999999999996
+              }
+            },
+            "relative_speed": {
+              "BP": 0
+            }
+          },
+          "obs": {
+            "reserve_J": 0,
+            "touch": {
+              "BP": false
+            }
+          },
+          "owner": "B"
+        }
+      ],
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "impulse": [
+        [
+          -0.37625969914655016,
+          0
+        ],
+        [
+          0.37625969914655016,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "initial_contacts": [],
+      "initial_force": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "maxL": 0,
+      "maxP": 1.1102230246251565e-16,
+      "maxfree": 0.07186612530225389,
+      "maxpen": 0.003475889010900235,
+      "onset": 0.4000000000000003,
+      "peak": 32.667907537538106,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      },
+      "variant": "both"
+    }
+  ],
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "original_hash": "4e8480a75d158692a95de4986745e3b789f9bbb4cf5d5349f4a1eeee534a8b9a"
+}

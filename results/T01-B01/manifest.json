@@ -1,0 +1,29 @@
+{
+  "run": 46642412324,
+  "job": 142624714137,
+  "head": "c8e1a5ac80c1a7da8982640958352e22bb9d5b55",
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "candidates": [
+    "zero",
+    "detection"
+  ],
+  "raw_sha256": "2c9ec9eac5173e15e1acd58516fad1905661b44d9d91e2e76c7b2fc3a8343e5f",
+  "original_hash": "4e8480a75d158692a95de4986745e3b789f9bbb4cf5d5349f4a1eeee534a8b9a",
+  "elapsed_s": [
+    6.19,
+    6.14
+  ],
+  "maxrss_KiB": 61616,
+  "evaluator": [
+    0.1,
+    36172
+  ]
+}
