@@ -675,3 +675,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-01 V03-A01 screen/preregistration, native shared collision contrast; no execution. Parent 17a9f33535981172b852c60fcc2b7b2df3c0651a.
 
 - V03-A01 frozen implementation, no execution. Parent a8cd07b6040a22c8de72f70406a6b98f749a55c5.
+
+- V03-A01 CI trigger, pinned wheels and replay. Parent ce99618e6789be3e8a29975248bb1baba4fbfb90.

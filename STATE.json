@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V03-A01-run",
+  "current_task": "V03-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -296,17 +296,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V03-A01-run",
+    "task": "V03-A01-ci-pending",
     "plan": "experiments/V03-A01/protocol.md",
-    "deliverable": "exact CI contrast",
-    "acceptance": "C1-C7",
+    "deliverable": "exact CI evidence",
+    "acceptance": "C1-C7 and evaluator cap",
     "on_acceptance": "V03-A01-review"
   },
   "last_change": {
-    "task": "V03-A01-implementation",
-    "parent_commit": "a8cd07b6040a22c8de72f70406a6b98f749a55c5",
+    "task": "V03-A01-trigger",
+    "parent_commit": "ce99618e6789be3e8a29975248bb1baba4fbfb90",
     "log": "LOG.md",
-    "note": "Frozen shared scene and analytical/ledger evaluator."
+    "note": "Pinned CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
