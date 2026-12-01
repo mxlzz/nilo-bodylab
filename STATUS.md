@@ -1,3 +1,3 @@
 # BodyLab — D003 activa
 
-G.03–G.05 cerradas en sus dominios restringidos. G.06: representación provisional grafo de componentes materiales con enlaces rígidos/elásticos, adapter histórico no definitivo. G.07 generador próximo, GG abierto; X2 diferida no bloqueante, sin integración.
+G.06 selección provisional. G07-A01 preregistrado: compilador genérico, grafos rígido/elástico/mixto, reservado e inválidos; próximo implementación. GG abierto; no diversidad fisiológica demostrada ni integración.
