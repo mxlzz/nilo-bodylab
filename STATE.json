@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V06-A01-run",
+  "current_task": "V06-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -314,17 +314,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V06-A01-run",
+    "task": "V06-A01-ci-pending",
     "plan": "experiments/V06-A01/protocol.md",
-    "deliverable": "exact measured CPU scaling and correctness verdict",
-    "acceptance": "C1-C7, preserve target miss",
+    "deliverable": "exact measured CI evidence",
+    "acceptance": "C1-C7 and evaluator cap; preserve negative target outcome",
     "on_acceptance": "V06-A01-review"
   },
   "last_change": {
-    "task": "V06-A01-implementation",
-    "parent_commit": "2ee2cb5951a7287cc25dcdde397d9298a39db1a6",
+    "task": "V06-A01-trigger",
+    "parent_commit": "0a9486849fcce9d5f7563198bc65652027631254",
     "log": "LOG.md",
-    "note": "Frozen native resource/impact scale workload and separate timing evaluator."
+    "note": "Pinned public CPU scaling CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

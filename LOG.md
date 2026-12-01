@@ -699,3 +699,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-01 V06-A01 screen/preregistration, CPU scaling and instrumentation cost, explicit provisional reference target. Parent 51285ddc9cc2a91ba8d8cd2cd956518ddf3d6060.
 
 - V06-A01 implementation frozen; no execution. Parent 2ee2cb5951a7287cc25dcdde397d9298a39db1a6.
+
+- V06-A01 CI trigger, 30s/process cap, pinned wheels and timing-separated replay. Parent 0a9486849fcce9d5f7563198bc65652027631254.
