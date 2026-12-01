@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V04-A01-implementation",
+  "current_task": "V04-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -269,7 +269,8 @@
     "V03-A01-review",
     "V.03",
     "V.04-screen",
-    "V04-A01-preregistration"
+    "V04-A01-preregistration",
+    "V04-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -301,17 +302,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V04-A01-implementation",
+    "task": "V04-A01-run",
     "plan": "experiments/V04-A01/protocol.md",
-    "deliverable": "frozen shared donor transaction adapter and evaluator",
+    "deliverable": "exact shared resource CI evidence",
     "acceptance": "C1-C7",
-    "on_acceptance": "V04-A01-run"
+    "on_acceptance": "V04-A01-review"
   },
   "last_change": {
-    "task": "V04-A01-preregistration",
-    "parent_commit": "8ae1db4fa906039390aaa158bd7c17aed9e7ed94",
+    "task": "V04-A01-implementation",
+    "parent_commit": "10b74c4e776e57ae26dfe5aa35d12b12e18e5573",
     "log": "LOG.md",
-    "note": "Shared finite donor, actual local contact, explicit allocation priority."
+    "note": "Frozen shared donor adapter with independent local ledgers and reference."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

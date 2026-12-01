@@ -681,3 +681,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V03-A01 CI 46634085048/job 142595898933, 7/7, 16 trajectories/16 replay, 3.55/3.50s, peak56908KiB; V.03 restricted acceptance, V.04 next. Parent 7e55632605e72514c8fc554a7677d7d693edaa33.
 
 - 2026-12-01 V04-A01 screen/preregistration; shared finite stock, independent organisms, no resource duplication. Parent 8ae1db4fa906039390aaa158bd7c17aed9e7ed94.
+
+- V04-A01 implementation frozen; reused V01 reaction law, single donor ledger. No execution. Parent 10b74c4e776e57ae26dfe5aa35d12b12e18e5573.

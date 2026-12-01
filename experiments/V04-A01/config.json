@@ -1,0 +1,42 @@
+[
+  {
+    "id": "scarce",
+    "x": 3
+  },
+  {
+    "id": "ample",
+    "x": 12
+  },
+  {
+    "id": "reverse",
+    "x": 3,
+    "reverse": true
+  },
+  {
+    "id": "reordered",
+    "x": 3,
+    "order": [
+      "B",
+      "A"
+    ]
+  },
+  {
+    "id": "remote",
+    "x": 3,
+    "remote": true
+  },
+  {
+    "id": "disabled",
+    "x": 3,
+    "disabled": "A"
+  },
+  {
+    "id": "empty",
+    "x": 0
+  },
+  {
+    "id": "worn",
+    "x": 3,
+    "wear": true
+  }
+]
