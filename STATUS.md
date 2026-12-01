@@ -1,3 +1,3 @@
 # BodyLab status
 
-D08-A01 preregistered: exact reachability of joint renewal and irreversible structural loss; cumulative wear controls. Implementation next; GD open.
+D08-A01 implemented and frozen; exact public CPU contrast next. GD open.

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "depleted-intact"
+  },
+  {
+    "id": "remote",
+    "contact": false
+  },
+  {
+    "id": "both-lost",
+    "p": 0,
+    "c": 0,
+    "m": 4
+  },
+  {
+    "id": "port-lost",
+    "p": 0,
+    "m": 4
+  },
+  {
+    "id": "core-lost",
+    "c": 0,
+    "r": 1,
+    "m": 4
+  },
+  {
+    "id": "repairable",
+    "p": 0,
+    "c": 0,
+    "e": 2,
+    "m": 4
+  },
+  {
+    "id": "material-exhausted",
+    "p": 0,
+    "c": 0,
+    "e": 2,
+    "m": 0
+  },
+  {
+    "id": "no-supply",
+    "x": 0,
+    "d": 0
+  },
+  {
+    "id": "partial-recover",
+    "p": 0,
+    "r": 1,
+    "m": 4
+  },
+  {
+    "id": "port-bypass",
+    "p": 0,
+    "m": 4,
+    "bypass": true
+  },
+  {
+    "id": "core-bypass",
+    "c": 0,
+    "r": 1,
+    "m": 4,
+    "bypass": true
+  },
+  {
+    "id": "aging-wear",
+    "p": 2,
+    "c": 2,
+    "m": 2,
+    "x": 8,
+    "d": 8,
+    "wear": true,
+    "aging": "wear"
+  },
+  {
+    "id": "aging-no-wear",
+    "p": 2,
+    "c": 2,
+    "m": 2,
+    "x": 8,
+    "d": 8,
+    "wear": false,
+    "aging": "no-wear"
+  },
+  {
+    "id": "aging-idle",
+    "p": 2,
+    "c": 2,
+    "m": 2,
+    "x": 8,
+    "d": 8,
+    "wear": true,
+    "aging": "idle"
+  }
+]

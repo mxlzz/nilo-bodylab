@@ -627,3 +627,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D07-A01 CI 46565842631/job 142364433256, 7/7, 28 trajectories/28 replay, .37/.38s and 57544KiB. Raw/review preserved; D.08 next. Base 1286f52d581dc1428444ef9e078d6b1944b3722e.
 
 - 2026-12-01 D08-A01 screen/preregistration: finite joint renewal cycle and absorbing structural trap, matched aging/recovery controls. No execution. Parent 505ae8ada001add2f96ed0d1f4029dbb7c2ea5f0.
+
+- D08-A01 implementation frozen, independent-formula DFS evaluator, no execution; evaluator resource cap checked by workflow. Parent 8fef8c3fc97d8899b450573d6f1f13e9b8e89070.

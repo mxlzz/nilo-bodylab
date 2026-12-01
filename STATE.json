@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D08-A01-implementation",
+  "current_task": "D08-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -230,7 +230,8 @@
     "D07-A01-review",
     "D.07",
     "D.08-screen",
-    "D08-A01-preregistration"
+    "D08-A01-preregistration",
+    "D08-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -262,17 +263,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D08-A01-implementation",
+    "task": "D08-A01-run",
     "plan": "experiments/D08-A01/protocol.md",
-    "deliverable": "frozen finite reachability contrast and independent-formula evaluator",
-    "acceptance": "matches C1-C7 prior to execution",
-    "on_acceptance": "D08-A01-run"
+    "deliverable": "exact revision CI evidence",
+    "acceptance": "C1-C7",
+    "on_acceptance": "D08-A01-review"
   },
   "last_change": {
-    "task": "D08-A01-preregistration",
-    "parent_commit": "505ae8ada001add2f96ed0d1f4029dbb7c2ea5f0",
+    "task": "D08-A01-implementation",
+    "parent_commit": "8fef8c3fc97d8899b450573d6f1f13e9b8e89070",
     "log": "LOG.md",
-    "note": "Joint renewal loop and analytic absorbing structural trap; exact reachability, aging controls."
+    "note": "Frozen exact BFS, independent DFS guarded delta matrix, trace controls; no execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
