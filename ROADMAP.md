@@ -219,3 +219,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [T01-A01 original negative](evidence/T01-A01-review.md), [T01-B01](experiments/T01-B01/protocol.md): global margin/gap intervention diagnostic, no acceptance or relaxed threshold.
 
 [T01-B01 review](evidence/T01-B01-review.md), [T01-A02](experiments/T01-A02/protocol.md): full joint acceptance and historical scale regression; no threshold change, T.01 open.
+
+[T01-A02 review](evidence/T01-A02-review.md): common contact law accepted restrictedly, margin0/gap1e-8; zero scale failure retained. T01-C01 growth/topology checkpoint screen next (A02 identifier used for contact regression). T.01 open.

@@ -1,0 +1,40 @@
+{
+  "run": 46643315979,
+  "job": 142627885867,
+  "head": "60b1567dd217e4ed6b3cc61a3552d5ae9922fda6",
+  "selected": "detection",
+  "decisions": {
+    "detection": {
+      "C1": true,
+      "C2": true,
+      "C3": true
+    },
+    "tiny": {
+      "C1": true,
+      "C2": true,
+      "C3": true
+    },
+    "zero": {
+      "C1": true,
+      "C2": true,
+      "C3": false
+    }
+  },
+  "shared": {
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "raw_sha256": "fa25ebeb8da9faa95562a0087189cce0ba5eb4c138e10601055d6d48361756bf",
+  "prior_raw_hash": "2c9ec9eac5173e15e1acd58516fad1905661b44d9d91e2e76c7b2fc3a8343e5f",
+  "elapsed_s": [
+    8.07,
+    7.75
+  ],
+  "maxrss_KiB": 65960,
+  "evaluator": [
+    0.25,
+    46056
+  ]
+}
