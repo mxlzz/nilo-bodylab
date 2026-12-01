@@ -673,3 +673,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V02-A01 CI 46579885249/job 142411452739, 7/7, 10 trajectories/10 replay, .57/.56s and 57456KiB; unchanged source hashes. Raw/review preserved. V.03 next. Base a84e40ba77b7bc82b9831ead4aa6a626af44d6aa.
 
 - 2026-12-01 V03-A01 screen/preregistration, native shared collision contrast; no execution. Parent 17a9f33535981172b852c60fcc2b7b2df3c0651a.
+
+- V03-A01 frozen implementation, no execution. Parent a8cd07b6040a22c8de72f70406a6b98f749a55c5.

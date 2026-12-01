@@ -1,3 +1,3 @@
 # BodyLab status
 
-V03-A01 shared physical scene preregistered; implementation next. GV open.
+V03-A01 frozen; CI next, GV open.

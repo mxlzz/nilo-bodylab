@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V03-A01-implementation",
+  "current_task": "V03-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -263,7 +263,8 @@
     "V02-A01-review",
     "V.02",
     "V.03-screen",
-    "V03-A01-preregistration"
+    "V03-A01-preregistration",
+    "V03-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -295,17 +296,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V03-A01-implementation",
+    "task": "V03-A01-run",
     "plan": "experiments/V03-A01/protocol.md",
-    "deliverable": "frozen native shared scene and reference evaluator",
-    "acceptance": "C1-C7 prior to run",
-    "on_acceptance": "V03-A01-run"
+    "deliverable": "exact CI contrast",
+    "acceptance": "C1-C7",
+    "on_acceptance": "V03-A01-review"
   },
   "last_change": {
-    "task": "V03-A01-preregistration",
-    "parent_commit": "17a9f33535981172b852c60fcc2b7b2df3c0651a",
+    "task": "V03-A01-implementation",
+    "parent_commit": "a8cd07b6040a22c8de72f70406a6b98f749a55c5",
     "log": "LOG.md",
-    "note": "Native soft collision, momentum, independent reserves and controls."
+    "note": "Frozen shared scene and analytical/ledger evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
