@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D09-A01-implementation",
+  "current_task": "D09-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -240,7 +240,8 @@
     "D08-A01a-review",
     "D.08",
     "D.09-screen",
-    "D09-A01-preregistration"
+    "D09-A01-preregistration",
+    "D09-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -272,17 +273,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D09-A01-implementation",
+    "task": "D09-A01-run",
     "plan": "experiments/D09-A01/protocol.md",
-    "deliverable": "frozen common moving body and joint physiology contrast",
-    "acceptance": "match C1-C7 before execution",
-    "on_acceptance": "D09-A01-run"
+    "deliverable": "exact native CI evidence",
+    "acceptance": "C1-C7 and separate evaluator resource cap",
+    "on_acceptance": "D09-A01-review"
   },
   "last_change": {
-    "task": "D09-A01-preregistration",
-    "parent_commit": "b70109e12187625bbb5c1a0df34d9ecc2d927c3d",
+    "task": "D09-A01-implementation",
+    "parent_commit": "1dcaf3d1bb5037f12fc936b9f4e0e3790dc36d09",
     "log": "LOG.md",
-    "note": "Common persistent physical graph, growth, local transfer/repair, finite renewal, actual paid movement, trap proof."
+    "note": "Frozen common physical/physiological runtime and separate guarded matrix/native analytic evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

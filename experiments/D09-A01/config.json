@@ -1,0 +1,100 @@
+[
+  {
+    "id": "fixed-wear"
+  },
+  {
+    "id": "plastic-wear",
+    "growth": true
+  },
+  {
+    "id": "fixed-no-wear",
+    "wear": false
+  },
+  {
+    "id": "plastic-no-wear",
+    "growth": true,
+    "wear": false
+  },
+  {
+    "id": "idle",
+    "idle": true
+  },
+  {
+    "id": "depleted-recover",
+    "e": 0,
+    "p": 1,
+    "c": 1,
+    "ma": 2,
+    "mb": 2,
+    "x": 3,
+    "d": 3,
+    "rounds": 1,
+    "remote": false,
+    "transport": true
+  },
+  {
+    "id": "remote",
+    "e": 0,
+    "p": 1,
+    "c": 1,
+    "ma": 2,
+    "mb": 2,
+    "x": 3,
+    "d": 3,
+    "rounds": 1,
+    "remote": true,
+    "transport": true
+  },
+  {
+    "id": "port-lost",
+    "e": 0,
+    "p": 0,
+    "c": 1,
+    "ma": 2,
+    "mb": 2,
+    "x": 3,
+    "d": 3,
+    "rounds": 1,
+    "remote": false,
+    "transport": true
+  },
+  {
+    "id": "core-lost",
+    "e": 0,
+    "p": 1,
+    "c": 0,
+    "ma": 2,
+    "mb": 2,
+    "x": 3,
+    "d": 3,
+    "rounds": 1,
+    "remote": false,
+    "transport": true
+  },
+  {
+    "id": "repairable",
+    "e": 2,
+    "p": 0,
+    "c": 0,
+    "ma": 2,
+    "mb": 2,
+    "x": 3,
+    "d": 3,
+    "rounds": 1,
+    "remote": false,
+    "transport": true
+  },
+  {
+    "id": "blocked-transport",
+    "e": 0,
+    "p": 1,
+    "c": 1,
+    "ma": 2,
+    "mb": 2,
+    "x": 3,
+    "d": 3,
+    "rounds": 1,
+    "remote": false,
+    "transport": false
+  }
+]
