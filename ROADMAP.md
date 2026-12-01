@@ -212,3 +212,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V.07 review](evidence/V07-review.md): optimization not justified for tested workload; reopen upon new measured need. GV audit pending.
 
 [GV audit](audits/GV.md): stage V restricted acceptance; Stage VI BodyLab 1.0 opened conditionally, T.01 reusable runtime consolidation screen next. Preserve limitations for GT.
+
+
+[T.01 screen](evidence/T01-screen.md), [T01-A01](experiments/T01-A01/protocol.md): common contact/uptake contrast, conditional sequence; implementation next. T.01 open.

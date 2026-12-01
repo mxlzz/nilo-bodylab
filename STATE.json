@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T.01-screen",
+  "current_task": "T01-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -296,7 +296,9 @@
     "V.06",
     "V.07-review",
     "V.07",
-    "GV-audit"
+    "GV-audit",
+    "T.01-screen",
+    "T01-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -323,22 +325,24 @@
     "audits/GU3.md",
     "audits/GU4.md",
     "audits/GU5.md",
-    "audits/GG.md"
+    "audits/GG.md",
+    "audits/GD.md",
+    "audits/GV.md"
   ],
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T.01-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Consolidation screen and compatibility matrix for reusable BodyLab runtime, preregister discriminating common-runtime units",
-    "acceptance": "Shared physical/physiological state and identity, supported mechanisms and composition/checkpoint semantics, explicit incompatibilities, historical baseline equivalence; no final architecture by default",
-    "on_acceptance": "T.01 implementation/contrast"
+    "task": "T01-A01-implementation",
+    "plan": "experiments/T01-A01/protocol.md",
+    "deliverable": "Frozen common scene runtime and evaluator",
+    "acceptance": "Implement preregistered data-defined scenes, shared native contact/physiology law and reference; no execution before frozen commit",
+    "on_acceptance": "T01-A01-run"
   },
   "last_change": {
-    "task": "GV-audit",
-    "parent_commit": "15ee6da5cb58509ff4053c31349c58b5da9fdb48",
+    "task": "T01-A01-preregistration",
+    "parent_commit": "bf5fa1f6ab8021005f0d9c05565f3b388cdc6f08",
     "log": "LOG.md",
-    "note": "GV restricted pass, stage VI open; original failures, contact/uptake, topology and PC validation gaps preserved."
+    "note": "Static compatibility review, conditional sequence and common contact/uptake contrast; corrected audit index; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

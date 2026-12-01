@@ -719,3 +719,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V.07 review: measured reference met, additional optimization deferred; preserve separated instrumentation and reopen when integrated workload/PC budget warrants. GV audit pending. Parent 700ec864f156cc265564f69877818b391bb5fd7e.
 
 - 2026-12-01 GV same-author audit: restricted pass, generalization/coexistence, persistence and measured CPU cost; unresolved composition and actual PC validation retained. Stage VI T.01 next. Parent 15ee6da5cb58509ff4053c31349c58b5da9fdb48.
+
+- 2026-12-01 T.01 screen and T01-A01 preregistration: shared runtime compatibility, explicit combined contact and uptake contrast, audit index reconciled; no execution. Parent bf5fa1f6ab8021005f0d9c05565f3b388cdc6f08.

@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage V GV passed in restricted domain; V01–V07 complete, original negative verdicts preserved, reference CPU target met. Stage VI / GT open; T.01 runtime consolidation screen next. No product acceptance or external integration.
+Stage VI / GT open. T.01 compatibility screen and T01-A01 preregistration complete; common native collision/uptake implementation next. No new execution, product acceptance or external integration.
