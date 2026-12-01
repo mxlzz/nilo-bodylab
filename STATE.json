@@ -361,10 +361,10 @@
     "on_acceptance": "T01-D01-run"
   },
   "last_change": {
-    "task": "T01-D01-preregistration",
-    "parent_commit": "8d947419bf1cb766c3ac90604a076daf4f6fbe7d",
+    "task": "T01-D01-preregistration-arithmetic",
+    "parent_commit": "6adff5a72ea875c9d4b56c88496f56a844f038cf",
     "log": "LOG.md",
-    "note": "Matched-history paid remodeling protocol frozen; no execution"
+    "note": "Pre-implementation analytic correction to w inequality; no results, no relaxation of exact reference"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
