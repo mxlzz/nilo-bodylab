@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D01-preregistration",
+  "current_task": "T01-D01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -319,7 +319,8 @@
     "T01-C01-ci-trigger",
     "T01-C01-run",
     "T01-C01-review",
-    "T01-D01-screen"
+    "T01-D01-screen",
+    "T01-D01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -353,17 +354,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D01-preregistration",
-    "plan": "evidence/T01-D01-screen.md",
-    "deliverable": "Frozen matched-history, paid remodeling and common-runtime regression protocol",
-    "acceptance": "Independent analytic trajectory/work/escrow references; stable ownership vs mechanical groups, local physiology and checkpoint during episode; preserve C01/A02 controls",
-    "on_acceptance": "T01-D01-implementation"
+    "task": "T01-D01-implementation",
+    "plan": "experiments/T01-D01/protocol.md",
+    "deliverable": "Frozen remodeling Scene extension, evaluator and restart regression",
+    "acceptance": "Same shared runtime; typed lock, measured history, finite escrow, exact restart and C01 regression",
+    "on_acceptance": "T01-D01-run"
   },
   "last_change": {
-    "task": "T01-D01-screen",
-    "parent_commit": "c564c253ba278279e39d0a33be35420ff0fc6e85",
+    "task": "T01-D01-preregistration",
+    "parent_commit": "8d947419bf1cb766c3ac90604a076daf4f6fbe7d",
     "log": "LOG.md",
-    "note": "Identified owner/group distinction and continuous work escrow; selected scoped history-remodeling contrast, no execution"
+    "note": "Matched-history paid remodeling protocol frozen; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

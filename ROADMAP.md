@@ -227,3 +227,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [T01-C01 review](evidence/T01-C01-review.md): shared Scene growth and topology-aware restart accepted restrictedly. T01-D01 history/remodeling screen next. T.01 open.
 
 [T01-D01 screen](evidence/T01-D01-screen.md): history-conditioned paid remodeling, ownership/group separation and explicit work escrow; preregistration next.
+
+[T01-D01 protocol](experiments/T01-D01/protocol.md): matched-history paid remodeling and active checkpoint, C01 regression. Implementation next.
