@@ -605,3 +605,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D05-A01 screen/preregistration: graph-local finite ray, occlusion, paid force pair and external reaction, controls. No execution. Parent e36f5d22ec3e1003e919b77e412f943235a40c90.
 
 - D05-A01 implementation frozen; graph validator reused, separate controller and reference evaluator. No execution. Parent 7ffb839ecd0f6fd6f149a23466aea33b42bf176e.
+
+- D05-A01 CI trigger; exact revision, pinned wheels, 10s/process and replay. Parent 24b2d93354f95aa0903ebfcc1d4a312f7e9c11aa.

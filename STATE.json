@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D05-A01-run",
+  "current_task": "D05-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -245,17 +245,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D05-A01-run",
+    "task": "D05-A01-ci-pending",
     "plan": "experiments/D05-A01/protocol.md",
-    "deliverable": "CI evidence and frozen verdict",
+    "deliverable": "exact revision CI evidence",
     "acceptance": "C1-C7",
     "on_acceptance": "D05-A01-review"
   },
   "last_change": {
-    "task": "D05-A01-implementation",
-    "parent_commit": "7ffb839ecd0f6fd6f149a23466aea33b42bf176e",
+    "task": "D05-A01-trigger",
+    "parent_commit": "24b2d93354f95aa0903ebfcc1d4a312f7e9c11aa",
     "log": "LOG.md",
-    "note": "Frozen graph-local ray and paired reaction mass actuation; controller separate."
+    "note": "Pinned public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
