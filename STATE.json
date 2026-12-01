@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V.05-screen",
+  "current_task": "V05-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -273,7 +273,9 @@
     "V04-A01-implementation",
     "V04-A01-run",
     "V04-A01-review",
-    "V.04"
+    "V.04",
+    "V.05-screen",
+    "V05-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -305,17 +307,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V.05-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Persistence/checkpoint screen and discriminating protocol",
-    "acceptance": "Continuous versus saved/restored native and physiological state, independent identities and shared donor ledger, exact or bounded replay with provenance",
-    "on_acceptance": "V.05 experiment"
+    "task": "V05-A01-implementation",
+    "plan": "experiments/V05-A01/protocol.md",
+    "deliverable": "frozen checkpoint/restore across process and reference evaluator",
+    "acceptance": "C1-C7",
+    "on_acceptance": "V05-A01-run"
   },
   "last_change": {
-    "task": "V04-A01-review",
-    "parent_commit": "e6e10c721c2b0862351f77b76f78436a56b54787",
+    "task": "V05-A01-preregistration",
+    "parent_commit": "27efb6f26776d142f6e38504da26f61d1d1bf2ec",
     "log": "LOG.md",
-    "note": "7/7 shared finite stock and independent physiology; V.05 next."
+    "note": "Versioned full native integration state + physiology/donor cursor, fresh process restore, malformed rejection."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

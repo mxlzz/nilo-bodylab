@@ -687,3 +687,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V04-A01 CI trigger, pinned wheels and replay. Parent 83833ae12b29aaaf9e2b9d425f7c230ad2829075.
 
 - V04-A01 CI 46634660855/job 142597876288, 7/7, 16 trajectories/16 replay, .90/.86s, 57100KiB; independent ledgers and shared stock. V.05 next. Parent e6e10c721c2b0862351f77b76f78436a56b54787.
+
+- 2026-12-01 V05-A01 screen/preregistration, native integration state + own ledger and donor cursor, fresh-process restart. Parent 27efb6f26776d142f6e38504da26f61d1d1bf2ec.

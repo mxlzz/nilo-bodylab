@@ -196,3 +196,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V.04 screen](evidence/V04-screen.md), [V04-A01](experiments/V04-A01/protocol.md): physical resource competition, shared finite donor; implementation next.
 
 [V04-A01 review](evidence/V04-A01-review.md): situated shared finite donor competition accepted restrictedly; V.05 checkpoint persistence next.
+
+[V.05 screen](evidence/V05-screen.md), [V05-A01](experiments/V05-A01/protocol.md): complete checkpoint restore, fresh process, exact comparison; implementation next.
