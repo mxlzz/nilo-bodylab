@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D08-A01-run",
+  "current_task": "D08-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -263,17 +263,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D08-A01-run",
+    "task": "D08-A01-ci-pending",
     "plan": "experiments/D08-A01/protocol.md",
     "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
+    "acceptance": "C1-C7 and separate evaluator cost cap",
     "on_acceptance": "D08-A01-review"
   },
   "last_change": {
-    "task": "D08-A01-implementation",
-    "parent_commit": "8fef8c3fc97d8899b450573d6f1f13e9b8e89070",
+    "task": "D08-A01-trigger",
+    "parent_commit": "327b48db4c7172bd899d7307e2df15b1f42fb73d",
     "log": "LOG.md",
-    "note": "Frozen exact BFS, independent DFS guarded delta matrix, trace controls; no execution."
+    "note": "Public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
