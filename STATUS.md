@@ -1,3 +1,3 @@
 # BodyLab status
 
-V.01 restricted pass after evaluator-only correction, original C2 false preserved and original raw identical. V.02 reserved morphology preregistration next, GV open.
+V02-A01 reserved morphology contrast preregistered; exact configs and references frozen, unchanged V01 runtime. Implementation of driver next, GV open.

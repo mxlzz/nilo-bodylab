@@ -184,3 +184,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V01-A01 original failure](evidence/V01-A01-review.md) and [A01a correction](experiments/V01-A01a/protocol.md): exact prestate comparison diagnostic, no physical or config changes.
 
 [V01-A01a review](evidence/V01-A01a-review.md): common description-driven runtime accepted restrictedly; original C2 false preserved, exact raw equality. V.02 reserved morphology contrast next.
+
+[V02-A01 protocol](experiments/V02-A01/protocol.md): reserved shapes and roles, unchanged V01 runtime/evaluator, independent references. Driver next.

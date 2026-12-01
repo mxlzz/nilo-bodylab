@@ -663,3 +663,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V01-A01a CI trigger; pinned wheels, original source equality and raw/replay comparison. Parent 502bab600b5b97e4ec34d63072a92cbc128efbeb.
 
 - V01-A01a CI 46579473768/job 142410102222, 7/7 and original raw equality; V.01 restricted acceptance, V.02 next. .93/.92s, peak57628KiB. Parent c72d8af89da744d06b931e6ec46f24481ce03d4a.
+
+- V02-A01 exact reserved descriptions/preregistration frozen, no execution, unchanged V01 runtime. Parent 88a0791bab9e88e2951ed6c786e28859dfe834f0.

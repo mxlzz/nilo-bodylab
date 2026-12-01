@@ -1,0 +1,355 @@
+[
+  {
+    "id": "zigzag",
+    "nodes": [
+      {
+        "id": "p",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "r",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "s",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "c",
+        "role": "converter",
+        "p": [
+          -1,
+          0.5
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "p",
+        "b": "r",
+        "kind": "rigid"
+      },
+      {
+        "a": "r",
+        "b": "s",
+        "kind": "rigid"
+      },
+      {
+        "a": "s",
+        "b": "c",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "p",
+        "r"
+      ],
+      [
+        "r",
+        "s"
+      ],
+      [
+        "s",
+        "c"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "rounds": 7
+  },
+  {
+    "id": "fork",
+    "nodes": [
+      {
+        "id": "source",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "north",
+        "role": "converter",
+        "p": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "id": "west",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "south",
+        "role": "inert",
+        "p": [
+          0,
+          -0.5
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "source",
+        "b": "north",
+        "kind": "rigid"
+      },
+      {
+        "a": "source",
+        "b": "west",
+        "kind": "rigid"
+      },
+      {
+        "a": "source",
+        "b": "south",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "source",
+        "north"
+      ],
+      [
+        "source",
+        "west"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "wear": true
+  },
+  {
+    "id": "mirrored",
+    "nodes": [
+      {
+        "id": "a",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "z",
+        "role": "port",
+        "p": [
+          0.5,
+          -0.5
+        ]
+      },
+      {
+        "id": "h",
+        "role": "relay",
+        "p": [
+          0,
+          -0.5
+        ]
+      },
+      {
+        "id": "k",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "a",
+        "b": "h",
+        "kind": "rigid"
+      },
+      {
+        "a": "h",
+        "b": "z",
+        "kind": "rigid"
+      },
+      {
+        "a": "a",
+        "b": "k",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "a",
+        "k"
+      ],
+      [
+        "z",
+        "h"
+      ],
+      [
+        "h",
+        "a"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "x": 6
+  },
+  {
+    "id": "zigzag-blocked",
+    "nodes": [
+      {
+        "id": "p",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "r",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "s",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "c",
+        "role": "converter",
+        "p": [
+          -1,
+          0.5
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "p",
+        "b": "r",
+        "kind": "rigid"
+      },
+      {
+        "a": "r",
+        "b": "s",
+        "kind": "rigid"
+      },
+      {
+        "a": "s",
+        "b": "c",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "p",
+        "r"
+      ],
+      [
+        "s",
+        "c"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "rounds": 7
+  },
+  {
+    "id": "fork-remote",
+    "nodes": [
+      {
+        "id": "source",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "north",
+        "role": "converter",
+        "p": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "id": "west",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "south",
+        "role": "inert",
+        "p": [
+          0,
+          -0.5
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "source",
+        "b": "north",
+        "kind": "rigid"
+      },
+      {
+        "a": "source",
+        "b": "west",
+        "kind": "rigid"
+      },
+      {
+        "a": "source",
+        "b": "south",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "source",
+        "north"
+      ],
+      [
+        "source",
+        "west"
+      ]
+    ],
+    "donor": [
+      0.7,
+      0
+    ],
+    "wear": true
+  }
+]

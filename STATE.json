@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V.02-preregistration",
+  "current_task": "V02-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -256,7 +256,8 @@
     "V01-A01a-implementation",
     "V01-A01a-run",
     "V01-A01a-review",
-    "V.01"
+    "V.01",
+    "V.02-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -288,17 +289,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V.02-preregistration",
-    "plan": "experiments/V02-A01/reservation.md",
-    "deliverable": "Freeze reserved descriptions and independent reference, unchanged runtime",
-    "acceptance": "Held-out shapes/roles with same runtime and thresholds; no tailoring",
-    "on_acceptance": "V02-A01-implementation"
+    "task": "V02-A01-implementation",
+    "plan": "experiments/V02-A01/protocol.md",
+    "deliverable": "held-out evaluator driver using unchanged V01 code",
+    "acceptance": "no runtime changes; frozen config and manual references",
+    "on_acceptance": "V02-A01-run"
   },
   "last_change": {
-    "task": "V01-A01a-review",
-    "parent_commit": "c72d8af89da744d06b931e6ec46f24481ce03d4a",
+    "task": "V.02-preregistration",
+    "parent_commit": "88a0791bab9e88e2951ed6c786e28859dfe834f0",
     "log": "LOG.md",
-    "note": "7/7 corrected evaluator; original raw byte-identical; V.01 restricted acceptance, V.02 next."
+    "note": "Reserved descriptions converted to exact configs, frozen manual predictions; no execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
