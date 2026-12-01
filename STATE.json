@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D04-A01-implementation",
+  "current_task": "D04-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -206,7 +206,8 @@
     "D03-B01-review",
     "D.03",
     "D.04-screen",
-    "D04-A01-preregistration"
+    "D04-A01-preregistration",
+    "D04-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -238,17 +239,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D04-A01-implementation",
+    "task": "D04-A01-run",
     "plan": "experiments/D04-A01/protocol.md",
-    "deliverable": "frozen history-dependent remodeling and evaluator",
-    "acceptance": "matches preregistered C1-C7 before execution",
-    "on_acceptance": "D04-A01-run"
+    "deliverable": "CI evidence and frozen verdict",
+    "acceptance": "C1-C7",
+    "on_acceptance": "D04-A01-review"
   },
   "last_change": {
-    "task": "D04-A01-preregistration",
-    "parent_commit": "2e221359effac3f6a0afb44edfe56258b8fe1655",
+    "task": "D04-A01-implementation",
+    "parent_commit": "7e98cae535fd8cc5c3738c192e3c2a96a4cb79e2",
     "log": "LOG.md",
-    "note": "Matched terminal geometry with opposite actual loading histories, state-dependent reaction and torque probe."
+    "note": "Frozen native history, local signal, paid remodeling and common torque probe."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
