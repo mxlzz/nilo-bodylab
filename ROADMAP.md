@@ -176,3 +176,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D.09 screen](evidence/D09-screen.md), [D09-A01](experiments/D09-A01/protocol.md): common moving body and joint physiological ledger; implementation next, GD pending.
 
 [D09-A01 review](evidence/D09-A01-review.md): common persistent moving body and physiological ledger restricted acceptance; GD audit pending.
+
+[GD audit](audits/GD.md): restricted stage IV acceptance; V.01 diversity and generalization screen next. Preserve limits and unresolved composition requirements for V/T.

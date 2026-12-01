@@ -647,3 +647,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D09-A01 CI trigger; exact revision, pinned wheels, 10s/process and replay/evaluator cap. Parent 180403ec1407691ebe549ed89b0a9b79c9f69fef.
 
 - D09-A01 CI 46578420162/job 142406622484, 7/7, 22 trajectories/22 replay, .98/.96s, 58460KiB; evaluator .04s. Raw/review preserved. GD audit pending. Base 6ba1986d5e96c6d02d922a0873df7a11c5cf63ce.
+
+- 2026-12-01 GD same-author audit: restricted pass, actual D09 joint physical physiology and operational trap; limitations preserved; V.01 next. Parent f179715addb3e44f3f702135d30ef2931c78bbad.

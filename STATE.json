@@ -4,9 +4,9 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "D_dynamic_organisms",
-  "gate": "GD_open",
-  "current_task": "GD-audit",
+  "phase": "V_generalization_coexistence",
+  "gate": "GV_open",
+  "current_task": "V.01-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -244,7 +244,8 @@
     "D09-A01-implementation",
     "D09-A01-run",
     "D09-A01-review",
-    "D.09"
+    "D.09",
+    "GD-audit"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -273,20 +274,20 @@
     "audits/GU5.md",
     "audits/GG.md"
   ],
-  "pending_audit": "GD",
+  "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "GD-audit",
+    "task": "V.01-screen",
     "plan": "ROADMAP.md",
-    "deliverable": "Stage IV gate audit",
-    "acceptance": "Review D01–D09 evidence, corrected failure, common runtime limits, conditional gate and next-stage requirements",
-    "on_acceptance": "V.01-screen"
+    "deliverable": "Diversity screen and common graph-local runtime contrast; preregister held-out descriptions for V.02",
+    "acceptance": "Structurally/functionally distinct data-defined bodies using same transitions and physics, controls and balances; reserved morphologies",
+    "on_acceptance": "V.01 experiment"
   },
   "last_change": {
-    "task": "D09-A01-review",
-    "parent_commit": "6ba1986d5e96c6d02d922a0873df7a11c5cf63ce",
+    "task": "GD-audit",
+    "parent_commit": "f179715addb3e44f3f702135d30ef2931c78bbad",
     "log": "LOG.md",
-    "note": "7/7 common moving body contrast; D.09 restricted acceptance; GD audit pending."
+    "note": "GD restricted pass, stage V open, limits and original D08 failure preserved."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
