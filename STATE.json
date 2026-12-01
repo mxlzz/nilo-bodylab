@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D03-B01-implementation",
+  "current_task": "D03-B01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -200,7 +200,8 @@
     "D03-A01-implementation",
     "D03-A01-run",
     "D03-A01-review",
-    "D03-B01-preregistration"
+    "D03-B01-preregistration",
+    "D03-B01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -232,17 +233,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D03-B01-implementation",
+    "task": "D03-B01-run",
     "plan": "experiments/D03-B01/protocol.md",
-    "deliverable": "frozen physical remodeling contrast",
-    "acceptance": "match C1-C7 before execution",
-    "on_acceptance": "D03-B01-run"
+    "deliverable": "CI evidence and frozen verdict",
+    "acceptance": "C1-C7",
+    "on_acceptance": "D03-B01-review"
   },
   "last_change": {
-    "task": "D03-B01-preregistration",
-    "parent_commit": "6e85780a4e757cede45df3e06f217a254dcce0f2",
+    "task": "D03-B01-implementation",
+    "parent_commit": "abfce9b32d171360c22f3677a2559509799f68b4",
     "log": "LOG.md",
-    "note": "Mass-neutral remodeling via physical force and lock, energy/work refinement and controls."
+    "note": "Frozen physical remodeling force pair and independent-formula evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

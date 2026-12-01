@@ -587,3 +587,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D03-A01: CI 46560156216/job 142345265730, C1–C7 true, 8 trajectories/8 replay, .22/.21s and 57376KiB; raw and review preserved. D03-B01 next. Base b43643654f5ea476af4cc48a1d7a95fdf32b04a5.
 
 - D03-B01 preregistered: physical internal force and lock, work and numerical defect, fixed/limited/no-energy/no-force controls. Parent 6e85780a4e757cede45df3e06f217a254dcce0f2.
+
+- D03-B01 implementation frozen; no execution. Parent abfce9b32d171360c22f3677a2559509799f68b4.

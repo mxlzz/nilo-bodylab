@@ -1,3 +1,3 @@
 # BodyLab status
 
-D03-A01 accepted; D03-B01 preregistered (mass-neutral remodeling, two dt, five cases), next implementation. GD open.
+D03-B01 implemented and frozen; next public CPU contrast. GD open.
