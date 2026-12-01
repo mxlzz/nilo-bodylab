@@ -1,3 +1,3 @@
 # BodyLab — D003 activa
 
-G03-A01 aceptado. G03-B01 preregistrado: reconstrucción genérica y transferencia física en tres geometrías, motor histórico provisional. Próxima implementación. GG abierto; sin ejecución nueva, integración, motor definitivo ni pago.
+G03-B01 implementado y congelado; próximo contraste CI, siete casos y replay. Sin resultados nuevos, backend definitivo ni integración.

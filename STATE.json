@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G03-B01-implementation",
+  "current_task": "G03-B01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -152,7 +152,8 @@
     "G03-A01-run",
     "G03-A01-review",
     "G.03-backend-screen",
-    "G03-B01-preregistration"
+    "G03-B01-preregistration",
+    "G03-B01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -183,17 +184,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G03-B01-implementation",
+    "task": "G03-B01-run",
     "plan": "experiments/G03-B01/protocol.md",
-    "deliverable": "frozen engine bank and separate evaluator",
-    "acceptance": "matches frozen C1-C7",
-    "on_acceptance": "G03-B01-run"
+    "deliverable": "CI raw, replay, evaluation and timing",
+    "acceptance": "C1-C7 frozen; preserve failures",
+    "on_acceptance": "G03-B01-review"
   },
   "last_change": {
-    "task": "G03-B01-preregistration",
-    "parent_commit": "3d60bc233a0c6136acb0055209ef8d0c3569cd34",
+    "task": "G03-B01-implementation",
+    "parent_commit": "bf16d6c53be59f5a1e6ac19b8293e697300ee004",
     "log": "LOG.md",
-    "note": "Backend screen and seven frozen cases; no execution."
+    "note": "Frozen builder and evaluator, no results."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
