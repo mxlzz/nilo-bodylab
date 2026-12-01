@@ -747,3 +747,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-C01 CI trigger; pre-execution clarification of remote-first checkpoint topology, existing frozen schedule/criteria unchanged. Exact revision, pinned wheels, 30s/process, replay. Parent fe132a8e946c394335a75f60b01facaf13f7b3e8.
 
 - T01-C01 CI 46644348264/job142631484219 7/7, 12 restart pairs +12 replay, 72 malformed rejections, 5.59/5.57s peak66368KiB; actual growth and dynamic topology checkpoint accepted restrictedly. T01-D01 screen next. Parent 18ab4a43849959f7d35cd8ab842c2ec7faded1e2.
+
+- T01-D01 screen: stable ownership vs multiple mechanical groups, typed ideal lock, integer-to-continuous work escrow, preserve C01 controls; protocol next. No execution. Parent c564c253ba278279e39d0a33be35420ff0fc6e85.

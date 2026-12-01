@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D01-screen",
+  "current_task": "T01-D01-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -318,7 +318,8 @@
     "T01-C01-implementation",
     "T01-C01-ci-trigger",
     "T01-C01-run",
-    "T01-C01-review"
+    "T01-C01-review",
+    "T01-D01-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -352,17 +353,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D01-screen",
-    "plan": "evidence/T01-screen.md",
-    "deliverable": "History-conditioned paid remodeling compatibility and preregistration",
-    "acceptance": "Same Scene and clock, actual mass-neutral physical reconfiguration, history contrast and fixed controls, work ledger and persistence",
+    "task": "T01-D01-preregistration",
+    "plan": "evidence/T01-D01-screen.md",
+    "deliverable": "Frozen matched-history, paid remodeling and common-runtime regression protocol",
+    "acceptance": "Independent analytic trajectory/work/escrow references; stable ownership vs mechanical groups, local physiology and checkpoint during episode; preserve C01/A02 controls",
     "on_acceptance": "T01-D01-implementation"
   },
   "last_change": {
-    "task": "T01-C01-review",
-    "parent_commit": "18ab4a43849959f7d35cd8ab842c2ec7faded1e2",
+    "task": "T01-D01-screen",
+    "parent_commit": "c564c253ba278279e39d0a33be35420ff0fc6e85",
     "log": "LOG.md",
-    "note": "7/7 growth and dynamic topology checkpoint, signed roundoff retained; history/remodeling next"
+    "note": "Identified owner/group distinction and continuous work escrow; selected scoped history-remodeling contrast, no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

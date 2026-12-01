@@ -225,3 +225,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [T01-C01 screen](evidence/T01-C01-screen.md), [protocol](experiments/T01-C01/protocol.md): growth and topology checkpoint, no execution; T.01 open.
 
 [T01-C01 review](evidence/T01-C01-review.md): shared Scene growth and topology-aware restart accepted restrictedly. T01-D01 history/remodeling screen next. T.01 open.
+
+[T01-D01 screen](evidence/T01-D01-screen.md): history-conditioned paid remodeling, ownership/group separation and explicit work escrow; preregistration next.
