@@ -717,3 +717,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V06-A02 CI 46637084971/job 142606318916, 7/7, corrected collision scaling up to128, original resource signatures identical, 5.08/4.97s and 68340KiB. Different CPU from A01, no speedup claim. V.06 restricted acceptance, V.07 next. Parent bb33e99c45ca291c9d89cd84443e0582816cd680.
 
 - V.07 review: measured reference met, additional optimization deferred; preserve separated instrumentation and reopen when integrated workload/PC budget warrants. GV audit pending. Parent 700ec864f156cc265564f69877818b391bb5fd7e.
+
+- 2026-12-01 GV same-author audit: restricted pass, generalization/coexistence, persistence and measured CPU cost; unresolved composition and actual PC validation retained. Stage VI T.01 next. Parent 15ee6da5cb58509ff4053c31349c58b5da9fdb48.

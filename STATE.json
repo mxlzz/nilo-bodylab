@@ -4,9 +4,9 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "V_generalization_coexistence",
-  "gate": "GV_open",
-  "current_task": "GV-audit",
+  "phase": "T_bodylab_1_0",
+  "gate": "GT_open",
+  "current_task": "T.01-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -295,7 +295,8 @@
     "V06-A02-review",
     "V.06",
     "V.07-review",
-    "V.07"
+    "V.07",
+    "GV-audit"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -324,20 +325,20 @@
     "audits/GU5.md",
     "audits/GG.md"
   ],
-  "pending_audit": "GV",
+  "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "GV-audit",
+    "task": "T.01-screen",
     "plan": "ROADMAP.md",
-    "deliverable": "Stage V gate audit",
-    "acceptance": "Review V01–V07, coexistence, persistence, generalized configurations, performance and failures; conditional transition to T.01",
-    "on_acceptance": "T.01-screen"
+    "deliverable": "Consolidation screen and compatibility matrix for reusable BodyLab runtime, preregister discriminating common-runtime units",
+    "acceptance": "Shared physical/physiological state and identity, supported mechanisms and composition/checkpoint semantics, explicit incompatibilities, historical baseline equivalence; no final architecture by default",
+    "on_acceptance": "T.01 implementation/contrast"
   },
   "last_change": {
-    "task": "V.07-review",
-    "parent_commit": "700ec864f156cc265564f69877818b391bb5fd7e",
+    "task": "GV-audit",
+    "parent_commit": "15ee6da5cb58509ff4053c31349c58b5da9fdb48",
     "log": "LOG.md",
-    "note": "Optimization not needed for current reference, preserve instrumentation/cost limits and reopen conditions; GV audit pending."
+    "note": "GV restricted pass, stage VI open; original failures, contact/uptake, topology and PC validation gaps preserved."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

@@ -210,3 +210,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V06-A02 review](evidence/V06-A02-review.md): corrected scale contrast accepted, original A01 negative retained; V.07 optimization necessity review next.
 
 [V.07 review](evidence/V07-review.md): optimization not justified for tested workload; reopen upon new measured need. GV audit pending.
+
+[GV audit](audits/GV.md): stage V restricted acceptance; Stage VI BodyLab 1.0 opened conditionally, T.01 reusable runtime consolidation screen next. Preserve limitations for GT.
