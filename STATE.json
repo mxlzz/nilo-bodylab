@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D08-A01a-implementation",
+  "current_task": "D08-A01a-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -234,7 +234,8 @@
     "D08-A01-implementation",
     "D08-A01-run",
     "D08-A01-review",
-    "D08-A01a-preregistration"
+    "D08-A01a-preregistration",
+    "D08-A01a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -266,17 +267,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D08-A01a-implementation",
+    "task": "D08-A01a-run",
     "plan": "experiments/D08-A01a/protocol.md",
-    "deliverable": "corrected witness only, separate comparison of original and corrected result",
-    "acceptance": "C1-C7 unchanged plus state-space/trajectory equivalence",
-    "on_acceptance": "D08-A01a-run"
+    "deliverable": "exact revision CI evidence and original equivalence",
+    "acceptance": "C1-C7 and equivalence",
+    "on_acceptance": "D08-A01a-review"
   },
   "last_change": {
-    "task": "D08-A01-review",
-    "parent_commit": "191c252a7e381467f189c4534b97c069d4b83d9f",
+    "task": "D08-A01a-implementation",
+    "parent_commit": "6cffb072d1ba6d417622bacdc37a4eb07dca571f",
     "log": "LOG.md",
-    "note": "Original C5 false due contradictory no-wear witness, preserved; preregister diagnostic correction A01a."
+    "note": "Frozen witness-only change; independent comparison of original raw."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

@@ -633,3 +633,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D08-A01 CI trigger; exact revision, 10s/process, replay and evaluator time/RSS check. Parent 327b48db4c7172bd899d7307e2df15b1f42fb73d.
 
 - D08-A01 CI 46577320558/job 142402964599, C5 false, C1–4/C6–7 true; original failure preserved. A01a witness correction preregistered; no physical changes. Base 191c252a7e381467f189c4534b97c069d4b83d9f.
+
+- D08-A01a witness-only implementation frozen, original physical law and requests unchanged. Parent 6cffb072d1ba6d417622bacdc37a4eb07dca571f.
