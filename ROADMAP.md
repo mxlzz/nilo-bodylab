@@ -122,3 +122,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G.05 cribado](evidence/G05-screen.md) y [G05-A01](experiments/G05-A01/protocol.md): factibilidad de ensamblaje local con contabilidad exacta y conflicto, no morfogénesis física; implementación próxima, X no bloquea P.
 
 [G05-A01 revisión](evidence/G05-A01-review.md): C1–C7 true en banco local estático, no morfogénesis física; X2 diferida no bloqueante. G.06 selección provisional y diseño G.07 siguiente.
+
+[G.06 selección provisional](evidence/G06-selection.md): grafo de componentes materiales con enlaces rígidos/elásticos, adaptador histórico provisional; X2 diferida. G.07 contraste generador físico genérico, G.08 transferencia de candidato 0.1 antes de GG. No arquitectura final.

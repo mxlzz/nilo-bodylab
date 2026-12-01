@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G.06-selection",
+  "current_task": "G.07-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -168,7 +168,8 @@
     "G05-A01-implementation",
     "G05-A01-run",
     "G05-A01-review",
-    "G.05"
+    "G.05",
+    "G.06"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -199,17 +200,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G.06-selection",
-    "plan": "ROADMAP.md",
-    "deliverable": "provisional representation selection with discriminating matrix and limits",
-    "acceptance": "compare rigid, compliant and local evidence, avoid definitive architecture; define G07",
-    "on_acceptance": "G.07 generator"
+    "task": "G.07-screen",
+    "plan": "evidence/G06-selection.md",
+    "deliverable": "generator feasibility protocol, generic graph and physical compilation",
+    "acceptance": "frozen contrast, valid and invalid graph, holdout, physical response and replay",
+    "on_acceptance": "G.07 implementation"
   },
   "last_change": {
-    "task": "G05-A01-review",
-    "parent_commit": "6ea4338af6f6da1c034217a5d7163a482c739983",
+    "task": "G.06",
+    "parent_commit": "08529733ae0bccda4a582915be7f1510e56d4a3f",
     "log": "LOG.md",
-    "note": "C1-C7 true; G.05 abstract local feasibility, no X2."
+    "note": "Provisional component graph with typed rigid/compliant edges; no final backend; X bounded deferred."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

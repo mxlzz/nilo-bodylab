@@ -539,3 +539,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G05-A01: CI stdlib público solicitado, exact checkout, 10s por proceso. Base 11ede4cc7549b63082222b57842f1ba5da65a45f.
 
 - G05-A01: CI 46549961221/job142310406789, 7/7, 9 casos/9 replay, .01s/11732KiB; raw/veredicto/manifiesto preservados; factibilidad local abstracta, G.06 siguiente. Base 6ea4338af6f6da1c034217a5d7163a482c739983.
+
+- G.06: selección provisional de grafo de componentes materiales y enlaces tipados, motor histórico sólo adapter; no CA/voxel completo ni arquitectura final. G.07 siguiente. Base 08529733ae0bccda4a582915be7f1510e56d4a3f.
