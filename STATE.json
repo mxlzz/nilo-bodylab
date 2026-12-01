@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V06-B01-run",
+  "current_task": "V06-B01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -318,17 +318,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V06-B01-run",
+    "task": "V06-B01-ci-pending",
     "plan": "experiments/V06-B01/protocol.md",
-    "deliverable": "native causal trace and frozen contrast",
-    "acceptance": "C1-C7; original failure retained",
+    "deliverable": "exact CI evidence",
+    "acceptance": "C1-C7 and evaluator cap",
     "on_acceptance": "V06-B01-review"
   },
   "last_change": {
-    "task": "V06-B01-implementation",
-    "parent_commit": "c3efacd39754d95c27106e34215121a6d444b078",
+    "task": "V06-B01-trigger",
+    "parent_commit": "f611d0cc6624e15c9439cb1362d4fe47f169c9cf",
     "log": "LOG.md",
-    "note": "Frozen contact onset, offset/margin/island diagnostic."
+    "note": "Pinned public CPU diagnostic CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

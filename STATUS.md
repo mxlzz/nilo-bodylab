@@ -1,3 +1,3 @@
 # BodyLab status
 
-V06-B01 causal diagnostic frozen; CPU CI next. V06-A01 C2 false preserved; GV open.
+V06-B01 frozen; diagnostic CPU CI requested, result pending; GV open.
