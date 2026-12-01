@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G04-A01-implementation",
+  "current_task": "G04-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -158,7 +158,8 @@
     "G03-B01-review",
     "G.03",
     "G.04-screen",
-    "G04-A01-preregistration"
+    "G04-A01-preregistration",
+    "G04-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -189,17 +190,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G04-A01-implementation",
+    "task": "G04-A01-run",
     "plan": "experiments/G04-A01/protocol.md",
-    "deliverable": "frozen native tendon/rigid bank and evaluator",
-    "acceptance": "match preregistered criteria before running",
-    "on_acceptance": "G04-A01-run"
+    "deliverable": "CI raw, replay, verdict and timing",
+    "acceptance": "frozen C1-C7; preserve failures",
+    "on_acceptance": "G04-A01-review"
   },
   "last_change": {
-    "task": "G04-A01-preregistration",
-    "parent_commit": "35a07831abde0dc07f4700062b5e92af9806bd28",
+    "task": "G04-A01-implementation",
+    "parent_commit": "b61843b6c262bee3186792da681ce17a93fb310f",
     "log": "LOG.md",
-    "note": "Minimal elastic link contrast; full flex/voxel deferred pending discriminating need."
+    "note": "Frozen native tendon contrast and evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
