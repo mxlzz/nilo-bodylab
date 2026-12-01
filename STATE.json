@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V03-A01-ci-pending",
+  "current_task": "V.04-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -264,7 +264,10 @@
     "V.02",
     "V.03-screen",
     "V03-A01-preregistration",
-    "V03-A01-implementation"
+    "V03-A01-implementation",
+    "V03-A01-run",
+    "V03-A01-review",
+    "V.03"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -296,17 +299,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V03-A01-ci-pending",
-    "plan": "experiments/V03-A01/protocol.md",
-    "deliverable": "exact CI evidence",
-    "acceptance": "C1-C7 and evaluator cap",
-    "on_acceptance": "V03-A01-review"
+    "task": "V.04-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Shared finite resource competition screen and discriminating protocol",
+    "acceptance": "Distinct bodies, physical port eligibility, shared donor, exact global balances and no duplicated stock; controls and arbitration dependence",
+    "on_acceptance": "V.04 experiment"
   },
   "last_change": {
-    "task": "V03-A01-trigger",
-    "parent_commit": "ce99618e6789be3e8a29975248bb1baba4fbfb90",
+    "task": "V03-A01-review",
+    "parent_commit": "7e55632605e72514c8fc554a7677d7d693edaa33",
     "log": "LOG.md",
-    "note": "Pinned CPU CI requested."
+    "note": "7/7 native pair contact and independent basal stores; V.04 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -853,6 +856,35 @@
     "evaluator": [
       0.04,
       20084
+    ]
+  },
+  "v03_a01": {
+    "run": 46634085048,
+    "job": 142595898933,
+    "head": "7e55632605e72514c8fc554a7677d7d693edaa33",
+    "raw_sha256": "44000cf045b309a49def1ccab69b6562b7066abc05652d50086a255170464fcd",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "timing": [
+      [
+        3.55,
+        56908
+      ],
+      [
+        3.5,
+        56884
+      ]
+    ],
+    "evaluator": [
+      0.03,
+      13504
     ]
   }
 }
