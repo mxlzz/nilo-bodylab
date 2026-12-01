@@ -188,3 +188,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V02-A01 protocol](experiments/V02-A01/protocol.md): reserved shapes and roles, unchanged V01 runtime/evaluator, independent references. Driver next.
 
 [V02-A01 review](evidence/V02-A01-review.md): reserved morphology generalization accepted in restricted domain, no runtime changes. V.03 shared physical scene interaction screen next.
+
+[V.03 screen](evidence/V03-screen.md), [V03-A01](experiments/V03-A01/protocol.md): shared native collision and independent physiological stores; implementation next.
