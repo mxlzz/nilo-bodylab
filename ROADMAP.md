@@ -120,3 +120,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G04-A01 revisión](evidence/G04-A01-review.md): C1–C7 true, contraste axial elástico vs rígido aceptado restringidamente; voxel/continuum diferido hasta necesidad discriminante. G.05 factibilidad local/celular acotada siguiente.
 
 [G.05 cribado](evidence/G05-screen.md) y [G05-A01](experiments/G05-A01/protocol.md): factibilidad de ensamblaje local con contabilidad exacta y conflicto, no morfogénesis física; implementación próxima, X no bloquea P.
+
+[G05-A01 revisión](evidence/G05-A01-review.md): C1–C7 true en banco local estático, no morfogénesis física; X2 diferida no bloqueante. G.06 selección provisional y diseño G.07 siguiente.

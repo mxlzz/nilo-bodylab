@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G05-A01-ci-pending",
+  "current_task": "G.06-selection",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -165,7 +165,10 @@
     "G.04",
     "G.05-screen",
     "G05-A01-preregistration",
-    "G05-A01-implementation"
+    "G05-A01-implementation",
+    "G05-A01-run",
+    "G05-A01-review",
+    "G.05"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -196,17 +199,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G05-A01-ci-pending",
-    "plan": "experiments/G05-A01/protocol.md",
-    "deliverable": "preserve raw and frozen verdict",
-    "acceptance": "check CI and exact head; preserve negatives",
-    "on_acceptance": "G05-A01-review"
+    "task": "G.06-selection",
+    "plan": "ROADMAP.md",
+    "deliverable": "provisional representation selection with discriminating matrix and limits",
+    "acceptance": "compare rigid, compliant and local evidence, avoid definitive architecture; define G07",
+    "on_acceptance": "G.07 generator"
   },
   "last_change": {
-    "task": "G05-A01-ci-trigger",
-    "parent_commit": "11ede4cc7549b63082222b57842f1ba5da65a45f",
+    "task": "G05-A01-review",
+    "parent_commit": "6ea4338af6f6da1c034217a5d7163a482c739983",
     "log": "LOG.md",
-    "note": "Public stdlib CI requested."
+    "note": "C1-C7 true; G.05 abstract local feasibility, no X2."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -358,5 +361,22 @@
       0.19
     ],
     "maxrss_KiB": 56300
+  },
+  "g05_a01": {
+    "run": 46549961221,
+    "job": 142310406789,
+    "head": "6ea4338af6f6da1c034217a5d7163a482c739983",
+    "raw_sha256": "33d85eafe3a0a3ded45fb766274dbf112e6b065efe26c8659382e360c99eaea1",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": 0.01,
+    "maxrss_KiB": 11732
   }
 }

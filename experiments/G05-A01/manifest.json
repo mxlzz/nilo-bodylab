@@ -1,0 +1,26 @@
+{
+  "run": 46549961221,
+  "job": 142310406789,
+  "head": "6ea4338af6f6da1c034217a5d7163a482c739983",
+  "raw_sha256_reported_by_CI": "33d85eafe3a0a3ded45fb766274dbf112e6b065efe26c8659382e360c99eaea1",
+  "replay_sha256_reported_by_CI": "33d85eafe3a0a3ded45fb766274dbf112e6b065efe26c8659382e360c99eaea1",
+  "source_hashes": [
+    "a72c930ef93a52c85338e7253c886e29c37fbd2d24ce5e6fb144679076fc196f  run.py",
+    "b0a12aabe272df729aa3b4b69d27892e69b270dc87766854dd9599554c007f93  evaluate.py",
+    "e94d3ff06d79b0bd1cd8bf9135c92dd6c8af862999596487dd9c3cdc741a3b09  protocol.md"
+  ],
+  "python": "3.14.4",
+  "os": "Linux x86_64",
+  "timing": [
+    [
+      0.01,
+      11724
+    ],
+    [
+      0.01,
+      11732
+    ]
+  ],
+  "command": "timeout 10s /usr/bin/time -o main.time -f '%e %M' python3 run.py > raw.jsonl; replay; python3 evaluate.py raw.jsonl replay.jsonl main.time replay.time",
+  "note": "Raw from CI log; reported hash not independently recomputed; replay byte equality verified in CI."
+}
