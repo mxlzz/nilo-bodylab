@@ -1,3 +1,3 @@
 # BodyLab status
 
-V01-A01a evaluator-only correction frozen; original C2 false preserved. CPU contrast next, GV open.
+V01-A01a frozen; public CPU CI requested; original C2 failure preserved. V02 reserved; GV open.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V01-A01a-run",
+  "current_task": "V01-A01a-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -285,17 +285,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V01-A01a-run",
+    "task": "V01-A01a-ci-pending",
     "plan": "experiments/V01-A01a/protocol.md",
-    "deliverable": "corrected CI result and exact original raw equality",
-    "acceptance": "C1-C7 and byte-identical raw",
+    "deliverable": "exact revision CI evidence and raw equality",
+    "acceptance": "C1-C7 and evaluator cap",
     "on_acceptance": "V01-A01a-review"
   },
   "last_change": {
-    "task": "V01-A01a-implementation",
-    "parent_commit": "65e006d74bb103022c6b6db6a0c797f40300adb4",
+    "task": "V01-A01a-trigger",
+    "parent_commit": "502bab600b5b97e4ec34d63072a92cbc128efbeb",
     "log": "LOG.md",
-    "note": "Frozen two lexical evaluator substitutions only."
+    "note": "Pinned CI, exact original source and raw equality."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
