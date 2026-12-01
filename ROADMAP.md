@@ -150,3 +150,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D03-B01 protocol](experiments/D03-B01/protocol.md): mass-neutral remodeling, physical work, persistent state, reversible configuration with irreversible costs.
 
 [D03-B01 review](evidence/D03-B01-review.md): D.03 restricted pass for growth and remodeling; D.04 history-conditioned physical development next.
+
+[D.04 screen](evidence/D04-screen.md), [D04-A01](experiments/D04-A01/protocol.md): history-conditioned remodeling and angular probe, fixed/ablation/energy controls. Implementation next.

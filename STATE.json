@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D.04-screen",
+  "current_task": "D04-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -204,7 +204,9 @@
     "D03-B01-implementation",
     "D03-B01-run",
     "D03-B01-review",
-    "D.03"
+    "D.03",
+    "D.04-screen",
+    "D04-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -236,17 +238,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D.04-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "History-conditioned physical development screen and protocol",
-    "acceptance": "Causal history signal, same initial morphology/resources, physical structure/function change with matched controls and explicit costs",
-    "on_acceptance": "D.04 experiment"
+    "task": "D04-A01-implementation",
+    "plan": "experiments/D04-A01/protocol.md",
+    "deliverable": "frozen history-dependent remodeling and evaluator",
+    "acceptance": "matches preregistered C1-C7 before execution",
+    "on_acceptance": "D04-A01-run"
   },
   "last_change": {
-    "task": "D03-B01-review",
-    "parent_commit": "5d546cdb5ca7749b5b9ae77ac8c6ee9c948275e2",
+    "task": "D04-A01-preregistration",
+    "parent_commit": "2e221359effac3f6a0afb44edfe56258b8fe1655",
     "log": "LOG.md",
-    "note": "7/7; growth and mass-neutral remodeling restricted pass; D.04 next."
+    "note": "Matched terminal geometry with opposite actual loading histories, state-dependent reaction and torque probe."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
