@@ -1,0 +1,202 @@
+{
+  "correctness_pass": false,
+  "criteria": {
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "hardware": {
+    "affinity": [
+      0
+    ],
+    "core": "4.0.1",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "python": "3.12.3",
+    "ram": "16367500 kB",
+    "sources": {
+      "D01-A01/run.py": "620c0f9cdb1bedbd90d3eb1560facc6ed441bbf1377edfc3616cc6be10eaa1b3",
+      "G07-A01/compiler.py": "af8fe9b25ede7019b44499be6dd45538d325e4acb73c232595d71f5505cab21a",
+      "V01-A01a/controller.py": "a6305d98d4cd3db28779bedbabdbd548dcd2d04a03e41db8048a4eefcdf780aa",
+      "V01-A01a/run.py": "38041e0b4e80c2511fcdf95020b6369eff9486e2606cd02760a6d2e2434ad575"
+    }
+  },
+  "pass_all": false,
+  "summary": [
+    {
+      "N": 2,
+      "build_s": 0.0015153679999997394,
+      "id": "resource-2",
+      "instrument_s": 0.09014611299997455,
+      "instrumented": false,
+      "kind": "resource",
+      "max_s": 0.10849703099999886,
+      "maxcontact": 2,
+      "median_s": 0.10685890800000664,
+      "min_s": 0.10601067900000061,
+      "physical_s": 0.010265426000117372,
+      "physio_s": 0.006365889999969454,
+      "realtime": 9.358134185686588,
+      "signature": "cc798a36ecae810c99ffac4b2f0d50c3acecce2cc08a98a9e6bf278c74e51ebc"
+    },
+    {
+      "N": 16,
+      "build_s": 0.0028822310000009566,
+      "id": "resource-16",
+      "instrument_s": 0.08683447899986874,
+      "instrumented": false,
+      "kind": "resource",
+      "max_s": 0.14630308499999956,
+      "maxcontact": 0,
+      "median_s": 0.1451155819999954,
+      "min_s": 0.14475722299999916,
+      "physical_s": 0.01911223300009368,
+      "physio_s": 0.03912603000001269,
+      "realtime": 6.891058742403222,
+      "signature": "36ede6fa5524e7dac4af38d007d998eaf4fa54caeaafc2e9cb76e0e7ff308cf1"
+    },
+    {
+      "N": 64,
+      "build_s": 0.008079219999999054,
+      "id": "resource-64",
+      "instrument_s": 0.08934109199994111,
+      "instrumented": false,
+      "kind": "resource",
+      "max_s": 0.3403121389999981,
+      "maxcontact": 0,
+      "median_s": 0.30360418899999786,
+      "min_s": 0.3018609459999979,
+      "physical_s": 0.06340665500007248,
+      "physio_s": 0.1505061339999898,
+      "realtime": 3.2937621950927927,
+      "signature": "ef75cc0cb279b242bddbe6ad4bedd3c74b7ed43c3158688e2b643745bf5f2d20"
+    },
+    {
+      "N": 128,
+      "build_s": 0.019098126999999465,
+      "id": "resource-128",
+      "instrument_s": 0.09282417399993648,
+      "instrumented": false,
+      "kind": "resource",
+      "max_s": 0.5221845100000024,
+      "maxcontact": 0,
+      "median_s": 0.515383872000001,
+      "min_s": 0.5148596399999974,
+      "physical_s": 0.1251295570000437,
+      "physio_s": 0.2995921500000236,
+      "realtime": 1.9403013061301189,
+      "signature": "6454ae3195e5113f49dba3dcfafdc92cce07982d23e66e30775d8499667cd5ac"
+    },
+    {
+      "N": 2,
+      "build_s": 0.0013899920000000066,
+      "id": "impact-2",
+      "instrument_s": 0.050836351999919316,
+      "instrumented": false,
+      "kind": "impact",
+      "max_s": 0.05525283899999778,
+      "maxcontact": 1,
+      "median_s": 0.05519625400000194,
+      "min_s": 0.05518172200000038,
+      "physical_s": 0.0038244299999874443,
+      "physio_s": 0.00040588400000274305,
+      "realtime": 10.870302901352307,
+      "signature": "287ee1a31fdae98a83d869cfd329710a4d8c1f837d552934f4e169078ddb62fc"
+    },
+    {
+      "N": 16,
+      "build_s": 0.002492322999998464,
+      "id": "impact-16",
+      "instrument_s": 0.05152658000005772,
+      "instrumented": false,
+      "kind": "impact",
+      "max_s": 0.066623780999997,
+      "maxcontact": 8,
+      "median_s": 0.06498528000000192,
+      "min_s": 0.06476933799999784,
+      "physical_s": 0.01089389400001295,
+      "physio_s": 0.0024316129999988334,
+      "realtime": 9.232860118475788,
+      "signature": "89c569510dc44e112702bd76f8c5a1ac6dc6f732733ef151d04e3177b5467ef4"
+    },
+    {
+      "N": 64,
+      "build_s": 0.006578111999999692,
+      "id": "impact-64",
+      "instrument_s": 0.05559994299997584,
+      "instrumented": false,
+      "kind": "impact",
+      "max_s": 0.10281171199999761,
+      "maxcontact": 32,
+      "median_s": 0.10270758800000124,
+      "min_s": 0.1019690559999944,
+      "physical_s": 0.037562384999986875,
+      "physio_s": 0.009252265999990072,
+      "realtime": 5.841827382802454,
+      "signature": "b6add5705e4ddd609465b8cfbca0bd1b6fb896bd360b423b086375c10c398e4b"
+    },
+    {
+      "N": 128,
+      "build_s": 0.01268962800000395,
+      "id": "impact-128",
+      "instrument_s": 0.06042603099993471,
+      "instrumented": false,
+      "kind": "impact",
+      "max_s": 0.15215059799999864,
+      "maxcontact": 64,
+      "median_s": 0.15089378599999748,
+      "min_s": 0.15050598799999904,
+      "physical_s": 0.07201787900000767,
+      "physio_s": 0.01825305700000257,
+      "realtime": 3.9763068838368865,
+      "signature": "0d9e0fbc22b6592ce7342b9f6f2feee62426a68c8d68bb576a29e7d07a426178"
+    },
+    {
+      "N": 16,
+      "build_s": 0.002806381999995722,
+      "id": "resource-16-instrumented",
+      "instrument_s": 0.49090164799996927,
+      "instrumented": true,
+      "kind": "resource",
+      "max_s": 0.559055248,
+      "maxcontact": 0,
+      "median_s": 0.5577512549999994,
+      "min_s": 0.5572930020000015,
+      "physical_s": 0.02518693300012842,
+      "physio_s": 0.04122174299998704,
+      "realtime": 1.7929139397454175,
+      "signature": "36ede6fa5524e7dac4af38d007d998eaf4fa54caeaafc2e9cb76e0e7ff308cf1"
+    },
+    {
+      "N": 16,
+      "build_s": 0.002482759000002943,
+      "id": "impact-16-instrumented",
+      "instrument_s": 0.24824996999985416,
+      "instrumented": true,
+      "kind": "impact",
+      "max_s": 0.266345072,
+      "maxcontact": 8,
+      "median_s": 0.2655981489999988,
+      "min_s": 0.26549350299999475,
+      "physical_s": 0.014492197999864231,
+      "physio_s": 0.0025891579999992587,
+      "realtime": 2.259051888196716,
+      "signature": "89c569510dc44e112702bd76f8c5a1ac6dc6f732733ef151d04e3177b5467ef4"
+    }
+  ],
+  "timing": [
+    [
+      7.3,
+      68800
+    ],
+    [
+      7.23,
+      66860
+    ]
+  ]
+}
