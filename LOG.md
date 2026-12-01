@@ -573,3 +573,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D02-A01 screen/preregistration: conservative local counter-exchange vs common pool, eight cases, no execution. Parent 845bf7b3562367f952e229e4087f1c916ddeb33f.
 
 - D02-A01 implementation frozen, no execution. Parent 7875f6902d35122b6b1b869461b732308c11495a.
+
+- D02-A01 CI trigger, exact revision, 10s per process, replay. Parent c018b2b5ca9bc20926adbf8985cce49bba4df142.

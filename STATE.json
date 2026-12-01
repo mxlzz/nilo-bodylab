@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D02-A01-run",
+  "current_task": "D02-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -223,17 +223,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D02-A01-run",
+    "task": "D02-A01-ci-pending",
     "plan": "experiments/D02-A01/protocol.md",
-    "deliverable": "CI raw replay verdict and cost",
-    "acceptance": "C1-C7 frozen",
+    "deliverable": "exact revision CI evidence",
+    "acceptance": "C1-C7",
     "on_acceptance": "D02-A01-review"
   },
   "last_change": {
-    "task": "D02-A01-implementation",
-    "parent_commit": "7875f6902d35122b6b1b869461b732308c11495a",
+    "task": "D02-A01-trigger",
+    "parent_commit": "c018b2b5ca9bc20926adbf8985cce49bba4df142",
     "log": "LOG.md",
-    "note": "Frozen finite transport cases and separate evaluator."
+    "note": "Public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
