@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G08-A01-run",
+  "current_task": "G08-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -209,17 +209,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G08-A01-run",
+    "task": "G08-A01-ci-pending",
     "plan": "experiments/G08-A01/protocol.md",
-    "deliverable": "CI traces and frozen evaluation",
+    "deliverable": "exact revision CI evidence",
     "acceptance": "C1-C7",
     "on_acceptance": "G08-A01-review"
   },
   "last_change": {
-    "task": "G08-A01-implementation",
-    "parent_commit": "5f2b1938057a0e27f1e264af57fc8e5d9122b91a",
+    "task": "G08-A01-trigger",
+    "parent_commit": "3e6eacde346d7d1d46406239b4a64822ee121e01",
     "log": "LOG.md",
-    "note": "G07 compiler copy adds world dock only; separate evaluator; frozen before CI."
+    "note": "Pinned CPU runner, two executions, no paid resources."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
