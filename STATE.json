@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V01-A01a-ci-pending",
+  "current_task": "V.02-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -253,7 +253,10 @@
     "V01-A01-run",
     "V01-A01-review",
     "V01-A01a-preregistration",
-    "V01-A01a-implementation"
+    "V01-A01a-implementation",
+    "V01-A01a-run",
+    "V01-A01a-review",
+    "V.01"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -285,17 +288,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V01-A01a-ci-pending",
-    "plan": "experiments/V01-A01a/protocol.md",
-    "deliverable": "exact revision CI evidence and raw equality",
-    "acceptance": "C1-C7 and evaluator cap",
-    "on_acceptance": "V01-A01a-review"
+    "task": "V.02-preregistration",
+    "plan": "experiments/V02-A01/reservation.md",
+    "deliverable": "Freeze reserved descriptions and independent reference, unchanged runtime",
+    "acceptance": "Held-out shapes/roles with same runtime and thresholds; no tailoring",
+    "on_acceptance": "V02-A01-implementation"
   },
   "last_change": {
-    "task": "V01-A01a-trigger",
-    "parent_commit": "502bab600b5b97e4ec34d63072a92cbc128efbeb",
+    "task": "V01-A01a-review",
+    "parent_commit": "c72d8af89da744d06b931e6ec46f24481ce03d4a",
     "log": "LOG.md",
-    "note": "Pinned CI, exact original source and raw equality."
+    "note": "7/7 corrected evaluator; original raw byte-identical; V.01 restricted acceptance, V.02 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -778,6 +781,36 @@
     "evaluator": [
       0.05,
       16744
+    ]
+  },
+  "v01_a01a": {
+    "run": 46579473768,
+    "job": 142410102222,
+    "head": "c72d8af89da744d06b931e6ec46f24481ce03d4a",
+    "raw_sha256": "75e6b183286dbface44edd856dc0170ae4bc468b1ef350a54fbd027c04f41fdf",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "original_raw_identical": true,
+    "timing": [
+      [
+        0.93,
+        57528
+      ],
+      [
+        0.92,
+        57628
+      ]
+    ],
+    "evaluator": [
+      0.04,
+      16648
     ]
   }
 }

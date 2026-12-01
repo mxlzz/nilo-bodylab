@@ -1,3 +1,3 @@
 # BodyLab status
 
-V01-A01a frozen; public CPU CI requested; original C2 failure preserved. V02 reserved; GV open.
+V.01 restricted pass after evaluator-only correction, original C2 false preserved and original raw identical. V.02 reserved morphology preregistration next, GV open.

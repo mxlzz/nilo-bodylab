@@ -182,3 +182,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V.01 screen](evidence/V01-screen.md), [V01-A01](experiments/V01-A01/protocol.md), [V02 reservation](experiments/V02-A01/reservation.md): common graph-local runtime, reserved shapes before implementation; no execution.
 
 [V01-A01 original failure](evidence/V01-A01-review.md) and [A01a correction](experiments/V01-A01a/protocol.md): exact prestate comparison diagnostic, no physical or config changes.
+
+[V01-A01a review](evidence/V01-A01a-review.md): common description-driven runtime accepted restrictedly; original C2 false preserved, exact raw equality. V.02 reserved morphology contrast next.
