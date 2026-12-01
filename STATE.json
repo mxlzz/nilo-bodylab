@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D03-A01-ci-pending",
+  "current_task": "D03-B01-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -197,7 +197,9 @@
     "D.02",
     "D.03-screen",
     "D03-A01-preregistration",
-    "D03-A01-implementation"
+    "D03-A01-implementation",
+    "D03-A01-run",
+    "D03-A01-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -229,17 +231,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D03-A01-ci-pending",
-    "plan": "experiments/D03-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "D03-A01-review"
+    "task": "D03-B01-preregistration",
+    "plan": "evidence/D03-screen.md",
+    "deliverable": "Mass-neutral remodeling protocol",
+    "acceptance": "Explicit geometry and inertia changes via physical work; finite energy, reactions, locking dissipation, fixed control and replay",
+    "on_acceptance": "D03-B01-implementation"
   },
   "last_change": {
-    "task": "D03-A01-trigger",
-    "parent_commit": "c6436de191ee3867183b55e1d73ae3a0919b9c0e",
+    "task": "D03-A01-review",
+    "parent_commit": "b43643654f5ea476af4cc48a1d7a95fdf32b04a5",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested."
+    "note": "7/7; persistent sequential growth; D03 remains open for remodeling."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -488,5 +490,25 @@
       0.02
     ],
     "maxrss_KiB": 12136
+  },
+  "d03_a01": {
+    "run": 46560156216,
+    "job": 142345265730,
+    "head": "b43643654f5ea476af4cc48a1d7a95fdf32b04a5",
+    "raw_sha256": "e9c210c3597084c201644ee888c5c7171a8229d8b6ff47b1053be2e1c3e8e332",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.22,
+      0.21
+    ],
+    "maxrss_KiB": 57376
   }
 }

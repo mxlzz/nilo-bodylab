@@ -144,3 +144,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D02-A01 review](evidence/D02-A01-review.md): finite local transport restricted acceptance; D.03 growth/remodeling screen next.
 
 [D.03 screen](evidence/D03-screen.md), [D03-A01](experiments/D03-A01/protocol.md): sequential growth without resets; mass-neutral remodeling conditional after review.
+
+[D03-A01 review](evidence/D03-A01-review.md): sequential growth accepted; D03-B01 mass-neutral remodeling next.

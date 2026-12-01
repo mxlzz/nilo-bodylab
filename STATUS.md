@@ -1,3 +1,3 @@
 # BodyLab status
 
-D03-A01 frozen, public CPU CI requested. Result pending; GD open.
+D.03 open: D03-A01 7/7, repeated physical growth passed. D03-B01 mass-neutral remodeling preregistration next; GD open.

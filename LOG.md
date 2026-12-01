@@ -583,3 +583,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D03-A01 implementation frozen, D01 build/snap reused, no execution. Parent b6944bfc4391a32651a6c7453ea14844c9136975.
 
 - D03-A01 CI trigger, exact checkout and pinned wheels, D01 reference hash, 10s/process and replay. Parent c6436de191ee3867183b55e1d73ae3a0919b9c0e.
+
+- D03-A01: CI 46560156216/job 142345265730, C1–C7 true, 8 trajectories/8 replay, .22/.21s and 57376KiB; raw and review preserved. D03-B01 next. Base b43643654f5ea476af4cc48a1d7a95fdf32b04a5.

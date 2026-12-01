@@ -1,0 +1,198 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "summary": [
+    {
+      "I": 0.5750000000000024,
+      "dt": 0.001,
+      "events": [
+        true,
+        true
+      ],
+      "id": "growth",
+      "inventory": {
+        "fuel": 0.10000000000000002,
+        "heat": 2,
+        "owner": {
+          "A": "A",
+          "B": "A",
+          "C": "A"
+        },
+        "raw": 0,
+        "structural": 2.8,
+        "waste": 0.1
+      },
+      "mass": 3
+    },
+    {
+      "I": 0.5750000000000024,
+      "dt": 0.0005,
+      "events": [
+        true,
+        true
+      ],
+      "id": "growth",
+      "inventory": {
+        "fuel": 0.10000000000000002,
+        "heat": 2,
+        "owner": {
+          "A": "A",
+          "B": "A",
+          "C": "A"
+        },
+        "raw": 0,
+        "structural": 2.8,
+        "waste": 0.1
+      },
+      "mass": 3
+    },
+    {
+      "I": 0.17500000000000082,
+      "dt": 0.001,
+      "events": [
+        true,
+        false
+      ],
+      "id": "fuel-limited",
+      "inventory": {
+        "fuel": 0.03,
+        "heat": 0.75,
+        "owner": {
+          "A": "A",
+          "B": "A",
+          "C": "env"
+        },
+        "raw": 1,
+        "structural": 1.8,
+        "waste": 0.17
+      },
+      "mass": 2
+    },
+    {
+      "I": 0.17500000000000082,
+      "dt": 0.0005,
+      "events": [
+        true,
+        false
+      ],
+      "id": "fuel-limited",
+      "inventory": {
+        "fuel": 0.03,
+        "heat": 0.75,
+        "owner": {
+          "A": "A",
+          "B": "A",
+          "C": "env"
+        },
+        "raw": 1,
+        "structural": 1.8,
+        "waste": 0.17
+      },
+      "mass": 2
+    },
+    {
+      "I": 0.17500000000000082,
+      "dt": 0.001,
+      "events": [
+        true,
+        false
+      ],
+      "id": "second-disabled",
+      "inventory": {
+        "fuel": 0.15000000000000002,
+        "heat": 0.75,
+        "owner": {
+          "A": "A",
+          "B": "A",
+          "C": "env"
+        },
+        "raw": 1,
+        "structural": 1.8,
+        "waste": 0.05
+      },
+      "mass": 2
+    },
+    {
+      "I": 0.17500000000000082,
+      "dt": 0.0005,
+      "events": [
+        true,
+        false
+      ],
+      "id": "second-disabled",
+      "inventory": {
+        "fuel": 0.15000000000000002,
+        "heat": 0.75,
+        "owner": {
+          "A": "A",
+          "B": "A",
+          "C": "env"
+        },
+        "raw": 1,
+        "structural": 1.8,
+        "waste": 0.05
+      },
+      "mass": 2
+    },
+    {
+      "I": 0.025,
+      "dt": 0.001,
+      "events": [
+        false
+      ],
+      "id": "fixed",
+      "inventory": {
+        "fuel": 0.2,
+        "heat": 0,
+        "owner": {
+          "A": "A",
+          "B": "env",
+          "C": "env"
+        },
+        "raw": 2,
+        "structural": 0.8,
+        "waste": 0
+      },
+      "mass": 1
+    },
+    {
+      "I": 0.025,
+      "dt": 0.0005,
+      "events": [
+        false
+      ],
+      "id": "fixed",
+      "inventory": {
+        "fuel": 0.2,
+        "heat": 0,
+        "owner": {
+          "A": "A",
+          "B": "env",
+          "C": "env"
+        },
+        "raw": 2,
+        "structural": 0.8,
+        "waste": 0
+      },
+      "mass": 1
+    }
+  ],
+  "timing": [
+    [
+      0.22,
+      57376
+    ],
+    [
+      0.21,
+      57028
+    ]
+  ]
+}
