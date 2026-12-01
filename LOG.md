@@ -713,3 +713,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V06-A02 implementation frozen; no execution, resource law and benchmark unchanged. Parent ca4330195abac6107e305d8e273fa02bba61db22.
 
 - V06-A02 CI trigger; exact revision, pinned wheels, timing-separated replay. Parent a760c7d0c3b7b0d4a99197dab2ac994df5acd618.
+
+- V06-A02 CI 46637084971/job 142606318916, 7/7, corrected collision scaling up to128, original resource signatures identical, 5.08/4.97s and 68340KiB. Different CPU from A01, no speedup claim. V.06 restricted acceptance, V.07 next. Parent bb33e99c45ca291c9d89cd84443e0582816cd680.
