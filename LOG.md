@@ -725,3 +725,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-A01 implementation frozen: shared native scene and local reaction adapter, explicit common contact law, separate reference evaluator; no execution. Parent 2e1bfce24bef026299d5cfb0f339ee46cd76d7db.
 
 - T01-A01 CPU CI trigger; exact revision, pinned wheels, 10s/process, replay and evaluator cap. Parent 3ff3665a88bbe032ff20798b49bd44c095d5795f.
+
+- T01-A01 CI 46641958750/job142623131841 C1/C3/C4 false, C2/C5/C6/C7 true; original raw and verdict preserved. Tangency activation repulsion suspected; T01-B01 preregistered. Parent 059b6a017481917af1390f1cc236c6fedcf0f49e.

@@ -1,0 +1,34 @@
+{
+  "run": 46641958750,
+  "job": 142623131841,
+  "head": "059b6a017481917af1390f1cc236c6fedcf0f49e",
+  "ordered_files": [
+    "results/T01-A01/raw-00.jsonl",
+    "results/T01-A01/raw-01.jsonl",
+    "results/T01-A01/raw-02.jsonl",
+    "results/T01-A01/raw-03.jsonl",
+    "results/T01-A01/raw-04.jsonl",
+    "results/T01-A01/raw-05.jsonl",
+    "results/T01-A01/raw-06.jsonl",
+    "results/T01-A01/raw-07.jsonl",
+    "results/T01-A01/raw-08.jsonl",
+    "results/T01-A01/raw-09.jsonl",
+    "results/T01-A01/raw-10.jsonl",
+    "results/T01-A01/raw-11.jsonl",
+    "results/T01-A01/raw-12.jsonl",
+    "results/T01-A01/raw-13.jsonl",
+    "results/T01-A01/raw-14.jsonl",
+    "results/T01-A01/raw-15.jsonl",
+    "results/T01-A01/raw-16.jsonl"
+  ],
+  "raw_sha256": "4e8480a75d158692a95de4986745e3b789f9bbb4cf5d5349f4a1eeee534a8b9a",
+  "replay_sha256": "4e8480a75d158692a95de4986745e3b789f9bbb4cf5d5349f4a1eeee534a8b9a",
+  "hash_origin": "CI runner; reconstruct concatenating ordered files (each one original RESULT_CASE payload plus newline)",
+  "elapsed_s": [
+    2.18,
+    2.15
+  ],
+  "maxrss_KiB": 57440,
+  "evaluator_s": 0.04,
+  "evaluator_rss_KiB": 17540
+}

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-A01-review",
+  "current_task": "T01-B01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -300,7 +300,10 @@
     "T.01-screen",
     "T01-A01-preregistration",
     "T01-A01-implementation",
-    "T01-A01-ci-trigger"
+    "T01-A01-ci-trigger",
+    "T01-A01-run",
+    "T01-A01-review",
+    "T01-B01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -334,17 +337,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-A01-review",
-    "plan": "experiments/T01-A01/protocol.md",
-    "deliverable": "Read exact CI run, preserve raw/replay, machine verdict and resource use",
-    "acceptance": "All frozen criteria plus evaluator cap; diagnose negatives before dependent work",
-    "on_acceptance": "T01-A02-screen"
+    "task": "T01-B01-implementation",
+    "plan": "experiments/T01-B01/protocol.md",
+    "deliverable": "Frozen global margin/gap diagnostic and independent evaluator",
+    "acceptance": "Only parameter changes, original raw equality, unchanged reference/thresholds",
+    "on_acceptance": "T01-B01-run"
   },
   "last_change": {
-    "task": "T01-A01-ci-trigger",
-    "parent_commit": "3ff3665a88bbe032ff20798b49bd44c095d5795f",
+    "task": "T01-A01-review/T01-B01-preregistration",
+    "parent_commit": "059b6a017481917af1390f1cc236c6fedcf0f49e",
     "log": "LOG.md",
-    "note": "CPU CI trigger commit, pending result; no claim of execution success"
+    "note": "Original C1/C3/C4 failure retained; nominal tangency repulsion suspected; global margin/gap causal diagnostic preregistered"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1462,5 +1465,26 @@
       0.03,
       18192
     ]
+  },
+  "t01_a01": {
+    "run": 46641958750,
+    "job": 142623131841,
+    "head": "059b6a017481917af1390f1cc236c6fedcf0f49e",
+    "criteria": {
+      "C1": false,
+      "C2": true,
+      "C3": false,
+      "C4": false,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "raw_sha256": "4e8480a75d158692a95de4986745e3b789f9bbb4cf5d5349f4a1eeee534a8b9a",
+    "elapsed_s": [
+      2.18,
+      2.15
+    ],
+    "maxrss_KiB": 57440,
+    "evaluator_s": 0.04
   }
 }

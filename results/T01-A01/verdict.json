@@ -1,0 +1,901 @@
+{
+  "cases": [
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "scarce",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "ample",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 12,
+        "x": 12,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "ample",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 12,
+        "x": 12,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-B",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00003094851466466052,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-B",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00003094851466466052,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "reorder",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "history": {
+        "A": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "reorder",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.00008159153866547012,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 3,
+        "x": 3,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "maxpen": 0.0033101047990024,
+      "onset": 0,
+      "peak": 32.66790753752671,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "impact",
+      "maxpen": 0.0034758890108959606,
+      "onset": 0,
+      "peak": 32.66790753752671,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "stationary",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "stationary",
+      "maxpen": 0,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "masked",
+      "maxpen": 0.0999999999999851,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "masked",
+      "maxpen": 0.09999999999997977,
+      "onset": 0,
+      "peak": 0.000025332856761657758,
+      "physical": false,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.001,
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "maxpen": 0.00331010479900673,
+      "onset": 0.4000000000000003,
+      "peak": 32.667907537538106,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      }
+    },
+    {
+      "E": {
+        "A": 0,
+        "B": 0
+      },
+      "boundary": true,
+      "counts": {
+        "A": [
+          0,
+          0
+        ],
+        "B": [
+          0,
+          0
+        ]
+      },
+      "dt": 0.0005,
+      "history": {
+        "A": [],
+        "B": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "id": "remote-donor",
+      "maxpen": 0.003475889010900235,
+      "onset": 0.4000000000000003,
+      "peak": 32.667907537538106,
+      "physical": true,
+      "reference": true,
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 0
+      }
+    }
+  ],
+  "criteria": {
+    "C1": false,
+    "C2": true,
+    "C3": false,
+    "C4": false,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  }
+}
