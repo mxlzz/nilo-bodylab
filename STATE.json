@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D05-A01-implementation",
+  "current_task": "D05-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -212,7 +212,8 @@
     "D04-A01-review",
     "D.04",
     "D.05-screen",
-    "D05-A01-preregistration"
+    "D05-A01-preregistration",
+    "D05-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -244,17 +245,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D05-A01-implementation",
+    "task": "D05-A01-run",
     "plan": "experiments/D05-A01/protocol.md",
-    "deliverable": "frozen local observation and actuation implementation/evaluator",
-    "acceptance": "match C1-C7",
-    "on_acceptance": "D05-A01-run"
+    "deliverable": "CI evidence and frozen verdict",
+    "acceptance": "C1-C7",
+    "on_acceptance": "D05-A01-review"
   },
   "last_change": {
-    "task": "D05-A01-preregistration",
-    "parent_commit": "e36f5d22ec3e1003e919b77e412f943235a40c90",
+    "task": "D05-A01-implementation",
+    "parent_commit": "7ffb839ecd0f6fd6f149a23466aea33b42bf176e",
     "log": "LOG.md",
-    "note": "Physical nearest-hit finite ray and reaction mass actuation, limited public observation, controls."
+    "note": "Frozen graph-local ray and paired reaction mass actuation; controller separate."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "line-visible"
+  },
+  {
+    "id": "vertical-visible",
+    "shape": "vertical"
+  },
+  {
+    "id": "occluded-a",
+    "face": 1.4,
+    "obstacle": 0.8
+  },
+  {
+    "id": "occluded-b",
+    "face": 1.7,
+    "obstacle": 0.8
+  },
+  {
+    "id": "far",
+    "face": 2
+  },
+  {
+    "id": "absent",
+    "face": null
+  },
+  {
+    "id": "sensor-off",
+    "sensor": false
+  },
+  {
+    "id": "low-energy",
+    "R": 0.01
+  },
+  {
+    "id": "disabled",
+    "motor": false
+  },
+  {
+    "id": "no-command",
+    "command": 0
+  },
+  {
+    "id": "uncoupled",
+    "reaction": -3
+  },
+  {
+    "id": "saturated",
+    "command": 2
+  },
+  {
+    "id": "reverse",
+    "command": -1
+  }
+]

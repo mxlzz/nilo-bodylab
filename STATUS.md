@@ -1,3 +1,3 @@
 # BodyLab status
 
-D05-A01 preregistered; finite sensory boundary and paid mechanical actuation, 26 trajectories. Implementation next, GD open.
+D05-A01 implemented/frozen; CPU CI next. GD open.
