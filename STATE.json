@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D03-B01-run",
+  "current_task": "D03-B01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -233,17 +233,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D03-B01-run",
+    "task": "D03-B01-ci-pending",
     "plan": "experiments/D03-B01/protocol.md",
-    "deliverable": "CI evidence and frozen verdict",
+    "deliverable": "exact revision CI evidence",
     "acceptance": "C1-C7",
     "on_acceptance": "D03-B01-review"
   },
   "last_change": {
-    "task": "D03-B01-implementation",
-    "parent_commit": "abfce9b32d171360c22f3677a2559509799f68b4",
+    "task": "D03-B01-trigger",
+    "parent_commit": "34c1acd76a6e605c6ddeccd4716def63092b174c",
     "log": "LOG.md",
-    "note": "Frozen physical remodeling force pair and independent-formula evaluator."
+    "note": "Pinned public CPU CI requested; implementation ref update transient failure recovered after HEAD/readback verification."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
