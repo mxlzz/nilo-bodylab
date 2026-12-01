@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D03-A01-implementation",
+  "current_task": "D03-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -196,7 +196,8 @@
     "D02-A01-review",
     "D.02",
     "D.03-screen",
-    "D03-A01-preregistration"
+    "D03-A01-preregistration",
+    "D03-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -228,17 +229,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D03-A01-implementation",
+    "task": "D03-A01-run",
     "plan": "experiments/D03-A01/protocol.md",
-    "deliverable": "frozen repeated attachment bank and evaluator",
-    "acceptance": "match preregistered C1-C7",
-    "on_acceptance": "D03-A01-run"
+    "deliverable": "CI evidence and frozen verdict",
+    "acceptance": "C1-C7",
+    "on_acceptance": "D03-A01-review"
   },
   "last_change": {
-    "task": "D03-A01-preregistration",
-    "parent_commit": "80ca5e3444f7ce16fe69f4dfd724cf25c4cdf486",
+    "task": "D03-A01-implementation",
+    "parent_commit": "b6944bfc4391a32651a6c7453ea14844c9136975",
     "log": "LOG.md",
-    "note": "Sequential growth, unaffected body retention, finite energy and two dt."
+    "note": "Reuses immutable D01 build/snapshot, repeated attachment and external state preservation; no execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

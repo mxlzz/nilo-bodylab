@@ -579,3 +579,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D02-A01: CI 46559741608/job 142343832080, C1–C7 true, 8/8 replay, .02s/12136KiB. Raw and review preserved; D.03 next. Base 3b73673a549d9be43440017df507a7fb7cf7d12e.
 
 - D03-A01 screen/preregistration: repeated physical incorporation, two dt, fixed/fuel/disabled controls. No execution. Parent 80ca5e3444f7ce16fe69f4dfd724cf25c4cdf486.
+
+- D03-A01 implementation frozen, D01 build/snap reused, no execution. Parent b6944bfc4391a32651a6c7453ea14844c9136975.
