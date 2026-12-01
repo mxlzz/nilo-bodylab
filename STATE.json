@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G03-B01-run",
+  "current_task": "G03-B01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -184,17 +184,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G03-B01-run",
+    "task": "G03-B01-ci-pending",
     "plan": "experiments/G03-B01/protocol.md",
-    "deliverable": "CI raw, replay, evaluation and timing",
-    "acceptance": "C1-C7 frozen; preserve failures",
+    "deliverable": "preserve raw, replay, verdict, timing and review",
+    "acceptance": "verify exact CI SHA and criteria; failures preserved",
     "on_acceptance": "G03-B01-review"
   },
   "last_change": {
-    "task": "G03-B01-implementation",
-    "parent_commit": "bf16d6c53be59f5a1e6ac19b8293e697300ee004",
+    "task": "G03-B01-ci-trigger",
+    "parent_commit": "51b7159186848e7b74cf69a01930a144ebb3a689",
     "log": "LOG.md",
-    "note": "Frozen builder and evaluator, no results."
+    "note": "CI requested via workflow push; result pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

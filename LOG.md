@@ -519,3 +519,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G03-B01 cribado/preregistro: 7 casos, reconstrucción explícita vs copia ingenua, tres configuraciones físicas. Sin ejecución. Base 3d60bc233a0c6136acb0055209ef8d0c3569cd34.
 
 - G03-B01: implementación congelada de generador de cuerpos rígidos, proyección y evaluador separado; sin ejecución. Base bf16d6c53be59f5a1e6ac19b8293e697300ee004.
+
+- G03-B01: workflow CPU público solicitado, ruedas U3 verificadas según U4, checkout exacto, 10s por proceso. Resultado pendiente. Base 51b7159186848e7b74cf69a01930a144ebb3a689.
