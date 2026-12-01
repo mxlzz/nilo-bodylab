@@ -1,0 +1,105 @@
+{
+  "cost": [
+    [
+      0.17,
+      55568
+    ],
+    [
+      0.16,
+      55760
+    ]
+  ],
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "passed": true,
+  "summary": {
+    "elbow": {
+      "eligible": [
+        "b",
+        "c"
+      ],
+      "final_P": 0,
+      "final_R": 0.03000000000000001,
+      "repairs": [
+        "b",
+        "c"
+      ],
+      "uptake": 0.06
+    },
+    "line": {
+      "eligible": [
+        "b"
+      ],
+      "final_P": 0.02,
+      "final_R": 0.06499999999999999,
+      "repairs": [
+        "b"
+      ],
+      "uptake": 0.03
+    },
+    "no-drive-elbow": {
+      "eligible": [
+        "b",
+        "c"
+      ],
+      "final_P": 0.04,
+      "final_R": 0.1,
+      "repairs": [],
+      "uptake": 0
+    },
+    "no-fuel-elbow": {
+      "eligible": [
+        "b",
+        "c"
+      ],
+      "final_P": 0.04,
+      "final_R": 0.04,
+      "repairs": [],
+      "uptake": 0.04
+    },
+    "no-precursor-elbow": {
+      "eligible": [
+        "b",
+        "c"
+      ],
+      "final_P": 0,
+      "final_R": 0.14,
+      "repairs": [],
+      "uptake": 0.04
+    },
+    "no-request-elbow": {
+      "eligible": [
+        "b",
+        "c"
+      ],
+      "final_P": 0.04,
+      "final_R": 0.1,
+      "repairs": [],
+      "uptake": 0
+    },
+    "no-wear-elbow": {
+      "eligible": [
+        "b",
+        "c"
+      ],
+      "final_P": 0.04,
+      "final_R": 0.18,
+      "repairs": [],
+      "uptake": 0.08
+    },
+    "remote-elbow": {
+      "eligible": [],
+      "final_P": 0.04,
+      "final_R": 0.1,
+      "repairs": [],
+      "uptake": 0
+    }
+  }
+}

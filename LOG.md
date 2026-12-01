@@ -557,3 +557,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G08-A01 implementation frozen; G07 adapter adds dock only, static local contact/exchange and repair, evaluator separate. Parent 5f2b1938057a0e27f1e264af57fc8e5d9122b91a.
 
 - G08-A01 CI trigger; exact checkout, pinned reviewed wheels, cost/replay. Parent 3e6eacde346d7d1d46406239b4a64822ee121e01.
+
+- G08-A01 run/review: 8 cases + replay, C1–C7 true, .17/.16 s, 55760 KiB max; raw and verdict persisted. Parent f11e10ebff1ffc5cb1572a595373f893ab7468e6. GG pending.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G08-A01-ci-pending",
+  "current_task": "GG-audit",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -178,7 +178,10 @@
     "G.07",
     "G.08-screen",
     "G08-A01-preregistration",
-    "G08-A01-implementation"
+    "G08-A01-implementation",
+    "G08-A01-run",
+    "G08-A01-review",
+    "G.08"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -206,20 +209,20 @@
     "audits/GU4.md",
     "audits/GU5.md"
   ],
-  "pending_audit": null,
+  "pending_audit": "GG",
   "blocked_by": [],
   "next_action": {
-    "task": "G08-A01-ci-pending",
-    "plan": "experiments/G08-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "G08-A01-review"
+    "task": "GG-audit",
+    "plan": "ROADMAP.md",
+    "deliverable": "Audit G.01–G.08 against GG with limitations",
+    "acceptance": "Explicit conditional disposition",
+    "on_acceptance": "D.01-screen"
   },
   "last_change": {
-    "task": "G08-A01-trigger",
-    "parent_commit": "3e6eacde346d7d1d46406239b4a64822ee121e01",
+    "task": "G08-A01-review",
+    "parent_commit": "f11e10ebff1ffc5cb1572a595373f893ab7468e6",
     "log": "LOG.md",
-    "note": "Pinned CPU runner, two executions, no paid resources."
+    "note": "All frozen criteria pass; GG audit pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -408,5 +411,25 @@
       0.12
     ],
     "maxrss_KiB": 56564
+  },
+  "g08_a01": {
+    "run": 46551379316,
+    "job": 142315340000,
+    "head": "f11e10ebff1ffc5cb1572a595373f893ab7468e6",
+    "raw_sha256": "8c1cbd06a7a37f71af52618f0e12795c8c54f954beb3bd8f00dfb29afce9afc0",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.17,
+      0.16
+    ],
+    "maxrss_KiB": 55760
   }
 }

@@ -1,0 +1,67 @@
+{
+  "head": "f11e10ebff1ffc5cb1572a595373f893ab7468e6",
+  "run": 46551379316,
+  "job": 142315340000,
+  "hashes_reported": [
+    "662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015  run.py",
+    "0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea  controller.py",
+    "2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c  evaluate.py",
+    "b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332  config.json",
+    "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1  requirements.txt",
+    "bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197  protocol.md",
+    "efbfb6e8f2bd63c5f19473f8093f01696937ef453d647b3c7a92620f5873b845  wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "db5a9335b84be488adf679aa669bdd24923dc4a654476f638bea48cb733dd580  compiler.py",
+    "182a97ebbcd2e2a6a9963f1fe3d1e4d29ed8ea84da0af3dd25ac4bd220e7e11b  run.py",
+    "797ff4137b6b586be2cffce53bea255d3ac9671c437c2c64091a89fcd0d6dff4  evaluate.py",
+    "65c153a88413617663f23fa853df983d9acfa2356fc71c8ad93712acc5d6eaf0  config.json",
+    "a87e040b3d8cdd635794b63ddecf9efbc136d4863b626ef830d75d8ad967e9c3  protocol.md",
+    "8c1cbd06a7a37f71af52618f0e12795c8c54f954beb3bd8f00dfb29afce9afc0  raw.jsonl",
+    "8c1cbd06a7a37f71af52618f0e12795c8c54f954beb3bd8f00dfb29afce9afc0  replay.jsonl"
+  ],
+  "wheels": [
+    {
+      "base_dependencies": [
+        "numpy"
+      ],
+      "license_expression": "Apache-2.0",
+      "license_files": [
+        "LICENSE",
+        "LICENSES_THIRD_PARTY.md"
+      ],
+      "name": "mujoco-core",
+      "notices": [
+        "mujoco_core-4.0.1.dist-info/licenses/LICENSES_THIRD_PARTY.md",
+        "mujoco_core-4.0.1.dist-info/licenses/LICENSE"
+      ],
+      "requires_python": ">=3.11",
+      "version": "4.0.1"
+    },
+    {
+      "base_dependencies": [],
+      "license_expression": null,
+      "license_files": null,
+      "name": "numpy",
+      "notices": [
+        "numpy/_core/include/numpy/random/LICENSE.txt",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md",
+        "numpy-2.3.5.dist-info/LICENSE.txt"
+      ],
+      "requires_python": ">=3.11",
+      "version": "2.3.5"
+    }
+  ],
+  "cost": [
+    [
+      0.17,
+      55568
+    ],
+    [
+      0.16,
+      55760
+    ]
+  ],
+  "raw_sha256": "8c1cbd06a7a37f71af52618f0e12795c8c54f954beb3bd8f00dfb29afce9afc0",
+  "notes": "CI-reported hashes; raw copied verbatim; same-author replay."
+}

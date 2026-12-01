@@ -130,3 +130,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G07-A01 revisión](evidence/G07-A01-review.md): C1–C7 true, compilador genérico físico restringido; G.08 transferencia causal de candidato 0.1 antes de GG.
 
 [G.08 cribado](evidence/G08-screen.md) y [G08-A01](experiments/G08-A01/protocol.md): primera transferencia causal de puerto y reparación a dos grafos, banco de contacto real estático. No dinámica ni masa mecánica variable; implementar y evaluar antes de GG.
+
+[G08-A01 revisión](evidence/G08-A01-review.md): transferencia restringida, C1–C7 true; GG pendiente.
