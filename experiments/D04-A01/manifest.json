@@ -1,0 +1,67 @@
+{
+  "run": 46564353668,
+  "job": 142359449940,
+  "head": "8aa830b7eb549f654a369acb9bd36015f3449715",
+  "raw_sha256": "727765da91d7e9c604e9ccfdc822284bc30814df7d54695bad2e6eb960d4023d",
+  "replay_sha256": "727765da91d7e9c604e9ccfdc822284bc30814df7d54695bad2e6eb960d4023d",
+  "hashes_reported": [
+    "662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015  run.py",
+    "0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea  controller.py",
+    "2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c  evaluate.py",
+    "b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332  config.json",
+    "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1  requirements.txt",
+    "bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197  protocol.md",
+    "efbfb6e8f2bd63c5f19473f8093f01696937ef453d647b3c7a92620f5873b845  wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "620c0f9cdb1bedbd90d3eb1560facc6ed441bbf1377edfc3616cc6be10eaa1b3  ../D01-A01/run.py",
+    "bf43ff9163c8502a2957e69f6adaf28578f78f1cca02449c61dbfd2ad3ca8785  run.py",
+    "58ed72ce2c40a77e7b269ab544b5aacc4fedfb4b797f6268e9d9ad1c4b1455ce  evaluate.py",
+    "4a2b4406a63ec55b5f37bdbdbf49965c6ccee90e70a1d4ac02907cf3b87f3c6c  protocol.md",
+    "727765da91d7e9c604e9ccfdc822284bc30814df7d54695bad2e6eb960d4023d  raw.jsonl",
+    "727765da91d7e9c604e9ccfdc822284bc30814df7d54695bad2e6eb960d4023d  replay.jsonl"
+  ],
+  "wheels": [
+    {
+      "base_dependencies": [
+        "numpy"
+      ],
+      "license_expression": "Apache-2.0",
+      "license_files": [
+        "LICENSE",
+        "LICENSES_THIRD_PARTY.md"
+      ],
+      "name": "mujoco-core",
+      "notices": [
+        "mujoco_core-4.0.1.dist-info/licenses/LICENSES_THIRD_PARTY.md",
+        "mujoco_core-4.0.1.dist-info/licenses/LICENSE"
+      ],
+      "requires_python": ">=3.11",
+      "version": "4.0.1"
+    },
+    {
+      "base_dependencies": [],
+      "license_expression": null,
+      "license_files": null,
+      "name": "numpy",
+      "notices": [
+        "numpy/_core/include/numpy/random/LICENSE.txt",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md",
+        "numpy-2.3.5.dist-info/LICENSE.txt"
+      ],
+      "requires_python": ">=3.11",
+      "version": "2.3.5"
+    }
+  ],
+  "timing": [
+    [
+      1.58,
+      57476
+    ],
+    [
+      1.58,
+      57572
+    ]
+  ],
+  "note": "Raw CI stdout, reported SHA, deterministic replay checked by runner."
+}

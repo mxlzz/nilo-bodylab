@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D04-A01-ci-pending",
+  "current_task": "D.05-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -207,7 +207,10 @@
     "D.03",
     "D.04-screen",
     "D04-A01-preregistration",
-    "D04-A01-implementation"
+    "D04-A01-implementation",
+    "D04-A01-run",
+    "D04-A01-review",
+    "D.04"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -239,17 +242,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D04-A01-ci-pending",
-    "plan": "experiments/D04-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "D04-A01-review"
+    "task": "D.05-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Perception/actuation alternatives and discriminating protocol",
+    "acceptance": "Local physically causal finite sensory boundary and resource-limited action; matched negative controls, no agency",
+    "on_acceptance": "D.05 experiment"
   },
   "last_change": {
-    "task": "D04-A01-trigger",
-    "parent_commit": "e1813e2e0a9a862929a1bfc33faff3aa78439275",
+    "task": "D04-A01-review",
+    "parent_commit": "8aa830b7eb549f654a369acb9bd36015f3449715",
     "log": "LOG.md",
-    "note": "Pinned CPU CI requested."
+    "note": "7/7; historical remodeling restricted acceptance; D.05 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -538,5 +541,25 @@
       0.85
     ],
     "maxrss_KiB": 57452
+  },
+  "d04_a01": {
+    "run": 46564353668,
+    "job": 142359449940,
+    "head": "8aa830b7eb549f654a369acb9bd36015f3449715",
+    "raw_sha256": "727765da91d7e9c604e9ccfdc822284bc30814df7d54695bad2e6eb960d4023d",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      1.58,
+      1.58
+    ],
+    "maxrss_KiB": 57572
   }
 }
