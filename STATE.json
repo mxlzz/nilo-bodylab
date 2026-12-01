@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V01-A01a-implementation",
+  "current_task": "V01-A01a-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -252,7 +252,8 @@
     "V01-A01-implementation",
     "V01-A01-run",
     "V01-A01-review",
-    "V01-A01a-preregistration"
+    "V01-A01a-preregistration",
+    "V01-A01a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -284,17 +285,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V01-A01a-implementation",
+    "task": "V01-A01a-run",
     "plan": "experiments/V01-A01a/protocol.md",
-    "deliverable": "evaluator lexical correction and equivalence checks",
-    "acceptance": "original runtime/config untouched, C1-C7 and exact raw equality",
-    "on_acceptance": "V01-A01a-run"
+    "deliverable": "corrected CI result and exact original raw equality",
+    "acceptance": "C1-C7 and byte-identical raw",
+    "on_acceptance": "V01-A01a-review"
   },
   "last_change": {
-    "task": "V01-A01-review",
-    "parent_commit": "f59405ae46809b9b8efa93a49eaccf34452bc70b",
+    "task": "V01-A01a-implementation",
+    "parent_commit": "65e006d74bb103022c6b6db6a0c797f40300adb4",
     "log": "LOG.md",
-    "note": "Original C2 false; evaluator prestate name shadowed by edge destination. Preserve failure, correction only."
+    "note": "Frozen two lexical evaluator substitutions only."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

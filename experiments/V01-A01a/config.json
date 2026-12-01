@@ -1,0 +1,614 @@
+[
+  {
+    "id": "line",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "C",
+        "role": "converter",
+        "p": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ]
+  },
+  {
+    "id": "elbow",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "C",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0.5
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ]
+  },
+  {
+    "id": "short-path",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "id": "C",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "A",
+        "b": "C",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "C"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ]
+  },
+  {
+    "id": "line-wear",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "C",
+        "role": "converter",
+        "p": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "wear": true
+  },
+  {
+    "id": "remote",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "C",
+        "role": "converter",
+        "p": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ]
+    ],
+    "donor": [
+      0.7,
+      0
+    ]
+  },
+  {
+    "id": "blocked",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "C",
+        "role": "converter",
+        "p": [
+          -1,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "B"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ]
+  },
+  {
+    "id": "multiport",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "id": "C",
+        "role": "port",
+        "p": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "D",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      },
+      {
+        "a": "A",
+        "b": "D",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "C",
+        "B"
+      ],
+      [
+        "B",
+        "A"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "x": 6
+  },
+  {
+    "id": "competition",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "id": "C",
+        "role": "port",
+        "p": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "D",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      },
+      {
+        "a": "A",
+        "b": "D",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "C",
+        "B"
+      ],
+      [
+        "B",
+        "A"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "x": 1,
+    "rounds": 1
+  },
+  {
+    "id": "multiport-single",
+    "nodes": [
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "id": "C",
+        "role": "inert",
+        "p": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "D",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      },
+      {
+        "a": "A",
+        "b": "D",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "A",
+        "D"
+      ],
+      [
+        "B",
+        "A"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "x": 6
+  },
+  {
+    "id": "multiport-reordered",
+    "nodes": [
+      {
+        "id": "D",
+        "role": "converter",
+        "p": [
+          -0.5,
+          0
+        ]
+      },
+      {
+        "id": "C",
+        "role": "port",
+        "p": [
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "B",
+        "role": "relay",
+        "p": [
+          0,
+          0.5
+        ]
+      },
+      {
+        "id": "A",
+        "role": "port",
+        "p": [
+          0,
+          0
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "a": "A",
+        "b": "D",
+        "kind": "rigid"
+      },
+      {
+        "a": "B",
+        "b": "C",
+        "kind": "rigid"
+      },
+      {
+        "a": "A",
+        "b": "B",
+        "kind": "rigid"
+      }
+    ],
+    "links": [
+      [
+        "B",
+        "A"
+      ],
+      [
+        "C",
+        "B"
+      ],
+      [
+        "A",
+        "D"
+      ]
+    ],
+    "donor": [
+      0.5,
+      0
+    ],
+    "x": 6
+  }
+]

@@ -657,3 +657,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V01-A01 CI trigger; exact revision, pinned wheels, replay and evaluator cap. Parent 89e4a8757a3c38687630daf4f309f7a36fac8788.
 
 - V01-A01 CI 46579245955/job 142409350227, C2 false, other criteria true; original raw/negative preserved, evaluator-only correction preregistered. Base f59405ae46809b9b8efa93a49eaccf34452bc70b.
+
+- V01-A01a implementation frozen; only two lexical substitutions, no physical change. Parent 65e006d74bb103022c6b6db6a0c797f40300adb4.
