@@ -1,0 +1,9 @@
+{
+  "all_other_fields_identical": true,
+  "changed_witnesses": [
+    "final",
+    "initial",
+    "round3"
+  ],
+  "pass_all": true
+}

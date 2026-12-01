@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D08-A01a-ci-pending",
+  "current_task": "D.09-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -235,7 +235,10 @@
     "D08-A01-run",
     "D08-A01-review",
     "D08-A01a-preregistration",
-    "D08-A01a-implementation"
+    "D08-A01a-implementation",
+    "D08-A01a-run",
+    "D08-A01a-review",
+    "D.08"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -267,17 +270,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D08-A01a-ci-pending",
-    "plan": "experiments/D08-A01a/protocol.md",
-    "deliverable": "exact revision CI evidence and equivalence",
-    "acceptance": "C1-C7 and evaluator/comparison cap",
-    "on_acceptance": "D08-A01a-review"
+    "task": "D.09-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Consolidation screen and common persistent physical-physiological contrast",
+    "acceptance": "Same individual with physical graph, local flows/transport, physiological state and actual mechanics; compare fixed/plastic and recovery/trap, no disconnected test-only claims",
+    "on_acceptance": "D.09 experiment and GD audit"
   },
   "last_change": {
-    "task": "D08-A01a-trigger",
-    "parent_commit": "5cf2f7ba75a670c13b2f43b97fef84ff370aa474",
+    "task": "D08-A01a-review",
+    "parent_commit": "a3d7d2ad2b472d3bed1401883de8a0ee38ba28e0",
     "log": "LOG.md",
-    "note": "Public CPU CI requested."
+    "note": "Corrected witness 7/7 and original equivalence; original C5 false preserved; D.08 restricted closure, D.09 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -666,5 +669,47 @@
       0.02
     ],
     "maxrss_KiB": 17496
+  },
+  "d08_a01a": {
+    "run": 46577533797,
+    "job": 142403666986,
+    "head": "a3d7d2ad2b472d3bed1401883de8a0ee38ba28e0",
+    "raw_sha256": "172ec89fe32053321d5ab75f264e83ace9ca1b2a161f9125eb77881b34f9496b",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "equivalence": {
+      "all_other_fields_identical": true,
+      "changed_witnesses": [
+        "final",
+        "initial",
+        "round3"
+      ],
+      "pass_all": true
+    },
+    "timing": [
+      [
+        0.03,
+        17544
+      ],
+      [
+        0.04,
+        17520
+      ]
+    ],
+    "evaluator": [
+      0.06,
+      17988
+    ],
+    "compare": [
+      0.02,
+      12268
+    ]
   }
 }

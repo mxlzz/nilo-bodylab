@@ -1,0 +1,659 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "summary": {
+    "aging-idle": {
+      "final": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        0,
+        8,
+        0,
+        8,
+        0
+      ],
+      "queries": {
+        "final": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 211,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": []
+          },
+          "sha256": "9930c52f2fd4ac38a504f69f570786909dd4dad9c5257f6163130f434150dda8",
+          "states": 99,
+          "traps": 9
+        },
+        "initial": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 211,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": []
+          },
+          "sha256": "9930c52f2fd4ac38a504f69f570786909dd4dad9c5257f6163130f434150dda8",
+          "states": 99,
+          "traps": 9
+        },
+        "round3": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 211,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": []
+          },
+          "sha256": "9930c52f2fd4ac38a504f69f570786909dd4dad9c5257f6163130f434150dda8",
+          "states": 99,
+          "traps": 9
+        }
+      }
+    },
+    "aging-no-wear": {
+      "final": [
+        0,
+        8,
+        2,
+        2,
+        2,
+        0,
+        3,
+        5,
+        3,
+        17
+      ],
+      "queries": {
+        "final": {
+          "basal": true,
+          "basal_path": [],
+          "edges": 216,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "basal",
+              "basal"
+            ],
+            "path": []
+          },
+          "sha256": "ef1b90560a81c9cc0ce22ac2e5bde29aeec7356cad8a6c230b6b9bb491e80ea9",
+          "states": 111,
+          "traps": 0
+        },
+        "initial": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 579,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "basal",
+              "basal"
+            ],
+            "path": []
+          },
+          "sha256": "799509e3a492d6859306bf93e19ba2d55ca89b526b3bf5f758482820bc1ff5b3",
+          "states": 279,
+          "traps": 0
+        },
+        "round3": {
+          "basal": true,
+          "basal_path": [],
+          "edges": 405,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "basal",
+              "basal"
+            ],
+            "path": []
+          },
+          "sha256": "571039b5f9ebc04a03060e959de4bb21297b93a91367d85e6d088c23869ad5a6",
+          "states": 198,
+          "traps": 0
+        }
+      }
+    },
+    "aging-wear": {
+      "final": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        5,
+        3,
+        5,
+        15
+      ],
+      "queries": {
+        "final": {
+          "basal": false,
+          "basal_path": null,
+          "edges": 0,
+          "initial_trap": true,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "4ad71062079f42cc5241a0c813151a7bcf9f925a6b9bdeadbe1a069727ca832b",
+          "states": 1,
+          "traps": 1
+        },
+        "initial": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 211,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": []
+          },
+          "sha256": "9930c52f2fd4ac38a504f69f570786909dd4dad9c5257f6163130f434150dda8",
+          "states": 99,
+          "traps": 9
+        },
+        "round3": {
+          "basal": true,
+          "basal_path": [],
+          "edges": 4,
+          "initial_trap": false,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "a3602dea9d7fb5eab65b8dd3c29c150b4aeb46f4ae80a5940bc0f86b30b8b5f0",
+          "states": 5,
+          "traps": 1
+        }
+      }
+    },
+    "both-lost": {
+      "final": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": false,
+          "basal_path": null,
+          "edges": 0,
+          "initial_trap": true,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "ef44dce327d5510cdf443ea2e6e38c8c223228f50b26dc7b723df0d4397840ed",
+          "states": 1,
+          "traps": 1
+        }
+      }
+    },
+    "core-bypass": {
+      "final": [
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": false,
+          "basal_path": null,
+          "edges": 1,
+          "initial_trap": true,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "04f4580944264e063f40c65dc1ece1e23e45717c9aa3d11a7fefc9859b0f0a81",
+          "states": 2,
+          "traps": 2
+        }
+      }
+    },
+    "core-lost": {
+      "final": [
+        1,
+        0,
+        1,
+        0,
+        4,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": false,
+          "basal_path": null,
+          "edges": 1,
+          "initial_trap": true,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "04f4580944264e063f40c65dc1ece1e23e45717c9aa3d11a7fefc9859b0f0a81",
+          "states": 2,
+          "traps": 2
+        }
+      }
+    },
+    "depleted-intact": {
+      "final": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 50,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": []
+          },
+          "sha256": "e5a8f8dc142be7eaa9d7ebef8ef5c24df81a11a671ed12d200be1d4a98541362",
+          "states": 32,
+          "traps": 9
+        }
+      }
+    },
+    "material-exhausted": {
+      "final": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        2
+      ],
+      "queries": {
+        "after-basal": {
+          "basal": false,
+          "basal_path": null,
+          "edges": 0,
+          "initial_trap": true,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "bc6aef275b11c49fa7ca48e40e3b1249a308c228e8043577b4fc91fef597660b",
+          "states": 1,
+          "traps": 1
+        },
+        "initial": {
+          "basal": true,
+          "basal_path": [],
+          "edges": 2,
+          "initial_trap": false,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "8504a973af5ef82edc009fc9a3ece6ec13576a1689c78db100262e9478382482",
+          "states": 3,
+          "traps": 1
+        }
+      }
+    },
+    "no-supply": {
+      "final": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": false,
+          "basal_path": null,
+          "edges": 0,
+          "initial_trap": false,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "d3f6f61097c10cc5cf18b39969276f35067aae3992edaa02449577b6913435f0",
+          "states": 1,
+          "traps": 0
+        },
+        "resupply": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 50,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": []
+          },
+          "sha256": "e5a8f8dc142be7eaa9d7ebef8ef5c24df81a11a671ed12d200be1d4a98541362",
+          "states": 32,
+          "traps": 9
+        }
+      }
+    },
+    "partial-recover": {
+      "final": [
+        1,
+        0,
+        0,
+        1,
+        4,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": true,
+          "basal_path": [
+            "convert"
+          ],
+          "edges": 134,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": [
+              "convert",
+              "repair-p",
+              "repair-c"
+            ]
+          },
+          "sha256": "166ba77567ecd12cce44e7f45ab2731e373d708a4e3601e258ae0435770feaa4",
+          "states": 74,
+          "traps": 19
+        }
+      }
+    },
+    "port-bypass": {
+      "final": [
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 594,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": [
+              "intake",
+              "convert",
+              "repair-p",
+              "repair-c"
+            ]
+          },
+          "sha256": "13415a6cad5b33cf7e5d0048ef73ee7b687ae3e4f91a08866087c5e870f69d34",
+          "states": 268,
+          "traps": 37
+        }
+      }
+    },
+    "port-lost": {
+      "final": [
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": false,
+          "basal_path": null,
+          "edges": 0,
+          "initial_trap": true,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "8f1457b428058012098241818e289bcccc60fd79b8bcaf082f6c3a649993838d",
+          "states": 1,
+          "traps": 1
+        }
+      }
+    },
+    "remote": {
+      "final": [
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": false,
+          "basal_path": null,
+          "edges": 0,
+          "initial_trap": false,
+          "renewal": false,
+          "renewal_witness": null,
+          "sha256": "0e2fa9b4225dcc09d762ca2fc0f6bb2e086086e3c00798979c1d54e28c2588d5",
+          "states": 1,
+          "traps": 0
+        },
+        "max-access": {
+          "basal": true,
+          "basal_path": [
+            "intake",
+            "convert"
+          ],
+          "edges": 50,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": []
+          },
+          "sha256": "e5a8f8dc142be7eaa9d7ebef8ef5c24df81a11a671ed12d200be1d4a98541362",
+          "states": 32,
+          "traps": 9
+        }
+      }
+    },
+    "repairable": {
+      "final": [
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        3,
+        0,
+        3,
+        0
+      ],
+      "queries": {
+        "initial": {
+          "basal": true,
+          "basal_path": [],
+          "edges": 69,
+          "initial_trap": false,
+          "renewal": true,
+          "renewal_witness": {
+            "cycle": [
+              "intake",
+              "convert",
+              "basal",
+              "repair-p",
+              "repair-c"
+            ],
+            "path": [
+              "repair-p",
+              "repair-c"
+            ]
+          },
+          "sha256": "e8a32f2bbf2042fa817310ed9316d745f43154d597a932ff61773d9156c0f099",
+          "states": 45,
+          "traps": 17
+        }
+      }
+    }
+  },
+  "timing": [
+    [
+      0.03,
+      17544
+    ],
+    [
+      0.04,
+      17520
+    ]
+  ]
+}

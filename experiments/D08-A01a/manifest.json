@@ -1,0 +1,36 @@
+{
+  "run": 46577533797,
+  "job": 142403666986,
+  "head": "a3d7d2ad2b472d3bed1401883de8a0ee38ba28e0",
+  "raw_sha256": "172ec89fe32053321d5ab75f264e83ace9ca1b2a161f9125eb77881b34f9496b",
+  "replay_sha256": "172ec89fe32053321d5ab75f264e83ace9ca1b2a161f9125eb77881b34f9496b",
+  "hashes_reported": [
+    "675872a9135914fcd15b6c742b1fe6d144ac543c5bca9a71b64957996bee19e9  run.py",
+    "2b435095010201127752da89066cde392d54674a1564298db6fadc09db1a3b54  evaluate.py",
+    "12233e9725f6cca91c9a77a3fd208d30961e20c05791e184fa30d91568e0287d  compare.py",
+    "81594f7b85ad7becdb45386a032fda61aed69adcc73500794932f3c50a223713  config.json",
+    "e5fe350e6a0146053224c4c2edcd13a205760a283173359a9a653e0bf567bbcc  protocol.md",
+    "66a157fa129d130aba9b16f712bf3c71046a72999758a667669e8c029ba62b78  ../D08-A01/raw.jsonl"
+  ],
+  "timing": [
+    [
+      0.03,
+      17544
+    ],
+    [
+      0.04,
+      17520
+    ]
+  ],
+  "evaluator": [
+    0.06,
+    17988
+  ],
+  "compare": [
+    0.02,
+    12268
+  ],
+  "python": "3.14.4",
+  "os": "Linux x86_64",
+  "note": "CI-reported SHA, original raw SHA independently verified in corrected CI, new raw read from stdout."
+}

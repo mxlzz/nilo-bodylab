@@ -170,3 +170,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D.08 screen](evidence/D08-screen.md), [D08-A01](experiments/D08-A01/protocol.md): finite reachability, cumulative wear and integral operational loss; D09 physical coupling required. Implementation next.
 
 [D08-A01 failure/diagnosis](evidence/D08-A01-review.md) and [A01a](experiments/D08-A01a/protocol.md): correct no-wear witness consistency, preserve original failure; D.08 remains open.
+
+[D08-A01a review](evidence/D08-A01a-review.md): joint renewal and structural trap accepted in bounded abstract domain; original C5 false preserved. D.09 common runtime contrast and GD audit next.
