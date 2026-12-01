@@ -4,9 +4,9 @@
   "date": "2026-11-30",
   "branch": "main",
   "design": "approved",
-  "phase": "G_generative_representation",
-  "gate": "GG_open",
-  "current_task": "GG-audit",
+  "phase": "D_dynamic_organisms",
+  "gate": "GD_open",
+  "current_task": "D.01-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -181,7 +181,8 @@
     "G08-A01-implementation",
     "G08-A01-run",
     "G08-A01-review",
-    "G.08"
+    "G.08",
+    "GG"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -207,22 +208,23 @@
     "audits/GU2.md",
     "audits/GU3.md",
     "audits/GU4.md",
-    "audits/GU5.md"
+    "audits/GU5.md",
+    "audits/GG.md"
   ],
-  "pending_audit": "GG",
+  "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "GG-audit",
+    "task": "D.01-screen",
     "plan": "ROADMAP.md",
-    "deliverable": "Audit G.01–G.08 against GG with limitations",
-    "acceptance": "Explicit conditional disposition",
-    "on_acceptance": "D.01-screen"
+    "deliverable": "Compare minimal physical incorporation/transfer and transformation alternatives; identify boundary, baseline and falsifiable D01 protocol",
+    "acceptance": "Preserve G03/G08 controls; explicit conservation and actual mass/inertia, no arbitrary structural reset",
+    "on_acceptance": "D.01-preregistration"
   },
   "last_change": {
-    "task": "G08-A01-review",
-    "parent_commit": "f11e10ebff1ffc5cb1572a595373f893ab7468e6",
+    "task": "GG",
+    "parent_commit": "ba76c9bb5fcb2b95ed0e03477a0e87875af3a645",
     "log": "LOG.md",
-    "note": "All frozen criteria pass; GG audit pending."
+    "note": "GG passed restricted; Stage IV D.01 next under D003; no final architecture."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

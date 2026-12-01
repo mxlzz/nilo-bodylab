@@ -132,3 +132,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G.08 cribado](evidence/G08-screen.md) y [G08-A01](experiments/G08-A01/protocol.md): primera transferencia causal de puerto y reparación a dos grafos, banco de contacto real estático. No dinámica ni masa mecánica variable; implementar y evaluar antes de GG.
 
 [G08-A01 revisión](evidence/G08-A01-review.md): transferencia restringida, C1–C7 true; GG pendiente.
+
+[GG auditoría](audits/GG.md): superado en dominio restringido, etapa III cerrada; etapa IV D.01 cribado de incorporación y transformación material. Sin integración ni arquitectura definitiva.
