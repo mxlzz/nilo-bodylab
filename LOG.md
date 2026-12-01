@@ -529,3 +529,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G04-A01: implementación congelada de contraste de enlace elástico, rígido y controles, evaluador separado; sin ejecución. Base b61843b6c262bee3186792da681ce17a93fb310f.
 
 - G04-A01: workflow público CPU solicitado, ruedas U3 verificadas, checkout exacto, 10s por proceso. Resultado pendiente. Base 6aa0b366381c816c309888fdbf9d6f2995bc4eda.
+
+- G04-A01: CI 46549487794/job142308822224, 7/7, 10 trayectorias/10 replay, .18/.19s y 56300KiB; raw/veredicto/manifiesto preservados, G.04 restringida, G.05-screen siguiente. Base b551d53cd8f6e4eecaae8082b3002133b67380c9.
