@@ -1,0 +1,476 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "summary": [
+    {
+      "D": 0.010086359822119242,
+      "Q": 0.05,
+      "R": 0.05,
+      "distance": 0.6264245315355873,
+      "dt": 0.001,
+      "events": [
+        {
+          "distance": 0.5710153498270594,
+          "reason": null,
+          "t": 0.18600000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.5779392574578861,
+          "reason": null,
+          "t": 0.20600000000000016,
+          "type": "repair"
+        }
+      ],
+      "force": 0.1939410963108048,
+      "id": "repair",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0.02,
+        "precursor": 0.030000000000000002,
+        "waste": 0.02
+      },
+      "maxE": 0.00008001372077212632,
+      "owner": {
+        "A": "body",
+        "B": "body"
+      },
+      "relative_velocity": 0.3180692395933519
+    },
+    {
+      "D": 0.010037249844671867,
+      "Q": 0.05,
+      "R": 0.05,
+      "distance": 0.6264329673777669,
+      "dt": 0.0005,
+      "events": [
+        {
+          "distance": 0.5708422537920409,
+          "reason": null,
+          "t": 0.18550000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.5777689887147583,
+          "reason": null,
+          "t": 0.20550000000000015,
+          "type": "repair"
+        }
+      ],
+      "force": 0.19465591465203413,
+      "id": "repair",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0.02,
+        "precursor": 0.030000000000000002,
+        "waste": 0.02
+      },
+      "maxE": 0.00004000594880149144,
+      "owner": {
+        "A": "body",
+        "B": "body"
+      },
+      "relative_velocity": 0.3179081028567981
+    },
+    {
+      "D": 0.010086359822119242,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.6277913923998389,
+      "dt": 0.001,
+      "events": [
+        {
+          "distance": 0.5710153498270594,
+          "reason": null,
+          "t": 0.18600000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.5779392574578861,
+          "reason": "disabled",
+          "t": 0.20600000000000016,
+          "type": "repair"
+        }
+      ],
+      "force": 0,
+      "id": "no-repair",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0,
+        "precursor": 0.05,
+        "waste": 0.02
+      },
+      "maxE": 0.00004917037225737886,
+      "owner": {
+        "A": "body",
+        "B": "env"
+      },
+      "relative_velocity": 0.34619538154133794
+    },
+    {
+      "D": 0.010037249844671867,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.6278146485313911,
+      "dt": 0.0005,
+      "events": [
+        {
+          "distance": 0.5708422537920409,
+          "reason": null,
+          "t": 0.18550000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.5777689887147583,
+          "reason": "disabled",
+          "t": 0.20550000000000015,
+          "type": "repair"
+        }
+      ],
+      "force": 0,
+      "id": "no-repair",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0,
+        "precursor": 0.05,
+        "waste": 0.02
+      },
+      "maxE": 0.00002453527566734226,
+      "owner": {
+        "A": "body",
+        "B": "env"
+      },
+      "relative_velocity": 0.34633674613586973
+    },
+    {
+      "D": 0.010086359822119242,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.6277913923998389,
+      "dt": 0.001,
+      "events": [
+        {
+          "distance": 0.5710153498270594,
+          "reason": null,
+          "t": 0.18600000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.5779392574578861,
+          "reason": "precursor",
+          "t": 0.20600000000000016,
+          "type": "repair"
+        }
+      ],
+      "force": 0,
+      "id": "no-precursor",
+      "material": {
+        "B": 1,
+        "bulk": 0.98,
+        "link": 0,
+        "precursor": 0,
+        "waste": 0.02
+      },
+      "maxE": 0.00004917037225737886,
+      "owner": {
+        "A": "body",
+        "B": "env"
+      },
+      "relative_velocity": 0.34619538154133794
+    },
+    {
+      "D": 0.010037249844671867,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.6278146485313911,
+      "dt": 0.0005,
+      "events": [
+        {
+          "distance": 0.5708422537920409,
+          "reason": null,
+          "t": 0.18550000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.5777689887147583,
+          "reason": "precursor",
+          "t": 0.20550000000000015,
+          "type": "repair"
+        }
+      ],
+      "force": 0,
+      "id": "no-precursor",
+      "material": {
+        "B": 1,
+        "bulk": 0.98,
+        "link": 0,
+        "precursor": 0,
+        "waste": 0.02
+      },
+      "maxE": 0.00002453527566734226,
+      "owner": {
+        "A": "body",
+        "B": "env"
+      },
+      "relative_velocity": 0.34633674613586973
+    },
+    {
+      "D": 0.010086359822119242,
+      "Q": 0,
+      "R": 0.03,
+      "distance": 0.6277913923998389,
+      "dt": 0.001,
+      "events": [
+        {
+          "distance": 0.5710153498270594,
+          "reason": null,
+          "t": 0.18600000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.5779392574578861,
+          "reason": "reserve",
+          "t": 0.20600000000000016,
+          "type": "repair"
+        }
+      ],
+      "force": 0,
+      "id": "low-energy",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0,
+        "precursor": 0.05,
+        "waste": 0.02
+      },
+      "maxE": 0.00004917037225737886,
+      "owner": {
+        "A": "body",
+        "B": "env"
+      },
+      "relative_velocity": 0.34619538154133794
+    },
+    {
+      "D": 0.010037249844671867,
+      "Q": 0,
+      "R": 0.03,
+      "distance": 0.6278146485313911,
+      "dt": 0.0005,
+      "events": [
+        {
+          "distance": 0.5708422537920409,
+          "reason": null,
+          "t": 0.18550000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.5777689887147583,
+          "reason": "reserve",
+          "t": 0.20550000000000015,
+          "type": "repair"
+        }
+      ],
+      "force": 0,
+      "id": "low-energy",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0,
+        "precursor": 0.05,
+        "waste": 0.02
+      },
+      "maxE": 0.000024535275667328382,
+      "owner": {
+        "A": "body",
+        "B": "env"
+      },
+      "relative_velocity": 0.34633674613586973
+    },
+    {
+      "D": 0.010086359822119242,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.6277913923998389,
+      "dt": 0.001,
+      "events": [
+        {
+          "distance": 0.5710153498270594,
+          "reason": null,
+          "t": 0.18600000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.61255879561202,
+          "reason": "reach",
+          "t": 0.3060000000000002,
+          "type": "repair"
+        }
+      ],
+      "force": 0,
+      "id": "remote",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0,
+        "precursor": 0.05,
+        "waste": 0.02
+      },
+      "maxE": 0.00004917037225737886,
+      "owner": {
+        "A": "body",
+        "B": "env"
+      },
+      "relative_velocity": 0.34619538154133794
+    },
+    {
+      "D": 0.010037249844671867,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.6278146485313911,
+      "dt": 0.0005,
+      "events": [
+        {
+          "distance": 0.5708422537920409,
+          "reason": null,
+          "t": 0.18550000000000014,
+          "type": "fracture"
+        },
+        {
+          "distance": 0.6124026633283451,
+          "reason": "reach",
+          "t": 0.3055000000000002,
+          "type": "repair"
+        }
+      ],
+      "force": 0,
+      "id": "remote",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0,
+        "precursor": 0.05,
+        "waste": 0.02
+      },
+      "maxE": 0.00002453527566734226,
+      "owner": {
+        "A": "body",
+        "B": "env"
+      },
+      "relative_velocity": 0.34633674613586973
+    },
+    {
+      "D": 0,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.6182281523149231,
+      "dt": 0.001,
+      "events": [],
+      "force": 0.4729126092596925,
+      "id": "tough",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0.02,
+        "precursor": 0.05,
+        "waste": 0
+      },
+      "maxE": 0.00005664865136878472,
+      "owner": {
+        "A": "body",
+        "B": "body"
+      },
+      "relative_velocity": 0.21996563606024502
+    },
+    {
+      "D": 0,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.618228044438088,
+      "dt": 0.0005,
+      "events": [],
+      "force": 0.47291217775235195,
+      "id": "tough",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0.02,
+        "precursor": 0.05,
+        "waste": 0
+      },
+      "maxE": 0.000028304268219758733,
+      "owner": {
+        "A": "body",
+        "B": "body"
+      },
+      "relative_velocity": 0.21972926229957165
+    },
+    {
+      "D": 0,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.5295570380787308,
+      "dt": 0.001,
+      "events": [],
+      "force": 0.11822815231492312,
+      "id": "low-load",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0.02,
+        "precursor": 0.05,
+        "waste": 0
+      },
+      "maxE": 0.0000035405407105577186,
+      "owner": {
+        "A": "body",
+        "B": "body"
+      },
+      "relative_velocity": 0.054991409015061235
+    },
+    {
+      "D": 0,
+      "Q": 0,
+      "R": 0.1,
+      "distance": 0.529557011109522,
+      "dt": 0.0005,
+      "events": [],
+      "force": 0.1182280444380881,
+      "id": "low-load",
+      "material": {
+        "B": 1,
+        "bulk": 0.93,
+        "link": 0.02,
+        "precursor": 0.05,
+        "waste": 0
+      },
+      "maxE": 0.0000017690167637435944,
+      "owner": {
+        "A": "body",
+        "B": "body"
+      },
+      "relative_velocity": 0.05493231557489292
+    }
+  ],
+  "timing": [
+    [
+      0.23,
+      56948
+    ],
+    [
+      0.23,
+      57100
+    ]
+  ]
+}

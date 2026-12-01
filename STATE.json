@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D06-A01-ci-pending",
+  "current_task": "D.07-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -219,7 +219,10 @@
     "D.05",
     "D.06-screen",
     "D06-A01-preregistration",
-    "D06-A01-implementation"
+    "D06-A01-implementation",
+    "D06-A01-run",
+    "D06-A01-review",
+    "D.06"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -251,17 +254,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D06-A01-ci-pending",
-    "plan": "experiments/D06-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "D06-A01-review"
+    "task": "D.07-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Involuntary regulation alternatives and discriminating protocol",
+    "acceptance": "Local causal state-triggered maintenance versus schedule/ablation, finite resources, persistent physical dynamics; no deliberate policy",
+    "on_acceptance": "D.07 experiment"
   },
   "last_change": {
-    "task": "D06-A01-trigger",
-    "parent_commit": "11e43e1443d9ec4da7bbc685d9b1a3c62c595c33",
+    "task": "D06-A01-review",
+    "parent_commit": "e0807d51d92b86e2aa1d1b9e60890c94b167788b",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested."
+    "note": "7/7; physical damage and finite structural repair restricted pass; D.07 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -590,5 +593,25 @@
       0.67
     ],
     "maxrss_KiB": 56296
+  },
+  "d06_a01": {
+    "run": 46565368551,
+    "job": 142362822721,
+    "head": "e0807d51d92b86e2aa1d1b9e60890c94b167788b",
+    "raw_sha256": "462418bcd4c82e21eb8b66202087fe539cee7777b651fa22e7fd1ec0b2028136",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.23,
+      0.23
+    ],
+    "maxrss_KiB": 57100
   }
 }
