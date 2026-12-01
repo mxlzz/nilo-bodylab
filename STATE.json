@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G03-B01-ci-pending",
+  "current_task": "G.04-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -153,7 +153,10 @@
     "G03-A01-review",
     "G.03-backend-screen",
     "G03-B01-preregistration",
-    "G03-B01-implementation"
+    "G03-B01-implementation",
+    "G03-B01-run",
+    "G03-B01-review",
+    "G.03"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -184,17 +187,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G03-B01-ci-pending",
-    "plan": "experiments/G03-B01/protocol.md",
-    "deliverable": "preserve raw, replay, verdict, timing and review",
-    "acceptance": "verify exact CI SHA and criteria; failures preserved",
-    "on_acceptance": "G03-B01-review"
+    "task": "G.04-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "deformable/voxel feasibility screen, discriminating contrast or justified defer",
+    "acceptance": "verified alternatives, physics boundary, baseline and cost; preregister before execution",
+    "on_acceptance": "G.04 test or justified defer"
   },
   "last_change": {
-    "task": "G03-B01-ci-trigger",
-    "parent_commit": "51b7159186848e7b74cf69a01930a144ebb3a689",
+    "task": "G03-B01-review",
+    "parent_commit": "9ac70c013061cb32589ece69804851b35a2c7869",
     "log": "LOG.md",
-    "note": "CI requested via workflow push; result pending."
+    "note": "CI C1-C7 true; G.03 restricted rigid feasibility; G.04 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -309,5 +312,22 @@
     },
     "elapsed_s": 0.01,
     "maxrss_KiB": 12180
+  },
+  "g03_b01": {
+    "run": 46548989427,
+    "job": 142307119114,
+    "head": "9ac70c013061cb32589ece69804851b35a2c7869",
+    "raw_sha256": "4fdaac12795c0d6b21b32b9fcce79ea4fa5d9a1850de9d90f55319156092a346",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": 0.13,
+    "maxrss_KiB": 57304
   }
 }

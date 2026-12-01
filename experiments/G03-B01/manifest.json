@@ -1,0 +1,70 @@
+{
+  "run": 46548989427,
+  "job": 142307119114,
+  "head": "9ac70c013061cb32589ece69804851b35a2c7869",
+  "raw_sha256_reported_by_CI": "4fdaac12795c0d6b21b32b9fcce79ea4fa5d9a1850de9d90f55319156092a346",
+  "replay_sha256_reported_by_CI": "4fdaac12795c0d6b21b32b9fcce79ea4fa5d9a1850de9d90f55319156092a346",
+  "hashes_from_runner": [
+    "662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015  run.py",
+    "0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea  controller.py",
+    "2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c  evaluate.py",
+    "b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332  config.json",
+    "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1  requirements.txt",
+    "bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197  protocol.md",
+    "efbfb6e8f2bd63c5f19473f8093f01696937ef453d647b3c7a92620f5873b845  wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "3c62224b851f732a0232987c72980f8abacfe04b6c8989fbac688031ffa1f77c  run.py",
+    "fae8a123c1fd2889634ac79738db9ec433c955c496f7dfa99fe48092d4f428b0  evaluate.py",
+    "446773675348c5b20494a273867d082a9713f10b398d0227c65a947cd9f59e90  protocol.md",
+    "4fdaac12795c0d6b21b32b9fcce79ea4fa5d9a1850de9d90f55319156092a346  raw.jsonl",
+    "4fdaac12795c0d6b21b32b9fcce79ea4fa5d9a1850de9d90f55319156092a346  replay.jsonl"
+  ],
+  "python": "3.12.3",
+  "os": "Linux x86_64 Ubuntu24.04",
+  "dependencies": [
+    {
+      "base_dependencies": [
+        "numpy"
+      ],
+      "license_expression": "Apache-2.0",
+      "license_files": [
+        "LICENSE",
+        "LICENSES_THIRD_PARTY.md"
+      ],
+      "name": "mujoco-core",
+      "notices": [
+        "mujoco_core-4.0.1.dist-info/licenses/LICENSES_THIRD_PARTY.md",
+        "mujoco_core-4.0.1.dist-info/licenses/LICENSE"
+      ],
+      "requires_python": ">=3.11",
+      "version": "4.0.1"
+    },
+    {
+      "base_dependencies": [],
+      "license_expression": null,
+      "license_files": null,
+      "name": "numpy",
+      "notices": [
+        "numpy/_core/include/numpy/random/LICENSE.txt",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md",
+        "numpy-2.3.5.dist-info/LICENSE.txt"
+      ],
+      "requires_python": ">=3.11",
+      "version": "2.3.5"
+    }
+  ],
+  "timing": [
+    [
+      0.13,
+      57304
+    ],
+    [
+      0.13,
+      57300
+    ]
+  ],
+  "command": "timeout 10s /usr/bin/time -o main.time -f '%e %M' \"$PY\" run.py > raw.jsonl; replay identically; python evaluate.py raw.jsonl replay.jsonl main.time replay.time",
+  "seed": "deterministic; PYTHONHASHSEED=0",
+  "note": "Raw captured verbatim from CI log; reported hash not independently recomputed in connector; replay verified by CI evaluator byte comparison."
+}

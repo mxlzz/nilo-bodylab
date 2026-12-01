@@ -112,3 +112,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G03-A01 revisión](evidence/G03-A01-review.md): C1–C5 true, unión analítica con transferencia de momento necesaria; backend y diversidad siguen pendientes. G.03-backend-screen próximo.
 
 [G.03 backend screen](evidence/G03-backend-screen.md) y [G03-B01](experiments/G03-B01/protocol.md): contraste de reconstrucción y transferencia física; implementar antes de ejecutar. API nativa sólo sondeo.
+
+[G03-B01 revisión](evidence/G03-B01-review.md): C1–C7 aceptados; G.03 factibilidad rígida restringida completada, no backend definitivo. G.04 cribado deformable/voxel y pregunta discriminante siguiente.

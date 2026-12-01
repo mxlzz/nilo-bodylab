@@ -1,0 +1,64 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "metrics": [
+    {
+      "energy_residual": 0,
+      "id": "pair",
+      "naive_E": -3.8571428571428656,
+      "naive_L": 0,
+      "naive_P": [
+        0,
+        0
+      ]
+    },
+    {
+      "energy_residual": 0,
+      "id": "line",
+      "naive_E": -3.4565217391304452,
+      "naive_L": 0,
+      "naive_P": [
+        0,
+        0
+      ]
+    },
+    {
+      "energy_residual": 0,
+      "id": "elbow",
+      "naive_E": -2.7244897959183776,
+      "naive_L": 0,
+      "naive_P": [
+        0,
+        0
+      ]
+    },
+    {
+      "energy_residual": 0,
+      "id": "rest",
+      "naive_E": 0,
+      "naive_L": 0,
+      "naive_P": [
+        0,
+        0
+      ]
+    }
+  ],
+  "pass_all": true,
+  "timing": [
+    [
+      0.13,
+      57304
+    ],
+    [
+      0.13,
+      57300
+    ]
+  ]
+}
