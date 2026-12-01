@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage V / GV open. V01-A01 preregistered: common role/graph interpreter on distinct native rigid bodies; V02 descriptions reserved, not executed. Implementation next.
+V01-A01 generic role interpreter frozen; V02 reserve not executed. CPU contrast next, GV open.

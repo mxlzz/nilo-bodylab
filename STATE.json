@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V01-A01-implementation",
+  "current_task": "V01-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -248,7 +248,8 @@
     "GD-audit",
     "V.01-screen",
     "V01-A01-preregistration",
-    "V02-reservation"
+    "V02-reservation",
+    "V01-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -280,17 +281,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V01-A01-implementation",
+    "task": "V01-A01-run",
     "plan": "experiments/V01-A01/protocol.md",
-    "deliverable": "frozen generic graph interpreter and independent evaluator, reserved V02 plan",
-    "acceptance": "matches C1-C7 before execution",
-    "on_acceptance": "V01-A01-run"
+    "deliverable": "exact revision generic runtime CI evidence",
+    "acceptance": "C1-C7, evaluator cost cap",
+    "on_acceptance": "V01-A01-review"
   },
   "last_change": {
-    "task": "V01-A01-preregistration",
-    "parent_commit": "d0545567ac9a7e341fc7da160270b9e22e8f1b27",
+    "task": "V01-A01-implementation",
+    "parent_commit": "2bce9fb74c8ff3444992952133ee19662416935e",
     "log": "LOG.md",
-    "note": "Generic role/graph local physiology; held-out V02 descriptions reserved."
+    "note": "Frozen generic data-described role/transport runtime and independent evaluator; V02 not accessed."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

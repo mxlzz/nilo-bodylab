@@ -651,3 +651,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-01 GD same-author audit: restricted pass, actual D09 joint physical physiology and operational trap; limitations preserved; V.01 next. Parent f179715addb3e44f3f702135d30ef2931c78bbad.
 
 - 2026-12-01 V01-A01 screen/preregistration; V02 reserve before implementation, no execution. Parent d0545567ac9a7e341fc7da160270b9e22e8f1b27.
+
+- V01-A01 implementation frozen; common data-described graph roles, native D01/G07 primitives and separate reference. V02 not executed. Parent 2bce9fb74c8ff3444992952133ee19662416935e.
