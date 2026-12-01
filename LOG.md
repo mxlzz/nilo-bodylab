@@ -639,3 +639,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D08-A01a CPU CI trigger, exact revision, replay/evaluator and equivalence. Parent 5cf2f7ba75a670c13b2f43b97fef84ff370aa474.
 
 - D08-A01a CI 46577533797/job 142403666986, 7/7 and equivalence, original failure preserved, 14 cases/14 replay. .03/.04s, evaluator .06s, compare .02s; D.08 restricted acceptance, D.09 next. Base a3d7d2ad2b472d3bed1401883de8a0ee38ba28e0.
+
+- 2026-12-01 D09-A01 screen/preregistration: common moving physical body with growth, local fuel and renewal loop, actuation and trap; fixed/P controls. No execution. Parent b70109e12187625bbb5c1a0df34d9ecc2d927c3d.

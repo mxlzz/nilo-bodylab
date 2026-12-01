@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D.09-screen",
+  "current_task": "D09-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -238,7 +238,9 @@
     "D08-A01a-implementation",
     "D08-A01a-run",
     "D08-A01a-review",
-    "D.08"
+    "D.08",
+    "D.09-screen",
+    "D09-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -270,17 +272,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D.09-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Consolidation screen and common persistent physical-physiological contrast",
-    "acceptance": "Same individual with physical graph, local flows/transport, physiological state and actual mechanics; compare fixed/plastic and recovery/trap, no disconnected test-only claims",
-    "on_acceptance": "D.09 experiment and GD audit"
+    "task": "D09-A01-implementation",
+    "plan": "experiments/D09-A01/protocol.md",
+    "deliverable": "frozen common moving body and joint physiology contrast",
+    "acceptance": "match C1-C7 before execution",
+    "on_acceptance": "D09-A01-run"
   },
   "last_change": {
-    "task": "D08-A01a-review",
-    "parent_commit": "a3d7d2ad2b472d3bed1401883de8a0ee38ba28e0",
+    "task": "D09-A01-preregistration",
+    "parent_commit": "b70109e12187625bbb5c1a0df34d9ecc2d927c3d",
     "log": "LOG.md",
-    "note": "Corrected witness 7/7 and original equivalence; original C5 false preserved; D.08 restricted closure, D.09 next."
+    "note": "Common persistent physical graph, growth, local transfer/repair, finite renewal, actual paid movement, trap proof."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
