@@ -361,10 +361,10 @@
     "on_acceptance": "T01-D01-run"
   },
   "last_change": {
-    "task": "T01-D01-preregistration-arithmetic",
-    "parent_commit": "6adff5a72ea875c9d4b56c88496f56a844f038cf",
+    "task": "T01-D01-runtime-draft",
+    "parent_commit": "f7c05890e1ad6a7fbe99fbb2aff75948c79a45cd",
     "log": "LOG.md",
-    "note": "Pre-implementation analytic correction to w inequality; no results, no relaxation of exact reference"
+    "note": "Scene extension and deterministic driver implemented; independent evaluator pending; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
