@@ -126,3 +126,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G.06 selección provisional](evidence/G06-selection.md): grafo de componentes materiales con enlaces rígidos/elásticos, adaptador histórico provisional; X2 diferida. G.07 contraste generador físico genérico, G.08 transferencia de candidato 0.1 antes de GG. No arquitectura final.
 
 [G.07 cribado](evidence/G07-screen.md) y [G07-A01](experiments/G07-A01/protocol.md): compilación física genérica con enlaces rígidos/elásticos, contraste mecánico y casos inválidos; implementar antes de ejecutar. G.08 requerido para transferencia fisiológica.
+
+[G07-A01 revisión](evidence/G07-A01-review.md): C1–C7 true, compilador genérico físico restringido; G.08 transferencia causal de candidato 0.1 antes de GG.

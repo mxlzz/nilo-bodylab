@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G07-A01-ci-pending",
+  "current_task": "G.08-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -172,7 +172,10 @@
     "G.06",
     "G.07-screen",
     "G07-A01-preregistration",
-    "G07-A01-implementation"
+    "G07-A01-implementation",
+    "G07-A01-run",
+    "G07-A01-review",
+    "G.07"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -203,17 +206,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G07-A01-ci-pending",
-    "plan": "experiments/G07-A01/protocol.md",
-    "deliverable": "preserve raw, replay, verdict, timing and review",
-    "acceptance": "verify exact CI SHA and criteria; preserve failures",
-    "on_acceptance": "G07-A01-review"
+    "task": "G.08-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "screen candidate 0.1 causal transfer into generated physical graphs; preregister next contrast",
+    "acceptance": "explicit shared resource/port/maintenance semantics and physical coupling, controls/limits; no label-only transfer",
+    "on_acceptance": "G.08 experiment"
   },
   "last_change": {
-    "task": "G07-A01-ci-trigger",
-    "parent_commit": "276f695ce49919d8e8f5fb316ab76df2f9a2196c",
+    "task": "G07-A01-review",
+    "parent_commit": "09397b38902176cb1cce6417c0a1cf3df8d882c4",
     "log": "LOG.md",
-    "note": "CI requested via workflow push; result pending."
+    "note": "C1-C7 true; generic graph compiler restricted; G.08 transfer next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -382,5 +385,25 @@
     },
     "elapsed_s": 0.01,
     "maxrss_KiB": 11732
+  },
+  "g07_a01": {
+    "run": 46550596023,
+    "job": 142312618152,
+    "head": "09397b38902176cb1cce6417c0a1cf3df8d882c4",
+    "raw_sha256": "deda10fee346b284da8b23a51a740d0bddcadcb196cb6c849ac99bca6298deca",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.13,
+      0.12
+    ],
+    "maxrss_KiB": 56564
   }
 }

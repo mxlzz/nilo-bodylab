@@ -1,0 +1,69 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "metrics": [
+    {
+      "K0": 0,
+      "energy_error": 0,
+      "extension": 0,
+      "groups": 1,
+      "id": "pair-rigid",
+      "ntendon": 0,
+      "nv": 3
+    },
+    {
+      "K0": 1,
+      "energy_error": 0.0014359289739338532,
+      "extension": 0.19470968338242756,
+      "groups": 2,
+      "id": "pair-spring",
+      "ntendon": 1,
+      "nv": 6
+    },
+    {
+      "K0": 0.75,
+      "energy_error": 0.0008302287180381729,
+      "extension": 0.1470182397294879,
+      "groups": 2,
+      "id": "mixed-line",
+      "ntendon": 1,
+      "nv": 6
+    },
+    {
+      "K0": 0,
+      "energy_error": 0,
+      "extension": 0,
+      "groups": 1,
+      "id": "reserved-elbow",
+      "ntendon": 0,
+      "nv": 3
+    },
+    {
+      "K0": 0,
+      "energy_error": 0,
+      "extension": 0,
+      "groups": 1,
+      "id": "reserved-reverse",
+      "ntendon": 0,
+      "nv": 3
+    }
+  ],
+  "pass_all": true,
+  "timing": [
+    [
+      0.13,
+      56564
+    ],
+    [
+      0.12,
+      56372
+    ]
+  ]
+}

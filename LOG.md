@@ -549,3 +549,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G07-A01: inspección estática previa a CI, corregido dtype de dirección del impulso (normalización float), sin cambiar protocolo ni criterios ni ejecutar. Base 32b18b0c16a497be2903b083f76f52d7ac1d5949.
 
 - G07-A01: workflow público CPU solicitado, ruedas U3 verificadas, checkout exacto, 10s por proceso; resultado pendiente. Base 276f695ce49919d8e8f5fb316ab76df2f9a2196c.
+
+- G07-A01: CI 46550596023/job142312618152, 7/7, 13 casos/13 replay, .13/.12s y 56564KiB; raw/veredicto/manifiesto preservados, G.07 restringida, G.08-screen siguiente. Base 09397b38902176cb1cce6417c0a1cf3df8d882c4.
