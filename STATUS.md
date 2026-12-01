@@ -1,3 +1,3 @@
 # BodyLab status
 
-D04-A01 implemented and frozen; CPU CI next. GD open.
+D04-A01 frozen; public CPU CI requested; result pending. GD open.

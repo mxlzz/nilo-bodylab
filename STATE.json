@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D04-A01-run",
+  "current_task": "D04-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -239,17 +239,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D04-A01-run",
+    "task": "D04-A01-ci-pending",
     "plan": "experiments/D04-A01/protocol.md",
-    "deliverable": "CI evidence and frozen verdict",
+    "deliverable": "exact revision CI evidence",
     "acceptance": "C1-C7",
     "on_acceptance": "D04-A01-review"
   },
   "last_change": {
-    "task": "D04-A01-implementation",
-    "parent_commit": "7e98cae535fd8cc5c3738c192e3c2a96a4cb79e2",
+    "task": "D04-A01-trigger",
+    "parent_commit": "e1813e2e0a9a862929a1bfc33faff3aa78439275",
     "log": "LOG.md",
-    "note": "Frozen native history, local signal, paid remodeling and common torque probe."
+    "note": "Pinned CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

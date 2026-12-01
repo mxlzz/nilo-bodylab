@@ -597,3 +597,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D04-A01 screen/preregistration: opposite physical histories with matched endpoint; local historical state gates actual remodeling and torque probe. No execution. Parent 2e221359effac3f6a0afb44edfe56258b8fe1655.
 
 - D04-A01 implementation frozen; D01 native primitives reused; no execution. Parent 7e98cae535fd8cc5c3738c192e3c2a96a4cb79e2.
+
+- D04-A01 CI trigger; exact revision, pinned wheels, 10s/process and replay. Parent e1813e2e0a9a862929a1bfc33faff3aa78439275.
