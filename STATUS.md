@@ -1,3 +1,3 @@
 # BodyLab status
 
-D08-A01a witness correction implemented/frozen; original C5 failure preserved. CPU CI next; GD open.
+D08-A01a frozen; public CPU CI requested; result pending. Original C5 false preserved. GD open.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D08-A01a-run",
+  "current_task": "D08-A01a-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -267,17 +267,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D08-A01a-run",
+    "task": "D08-A01a-ci-pending",
     "plan": "experiments/D08-A01a/protocol.md",
-    "deliverable": "exact revision CI evidence and original equivalence",
-    "acceptance": "C1-C7 and equivalence",
+    "deliverable": "exact revision CI evidence and equivalence",
+    "acceptance": "C1-C7 and evaluator/comparison cap",
     "on_acceptance": "D08-A01a-review"
   },
   "last_change": {
-    "task": "D08-A01a-implementation",
-    "parent_commit": "6cffb072d1ba6d417622bacdc37a4eb07dca571f",
+    "task": "D08-A01a-trigger",
+    "parent_commit": "5cf2f7ba75a670c13b2f43b97fef84ff370aa474",
     "log": "LOG.md",
-    "note": "Frozen witness-only change; independent comparison of original raw."
+    "note": "Public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
