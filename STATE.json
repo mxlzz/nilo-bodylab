@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D09-A01-run",
+  "current_task": "D09-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -273,17 +273,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D09-A01-run",
+    "task": "D09-A01-ci-pending",
     "plan": "experiments/D09-A01/protocol.md",
-    "deliverable": "exact native CI evidence",
-    "acceptance": "C1-C7 and separate evaluator resource cap",
+    "deliverable": "exact revision CI evidence",
+    "acceptance": "C1-C7 and evaluator cap",
     "on_acceptance": "D09-A01-review"
   },
   "last_change": {
-    "task": "D09-A01-implementation",
-    "parent_commit": "1dcaf3d1bb5037f12fc936b9f4e0e3790dc36d09",
+    "task": "D09-A01-trigger",
+    "parent_commit": "180403ec1407691ebe549ed89b0a9b79c9f69fef",
     "log": "LOG.md",
-    "note": "Frozen common physical/physiological runtime and separate guarded matrix/native analytic evaluator."
+    "note": "Pinned public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

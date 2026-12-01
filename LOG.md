@@ -643,3 +643,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-01 D09-A01 screen/preregistration: common moving physical body with growth, local fuel and renewal loop, actuation and trap; fixed/P controls. No execution. Parent b70109e12187625bbb5c1a0df34d9ecc2d927c3d.
 
 - D09-A01 implementation frozen; D01 and G07 native primitives reused; no execution. Parent 1dcaf3d1bb5037f12fc936b9f4e0e3790dc36d09.
+
+- D09-A01 CI trigger; exact revision, pinned wheels, 10s/process and replay/evaluator cap. Parent 180403ec1407691ebe549ed89b0a9b79c9f69fef.
