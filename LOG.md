@@ -625,3 +625,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D07-A01 CI trigger; exact revision, pinned wheels, 10s/process and replay. Parent 72b679b7b86836daf04fffe5a368ce903c8a9c08.
 
 - D07-A01 CI 46565842631/job 142364433256, 7/7, 28 trajectories/28 replay, .37/.38s and 57544KiB. Raw/review preserved; D.08 next. Base 1286f52d581dc1428444ef9e078d6b1944b3722e.
+
+- 2026-12-01 D08-A01 screen/preregistration: finite joint renewal cycle and absorbing structural trap, matched aging/recovery controls. No execution. Parent 505ae8ada001add2f96ed0d1f4029dbb7c2ea5f0.

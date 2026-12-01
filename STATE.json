@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D.08-screen",
+  "current_task": "D08-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -228,7 +228,9 @@
     "D07-A01-implementation",
     "D07-A01-run",
     "D07-A01-review",
-    "D.07"
+    "D.07",
+    "D.08-screen",
+    "D08-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -260,17 +262,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D.08-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Aging, recoverability and operational integral death screen/protocol",
-    "acceptance": "Explicit loss of jointly necessary automaintenance operations, physical/energy/material causes, recovery controls and invariant irreversibility under admitted operations; no arbitrary death flag",
-    "on_acceptance": "D.08 experiment"
+    "task": "D08-A01-implementation",
+    "plan": "experiments/D08-A01/protocol.md",
+    "deliverable": "frozen finite reachability contrast and independent-formula evaluator",
+    "acceptance": "matches C1-C7 prior to execution",
+    "on_acceptance": "D08-A01-run"
   },
   "last_change": {
-    "task": "D07-A01-review",
-    "parent_commit": "1286f52d581dc1428444ef9e078d6b1944b3722e",
+    "task": "D08-A01-preregistration",
+    "parent_commit": "505ae8ada001add2f96ed0d1f4029dbb7c2ea5f0",
     "log": "LOG.md",
-    "note": "7/7; state-triggered physical repair and negative scarce-resource result; D.08 next."
+    "note": "Joint renewal loop and analytic absorbing structural trap; exact reachability, aging controls."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

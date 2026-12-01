@@ -166,3 +166,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D.07 screen](evidence/D07-screen.md), [D07-A01](experiments/D07-A01/protocol.md): local involuntary repair and basal competition, implementation next.
 
 [D07-A01 review](evidence/D07-A01-review.md): local involuntary repair accepted in restricted domain; fast/ scarce negative preserved. D.08 aging/viability/death screen next.
+
+[D.08 screen](evidence/D08-screen.md), [D08-A01](experiments/D08-A01/protocol.md): finite reachability, cumulative wear and integral operational loss; D09 physical coupling required. Implementation next.
