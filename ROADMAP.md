@@ -134,3 +134,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G08-A01 revisión](evidence/G08-A01-review.md): transferencia restringida, C1–C7 true; GG pendiente.
 
 [GG auditoría](audits/GG.md): superado en dominio restringido, etapa III cerrada; etapa IV D.01 cribado de incorporación y transformación material. Sin integración ni arquitectura definitiva.
+
+[D.01 screen](evidence/D01-screen.md) and [D01-A01](experiments/D01-A01/protocol.md): dynamic approach and ideal conservative attachment, physical material conversion and rejection, continuous clock. Implement before executing; D.02 dependent.

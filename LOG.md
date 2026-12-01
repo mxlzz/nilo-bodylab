@@ -561,3 +561,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G08-A01 run/review: 8 cases + replay, C1–C7 true, .17/.16 s, 55760 KiB max; raw and verdict persisted. Parent f11e10ebff1ffc5cb1572a595373f893ab7468e6. GG pending.
 
 - GG audit: six machine verdicts reread, all criteria true; structural and functional diversity accepted in restricted domain. Static G08 and abstract G05 limits retained. Stage IV D.01 screen next under D003. Parent ba76c9bb5fcb2b95ed0e03477a0e87875af3a645.
+
+- D01-A01: screen and preregistration, dynamic approach and actual mass/inertia transfer, eight conditions with controls. No execution. Parent 187036c4cdcd6b79e510f88f4b75efbf542000af.

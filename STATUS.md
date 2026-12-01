@@ -1,3 +1,3 @@
 # BodyLab status
 
-GG passed in restricted component-graph domain; Stage III complete. Stage IV / GD open; next D.01 screen (physical material incorporation/transformation). No integration or final architecture; no user decision required. See audits/GG.md and canonical STATE.json.
+Stage IV / GD open. D01-A01 preregistered: physical approach, conservative material incorporation/transform, continuing time; implementation next. No new execution, integration or final architecture.
