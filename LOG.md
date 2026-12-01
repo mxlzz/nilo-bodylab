@@ -691,3 +691,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-01 V05-A01 screen/preregistration, native integration state + own ledger and donor cursor, fresh-process restart. Parent 27efb6f26776d142f6e38504da26f61d1d1bf2ec.
 
 - V05-A01 implementation frozen, no execution. Parent d41554e314fb1631a11e518d6cab008a1a035717.
+
+- V05-A01 CI trigger; pinned wheels, fresh process and replay. Parent a8833c114e7a953cd554c194f3e0d067b1efbc0d.

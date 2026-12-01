@@ -1,3 +1,3 @@
 # BodyLab status
 
-V05-A01 frozen; fresh-process CPU checkpoint contrast next, GV open.
+V05-A01 frozen; CPU CI requested, result pending; GV open.

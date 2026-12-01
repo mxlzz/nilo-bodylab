@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V05-A01-run",
+  "current_task": "V05-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -308,17 +308,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V05-A01-run",
+    "task": "V05-A01-ci-pending",
     "plan": "experiments/V05-A01/protocol.md",
-    "deliverable": "exact fresh-process checkpoint CI evidence",
-    "acceptance": "C1-C7",
+    "deliverable": "exact CI evidence",
+    "acceptance": "C1-C7 and evaluator cap",
     "on_acceptance": "V05-A01-review"
   },
   "last_change": {
-    "task": "V05-A01-implementation",
-    "parent_commit": "d41554e314fb1631a11e518d6cab008a1a035717",
+    "task": "V05-A01-trigger",
+    "parent_commit": "a8833c114e7a953cd554c194f3e0d067b1efbc0d",
     "log": "LOG.md",
-    "note": "Frozen complete checkpoint envelope, native readback, child process, six rejection controls, step digest comparison."
+    "note": "Pinned public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
