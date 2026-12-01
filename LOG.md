@@ -535,3 +535,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G05-A01: cribado local/celular y preregistro de banco discreto acotado; 9 condiciones incl. reordenamiento; no física dinámica ni ejecución. Base cdf15d35a809dfbb69d503d8437422c7caf0c36d.
 
 - G05-A01: implementación congelada y evaluador independiente de transición; stdlib, sin ejecución. Base 20a37e333ff277f0f8ed914fa66fd25f40741ba5.
+
+- G05-A01: CI stdlib público solicitado, exact checkout, 10s por proceso. Base 11ede4cc7549b63082222b57842f1ba5da65a45f.

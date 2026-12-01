@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G05-A01-run",
+  "current_task": "G05-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -196,17 +196,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G05-A01-run",
+    "task": "G05-A01-ci-pending",
     "plan": "experiments/G05-A01/protocol.md",
-    "deliverable": "CI raw replay verdict and timing",
-    "acceptance": "frozen criteria C1-C7, preserve negative results",
+    "deliverable": "preserve raw and frozen verdict",
+    "acceptance": "check CI and exact head; preserve negatives",
     "on_acceptance": "G05-A01-review"
   },
   "last_change": {
-    "task": "G05-A01-implementation",
-    "parent_commit": "20a37e333ff277f0f8ed914fa66fd25f40741ba5",
+    "task": "G05-A01-ci-trigger",
+    "parent_commit": "11ede4cc7549b63082222b57842f1ba5da65a45f",
     "log": "LOG.md",
-    "note": "Frozen stdlib local bank and separate evaluator."
+    "note": "Public stdlib CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
