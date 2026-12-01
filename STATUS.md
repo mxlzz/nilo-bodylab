@@ -1,3 +1,3 @@
 # BodyLab — D003 activa
 
-G07-A01 7/7, 13 casos/13 replay, compilador genérico físico restringido. G.08 cribado de transferencia fisiológica 0.1 siguiente. GG abierto; sin arquitectura definitiva, integración ni pago.
+G.07 compilador restringido aceptado. G08-A01 preregistrado: transferencia de puerto, captación, desgaste y reparación a dos grafos con contacto real estático, controles. Implementación próxima; GG abierto.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G.08-screen",
+  "current_task": "G08-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -175,7 +175,9 @@
     "G07-A01-implementation",
     "G07-A01-run",
     "G07-A01-review",
-    "G.07"
+    "G.07",
+    "G.08-screen",
+    "G08-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -206,17 +208,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G.08-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "screen candidate 0.1 causal transfer into generated physical graphs; preregister next contrast",
-    "acceptance": "explicit shared resource/port/maintenance semantics and physical coupling, controls/limits; no label-only transfer",
-    "on_acceptance": "G.08 experiment"
+    "task": "G08-A01-implementation",
+    "plan": "experiments/G08-A01/protocol.md",
+    "deliverable": "frozen compiler adapter and U3-derived port process bank",
+    "acceptance": "match preregistered C1-C7 before execution",
+    "on_acceptance": "G08-A01-run"
   },
   "last_change": {
-    "task": "G07-A01-review",
-    "parent_commit": "09397b38902176cb1cce6417c0a1cf3df8d882c4",
+    "task": "G08-A01-preregistration",
+    "parent_commit": "6fa8e190a826087f72879ba640a3dfe2f4171968",
     "log": "LOG.md",
-    "note": "C1-C7 true; generic graph compiler restricted; G.08 transfer next."
+    "note": "Static actual-contact transfer bank, physiological subledger, no dynamic material transfer."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
