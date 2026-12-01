@@ -547,3 +547,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G07-A01: compilador genérico, fixtures y evaluador congelados, sin ejecución. Base d9d195fceb5ae744edd61929904886ba3f5a46c8.
 
 - G07-A01: inspección estática previa a CI, corregido dtype de dirección del impulso (normalización float), sin cambiar protocolo ni criterios ni ejecutar. Base 32b18b0c16a497be2903b083f76f52d7ac1d5949.
+
+- G07-A01: workflow público CPU solicitado, ruedas U3 verificadas, checkout exacto, 10s por proceso; resultado pendiente. Base 276f695ce49919d8e8f5fb316ab76df2f9a2196c.

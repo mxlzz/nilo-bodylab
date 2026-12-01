@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G07-A01-run",
+  "current_task": "G07-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -203,17 +203,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G07-A01-run",
+    "task": "G07-A01-ci-pending",
     "plan": "experiments/G07-A01/protocol.md",
-    "deliverable": "CI raw, replay, verdict and timing",
-    "acceptance": "C1-C7 frozen",
+    "deliverable": "preserve raw, replay, verdict, timing and review",
+    "acceptance": "verify exact CI SHA and criteria; preserve failures",
     "on_acceptance": "G07-A01-review"
   },
   "last_change": {
-    "task": "G07-A01-static-correction",
-    "parent_commit": "32b18b0c16a497be2903b083f76f52d7ac1d5949",
+    "task": "G07-A01-ci-trigger",
+    "parent_commit": "276f695ce49919d8e8f5fb316ab76df2f9a2196c",
     "log": "LOG.md",
-    "note": "Before execution: cast impulse direction to float before in-place normalization; no protocol/fixture/criterion change."
+    "note": "CI requested via workflow push; result pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
