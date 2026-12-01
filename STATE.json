@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V04-A01-run",
+  "current_task": "V04-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -302,17 +302,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V04-A01-run",
+    "task": "V04-A01-ci-pending",
     "plan": "experiments/V04-A01/protocol.md",
-    "deliverable": "exact shared resource CI evidence",
-    "acceptance": "C1-C7",
+    "deliverable": "exact CI evidence",
+    "acceptance": "C1-C7 and evaluator cap",
     "on_acceptance": "V04-A01-review"
   },
   "last_change": {
-    "task": "V04-A01-implementation",
-    "parent_commit": "10b74c4e776e57ae26dfe5aa35d12b12e18e5573",
+    "task": "V04-A01-trigger",
+    "parent_commit": "83833ae12b29aaaf9e2b9d425f7c230ad2829075",
     "log": "LOG.md",
-    "note": "Frozen shared donor adapter with independent local ledgers and reference."
+    "note": "Pinned public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

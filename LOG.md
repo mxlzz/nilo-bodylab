@@ -683,3 +683,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-01 V04-A01 screen/preregistration; shared finite stock, independent organisms, no resource duplication. Parent 8ae1db4fa906039390aaa158bd7c17aed9e7ed94.
 
 - V04-A01 implementation frozen; reused V01 reaction law, single donor ledger. No execution. Parent 10b74c4e776e57ae26dfe5aa35d12b12e18e5573.
+
+- V04-A01 CI trigger, pinned wheels and replay. Parent 83833ae12b29aaaf9e2b9d425f7c230ad2829075.
