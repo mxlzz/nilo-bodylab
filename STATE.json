@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V06-A01-implementation",
+  "current_task": "V06-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -281,7 +281,8 @@
     "V05-A01-review",
     "V.05",
     "V.06-screen",
-    "V06-A01-preregistration"
+    "V06-A01-preregistration",
+    "V06-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -313,17 +314,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V06-A01-implementation",
+    "task": "V06-A01-run",
     "plan": "experiments/V06-A01/protocol.md",
-    "deliverable": "frozen scaling benchmark and timing-separated evaluator",
-    "acceptance": "C1-C7, report target miss without tuning",
-    "on_acceptance": "V06-A01-run"
+    "deliverable": "exact measured CPU scaling and correctness verdict",
+    "acceptance": "C1-C7, preserve target miss",
+    "on_acceptance": "V06-A01-review"
   },
   "last_change": {
-    "task": "V06-A01-preregistration",
-    "parent_commit": "51285ddc9cc2a91ba8d8cd2cd956518ddf3d6060",
+    "task": "V06-A01-implementation",
+    "parent_commit": "2ee2cb5951a7287cc25dcdde397d9298a39db1a6",
     "log": "LOG.md",
-    "note": "CPU scaling benchmark 2–128 bodies, provisional 64-body real-time target, instrumented comparator."
+    "note": "Frozen native resource/impact scale workload and separate timing evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
