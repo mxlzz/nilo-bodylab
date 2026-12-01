@@ -194,3 +194,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V03-A01 review](evidence/V03-A01-review.md): shared native physical interaction accepted restrictedly; V.04 shared finite resource competition next.
 
 [V.04 screen](evidence/V04-screen.md), [V04-A01](experiments/V04-A01/protocol.md): physical resource competition, shared finite donor; implementation next.
+
+[V04-A01 review](evidence/V04-A01-review.md): situated shared finite donor competition accepted restrictedly; V.05 checkpoint persistence next.

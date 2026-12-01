@@ -1,3 +1,3 @@
 # BodyLab status
 
-V04-A01 frozen; CPU CI requested, result pending; GV open.
+Stage V / GV open; V.01–V.04 restricted pass. Shared finite resource competition verified. V.05 persistence next.

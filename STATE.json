@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V04-A01-ci-pending",
+  "current_task": "V.05-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -270,7 +270,10 @@
     "V.03",
     "V.04-screen",
     "V04-A01-preregistration",
-    "V04-A01-implementation"
+    "V04-A01-implementation",
+    "V04-A01-run",
+    "V04-A01-review",
+    "V.04"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -302,17 +305,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V04-A01-ci-pending",
-    "plan": "experiments/V04-A01/protocol.md",
-    "deliverable": "exact CI evidence",
-    "acceptance": "C1-C7 and evaluator cap",
-    "on_acceptance": "V04-A01-review"
+    "task": "V.05-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Persistence/checkpoint screen and discriminating protocol",
+    "acceptance": "Continuous versus saved/restored native and physiological state, independent identities and shared donor ledger, exact or bounded replay with provenance",
+    "on_acceptance": "V.05 experiment"
   },
   "last_change": {
-    "task": "V04-A01-trigger",
-    "parent_commit": "83833ae12b29aaaf9e2b9d425f7c230ad2829075",
+    "task": "V04-A01-review",
+    "parent_commit": "e6e10c721c2b0862351f77b76f78436a56b54787",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested."
+    "note": "7/7 shared finite stock and independent physiology; V.05 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -888,6 +891,35 @@
     "evaluator": [
       0.03,
       13504
+    ]
+  },
+  "v04_a01": {
+    "run": 46634660855,
+    "job": 142597876288,
+    "head": "e6e10c721c2b0862351f77b76f78436a56b54787",
+    "raw_sha256": "13de1e951c4b7091e9bfc65b76bea6df682de1967c03c4b94cbf864c355f7c21",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "timing": [
+      [
+        0.9,
+        57100
+      ],
+      [
+        0.86,
+        56852
+      ]
+    ],
+    "evaluator": [
+      0.06,
+      20608
     ]
   }
 }
