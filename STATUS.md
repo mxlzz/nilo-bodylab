@@ -1,3 +1,3 @@
 # BodyLab status
 
-D06-A01 preregistered: physical spring fracture and local finite repair, 14 trajectories. Implementation next; GD open.
+D06-A01 implemented/frozen; CPU CI next, GD open.

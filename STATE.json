@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D06-A01-implementation",
+  "current_task": "D06-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -218,7 +218,8 @@
     "D05-A01-review",
     "D.05",
     "D.06-screen",
-    "D06-A01-preregistration"
+    "D06-A01-preregistration",
+    "D06-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -250,17 +251,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D06-A01-implementation",
+    "task": "D06-A01-run",
     "plan": "experiments/D06-A01/protocol.md",
-    "deliverable": "frozen physical damage and repair contrast",
-    "acceptance": "match C1-C7 before execution",
-    "on_acceptance": "D06-A01-run"
+    "deliverable": "exact CI result",
+    "acceptance": "C1-C7",
+    "on_acceptance": "D06-A01-review"
   },
   "last_change": {
-    "task": "D06-A01-preregistration",
-    "parent_commit": "a6e14e70e0f67aee746d75d70fcec2e0a708d81d",
+    "task": "D06-A01-implementation",
+    "parent_commit": "2098b687785a9e225d90982780133e9c78e803ac",
     "log": "LOG.md",
-    "note": "Measured elastic threshold, physical detachment/reconnection, finite reach and precursor/energy."
+    "note": "Frozen native fracture/rebuild/repair and discrete reference evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
