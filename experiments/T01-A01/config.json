@@ -1,0 +1,692 @@
+[
+  {
+    "id": "scarce",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -1,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              0.5,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 3
+    },
+    "rounds": 6,
+    "masked": []
+  },
+  {
+    "id": "ample",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -1,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              0.5,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 12
+    },
+    "rounds": 6,
+    "masked": []
+  },
+  {
+    "id": "remote-B",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -1,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              0.7,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.2,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 3
+    },
+    "rounds": 6,
+    "masked": []
+  },
+  {
+    "id": "reorder",
+    "organisms": [
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BC",
+            "p": [
+              1,
+              0
+            ],
+            "role": "converter"
+          },
+          {
+            "id": "BP",
+            "p": [
+              0.5,
+              0
+            ],
+            "role": "port"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AC",
+            "p": [
+              -1,
+              0
+            ],
+            "role": "converter"
+          },
+          {
+            "id": "AP",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "port"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 3
+    },
+    "rounds": 6,
+    "masked": []
+  },
+  {
+    "id": "impact",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AI",
+            "p": [
+              0,
+              0
+            ],
+            "role": "inert"
+          }
+        ],
+        "edges": [],
+        "links": [],
+        "velocity": [
+          0.5,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              0.7,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.2,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.7,
+        0.5
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 60
+    },
+    "rounds": 30,
+    "masked": []
+  },
+  {
+    "id": "stationary",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AI",
+            "p": [
+              0,
+              0
+            ],
+            "role": "inert"
+          }
+        ],
+        "edges": [],
+        "links": [],
+        "velocity": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              0.7,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.2,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.7,
+        0.5
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 60
+    },
+    "rounds": 30,
+    "masked": []
+  },
+  {
+    "id": "masked",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AI",
+            "p": [
+              0,
+              0
+            ],
+            "role": "inert"
+          }
+        ],
+        "edges": [],
+        "links": [],
+        "velocity": [
+          0.5,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              0.7,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.2,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.7,
+        0.5
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 60
+    },
+    "rounds": 30,
+    "masked": [
+      "AI"
+    ]
+  },
+  {
+    "id": "remote-donor",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AI",
+            "p": [
+              0,
+              0
+            ],
+            "role": "inert"
+          }
+        ],
+        "edges": [],
+        "links": [],
+        "velocity": [
+          0.5,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              0.7,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.2,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.7,
+        0.7
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 60
+    },
+    "rounds": 30,
+    "masked": []
+  }
+]

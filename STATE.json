@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-A01-implementation",
+  "current_task": "T01-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -298,7 +298,8 @@
     "V.07",
     "GV-audit",
     "T.01-screen",
-    "T01-A01-preregistration"
+    "T01-A01-preregistration",
+    "T01-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -332,17 +333,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-A01-implementation",
+    "task": "T01-A01-run",
     "plan": "experiments/T01-A01/protocol.md",
-    "deliverable": "Frozen common scene runtime and evaluator",
-    "acceptance": "Implement preregistered data-defined scenes, shared native contact/physiology law and reference; no execution before frozen commit",
-    "on_acceptance": "T01-A01-run"
+    "deliverable": "CPU CI raw contrast and replay",
+    "acceptance": "C1–C7 frozen criteria, independent-formula evaluator and provenance, preserve negatives",
+    "on_acceptance": "T01-A01-review"
   },
   "last_change": {
-    "task": "T01-A01-preregistration",
-    "parent_commit": "bf5fa1f6ab8021005f0d9c05565f3b388cdc6f08",
+    "task": "T01-A01-implementation",
+    "parent_commit": "2e1bfce24bef026299d5cfb0f339ee46cd76d7db",
     "log": "LOG.md",
-    "note": "Static compatibility review, conditional sequence and common contact/uptake contrast; corrected audit index; no execution"
+    "note": "Frozen data-defined common scene/physiology runtime, fixtures and evaluator; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
