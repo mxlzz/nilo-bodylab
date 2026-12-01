@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D06-A01-run",
+  "current_task": "D06-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -251,17 +251,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D06-A01-run",
+    "task": "D06-A01-ci-pending",
     "plan": "experiments/D06-A01/protocol.md",
-    "deliverable": "exact CI result",
+    "deliverable": "exact revision CI evidence",
     "acceptance": "C1-C7",
     "on_acceptance": "D06-A01-review"
   },
   "last_change": {
-    "task": "D06-A01-implementation",
-    "parent_commit": "2098b687785a9e225d90982780133e9c78e803ac",
+    "task": "D06-A01-trigger",
+    "parent_commit": "11e43e1443d9ec4da7bbc685d9b1a3c62c595c33",
     "log": "LOG.md",
-    "note": "Frozen native fracture/rebuild/repair and discrete reference evaluator."
+    "note": "Pinned public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
