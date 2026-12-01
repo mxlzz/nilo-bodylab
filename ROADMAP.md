@@ -148,3 +148,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D03-A01 review](evidence/D03-A01-review.md): sequential growth accepted; D03-B01 mass-neutral remodeling next.
 
 [D03-B01 protocol](experiments/D03-B01/protocol.md): mass-neutral remodeling, physical work, persistent state, reversible configuration with irreversible costs.
+
+[D03-B01 review](evidence/D03-B01-review.md): D.03 restricted pass for growth and remodeling; D.04 history-conditioned physical development next.

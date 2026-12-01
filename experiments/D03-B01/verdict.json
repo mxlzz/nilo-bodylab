@@ -1,0 +1,154 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "summary": [
+    {
+      "Q": 0.16000000000000014,
+      "R": 0.03959999999999998,
+      "accepted": [
+        true,
+        true
+      ],
+      "distance": 0.6,
+      "dt": 0.001,
+      "id": "cycle",
+      "inertia": 0.2300000000000012,
+      "residual": -0.00039999999999990044
+    },
+    {
+      "Q": 0.16000000000000014,
+      "R": 0.03979999999999996,
+      "accepted": [
+        true,
+        true
+      ],
+      "distance": 0.6,
+      "dt": 0.0005,
+      "id": "cycle",
+      "inertia": 0.2300000000000012,
+      "residual": -0.00019999999999992246
+    },
+    {
+      "Q": 0.08000000000000007,
+      "R": 0.019799999999999988,
+      "accepted": [
+        true,
+        false
+      ],
+      "distance": 0.6402,
+      "dt": 0.001,
+      "id": "limited",
+      "inertia": 0.2549280200000013,
+      "residual": -0.00019999999999995022
+    },
+    {
+      "Q": 0.08000000000000007,
+      "R": 0.019899999999999977,
+      "accepted": [
+        true,
+        false
+      ],
+      "distance": 0.6401,
+      "dt": 0.0005,
+      "id": "limited",
+      "inertia": 0.25486400500000134,
+      "residual": -0.00009999999999996123
+    },
+    {
+      "Q": 0,
+      "R": 0.2,
+      "accepted": [
+        false,
+        false
+      ],
+      "distance": 0.6,
+      "dt": 0.001,
+      "id": "fixed",
+      "inertia": 0.2300000000000012,
+      "residual": 0
+    },
+    {
+      "Q": 0,
+      "R": 0.2,
+      "accepted": [
+        false,
+        false
+      ],
+      "distance": 0.6,
+      "dt": 0.0005,
+      "id": "fixed",
+      "inertia": 0.2300000000000012,
+      "residual": 0
+    },
+    {
+      "Q": 0,
+      "R": 0.01,
+      "accepted": [
+        false,
+        false
+      ],
+      "distance": 0.6,
+      "dt": 0.001,
+      "id": "no-energy",
+      "inertia": 0.2300000000000012,
+      "residual": 0
+    },
+    {
+      "Q": 0,
+      "R": 0.01,
+      "accepted": [
+        false,
+        false
+      ],
+      "distance": 0.6,
+      "dt": 0.0005,
+      "id": "no-energy",
+      "inertia": 0.2300000000000012,
+      "residual": 0
+    },
+    {
+      "Q": 0.08,
+      "R": 0.12000000000000004,
+      "accepted": [
+        true,
+        true
+      ],
+      "distance": 0.6,
+      "dt": 0.001,
+      "id": "no-force",
+      "inertia": 0.2300000000000012,
+      "residual": 2.7755575615628914e-17
+    },
+    {
+      "Q": 0.08,
+      "R": 0.12000000000000004,
+      "accepted": [
+        true,
+        true
+      ],
+      "distance": 0.6,
+      "dt": 0.0005,
+      "id": "no-force",
+      "inertia": 0.2300000000000012,
+      "residual": 2.7755575615628914e-17
+    }
+  ],
+  "timing": [
+    [
+      0.87,
+      57452
+    ],
+    [
+      0.85,
+      57276
+    ]
+  ]
+}

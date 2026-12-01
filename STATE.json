@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D03-B01-ci-pending",
+  "current_task": "D.04-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -201,7 +201,10 @@
     "D03-A01-run",
     "D03-A01-review",
     "D03-B01-preregistration",
-    "D03-B01-implementation"
+    "D03-B01-implementation",
+    "D03-B01-run",
+    "D03-B01-review",
+    "D.03"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -233,17 +236,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D03-B01-ci-pending",
-    "plan": "experiments/D03-B01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "D03-B01-review"
+    "task": "D.04-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "History-conditioned physical development screen and protocol",
+    "acceptance": "Causal history signal, same initial morphology/resources, physical structure/function change with matched controls and explicit costs",
+    "on_acceptance": "D.04 experiment"
   },
   "last_change": {
-    "task": "D03-B01-trigger",
-    "parent_commit": "34c1acd76a6e605c6ddeccd4716def63092b174c",
+    "task": "D03-B01-review",
+    "parent_commit": "5d546cdb5ca7749b5b9ae77ac8c6ee9c948275e2",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested; implementation ref update transient failure recovered after HEAD/readback verification."
+    "note": "7/7; growth and mass-neutral remodeling restricted pass; D.04 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -512,5 +515,25 @@
       0.21
     ],
     "maxrss_KiB": 57376
+  },
+  "d03_b01": {
+    "run": 46560604687,
+    "job": 142346794222,
+    "head": "5d546cdb5ca7749b5b9ae77ac8c6ee9c948275e2",
+    "raw_sha256": "057b0db0e1919117e238fc1990795c37332596f5c422b1e17ee7ca6a26ed3f79",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.87,
+      0.85
+    ],
+    "maxrss_KiB": 57452
   }
 }

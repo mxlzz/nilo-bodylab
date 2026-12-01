@@ -591,3 +591,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D03-B01 implementation frozen; no execution. Parent abfce9b32d171360c22f3677a2559509799f68b4.
 
 - D03-B01: transient updateRefs error on implementation commit, checked unchanged HEAD and candidate STATE, retried same commit successfully. CI trigger, exact checkout and pinned wheels, 10s/process. Parent 34c1acd76a6e605c6ddeccd4716def63092b174c.
+
+- D03-B01: CI 46560604687/job 142346794222, C1–C7 true, 10 trajectories/10 replay, .87/.85s and 57452KiB. Raw/review preserved; D.03 restricted closure, D.04 next. Base 5d546cdb5ca7749b5b9ae77ac8c6ee9c948275e2.

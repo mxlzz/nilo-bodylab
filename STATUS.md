@@ -1,3 +1,3 @@
 # BodyLab status
 
-D03-B01 frozen, public CPU CI requested. Result pending; GD open.
+D.01–D.03 restricted pass. D03-A01/B01 each 7/7, sequential growth and mass-neutral physical remodeling. D.04 historical development screen next; GD open. No final architecture or integration.
