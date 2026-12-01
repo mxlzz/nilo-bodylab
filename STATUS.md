@@ -1,3 +1,3 @@
 # BodyLab status
 
-V02-A01 reserved evaluator wrapper frozen, unchanged V01 source. CPU CI next, GV open.
+V02-A01 frozen; public CPU CI requested; unchanged V01 runtime. Result pending, GV open.

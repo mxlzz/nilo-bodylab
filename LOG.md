@@ -667,3 +667,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V02-A01 exact reserved descriptions/preregistration frozen, no execution, unchanged V01 runtime. Parent 88a0791bab9e88e2951ed6c786e28859dfe834f0.
 
 - V02-A01 held-out evaluator wrapper frozen, same V01 runtime/generic evaluator by path. No execution. Parent 93db3374e83ce6f3f3637ea8f467299304da1663.
+
+- V02-A01 CI trigger; reserved descriptions, unchanged source, pinned wheels, replay and evaluator cap. Parent 99c3f9ad4d7609e0d9478d3bac7b22cdcdd3e046.

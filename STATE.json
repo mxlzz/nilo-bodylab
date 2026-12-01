@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V02-A01-run",
+  "current_task": "V02-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -290,17 +290,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V02-A01-run",
+    "task": "V02-A01-ci-pending",
     "plan": "experiments/V02-A01/protocol.md",
     "deliverable": "exact revision held-out CI evidence",
-    "acceptance": "C1-C7 and unchanged source hashes, evaluator cap",
+    "acceptance": "C1-C7 and unchanged runtime hashes, evaluator cap",
     "on_acceptance": "V02-A01-review"
   },
   "last_change": {
-    "task": "V02-A01-implementation",
-    "parent_commit": "93db3374e83ce6f3f3637ea8f467299304da1663",
+    "task": "V02-A01-trigger",
+    "parent_commit": "99c3f9ad4d7609e0d9478d3bac7b22cdcdd3e046",
     "log": "LOG.md",
-    "note": "Frozen held-out evaluator wrapper, no V01 runtime or generic evaluator changes."
+    "note": "Pinned CI for held-out cases, unchanged V01 runtime by path."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
