@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D05-A01-ci-pending",
+  "current_task": "D.06-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -213,7 +213,10 @@
     "D.04",
     "D.05-screen",
     "D05-A01-preregistration",
-    "D05-A01-implementation"
+    "D05-A01-implementation",
+    "D05-A01-run",
+    "D05-A01-review",
+    "D.05"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -245,17 +248,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D05-A01-ci-pending",
-    "plan": "experiments/D05-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "D05-A01-review"
+    "task": "D.06-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Physical maintenance/damage/recovery alternatives and discriminating protocol",
+    "acceptance": "Causal finite structural damage, material/energy-conserving repair and functional recovery controls; no state reset",
+    "on_acceptance": "D.06 experiment"
   },
   "last_change": {
-    "task": "D05-A01-trigger",
-    "parent_commit": "24b2d93354f95aa0903ebfcc1d4a312f7e9c11aa",
+    "task": "D05-A01-review",
+    "parent_commit": "03595cf74e9254cb35a37fbb12def76239ba0f84",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested."
+    "note": "7/7; graph-local finite sensory boundary and paid actuation restricted acceptance; D.06 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -564,5 +567,25 @@
       1.58
     ],
     "maxrss_KiB": 57572
+  },
+  "d05_a01": {
+    "run": 46564855978,
+    "job": 142361173178,
+    "head": "03595cf74e9254cb35a37fbb12def76239ba0f84",
+    "raw_sha256": "789be13634e37a5160be99d9626f2696037f4bc311a2fc0af52db8f19dedfff5",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.67,
+      0.67
+    ],
+    "maxrss_KiB": 56296
   }
 }
