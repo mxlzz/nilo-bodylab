@@ -703,3 +703,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V06-A01 CI trigger, 30s/process cap, pinned wheels and timing-separated replay. Parent 0a9486849fcce9d5f7563198bc65652027631254.
 
 - V06-A01 CI 46636048654/job 142602703565, resource target passed, C2 failed scaled collision invariance; original raw/replay and verdict preserved. V06-B01 preregistered. Parent d3c2b610500b7a9ba473cbcf9709c45af8694108.
+
+- V06-B01 diagnostic implementation frozen, no execution. Parent c3efacd39754d95c27106e34215121a6d444b078.

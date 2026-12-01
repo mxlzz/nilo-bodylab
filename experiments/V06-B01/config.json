@@ -1,0 +1,58 @@
+[
+  {
+    "id": "baseline-2",
+    "kind": "impact",
+    "variant": "baseline",
+    "N": 2,
+    "instrumented": false
+  },
+  {
+    "id": "baseline-16",
+    "kind": "impact",
+    "variant": "baseline",
+    "N": 16,
+    "instrumented": false
+  },
+  {
+    "id": "offset-2",
+    "kind": "impact",
+    "variant": "offset",
+    "N": 2,
+    "instrumented": false
+  },
+  {
+    "id": "offset-16",
+    "kind": "impact",
+    "variant": "offset",
+    "N": 16,
+    "instrumented": false
+  },
+  {
+    "id": "margin-2",
+    "kind": "impact",
+    "variant": "margin",
+    "N": 2,
+    "instrumented": false
+  },
+  {
+    "id": "margin-16",
+    "kind": "impact",
+    "variant": "margin",
+    "N": 16,
+    "instrumented": false
+  },
+  {
+    "id": "island-off-2",
+    "kind": "impact",
+    "variant": "island-off",
+    "N": 2,
+    "instrumented": false
+  },
+  {
+    "id": "island-off-16",
+    "kind": "impact",
+    "variant": "island-off",
+    "N": 16,
+    "instrumented": false
+  }
+]

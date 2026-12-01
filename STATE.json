@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V06-B01-implementation",
+  "current_task": "V06-B01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -285,7 +285,8 @@
     "V06-A01-implementation",
     "V06-A01-run",
     "V06-A01-review",
-    "V06-B01-preregistration"
+    "V06-B01-preregistration",
+    "V06-B01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -317,17 +318,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V06-B01-implementation",
+    "task": "V06-B01-run",
     "plan": "experiments/V06-B01/protocol.md",
-    "deliverable": "frozen native contact-onset diagnostic",
-    "acceptance": "C1-C7; preserve original negative",
-    "on_acceptance": "V06-B01-run"
+    "deliverable": "native causal trace and frozen contrast",
+    "acceptance": "C1-C7; original failure retained",
+    "on_acceptance": "V06-B01-review"
   },
   "last_change": {
-    "task": "V06-A01-review",
-    "parent_commit": "d3c2b610500b7a9ba473cbcf9709c45af8694108",
+    "task": "V06-B01-implementation",
+    "parent_commit": "c3efacd39754d95c27106e34215121a6d444b078",
     "log": "LOG.md",
-    "note": "Resource performance target met, C2 failed scaled contact invariance; preserve original and preregister causal diagnosis."
+    "note": "Frozen contact onset, offset/margin/island diagnostic."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
