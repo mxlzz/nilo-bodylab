@@ -146,3 +146,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [D.03 screen](evidence/D03-screen.md), [D03-A01](experiments/D03-A01/protocol.md): sequential growth without resets; mass-neutral remodeling conditional after review.
 
 [D03-A01 review](evidence/D03-A01-review.md): sequential growth accepted; D03-B01 mass-neutral remodeling next.
+
+[D03-B01 protocol](experiments/D03-B01/protocol.md): mass-neutral remodeling, physical work, persistent state, reversible configuration with irreversible costs.

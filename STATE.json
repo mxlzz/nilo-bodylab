@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D03-B01-preregistration",
+  "current_task": "D03-B01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -199,7 +199,8 @@
     "D03-A01-preregistration",
     "D03-A01-implementation",
     "D03-A01-run",
-    "D03-A01-review"
+    "D03-A01-review",
+    "D03-B01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -231,17 +232,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D03-B01-preregistration",
-    "plan": "evidence/D03-screen.md",
-    "deliverable": "Mass-neutral remodeling protocol",
-    "acceptance": "Explicit geometry and inertia changes via physical work; finite energy, reactions, locking dissipation, fixed control and replay",
-    "on_acceptance": "D03-B01-implementation"
+    "task": "D03-B01-implementation",
+    "plan": "experiments/D03-B01/protocol.md",
+    "deliverable": "frozen physical remodeling contrast",
+    "acceptance": "match C1-C7 before execution",
+    "on_acceptance": "D03-B01-run"
   },
   "last_change": {
-    "task": "D03-A01-review",
-    "parent_commit": "b43643654f5ea476af4cc48a1d7a95fdf32b04a5",
+    "task": "D03-B01-preregistration",
+    "parent_commit": "6e85780a4e757cede45df3e06f217a254dcce0f2",
     "log": "LOG.md",
-    "note": "7/7; persistent sequential growth; D03 remains open for remodeling."
+    "note": "Mass-neutral remodeling via physical force and lock, energy/work refinement and controls."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
