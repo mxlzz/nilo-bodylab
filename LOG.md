@@ -601,3 +601,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D04-A01 CI trigger; exact revision, pinned wheels, 10s/process and replay. Parent e1813e2e0a9a862929a1bfc33faff3aa78439275.
 
 - D04-A01 CI 46564353668/job 142359449940, 7/7, 16 trajectories/16 replay, 1.58s and 57572KiB; raw/review preserved. D.05 next. Base 8aa830b7eb549f654a369acb9bd36015f3449715.
+
+- D05-A01 screen/preregistration: graph-local finite ray, occlusion, paid force pair and external reaction, controls. No execution. Parent e36f5d22ec3e1003e919b77e412f943235a40c90.

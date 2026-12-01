@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D.05-screen",
+  "current_task": "D05-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -210,7 +210,9 @@
     "D04-A01-implementation",
     "D04-A01-run",
     "D04-A01-review",
-    "D.04"
+    "D.04",
+    "D.05-screen",
+    "D05-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -242,17 +244,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D.05-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Perception/actuation alternatives and discriminating protocol",
-    "acceptance": "Local physically causal finite sensory boundary and resource-limited action; matched negative controls, no agency",
-    "on_acceptance": "D.05 experiment"
+    "task": "D05-A01-implementation",
+    "plan": "experiments/D05-A01/protocol.md",
+    "deliverable": "frozen local observation and actuation implementation/evaluator",
+    "acceptance": "match C1-C7",
+    "on_acceptance": "D05-A01-run"
   },
   "last_change": {
-    "task": "D04-A01-review",
-    "parent_commit": "8aa830b7eb549f654a369acb9bd36015f3449715",
+    "task": "D05-A01-preregistration",
+    "parent_commit": "e36f5d22ec3e1003e919b77e412f943235a40c90",
     "log": "LOG.md",
-    "note": "7/7; historical remodeling restricted acceptance; D.05 next."
+    "note": "Physical nearest-hit finite ray and reaction mass actuation, limited public observation, controls."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
