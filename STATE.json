@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-B01-implementation",
+  "current_task": "T01-B01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -303,7 +303,8 @@
     "T01-A01-ci-trigger",
     "T01-A01-run",
     "T01-A01-review",
-    "T01-B01-preregistration"
+    "T01-B01-preregistration",
+    "T01-B01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -337,17 +338,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-B01-implementation",
+    "task": "T01-B01-run",
     "plan": "experiments/T01-B01/protocol.md",
-    "deliverable": "Frozen global margin/gap diagnostic and independent evaluator",
-    "acceptance": "Only parameter changes, original raw equality, unchanged reference/thresholds",
-    "on_acceptance": "T01-B01-run"
+    "deliverable": "Pinned CPU CI diagnostic results and replay",
+    "acceptance": "Original raw equality and margin/gap causal interventions, no threshold change",
+    "on_acceptance": "T01-B01-review"
   },
   "last_change": {
-    "task": "T01-A01-review/T01-B01-preregistration",
-    "parent_commit": "059b6a017481917af1390f1cc236c6fedcf0f49e",
+    "task": "T01-B01-implementation",
+    "parent_commit": "ddc85e37d93e97422277fafeb889c962ffd7dedb",
     "log": "LOG.md",
-    "note": "Original C1/C3/C4 failure retained; nominal tangency repulsion suspected; global margin/gap causal diagnostic preregistered"
+    "note": "Frozen parameter-only diagnostic and separate reference; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
