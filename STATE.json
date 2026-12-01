@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D.03-screen",
+  "current_task": "D03-A01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -194,7 +194,9 @@
     "D02-A01-implementation",
     "D02-A01-run",
     "D02-A01-review",
-    "D.02"
+    "D.02",
+    "D.03-screen",
+    "D03-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -226,17 +228,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D.03-screen",
-    "plan": "ROADMAP.md",
-    "deliverable": "Growth/remodeling screen and discriminating preregistration",
-    "acceptance": "Explicit physical geometry/mass/inertia change, resource debit, repeated or reversible history without reset, fixed control",
-    "on_acceptance": "D.03 experiment"
+    "task": "D03-A01-implementation",
+    "plan": "experiments/D03-A01/protocol.md",
+    "deliverable": "frozen repeated attachment bank and evaluator",
+    "acceptance": "match preregistered C1-C7",
+    "on_acceptance": "D03-A01-run"
   },
   "last_change": {
-    "task": "D02-A01-review",
-    "parent_commit": "3b73673a549d9be43440017df507a7fb7cf7d12e",
+    "task": "D03-A01-preregistration",
+    "parent_commit": "80ca5e3444f7ce16fe69f4dfd724cf25c4cdf486",
     "log": "LOG.md",
-    "note": "C1-C7 true; finite local transport with bottlenecks; D.03 next."
+    "note": "Sequential growth, unaffected body retention, finite energy and two dt."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

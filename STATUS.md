@@ -1,3 +1,3 @@
 # BodyLab status
 
-D.01/D.02 accepted in restricted domains. D02-A01 C1–C7 true; finite resource graph. D.03 growth/remodeling screen next; GD open. No integration or final architecture.
+D.03 screen complete; D03-A01 preregistered, repeated physical growth, finite resources and persistence. Implementation next; GD open.
