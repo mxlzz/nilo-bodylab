@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-A02-implementation",
+  "current_task": "T01-A02-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -308,7 +308,8 @@
     "T01-B01-ci-trigger",
     "T01-B01-run",
     "T01-B01-review",
-    "T01-A02-preregistration"
+    "T01-A02-preregistration",
+    "T01-A02-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -342,17 +343,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-A02-implementation",
+    "task": "T01-A02-run",
     "plan": "experiments/T01-A02/protocol.md",
-    "deliverable": "Frozen full joint and historical scale contrast adapter/evaluator",
-    "acceptance": "Same source and geometry, three global parameter pairs, original thresholds",
-    "on_acceptance": "T01-A02-run"
+    "deliverable": "Pinned CPU full joint/scale contrast and replay",
+    "acceptance": "Original thresholds, candidate-specific guard and preserved negative variants",
+    "on_acceptance": "T01-A02-review"
   },
   "last_change": {
-    "task": "T01-B01-review/T01-A02-preregistration",
-    "parent_commit": "c8e1a5ac80c1a7da8982640958352e22bb9d5b55",
+    "task": "T01-A02-implementation",
+    "parent_commit": "0dfac2b9f81a74b8d1817e2c33b8e600276c0ab4",
     "log": "LOG.md",
-    "note": "7/7 diagnostic, zero candidates restore joint subset; full scale guard plus tiny activation candidate preregistered"
+    "note": "Frozen global parameter adapter, original joint evaluator and historical scale reference; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

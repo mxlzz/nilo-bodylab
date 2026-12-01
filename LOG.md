@@ -733,3 +733,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-B01 CPU CI trigger; exact revision, pinned wheels, 30s/process, compressed lossless raw and replay, evaluator cap. Parent 86c9115cb0d5b207f36060fc596cf5ba0b2c9938.
 
 - T01-B01 CI 46642412324/job142624714137 7/7, original raw equality, zero-margin candidates restore subset; T01-A02 full joint/scale guard preregistered including tiny margin. Parent c8e1a5ac80c1a7da8982640958352e22bb9d5b55.
+
+- T01-A02 implementation frozen; exact joint and scale parameter adapters, unchanged A01 evaluator, B01 raw reconstruction check, historical scale reference. No execution. Parent 0dfac2b9f81a74b8d1817e2c33b8e600276c0ab4.
