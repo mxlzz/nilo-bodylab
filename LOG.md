@@ -567,3 +567,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D01-A01 implementation frozen; no execution. Parent 9a9bef4801f8628841243a3762d43e6f76b420f2.
 
 - D01-A01 CI trigger, exact SHA, reviewed wheels, 10s per process, replay. Parent a7de421d12d111570f8d64419cac350926e616ce.
+
+- D01-A01: CI 46559295944, job 142342309064, C1–C7 true, 8 cases/8 replay, .30/.29s and 57672KiB; raw and review preserved. D.02 next. Base 28dc8eaf79c43ec8b0a51355113654b0d3395d80.

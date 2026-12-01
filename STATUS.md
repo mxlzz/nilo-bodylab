@@ -1,3 +1,3 @@
 # BodyLab status
 
-D01-A01 frozen; public CPU CI requested. Result pending; GD open.
+D.01 restricted pass, D01-A01 C1–C7 true, dynamic material incorporation and continuous clock. D.02 screen next; GD open. No integration or final architecture.

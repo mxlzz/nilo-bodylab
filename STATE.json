@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D01-A01-ci-pending",
+  "current_task": "D.02-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -185,7 +185,10 @@
     "GG",
     "D.01-screen",
     "D01-A01-preregistration",
-    "D01-A01-implementation"
+    "D01-A01-implementation",
+    "D01-A01-run",
+    "D01-A01-review",
+    "D.01"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -217,17 +220,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D01-A01-ci-pending",
-    "plan": "experiments/D01-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7",
-    "on_acceptance": "D01-A01-review"
+    "task": "D.02-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Resource/energy distribution screen and preregistered discriminating contrast",
+    "acceptance": "Explicit local stores, finite flux, capacities, costs and controls; no resource creation",
+    "on_acceptance": "D.02 experiment"
   },
   "last_change": {
-    "task": "D01-A01-trigger",
-    "parent_commit": "a7de421d12d111570f8d64419cac350926e616ce",
+    "task": "D01-A01-review",
+    "parent_commit": "28dc8eaf79c43ec8b0a51355113654b0d3395d80",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested."
+    "note": "C1-C7 true; restricted actual dynamic material incorporation; D.02 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -436,5 +439,25 @@
       0.16
     ],
     "maxrss_KiB": 55760
+  },
+  "d01_a01": {
+    "run": 46559295944,
+    "job": 142342309064,
+    "head": "28dc8eaf79c43ec8b0a51355113654b0d3395d80",
+    "raw_sha256": "bffee54c278be8381749f59e64cd444a19cbb1c904109e15cbe75d0b041f4d1e",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.3,
+      0.29
+    ],
+    "maxrss_KiB": 57672
   }
 }
