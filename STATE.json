@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V01-A01-ci-pending",
+  "current_task": "V01-A01a-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -249,7 +249,10 @@
     "V.01-screen",
     "V01-A01-preregistration",
     "V02-reservation",
-    "V01-A01-implementation"
+    "V01-A01-implementation",
+    "V01-A01-run",
+    "V01-A01-review",
+    "V01-A01a-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -281,17 +284,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V01-A01-ci-pending",
-    "plan": "experiments/V01-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7 and evaluator cap",
-    "on_acceptance": "V01-A01-review"
+    "task": "V01-A01a-implementation",
+    "plan": "experiments/V01-A01a/protocol.md",
+    "deliverable": "evaluator lexical correction and equivalence checks",
+    "acceptance": "original runtime/config untouched, C1-C7 and exact raw equality",
+    "on_acceptance": "V01-A01a-run"
   },
   "last_change": {
-    "task": "V01-A01-trigger",
-    "parent_commit": "89e4a8757a3c38687630daf4f309f7a36fac8788",
+    "task": "V01-A01-review",
+    "parent_commit": "f59405ae46809b9b8efa93a49eaccf34452bc70b",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested; V02 reserved not used."
+    "note": "Original C2 false; evaluator prestate name shadowed by edge destination. Preserve failure, correction only."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -745,6 +748,35 @@
     "evaluator": [
       0.04,
       15024
+    ]
+  },
+  "v01_a01": {
+    "run": 46579245955,
+    "job": 142409350227,
+    "head": "f59405ae46809b9b8efa93a49eaccf34452bc70b",
+    "raw_sha256": "75e6b183286dbface44edd856dc0170ae4bc468b1ef350a54fbd027c04f41fdf",
+    "criteria": {
+      "C1": true,
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "timing": [
+      [
+        1.61,
+        57288
+      ],
+      [
+        1.59,
+        57268
+      ]
+    ],
+    "evaluator": [
+      0.05,
+      16744
     ]
   }
 }

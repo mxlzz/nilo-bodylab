@@ -180,3 +180,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [GD audit](audits/GD.md): restricted stage IV acceptance; V.01 diversity and generalization screen next. Preserve limits and unresolved composition requirements for V/T.
 
 [V.01 screen](evidence/V01-screen.md), [V01-A01](experiments/V01-A01/protocol.md), [V02 reservation](experiments/V02-A01/reservation.md): common graph-local runtime, reserved shapes before implementation; no execution.
+
+[V01-A01 original failure](evidence/V01-A01-review.md) and [A01a correction](experiments/V01-A01a/protocol.md): exact prestate comparison diagnostic, no physical or config changes.

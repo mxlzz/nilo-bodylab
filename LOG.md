@@ -655,3 +655,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V01-A01 implementation frozen; common data-described graph roles, native D01/G07 primitives and separate reference. V02 not executed. Parent 2bce9fb74c8ff3444992952133ee19662416935e.
 
 - V01-A01 CI trigger; exact revision, pinned wheels, replay and evaluator cap. Parent 89e4a8757a3c38687630daf4f309f7a36fac8788.
+
+- V01-A01 CI 46579245955/job 142409350227, C2 false, other criteria true; original raw/negative preserved, evaluator-only correction preregistered. Base f59405ae46809b9b8efa93a49eaccf34452bc70b.

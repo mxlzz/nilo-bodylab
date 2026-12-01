@@ -1,0 +1,41 @@
+{
+  "run": 46579245955,
+  "job": 142409350227,
+  "head": "f59405ae46809b9b8efa93a49eaccf34452bc70b",
+  "raw_sha256": "75e6b183286dbface44edd856dc0170ae4bc468b1ef350a54fbd027c04f41fdf",
+  "replay_sha256": "75e6b183286dbface44edd856dc0170ae4bc468b1ef350a54fbd027c04f41fdf",
+  "hashes_reported": [
+    "662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015  run.py",
+    "0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea  controller.py",
+    "2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c  evaluate.py",
+    "b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332  config.json",
+    "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1  requirements.txt",
+    "bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197  protocol.md",
+    "efbfb6e8f2bd63c5f19473f8093f01696937ef453d647b3c7a92620f5873b845  wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "620c0f9cdb1bedbd90d3eb1560facc6ed441bbf1377edfc3616cc6be10eaa1b3  ../D01-A01/run.py",
+    "af8fe9b25ede7019b44499be6dd45538d325e4acb73c232595d71f5505cab21a  ../G07-A01/compiler.py",
+    "38041e0b4e80c2511fcdf95020b6369eff9486e2606cd02760a6d2e2434ad575  run.py",
+    "a6305d98d4cd3db28779bedbabdbd548dcd2d04a03e41db8048a4eefcdf780aa  controller.py",
+    "daad6904bd0568f6cbf3defe70526db8b6e0d03bad3579a54189c7c6488f373c  config.json",
+    "19b975320ed94f978ed8a43993b4d47298d9e4b4e182345c0ee7f96ae37d9536  evaluate.py",
+    "7c72ada348093912925183cb93f238965771d166047a420549446850f122ae36  protocol.md",
+    "75e6b183286dbface44edd856dc0170ae4bc468b1ef350a54fbd027c04f41fdf  raw.jsonl",
+    "75e6b183286dbface44edd856dc0170ae4bc468b1ef350a54fbd027c04f41fdf  replay.jsonl"
+  ],
+  "timing": [
+    [
+      1.61,
+      57288
+    ],
+    [
+      1.59,
+      57268
+    ]
+  ],
+  "evaluator": [
+    0.05,
+    16744
+  ],
+  "note": "C2 false; original preserved."
+}
