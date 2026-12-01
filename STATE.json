@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-C01-screen",
+  "current_task": "T01-C01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -312,7 +312,9 @@
     "T01-A02-implementation",
     "T01-A02-ci-trigger",
     "T01-A02-run",
-    "T01-A02-review"
+    "T01-A02-review",
+    "T01-C01-screen",
+    "T01-C01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -346,17 +348,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-C01-screen",
-    "plan": "evidence/T01-screen.md",
-    "deliverable": "Growth and topology checkpoint screen/preregistration",
-    "acceptance": "Common scene, actual material ownership, conservative projection, persistent local physiology and fresh-process restart; explicit compatibility restrictions",
-    "on_acceptance": "T01-C01-implementation"
+    "task": "T01-C01-implementation",
+    "plan": "experiments/T01-C01/protocol.md",
+    "deliverable": "Reusable common Scene growth and topology checkpoint implementation/evaluator",
+    "acceptance": "Frozen protocol, stable identities and conservative projection, fresh-process restart, shared donor",
+    "on_acceptance": "T01-C01-run"
   },
   "last_change": {
-    "task": "T01-A02-review",
-    "parent_commit": "60b1567dd217e4ed6b3cc61a3552d5ae9922fda6",
+    "task": "T01-C01-preregistration",
+    "parent_commit": "6ed69bc96cbc73bf89eabc8da0bd4ba29c736b8b",
     "log": "LOG.md",
-    "note": "Detection candidate accepted, tiny alternative passes, zero scale failure preserved; next dynamic topology growth"
+    "note": "Growth/checkpoint screen and protocol; no execution; explicit restrictions on native rebuild"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
