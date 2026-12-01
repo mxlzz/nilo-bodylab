@@ -515,3 +515,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G03-A01 implementation frozen: stdlib reference, negative control and independent-formula evaluator (not independent author), CPU public CI trigger. No execution result yet. Base edc9f8c2861eb47b9bdca154c0765683c179bad0.
 
 - G03-A01: run 46521782025 job 142212173876 success, 8 condiciones/8 replay, C1–C5 true; raw SHA CI c802d7a5010e12dcf641b63201f7736818bb198cdc09032fd266fbb2e54aa4b1; 0.01s/corrida, RSS 12180KiB. Control ingenuo viola balances en contacto con velocidad relativa. Banco no dinámica ni diversidad. G.03 backend screen habilitado. Base 4fc40f7eb6022fae2db7c71f61a48511c7badbea.
+
+- G03-B01 cribado/preregistro: 7 casos, reconstrucción explícita vs copia ingenua, tres configuraciones físicas. Sin ejecución. Base 3d60bc233a0c6136acb0055209ef8d0c3569cd34.

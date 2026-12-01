@@ -1,0 +1,14 @@
+# G03-B01 — preregistration: engine-backed attachment
+2026-11-30. H1 generic component list and conservative reconstruction preserve geometry, mass, P/L, account for energy and sustain free rigid motion 0.1s across three layouts. H0 any criterion fails or naive velocity-copy indistinguishable. Uniform spheres radius1m mass1kg; planar slide x/y and hinge z, zero gravity/damping/friction; ideal constraints do no work in plane. A already rigid, B separate environmental sphere. A at rest, B v=(0,3) except rest B=0. All angular velocities zero. R=1J, b=.25J dissipated as heat. Reject if unavailable, R<b, no tangent pair (distance2 within 1e-12), or penetration. No changes on rejection. Same generic builder creates pre and post mass-centered rigid bodies, native sphere inertia inferred, not overwritten. No pre-event stepping: instant fusion, not collision solver. Project V=P/M,w=L_COM/I; measure engine mass, COM, Izz, geometry positions, velocities, P,Lglobal,K from engine inertia and admitted velocities. Naive copies A v,w, same heat and cost as projected. No clipping.
+## Frozen cases
+A centers | B center | V | C | Izz | w
+pair: (0,0) | (2,0) | (0,1.5) | (1,0) | 14/5 | 15/14
+line: (0,0),(-2,0) | (2,0) | (0,1) | (0,0) | 46/5 | 15/23
+elbow: (0,0),(0,2) | (2,0) | (0,1) | (2/3,2/3) | 98/15 | 30/49
+rest: pair B at rest, same C/I, V=w=0.
+remote: pair B=(3,0); no-energy: pair R=0; unavailable: pair B unavailable.
+M=2/3/3/2; pre K=4.5J except rest 0; post K=.5 M Vy²+.5 I w²; Q=preK-postK+.25. P=(0,3), Lglobal=6 except rest 0. Rejections unchanged. Each accepted compound runs 100 steps dt=.001s, no contacts/force. Expected COM=C+.1V, angle=.1w; geom positions COM+rot(angle)*(initial position-C). No stepping rejected cases.
+## Criteria
+C1 pre/post mass, COM,Izz, component centers, V,w match analytic values (pre per-body COM and parallel-axis sum, sphere inertia .4 each); absolute 1e-9 SI or rad, generous roundoff margin. C2 P,L, K+R+Q balances within 1e-9 and Q>=b. C3 three rejections full state unchanged. C4 naive fails P in all moving cases, passes rest; report L/E too. C5 after 100 steps pose, geom positions, P,L,K agree analytic free motion within 1e-7 absolute (constant generalized velocity, 100 steps; margin above rounding), no contacts. C6 deterministic scientific output identical replay (not independent samples). C7 <=10s per run and <=128MiB RSS, no extrapolation. API probe report only. Separate evaluator with hand references, same author. No tuning after results.
+## Execution
+Exact checkout, U3 requirements and U4 wheel inspection, public CI Ubuntu24.04 CPython3.12, one CPU thread, timeout10s per run excluding install, workflow max3min. Record versions, hashes, raw, evaluation, elapsed/RSS; no GPU/payment. If C fails preserve raw and no advance without review. No articulated joints between components, actual collision or sustained growth.

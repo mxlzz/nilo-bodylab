@@ -110,3 +110,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [G.02 cribado](evidence/G02-screen.md) y [G03-A01 preregistro](experiments/G03-A01/protocol.md): primero referencia de incorporación material con transferencia de momento y disipación explícita; comparación ingenua. G.03 no cerrada, no arquitectura seleccionada. Contrastes de backend y diversidad después de revisión; G.04/05 condicionales según D003.
 
 [G03-A01 revisión](evidence/G03-A01-review.md): C1–C5 true, unión analítica con transferencia de momento necesaria; backend y diversidad siguen pendientes. G.03-backend-screen próximo.
+
+[G.03 backend screen](evidence/G03-backend-screen.md) y [G03-B01](experiments/G03-B01/protocol.md): contraste de reconstrucción y transferencia física; implementar antes de ejecutar. API nativa sólo sondeo.

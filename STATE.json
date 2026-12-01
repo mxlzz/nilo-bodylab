@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G.03-backend-screen",
+  "current_task": "G03-B01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -150,7 +150,9 @@
     "G03-A01-preregistration",
     "G03-A01-implementation",
     "G03-A01-run",
-    "G03-A01-review"
+    "G03-A01-review",
+    "G.03-backend-screen",
+    "G03-B01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -181,18 +183,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G.03-backend-screen",
-    "plan": "evidence/G03-A01-review.md",
-    "deliverable": "backend feasibility and preregistered geometry/state-transfer contrast",
-    "action": "Verify runtime/edit APIs and alternatives; use analytical bank as reference, distinguish instantiation and physical transfer; preregister before execution.",
-    "acceptance": "Exact version, license, dependencies, reference and falsifiable conditions; no definitive backend.",
-    "on_acceptance": "G.03 backend test"
+    "task": "G03-B01-implementation",
+    "plan": "experiments/G03-B01/protocol.md",
+    "deliverable": "frozen engine bank and separate evaluator",
+    "acceptance": "matches frozen C1-C7",
+    "on_acceptance": "G03-B01-run"
   },
   "last_change": {
-    "task": "G03-A01-review",
+    "task": "G03-B01-preregistration",
+    "parent_commit": "3d60bc233a0c6136acb0055209ef8d0c3569cd34",
     "log": "LOG.md",
-    "parent_commit": "4fc40f7eb6022fae2db7c71f61a48511c7badbea",
-    "note": "CI C1–C5 true; raw and verdict preserved; backend screen next."
+    "note": "Backend screen and seven frozen cases; no execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
