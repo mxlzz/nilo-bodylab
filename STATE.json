@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G07-A01-implementation",
+  "current_task": "G07-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -171,7 +171,8 @@
     "G.05",
     "G.06",
     "G.07-screen",
-    "G07-A01-preregistration"
+    "G07-A01-preregistration",
+    "G07-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -202,17 +203,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G07-A01-implementation",
+    "task": "G07-A01-run",
     "plan": "experiments/G07-A01/protocol.md",
-    "deliverable": "generic graph compiler and frozen evaluator",
-    "acceptance": "matches C1-C7 preregistration",
-    "on_acceptance": "G07-A01-run"
+    "deliverable": "CI raw, replay, verdict and timing",
+    "acceptance": "C1-C7 frozen",
+    "on_acceptance": "G07-A01-review"
   },
   "last_change": {
-    "task": "G07-A01-preregistration",
-    "parent_commit": "a201390c222eb2cbc8ca32c8fcde322b173081a6",
+    "task": "G07-A01-implementation",
+    "parent_commit": "d9d195fceb5ae744edd61929904886ba3f5a46c8",
     "log": "LOG.md",
-    "note": "Generic graph and mixed physical response, invalid controls and reserved layout."
+    "note": "Frozen graph compiler, fixture and separate evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

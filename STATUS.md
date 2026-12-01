@@ -1,3 +1,3 @@
 # BodyLab — D003 activa
 
-G.06 selección provisional. G07-A01 preregistrado: compilador genérico, grafos rígido/elástico/mixto, reservado e inválidos; próximo implementación. GG abierto; no diversidad fisiológica demostrada ni integración.
+G07-A01 implementado y congelado; próximo CI genérico físico, 13 casos con inválidos y replay. GG abierto; no integración ni motor definitivo.

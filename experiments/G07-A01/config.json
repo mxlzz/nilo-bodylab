@@ -1,0 +1,554 @@
+{
+  "valid": [
+    {
+      "id": "pair-rigid",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "rigid"
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "pair-spring",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "spring",
+            "k": 8
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      }
+    },
+    {
+      "id": "mixed-line",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              -2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "c",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "rigid"
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "kind": "spring",
+            "k": 8
+          }
+        ],
+        "pulse": [
+          "b",
+          "c"
+        ]
+      }
+    },
+    {
+      "id": "reserved-elbow",
+      "graph": {
+        "nodes": [
+          {
+            "id": "z",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "k",
+            "p": [
+              2,
+              0
+            ],
+            "m": 2,
+            "r": 1
+          },
+          {
+            "id": "p",
+            "p": [
+              0,
+              1.5
+            ],
+            "m": 0.5,
+            "r": 0.5
+          }
+        ],
+        "edges": [
+          {
+            "a": "z",
+            "b": "k",
+            "kind": "rigid"
+          },
+          {
+            "a": "z",
+            "b": "p",
+            "kind": "rigid"
+          }
+        ],
+        "pulse": [
+          "z",
+          "k"
+        ]
+      }
+    },
+    {
+      "id": "reserved-reverse",
+      "graph": {
+        "nodes": [
+          {
+            "id": "p",
+            "p": [
+              0,
+              1.5
+            ],
+            "m": 0.5,
+            "r": 0.5
+          },
+          {
+            "id": "k",
+            "p": [
+              2,
+              0
+            ],
+            "m": 2,
+            "r": 1
+          },
+          {
+            "id": "z",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "p",
+            "b": "z",
+            "kind": "rigid"
+          },
+          {
+            "a": "k",
+            "b": "z",
+            "kind": "rigid"
+          }
+        ],
+        "pulse": [
+          "z",
+          "k"
+        ]
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "id": "duplicate-id",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "a",
+            "p": [
+              4,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "rigid"
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      },
+      "reason": "duplicate-id"
+    },
+    {
+      "id": "dangling",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "q",
+            "kind": "rigid"
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      },
+      "reason": "endpoint"
+    },
+    {
+      "id": "disconnected",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      },
+      "reason": "disconnected"
+    },
+    {
+      "id": "overlap",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              1,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "rigid"
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      },
+      "reason": "overlap"
+    },
+    {
+      "id": "negative-mass",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": -1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "rigid"
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      },
+      "reason": "node-value"
+    },
+    {
+      "id": "duplicate-edge",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "rigid"
+          },
+          {
+            "a": "b",
+            "b": "a",
+            "kind": "rigid"
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      },
+      "reason": "duplicate-edge"
+    },
+    {
+      "id": "unknown-kind",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "unknown"
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      },
+      "reason": "kind"
+    },
+    {
+      "id": "spring-in-rigid",
+      "graph": {
+        "nodes": [
+          {
+            "id": "a",
+            "p": [
+              0,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "b",
+            "p": [
+              2,
+              0
+            ],
+            "m": 1,
+            "r": 1
+          },
+          {
+            "id": "c",
+            "p": [
+              1,
+              1.7320508075688772
+            ],
+            "m": 1,
+            "r": 1
+          }
+        ],
+        "edges": [
+          {
+            "a": "a",
+            "b": "b",
+            "kind": "rigid"
+          },
+          {
+            "a": "b",
+            "b": "c",
+            "kind": "rigid"
+          },
+          {
+            "a": "a",
+            "b": "c",
+            "kind": "spring",
+            "k": 8
+          }
+        ],
+        "pulse": [
+          "a",
+          "b"
+        ]
+      },
+      "reason": "spring-in-rigid"
+    }
+  ]
+}

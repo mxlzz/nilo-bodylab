@@ -543,3 +543,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - G.06: selección provisional de grafo de componentes materiales y enlaces tipados, motor histórico sólo adapter; no CA/voxel completo ni arquitectura final. G.07 siguiente. Base 08529733ae0bccda4a582915be7f1510e56d4a3f.
 
 - G07-A01: cribado/preregistro de compilador genérico, 5 válidos incl. reorder y 8 inválidos, estímulo mecánico instrumental y referencia, sin ejecución. Base a201390c222eb2cbc8ca32c8fcde322b173081a6.
+
+- G07-A01: compilador genérico, fixtures y evaluador congelados, sin ejecución. Base d9d195fceb5ae744edd61929904886ba3f5a46c8.
