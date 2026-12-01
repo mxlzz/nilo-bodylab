@@ -1,0 +1,823 @@
+[
+  {
+    "id": "repeated",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [
+      {
+        "id": "R1",
+        "p": [
+          0,
+          0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "R2",
+        "p": [
+          -0.5,
+          -0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 12
+    },
+    "requests": [
+      {
+        "round": 1,
+        "owner": "A",
+        "anchor": "AP",
+        "raw": "R1",
+        "enabled": true
+      },
+      {
+        "round": 3,
+        "owner": "A",
+        "anchor": "AC",
+        "raw": "R2",
+        "enabled": true
+      }
+    ],
+    "rounds": 6
+  },
+  {
+    "id": "fixed",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [
+      {
+        "id": "R1",
+        "p": [
+          0,
+          0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "R2",
+        "p": [
+          -0.5,
+          -0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 12
+    },
+    "requests": [
+      {
+        "round": 1,
+        "owner": "A",
+        "anchor": "AP",
+        "raw": "R1",
+        "enabled": false
+      },
+      {
+        "round": 3,
+        "owner": "A",
+        "anchor": "AC",
+        "raw": "R2",
+        "enabled": false
+      }
+    ],
+    "rounds": 6
+  },
+  {
+    "id": "energy-limited",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 3
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [
+      {
+        "id": "R1",
+        "p": [
+          0,
+          0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "R2",
+        "p": [
+          -0.5,
+          -0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 0
+    },
+    "requests": [
+      {
+        "round": 1,
+        "owner": "A",
+        "anchor": "AP",
+        "raw": "R1",
+        "enabled": true
+      },
+      {
+        "round": 3,
+        "owner": "A",
+        "anchor": "AC",
+        "raw": "R2",
+        "enabled": true
+      }
+    ],
+    "rounds": 6
+  },
+  {
+    "id": "remote",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [
+      {
+        "id": "R1",
+        "p": [
+          0,
+          0.7
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "R2",
+        "p": [
+          -0.5,
+          -0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 12
+    },
+    "requests": [
+      {
+        "round": 1,
+        "owner": "A",
+        "anchor": "AP",
+        "raw": "R1",
+        "enabled": true
+      },
+      {
+        "round": 3,
+        "owner": "A",
+        "anchor": "AC",
+        "raw": "R2",
+        "enabled": true
+      }
+    ],
+    "rounds": 6
+  },
+  {
+    "id": "duplicate",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [
+      {
+        "id": "R1",
+        "p": [
+          0,
+          0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "R2",
+        "p": [
+          -0.5,
+          -0.5
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 12
+    },
+    "requests": [
+      {
+        "round": 1,
+        "owner": "A",
+        "anchor": "AP",
+        "raw": "R1",
+        "enabled": true
+      },
+      {
+        "round": 3,
+        "owner": "A",
+        "anchor": "AP",
+        "raw": "R1",
+        "enabled": true
+      }
+    ],
+    "rounds": 6
+  },
+  {
+    "id": "approach",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              -0.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [
+      {
+        "id": "R1",
+        "p": [
+          0,
+          0.502
+        ],
+        "velocity": [
+          0.1,
+          -0.1,
+          0
+        ]
+      },
+      {
+        "id": "R2",
+        "p": [
+          -0.5,
+          -2
+        ],
+        "velocity": [
+          0.1,
+          0,
+          0
+        ]
+      }
+    ],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "x": 12
+    },
+    "requests": [
+      {
+        "round": 1,
+        "owner": "A",
+        "anchor": "AP",
+        "raw": "R1",
+        "enabled": true
+      }
+    ],
+    "rounds": 6
+  }
+]

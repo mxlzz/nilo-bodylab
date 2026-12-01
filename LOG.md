@@ -741,3 +741,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-A02 CI 46643315979/job142627885867: detection/tiny pass, zero scale C3 false retained; shared C4–C7 true, raw/replay preserved; 8.07/7.75s peak65960KiB. T01-C01 screen next. Parent 60b1567dd217e4ed6b3cc61a3552d5ae9922fda6.
 
 - T01-C01 screen and preregistration: stable IDs, material growth in shared scene and topology-aware checkpoint, no execution. Parent 6ed69bc96cbc73bf89eabc8da0bd4ba29c736b8b.
+
+- T01-C01 implementation frozen: reusable Scene runtime and topology transaction, fresh-process checkpoint, separate evaluator. No execution. Parent b48dceb6a63c251288a41c5b3fdac4fc75b5791e.

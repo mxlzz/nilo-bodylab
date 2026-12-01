@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-C01-implementation",
+  "current_task": "T01-C01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -314,7 +314,8 @@
     "T01-A02-run",
     "T01-A02-review",
     "T01-C01-screen",
-    "T01-C01-preregistration"
+    "T01-C01-preregistration",
+    "T01-C01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -348,17 +349,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-C01-implementation",
+    "task": "T01-C01-run",
     "plan": "experiments/T01-C01/protocol.md",
-    "deliverable": "Reusable common Scene growth and topology checkpoint implementation/evaluator",
-    "acceptance": "Frozen protocol, stable identities and conservative projection, fresh-process restart, shared donor",
-    "on_acceptance": "T01-C01-run"
+    "deliverable": "Pinned CPU shared Scene growth/checkpoint contrast",
+    "acceptance": "C1–C7, actual topology and fresh-process replay, no threshold changes",
+    "on_acceptance": "T01-C01-review"
   },
   "last_change": {
-    "task": "T01-C01-preregistration",
-    "parent_commit": "6ed69bc96cbc73bf89eabc8da0bd4ba29c736b8b",
+    "task": "T01-C01-implementation",
+    "parent_commit": "b48dceb6a63c251288a41c5b3fdac4fc75b5791e",
     "log": "LOG.md",
-    "note": "Growth/checkpoint screen and protocol; no execution; explicit restrictions on native rebuild"
+    "note": "Frozen Scene runtime, data-defined fixtures, separate reference, fresh subprocess driver; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
