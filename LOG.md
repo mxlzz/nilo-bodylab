@@ -693,3 +693,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V05-A01 implementation frozen, no execution. Parent d41554e314fb1631a11e518d6cab008a1a035717.
 
 - V05-A01 CI trigger; pinned wheels, fresh process and replay. Parent a8833c114e7a953cd554c194f3e0d067b1efbc0d.
+
+- V05-A01 CI 46635334541/job 142600220684, 7/7, 8 uninterrupted/split pairs plus8 replay, 48 malformed rejections, 2.35/2.34s, peak67340KiB. V.06 next. Parent 41ac57924a23a5ad0e1b895a258a17a515f31c4f.

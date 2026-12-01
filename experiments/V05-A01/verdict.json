@@ -1,0 +1,152 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "summary": [
+    {
+      "bytes": 2050,
+      "digest": "ba2e603e0ddfed017df10c70b0a75638a59f6a745edd8ff0ff0ca02afbe7806f",
+      "dt": 0.001,
+      "exact": true,
+      "force": 51.80229642556282,
+      "id": "collision",
+      "negative": 6,
+      "step": 210,
+      "steps": 600,
+      "stock": null,
+      "suffix": 390
+    },
+    {
+      "bytes": 2051,
+      "digest": "d803ed51067cd7d92568d8758d129f270b72336173bc6a9326376557ee5ff7fe",
+      "dt": 0.0005,
+      "exact": true,
+      "force": 53.269238611212614,
+      "id": "collision",
+      "negative": 6,
+      "step": 420,
+      "steps": 1200,
+      "stock": null,
+      "suffix": 780
+    },
+    {
+      "bytes": 2070,
+      "digest": "8975ce6239728f3607099ef94cd384bc7a31dac635352bab391cc92d3302b432",
+      "dt": 0.001,
+      "exact": true,
+      "force": 0,
+      "id": "scarce",
+      "negative": 6,
+      "step": 20,
+      "steps": 120,
+      "stock": {
+        "d": 1,
+        "x": 1,
+        "z": 2
+      },
+      "suffix": 100
+    },
+    {
+      "bytes": 2072,
+      "digest": "5dddae0d310191acbf31e632511cb35a11e31b1d27a76dacf5f58cbb0f36ac55",
+      "dt": 0.0005,
+      "exact": true,
+      "force": 0,
+      "id": "scarce",
+      "negative": 6,
+      "step": 40,
+      "steps": 240,
+      "stock": {
+        "d": 1,
+        "x": 1,
+        "z": 2
+      },
+      "suffix": 200
+    },
+    {
+      "bytes": 2080,
+      "digest": "43362e40a3b546f505ec51718b1c460436bbb4f4980cbf4bde69815c07ea0af2",
+      "dt": 0.001,
+      "exact": true,
+      "force": 0,
+      "id": "worn",
+      "negative": 6,
+      "step": 20,
+      "steps": 120,
+      "stock": {
+        "d": 1,
+        "x": 1,
+        "z": 2
+      },
+      "suffix": 100
+    },
+    {
+      "bytes": 2082,
+      "digest": "536b5bc8fddf97cbb12cf9fcc9951b6bdd986fbba5a4baae21d3c5823a0a893b",
+      "dt": 0.0005,
+      "exact": true,
+      "force": 0,
+      "id": "worn",
+      "negative": 6,
+      "step": 40,
+      "steps": 240,
+      "stock": {
+        "d": 1,
+        "x": 1,
+        "z": 2
+      },
+      "suffix": 200
+    },
+    {
+      "bytes": 2084,
+      "digest": "d672a5c7a3de41a1bdec4be80a52fef3e4d873428488434f1fb55dd27afb7417",
+      "dt": 0.001,
+      "exact": true,
+      "force": 0,
+      "id": "remote",
+      "negative": 6,
+      "step": 20,
+      "steps": 120,
+      "stock": {
+        "d": 2,
+        "x": 2,
+        "z": 1
+      },
+      "suffix": 100
+    },
+    {
+      "bytes": 2086,
+      "digest": "2aa8baf718b9c36850d976cf251bb30a79f1696173cab7b9aa9c125cf758f165",
+      "dt": 0.0005,
+      "exact": true,
+      "force": 0,
+      "id": "remote",
+      "negative": 6,
+      "step": 40,
+      "steps": 240,
+      "stock": {
+        "d": 2,
+        "x": 2,
+        "z": 1
+      },
+      "suffix": 200
+    }
+  ],
+  "timing": [
+    [
+      2.35,
+      67340
+    ],
+    [
+      2.34,
+      66892
+    ]
+  ]
+}

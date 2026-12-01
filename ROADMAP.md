@@ -198,3 +198,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [V04-A01 review](evidence/V04-A01-review.md): situated shared finite donor competition accepted restrictedly; V.05 checkpoint persistence next.
 
 [V.05 screen](evidence/V05-screen.md), [V05-A01](experiments/V05-A01/protocol.md): complete checkpoint restore, fresh process, exact comparison; implementation next.
+
+[V05-A01 review](evidence/V05-A01-review.md): exact fresh-process physical/physiological persistence in fixed-topology domain; V.06 performance screen next.

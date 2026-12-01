@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V05-A01-ci-pending",
+  "current_task": "V.06-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -276,7 +276,10 @@
     "V.04",
     "V.05-screen",
     "V05-A01-preregistration",
-    "V05-A01-implementation"
+    "V05-A01-implementation",
+    "V05-A01-run",
+    "V05-A01-review",
+    "V.05"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -308,17 +311,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V05-A01-ci-pending",
-    "plan": "experiments/V05-A01/protocol.md",
-    "deliverable": "exact CI evidence",
-    "acceptance": "C1-C7 and evaluator cap",
-    "on_acceptance": "V05-A01-review"
+    "task": "V.06-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Performance screen and preregistered scale benchmark",
+    "acceptance": "Measured throughput and memory for declared workloads and hardware, correctness checks, distinguish runtime from instrumentation and cost of scaling; no unmeasured PC claim",
+    "on_acceptance": "V.06 experiment"
   },
   "last_change": {
-    "task": "V05-A01-trigger",
-    "parent_commit": "a8833c114e7a953cd554c194f3e0d067b1efbc0d",
+    "task": "V05-A01-review",
+    "parent_commit": "41ac57924a23a5ad0e1b895a258a17a515f31c4f",
     "log": "LOG.md",
-    "note": "Pinned public CPU CI requested."
+    "note": "7/7 exact fresh-process checkpoint resume, 48 malformed controls rejected; V.06 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -923,6 +926,35 @@
     "evaluator": [
       0.06,
       20608
+    ]
+  },
+  "v05_a01": {
+    "run": 46635334541,
+    "job": 142600220684,
+    "head": "41ac57924a23a5ad0e1b895a258a17a515f31c4f",
+    "raw_sha256": "cf2eb0c18347dbdd5a6181959fe5210cd056ac29dea2b2f6bd0d322356ec268d",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "timing": [
+      [
+        2.35,
+        67340
+      ],
+      [
+        2.34,
+        66892
+      ]
+    ],
+    "evaluator": [
+      0.02,
+      16448
     ]
   }
 }
