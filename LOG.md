@@ -631,3 +631,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D08-A01 implementation frozen, independent-formula DFS evaluator, no execution; evaluator resource cap checked by workflow. Parent 8fef8c3fc97d8899b450573d6f1f13e9b8e89070.
 
 - D08-A01 CI trigger; exact revision, 10s/process, replay and evaluator time/RSS check. Parent 327b48db4c7172bd899d7307e2df15b1f42fb73d.
+
+- D08-A01 CI 46577320558/job 142402964599, C5 false, C1–4/C6–7 true; original failure preserved. A01a witness correction preregistered; no physical changes. Base 191c252a7e381467f189c4534b97c069d4b83d9f.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D08-A01-ci-pending",
+  "current_task": "D08-A01a-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -231,7 +231,10 @@
     "D.07",
     "D.08-screen",
     "D08-A01-preregistration",
-    "D08-A01-implementation"
+    "D08-A01-implementation",
+    "D08-A01-run",
+    "D08-A01-review",
+    "D08-A01a-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -263,17 +266,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D08-A01-ci-pending",
-    "plan": "experiments/D08-A01/protocol.md",
-    "deliverable": "exact revision CI evidence",
-    "acceptance": "C1-C7 and separate evaluator cost cap",
-    "on_acceptance": "D08-A01-review"
+    "task": "D08-A01a-implementation",
+    "plan": "experiments/D08-A01a/protocol.md",
+    "deliverable": "corrected witness only, separate comparison of original and corrected result",
+    "acceptance": "C1-C7 unchanged plus state-space/trajectory equivalence",
+    "on_acceptance": "D08-A01a-run"
   },
   "last_change": {
-    "task": "D08-A01-trigger",
-    "parent_commit": "327b48db4c7172bd899d7307e2df15b1f42fb73d",
+    "task": "D08-A01-review",
+    "parent_commit": "191c252a7e381467f189c4534b97c069d4b83d9f",
     "log": "LOG.md",
-    "note": "Public CPU CI requested."
+    "note": "Original C5 false due contradictory no-wear witness, preserved; preregister diagnostic correction A01a."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -642,5 +645,25 @@
       0.38
     ],
     "maxrss_KiB": 57544
+  },
+  "d08_a01": {
+    "run": 46577320558,
+    "job": 142402964599,
+    "head": "191c252a7e381467f189c4534b97c069d4b83d9f",
+    "raw_sha256": "66a157fa129d130aba9b16f712bf3c71046a72999758a667669e8c029ba62b78",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": false,
+      "C6": true,
+      "C7": true
+    },
+    "elapsed_s": [
+      0.02,
+      0.02
+    ],
+    "maxrss_KiB": 17496
   }
 }

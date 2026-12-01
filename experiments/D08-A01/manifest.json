@@ -1,0 +1,27 @@
+{
+  "run": 46577320558,
+  "job": 142402964599,
+  "head": "191c252a7e381467f189c4534b97c069d4b83d9f",
+  "raw_sha256": "66a157fa129d130aba9b16f712bf3c71046a72999758a667669e8c029ba62b78",
+  "replay_sha256": "66a157fa129d130aba9b16f712bf3c71046a72999758a667669e8c029ba62b78",
+  "hashes_reported": [
+    "786b3253429d87ada7ea53e287fbb6201bb96e567907f35c92bfa3d723d8b9ac  run.py",
+    "c28059fc2aa54e08fb5e02020d03b191db7e6169217c26bf0a484f7d6f3ffdbd  evaluate.py",
+    "81594f7b85ad7becdb45386a032fda61aed69adcc73500794932f3c50a223713  config.json",
+    "012ad691380b0f9df3c729a35f0286f1d2b64110f967627e12b6960b48c08cad  protocol.md"
+  ],
+  "timing": [
+    [
+      0.02,
+      17496
+    ],
+    [
+      0.02,
+      17480
+    ]
+  ],
+  "python": "3.14.4",
+  "os": "Linux x86_64",
+  "evaluator_cost": "not reported; failed C5",
+  "note": "Raw CI stdout, reported SHA, original failed preserved."
+}
