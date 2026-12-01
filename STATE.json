@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D01-A01-run",
+  "current_task": "D01-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -217,17 +217,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D01-A01-run",
+    "task": "D01-A01-ci-pending",
     "plan": "experiments/D01-A01/protocol.md",
-    "deliverable": "CI raw replay verdict and cost",
-    "acceptance": "C1-C7 frozen",
+    "deliverable": "exact revision CI evidence",
+    "acceptance": "C1-C7",
     "on_acceptance": "D01-A01-review"
   },
   "last_change": {
-    "task": "D01-A01-implementation",
-    "parent_commit": "9a9bef4801f8628841243a3762d43e6f76b420f2",
+    "task": "D01-A01-trigger",
+    "parent_commit": "a7de421d12d111570f8d64419cac350926e616ce",
     "log": "LOG.md",
-    "note": "Frozen native approach, conservative reconstruction, separate manual evaluator."
+    "note": "Pinned public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

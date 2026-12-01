@@ -565,3 +565,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - D01-A01: screen and preregistration, dynamic approach and actual mass/inertia transfer, eight conditions with controls. No execution. Parent 187036c4cdcd6b79e510f88f4b75efbf542000af.
 
 - D01-A01 implementation frozen; no execution. Parent 9a9bef4801f8628841243a3762d43e6f76b420f2.
+
+- D01-A01 CI trigger, exact SHA, reviewed wheels, 10s per process, replay. Parent a7de421d12d111570f8d64419cac350926e616ce.
