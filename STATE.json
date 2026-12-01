@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "D_dynamic_organisms",
   "gate": "GD_open",
-  "current_task": "D07-A01-run",
+  "current_task": "D07-A01-ci-pending",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -257,17 +257,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "D07-A01-run",
+    "task": "D07-A01-ci-pending",
     "plan": "experiments/D07-A01/protocol.md",
     "deliverable": "exact revision CI evidence",
     "acceptance": "C1-C7",
     "on_acceptance": "D07-A01-review"
   },
   "last_change": {
-    "task": "D07-A01-implementation",
-    "parent_commit": "1737c32ec553ee741ee88fcd1579c3a221015df4",
+    "task": "D07-A01-trigger",
+    "parent_commit": "72b679b7b86836daf04fffe5a368ce903c8a9c08",
     "log": "LOG.md",
-    "note": "Frozen D06 mechanics reused with local defect reaction and basal debit; separate evaluator."
+    "note": "Pinned public CPU CI requested."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
