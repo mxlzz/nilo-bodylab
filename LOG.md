@@ -669,3 +669,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - V02-A01 held-out evaluator wrapper frozen, same V01 runtime/generic evaluator by path. No execution. Parent 93db3374e83ce6f3f3637ea8f467299304da1663.
 
 - V02-A01 CI trigger; reserved descriptions, unchanged source, pinned wheels, replay and evaluator cap. Parent 99c3f9ad4d7609e0d9478d3bac7b22cdcdd3e046.
+
+- V02-A01 CI 46579885249/job 142411452739, 7/7, 10 trajectories/10 replay, .57/.56s and 57456KiB; unchanged source hashes. Raw/review preserved. V.03 next. Base a84e40ba77b7bc82b9831ead4aa6a626af44d6aa.

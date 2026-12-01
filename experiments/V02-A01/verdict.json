@@ -1,0 +1,1007 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "summary": [
+    {
+      "F": 0.2,
+      "I": 0.8500000000000077,
+      "by_converter": {
+        "c": 3
+      },
+      "by_port": {
+        "p": 4
+      },
+      "counts": {
+        "basal": 5,
+        "convert": 3,
+        "intake": 4,
+        "missed": 2,
+        "repair": 0,
+        "transfer": 10
+      },
+      "displacement": [
+        0.009755039018713274,
+        0.00006124024532166983
+      ],
+      "dt": 0.001,
+      "final": {
+        "E": 3,
+        "Q": 12,
+        "d": 4,
+        "nodes": {
+          "c": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "p": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "r": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "s": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          }
+        },
+        "x": 4,
+        "z": 4
+      },
+      "id": "zigzag",
+      "mass": 4,
+      "maxE": 0.0000024999999999053557,
+      "pre": {
+        "E": 4,
+        "Q": 12,
+        "d": 4,
+        "nodes": {
+          "c": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "p": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "r": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "s": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          }
+        },
+        "x": 4,
+        "z": 4
+      },
+      "residual": -0.0000024999999999053557,
+      "touch": {
+        "p": true
+      },
+      "work": 0.0002524999999999941
+    },
+    {
+      "F": 0.2,
+      "I": 0.8500000000000077,
+      "by_converter": {
+        "c": 3
+      },
+      "by_port": {
+        "p": 4
+      },
+      "counts": {
+        "basal": 5,
+        "convert": 3,
+        "intake": 4,
+        "missed": 2,
+        "repair": 0,
+        "transfer": 10
+      },
+      "displacement": [
+        0.009756251696838525,
+        0.00006093707579035712
+      ],
+      "dt": 0.0005,
+      "final": {
+        "E": 3,
+        "Q": 12,
+        "d": 4,
+        "nodes": {
+          "c": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "p": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "r": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "s": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          }
+        },
+        "x": 4,
+        "z": 4
+      },
+      "id": "zigzag",
+      "mass": 4,
+      "maxE": 0.0000012499999995085886,
+      "pre": {
+        "E": 4,
+        "Q": 12,
+        "d": 4,
+        "nodes": {
+          "c": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "p": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "r": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "s": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          }
+        },
+        "x": 4,
+        "z": 4
+      },
+      "residual": -0.0000012499999995085886,
+      "touch": {
+        "p": true
+      },
+      "work": 0.0002512499999999908
+    },
+    {
+      "F": 0.2,
+      "I": 0.7875000000000043,
+      "by_converter": {
+        "north": 4,
+        "west": 0
+      },
+      "by_port": {
+        "source": 4
+      },
+      "counts": {
+        "basal": 6,
+        "convert": 4,
+        "intake": 4,
+        "missed": 0,
+        "repair": 4,
+        "transfer": 4
+      },
+      "displacement": [
+        0.00974750000000002,
+        0
+      ],
+      "dt": 0.001,
+      "final": {
+        "E": 1,
+        "Q": 18,
+        "d": 4,
+        "nodes": {
+          "north": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 4
+          },
+          "source": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 4
+          },
+          "south": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "west": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 4,
+        "z": 4
+      },
+      "id": "fork",
+      "mass": 4,
+      "maxE": 0.000002499999999683311,
+      "pre": {
+        "E": 2,
+        "Q": 18,
+        "d": 4,
+        "nodes": {
+          "north": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 4
+          },
+          "source": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 4
+          },
+          "south": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "west": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 4,
+        "z": 4
+      },
+      "residual": -0.000002499999999683311,
+      "touch": {
+        "source": true
+      },
+      "work": 0.0002524999999999889
+    },
+    {
+      "F": 0.2,
+      "I": 0.7875000000000043,
+      "by_converter": {
+        "north": 4,
+        "west": 0
+      },
+      "by_port": {
+        "source": 4
+      },
+      "counts": {
+        "basal": 6,
+        "convert": 4,
+        "intake": 4,
+        "missed": 0,
+        "repair": 4,
+        "transfer": 4
+      },
+      "displacement": [
+        0.009748750000000028,
+        0
+      ],
+      "dt": 0.0005,
+      "final": {
+        "E": 1,
+        "Q": 18,
+        "d": 4,
+        "nodes": {
+          "north": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 4
+          },
+          "source": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 4
+          },
+          "south": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "west": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 4,
+        "z": 4
+      },
+      "id": "fork",
+      "mass": 4,
+      "maxE": 0.0000012499999995085886,
+      "pre": {
+        "E": 2,
+        "Q": 18,
+        "d": 4,
+        "nodes": {
+          "north": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 4
+          },
+          "source": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 4
+          },
+          "south": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "west": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 4,
+        "z": 4
+      },
+      "residual": -0.0000012499999995085886,
+      "touch": {
+        "source": true
+      },
+      "work": 0.00025124999999998066
+    },
+    {
+      "F": 0.2,
+      "I": 0.8500000000000076,
+      "by_converter": {
+        "k": 5
+      },
+      "by_port": {
+        "a": 4,
+        "z": 2
+      },
+      "counts": {
+        "basal": 6,
+        "convert": 5,
+        "intake": 6,
+        "missed": 0,
+        "repair": 0,
+        "transfer": 8
+      },
+      "displacement": [
+        0.009774157134272508,
+        -0.00011292143286373291
+      ],
+      "dt": 0.001,
+      "final": {
+        "E": 8,
+        "Q": 17,
+        "d": 0,
+        "nodes": {
+          "a": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "h": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "k": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "z": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 0,
+        "z": 6
+      },
+      "id": "mirrored",
+      "mass": 4,
+      "maxE": 0.000002500000000016378,
+      "pre": {
+        "E": 9,
+        "Q": 17,
+        "d": 0,
+        "nodes": {
+          "a": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "h": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "k": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "z": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 0,
+        "z": 6
+      },
+      "residual": -0.000002500000000016378,
+      "touch": {
+        "a": true,
+        "z": true
+      },
+      "work": 0.00025249999999999416
+    },
+    {
+      "F": 0.2,
+      "I": 0.8500000000000076,
+      "by_converter": {
+        "k": 5
+      },
+      "by_port": {
+        "a": 4,
+        "z": 2
+      },
+      "counts": {
+        "basal": 6,
+        "convert": 5,
+        "intake": 6,
+        "missed": 0,
+        "repair": 0,
+        "transfer": 8
+      },
+      "displacement": [
+        0.009775275168261259,
+        -0.00011236241586937146
+      ],
+      "dt": 0.0005,
+      "final": {
+        "E": 8,
+        "Q": 17,
+        "d": 0,
+        "nodes": {
+          "a": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "h": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "k": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "z": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 0,
+        "z": 6
+      },
+      "id": "mirrored",
+      "mass": 4,
+      "maxE": 0.0000012499999999526779,
+      "pre": {
+        "E": 9,
+        "Q": 17,
+        "d": 0,
+        "nodes": {
+          "a": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "h": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "k": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "z": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 0,
+        "z": 6
+      },
+      "residual": -0.0000012499999999526779,
+      "touch": {
+        "a": true,
+        "z": true
+      },
+      "work": 0.00025124999999999464
+    },
+    {
+      "F": 0,
+      "I": 0.8500000000000077,
+      "by_converter": {
+        "c": 0
+      },
+      "by_port": {
+        "p": 2
+      },
+      "counts": {
+        "basal": 0,
+        "convert": 0,
+        "intake": 2,
+        "missed": 7,
+        "repair": 0,
+        "transfer": 1
+      },
+      "displacement": [
+        0.009999999999999953,
+        0
+      ],
+      "dt": 0.001,
+      "final": {
+        "E": 0,
+        "Q": 2,
+        "d": 6,
+        "nodes": {
+          "c": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "p": {
+            "fuel": 1,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "r": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "s": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          }
+        },
+        "x": 6,
+        "z": 2
+      },
+      "id": "zigzag-blocked",
+      "mass": 4,
+      "maxE": 0,
+      "pre": {
+        "E": 0,
+        "Q": 2,
+        "d": 6,
+        "nodes": {
+          "c": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "p": {
+            "fuel": 1,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "r": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "s": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          }
+        },
+        "x": 6,
+        "z": 2
+      },
+      "residual": 0,
+      "touch": {
+        "p": true
+      },
+      "work": 0
+    },
+    {
+      "F": 0,
+      "I": 0.8500000000000077,
+      "by_converter": {
+        "c": 0
+      },
+      "by_port": {
+        "p": 2
+      },
+      "counts": {
+        "basal": 0,
+        "convert": 0,
+        "intake": 2,
+        "missed": 7,
+        "repair": 0,
+        "transfer": 1
+      },
+      "displacement": [
+        0.010000000000000231,
+        0
+      ],
+      "dt": 0.0005,
+      "final": {
+        "E": 0,
+        "Q": 2,
+        "d": 6,
+        "nodes": {
+          "c": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "p": {
+            "fuel": 1,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "r": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "s": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          }
+        },
+        "x": 6,
+        "z": 2
+      },
+      "id": "zigzag-blocked",
+      "mass": 4,
+      "maxE": 0,
+      "pre": {
+        "E": 0,
+        "Q": 2,
+        "d": 6,
+        "nodes": {
+          "c": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "p": {
+            "fuel": 1,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "r": {
+            "fuel": 1,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "s": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          }
+        },
+        "x": 6,
+        "z": 2
+      },
+      "residual": 0,
+      "touch": {
+        "p": true
+      },
+      "work": 0
+    },
+    {
+      "F": 0,
+      "I": 0.7875000000000043,
+      "by_converter": {
+        "north": 0,
+        "west": 0
+      },
+      "by_port": {
+        "source": 0
+      },
+      "counts": {
+        "basal": 0,
+        "convert": 0,
+        "intake": 0,
+        "missed": 6,
+        "repair": 0,
+        "transfer": 0
+      },
+      "displacement": [
+        0.00999999999999994,
+        0
+      ],
+      "dt": 0.001,
+      "final": {
+        "E": 0,
+        "Q": 0,
+        "d": 8,
+        "nodes": {
+          "north": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "source": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "south": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "west": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 8,
+        "z": 0
+      },
+      "id": "fork-remote",
+      "mass": 4,
+      "maxE": 0,
+      "pre": {
+        "E": 0,
+        "Q": 0,
+        "d": 8,
+        "nodes": {
+          "north": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "source": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "south": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "west": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 8,
+        "z": 0
+      },
+      "residual": 0,
+      "touch": {
+        "source": false
+      },
+      "work": 0
+    },
+    {
+      "F": 0,
+      "I": 0.7875000000000043,
+      "by_converter": {
+        "north": 0,
+        "west": 0
+      },
+      "by_port": {
+        "source": 0
+      },
+      "counts": {
+        "basal": 0,
+        "convert": 0,
+        "intake": 0,
+        "missed": 6,
+        "repair": 0,
+        "transfer": 0
+      },
+      "displacement": [
+        0.010000000000000162,
+        0
+      ],
+      "dt": 0.0005,
+      "final": {
+        "E": 0,
+        "Q": 0,
+        "d": 8,
+        "nodes": {
+          "north": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "source": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "south": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "west": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 8,
+        "z": 0
+      },
+      "id": "fork-remote",
+      "mass": 4,
+      "maxE": 0,
+      "pre": {
+        "E": 0,
+        "Q": 0,
+        "d": 8,
+        "nodes": {
+          "north": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "source": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          },
+          "south": {
+            "fuel": 0,
+            "integrity": 0,
+            "precursor": 0,
+            "waste": 0
+          },
+          "west": {
+            "fuel": 0,
+            "integrity": 2,
+            "precursor": 2,
+            "waste": 0
+          }
+        },
+        "x": 8,
+        "z": 0
+      },
+      "residual": 0,
+      "touch": {
+        "source": false
+      },
+      "work": 0
+    }
+  ],
+  "timing": [
+    [
+      0.57,
+      57456
+    ],
+    [
+      0.56,
+      57436
+    ]
+  ],
+  "unchanged_runtime_hashes": {
+    "controller.py": "a6305d98d4cd3db28779bedbabdbd548dcd2d04a03e41db8048a4eefcdf780aa",
+    "evaluate.py": "82a34e6ba60b3395e6071103cdfb353c8502fbf51d6e2ea5d5d474ac9e26951d",
+    "run.py": "38041e0b4e80c2511fcdf95020b6369eff9486e2606cd02760a6d2e2434ad575"
+  }
+}

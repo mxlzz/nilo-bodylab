@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "V_generalization_coexistence",
   "gate": "GV_open",
-  "current_task": "V02-A01-ci-pending",
+  "current_task": "V.03-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -258,7 +258,10 @@
     "V01-A01a-review",
     "V.01",
     "V.02-preregistration",
-    "V02-A01-implementation"
+    "V02-A01-implementation",
+    "V02-A01-run",
+    "V02-A01-review",
+    "V.02"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -290,17 +293,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "V02-A01-ci-pending",
-    "plan": "experiments/V02-A01/protocol.md",
-    "deliverable": "exact revision held-out CI evidence",
-    "acceptance": "C1-C7 and unchanged runtime hashes, evaluator cap",
-    "on_acceptance": "V02-A01-review"
+    "task": "V.03-screen",
+    "plan": "ROADMAP.md",
+    "deliverable": "Multi-body physical interaction screen and preregistered contrast",
+    "acceptance": "Multiple independently described organism identities in one native scene, pairwise physical interaction, reaction and conservation, independent-body controls; no other-lab integration",
+    "on_acceptance": "V.03 experiment"
   },
   "last_change": {
-    "task": "V02-A01-trigger",
-    "parent_commit": "99c3f9ad4d7609e0d9478d3bac7b22cdcdd3e046",
+    "task": "V02-A01-review",
+    "parent_commit": "a84e40ba77b7bc82b9831ead4aa6a626af44d6aa",
     "log": "LOG.md",
-    "note": "Pinned CI for held-out cases, unchanged V01 runtime by path."
+    "note": "7/7 reserved topology generalization, unchanged runtime hashes; V.03 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -813,6 +816,40 @@
     "evaluator": [
       0.04,
       16648
+    ]
+  },
+  "v02_a01": {
+    "run": 46579885249,
+    "job": 142411452739,
+    "head": "a84e40ba77b7bc82b9831ead4aa6a626af44d6aa",
+    "raw_sha256": "752a97162386126eb934ddd48dced0ad63b7b11570656d6bf0aaff69606af4f1",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "unchanged_runtime_hashes": {
+      "controller.py": "a6305d98d4cd3db28779bedbabdbd548dcd2d04a03e41db8048a4eefcdf780aa",
+      "evaluate.py": "82a34e6ba60b3395e6071103cdfb353c8502fbf51d6e2ea5d5d474ac9e26951d",
+      "run.py": "38041e0b4e80c2511fcdf95020b6369eff9486e2606cd02760a6d2e2434ad575"
+    },
+    "timing": [
+      [
+        0.57,
+        57456
+      ],
+      [
+        0.56,
+        57436
+      ]
+    ],
+    "evaluator": [
+      0.04,
+      20084
     ]
   }
 }

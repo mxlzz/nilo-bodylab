@@ -1,0 +1,82 @@
+{
+  "run": 46579885249,
+  "job": 142411452739,
+  "head": "a84e40ba77b7bc82b9831ead4aa6a626af44d6aa",
+  "raw_sha256": "752a97162386126eb934ddd48dced0ad63b7b11570656d6bf0aaff69606af4f1",
+  "replay_sha256": "752a97162386126eb934ddd48dced0ad63b7b11570656d6bf0aaff69606af4f1",
+  "unchanged_runtime_hashes": {
+    "controller.py": "a6305d98d4cd3db28779bedbabdbd548dcd2d04a03e41db8048a4eefcdf780aa",
+    "evaluate.py": "82a34e6ba60b3395e6071103cdfb353c8502fbf51d6e2ea5d5d474ac9e26951d",
+    "run.py": "38041e0b4e80c2511fcdf95020b6369eff9486e2606cd02760a6d2e2434ad575"
+  },
+  "hashes_reported": [
+    "662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015  run.py",
+    "0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea  controller.py",
+    "2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c  evaluate.py",
+    "b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332  config.json",
+    "e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1  requirements.txt",
+    "bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197  protocol.md",
+    "efbfb6e8f2bd63c5f19473f8093f01696937ef453d647b3c7a92620f5873b845  wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+    "620c0f9cdb1bedbd90d3eb1560facc6ed441bbf1377edfc3616cc6be10eaa1b3  ../D01-A01/run.py",
+    "af8fe9b25ede7019b44499be6dd45538d325e4acb73c232595d71f5505cab21a  ../G07-A01/compiler.py",
+    "38041e0b4e80c2511fcdf95020b6369eff9486e2606cd02760a6d2e2434ad575  ../V01-A01a/run.py",
+    "a6305d98d4cd3db28779bedbabdbd548dcd2d04a03e41db8048a4eefcdf780aa  ../V01-A01a/controller.py",
+    "82a34e6ba60b3395e6071103cdfb353c8502fbf51d6e2ea5d5d474ac9e26951d  ../V01-A01a/evaluate.py",
+    "a9ce6139f8842c0b2397b8ff0d47e37472095bf80e6692ee87337658d8300a04  ../V01-A01a/verdict.json",
+    "5b82a05eeb17182fe3f93e272ebc28f6d2a18b0a35d3776e7f041d54e1e2949f  config.json",
+    "d01440c69ef3787b4b9ff7ec51c0c5780647bb7dade6512e4830a79f7056b78d  evaluate.py",
+    "da4fdc3dbcd9bc52b3ac690925397315a0b887cac56adc026bf82596b3e08cb2  protocol.md",
+    "ac0889e58f3cd3066c8a3097daffb06f90e20ab8b0a50459f18d880f4a320894  reservation.md",
+    "752a97162386126eb934ddd48dced0ad63b7b11570656d6bf0aaff69606af4f1  raw.jsonl",
+    "752a97162386126eb934ddd48dced0ad63b7b11570656d6bf0aaff69606af4f1  replay.jsonl"
+  ],
+  "wheels": [
+    {
+      "base_dependencies": [
+        "numpy"
+      ],
+      "license_expression": "Apache-2.0",
+      "license_files": [
+        "LICENSE",
+        "LICENSES_THIRD_PARTY.md"
+      ],
+      "name": "mujoco-core",
+      "notices": [
+        "mujoco_core-4.0.1.dist-info/licenses/LICENSES_THIRD_PARTY.md",
+        "mujoco_core-4.0.1.dist-info/licenses/LICENSE"
+      ],
+      "requires_python": ">=3.11",
+      "version": "4.0.1"
+    },
+    {
+      "base_dependencies": [],
+      "license_expression": null,
+      "license_files": null,
+      "name": "numpy",
+      "notices": [
+        "numpy/_core/include/numpy/random/LICENSE.txt",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md",
+        "numpy-2.3.5.dist-info/LICENSE.txt"
+      ],
+      "requires_python": ">=3.11",
+      "version": "2.3.5"
+    }
+  ],
+  "timing": [
+    [
+      0.57,
+      57456
+    ],
+    [
+      0.56,
+      57436
+    ]
+  ],
+  "evaluator": [
+    0.04,
+    20084
+  ],
+  "note": "Raw CI stdout; deterministic replay and source hashes checked in CI."
+}
