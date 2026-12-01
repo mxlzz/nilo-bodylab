@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "G_generative_representation",
   "gate": "GG_open",
-  "current_task": "G05-A01-implementation",
+  "current_task": "G05-A01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -164,7 +164,8 @@
     "G04-A01-review",
     "G.04",
     "G.05-screen",
-    "G05-A01-preregistration"
+    "G05-A01-preregistration",
+    "G05-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -195,17 +196,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "G05-A01-implementation",
+    "task": "G05-A01-run",
     "plan": "experiments/G05-A01/protocol.md",
-    "deliverable": "frozen local event bank and evaluator",
-    "acceptance": "matches frozen cases and criteria",
-    "on_acceptance": "G05-A01-run"
+    "deliverable": "CI raw replay verdict and timing",
+    "acceptance": "frozen criteria C1-C7, preserve negative results",
+    "on_acceptance": "G05-A01-review"
   },
   "last_change": {
-    "task": "G05-A01-preregistration",
-    "parent_commit": "cdf15d35a809dfbb69d503d8437422c7caf0c36d",
+    "task": "G05-A01-implementation",
+    "parent_commit": "20a37e333ff277f0f8ed914fa66fd25f40741ba5",
     "log": "LOG.md",
-    "note": "Local discrete bounded test, not physical morphogenesis."
+    "note": "Frozen stdlib local bank and separate evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
