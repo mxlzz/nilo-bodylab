@@ -1,0 +1,73 @@
+{
+  "criteria": {
+    "c": true,
+    "d": true
+  },
+  "details": {
+    "c": {
+      "archive": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "archive_integrity": true,
+      "caps": true,
+      "criteria": {
+        "original": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true,
+          "C6": true,
+          "C7": true
+        },
+        "subclass": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true,
+          "C6": true,
+          "C7": true
+        }
+      },
+      "eval_caps": true,
+      "hashes": {
+        "c-original": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+        "c-original-replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+        "c-subclass": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+        "c-subclass-replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+      }
+    },
+    "d": {
+      "archive": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+      "archive_integrity": true,
+      "caps": true,
+      "criteria": {
+        "original": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true,
+          "C6": true,
+          "C7": true
+        },
+        "subclass": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true,
+          "C6": true,
+          "C7": true
+        }
+      },
+      "eval_caps": true,
+      "hashes": {
+        "d-original": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+        "d-original-replay": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+        "d-subclass": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+        "d-subclass-replay": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5"
+      }
+    }
+  },
+  "pass_all": true
+}

@@ -787,3 +787,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-E01 preflight: scalar reference-only arithmetic confirms fast local one repair (2 energy units), second fracture and final defect at both dt; evaluator corrected paid-count translation before native execution, no threshold change. Streaming SHA; regression guard and non-triggering CI draft added. Review cumulative job cap and instrumentation before activation. Parent 8e4316462172f7ef7c0610bfddba6e18fab3a9d8.
 
 - T01-E01 preflight completed; scalar residual bounds checked, actual-event contrasts and initial/checkpoint reference checks, compact split trace with all record hashes; split pinned free CPU CI activated. No native result yet. Parent 0beccb262233294a13d951bc61a57699902ee79d.
+
+- T01-E01 CI46919024481 regression job143594961301 passed exact archived C01/D01 controls, contrast job143596892340 raw timeout124 at60s, no replay/evaluator. Partial raw and provenance retained; T01-E02 diagnosis preregistered. Parent 26f3c432149ecdae492fe26e8dcd2e04f9de8e3b.

@@ -1,0 +1,81 @@
+{
+  "run": 46919024481,
+  "revision": "26f3c432149ecdae492fe26e8dcd2e04f9de8e3b",
+  "regression": {
+    "job": 143594961301,
+    "conclusion": "success",
+    "verdict": {
+      "c": true,
+      "d": true
+    },
+    "archive_hashes": {
+      "c": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "d": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5"
+    }
+  },
+  "contrast": {
+    "job": 143596892340,
+    "conclusion": "failure",
+    "exit": 124,
+    "reason": "60s process timeout during first raw invocation; no replay or evaluator; no measured final RSS/time from GNU time",
+    "raw_sha256": "5824d6616ed8fe5acdde8e18b0618ea92cb24c56e2158f05581207bc5592ff9b",
+    "raw_complete": false,
+    "raw_chunks": 500,
+    "base64_chars": 4093576,
+    "raw_files": [
+      "results/T01-E01/partial-00.gz.b64",
+      "results/T01-E01/partial-01.gz.b64",
+      "results/T01-E01/partial-02.gz.b64",
+      "results/T01-E01/partial-03.gz.b64",
+      "results/T01-E01/partial-04.gz.b64",
+      "results/T01-E01/partial-05.gz.b64",
+      "results/T01-E01/partial-06.gz.b64",
+      "results/T01-E01/partial-07.gz.b64",
+      "results/T01-E01/partial-08.gz.b64",
+      "results/T01-E01/partial-09.gz.b64",
+      "results/T01-E01/partial-10.gz.b64",
+      "results/T01-E01/partial-11.gz.b64",
+      "results/T01-E01/partial-12.gz.b64",
+      "results/T01-E01/partial-13.gz.b64",
+      "results/T01-E01/partial-14.gz.b64",
+      "results/T01-E01/partial-15.gz.b64",
+      "results/T01-E01/partial-16.gz.b64",
+      "results/T01-E01/partial-17.gz.b64",
+      "results/T01-E01/partial-18.gz.b64",
+      "results/T01-E01/partial-19.gz.b64",
+      "results/T01-E01/partial-20.gz.b64",
+      "results/T01-E01/partial-21.gz.b64",
+      "results/T01-E01/partial-22.gz.b64",
+      "results/T01-E01/partial-23.gz.b64",
+      "results/T01-E01/partial-24.gz.b64",
+      "results/T01-E01/partial-25.gz.b64",
+      "results/T01-E01/partial-26.gz.b64",
+      "results/T01-E01/partial-27.gz.b64",
+      "results/T01-E01/partial-28.gz.b64",
+      "results/T01-E01/partial-29.gz.b64",
+      "results/T01-E01/partial-30.gz.b64",
+      "results/T01-E01/partial-31.gz.b64",
+      "results/T01-E01/partial-32.gz.b64",
+      "results/T01-E01/partial-33.gz.b64",
+      "results/T01-E01/partial-34.gz.b64",
+      "results/T01-E01/partial-35.gz.b64",
+      "results/T01-E01/partial-36.gz.b64",
+      "results/T01-E01/partial-37.gz.b64",
+      "results/T01-E01/partial-38.gz.b64",
+      "results/T01-E01/partial-39.gz.b64",
+      "results/T01-E01/partial-40.gz.b64",
+      "results/T01-E01/partial-41.gz.b64"
+    ],
+    "integrity": "exact log payload concatenated; decompressed SHA still to verify",
+    "criteria": {
+      "C1": null,
+      "C2": null,
+      "C3": null,
+      "C4": null,
+      "C5": null,
+      "C6": true,
+      "C7": false
+    }
+  },
+  "seeds": []
+}

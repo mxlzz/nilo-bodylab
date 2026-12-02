@@ -241,3 +241,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [T01-E01 protocol](experiments/T01-E01/protocol.md): native elastic fracture/repair, shared resource and material ledger, fresh checkpoint and exact regression. Implementation next.
 
 [T01-E01 preflight](evidence/T01-E01-preflight.md): frozen implementation, split pinned CI jobs, no native evidence yet. T.01 open.
+
+[T01-E01 incomplete](evidence/T01-E01-review.md), [T01-E02 diagnostic](experiments/T01-E02/protocol.md): original regression passed; native contrast exceeded cap. Diagnose instrumentation before unchanged full repeat. T.01 open.

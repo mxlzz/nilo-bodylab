@@ -1,0 +1,85 @@
+Python 3.12.3
+Linux x86_64
+662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015  run.py
+0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea  controller.py
+2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c  evaluate.py
+b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332  config.json
+e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1  requirements.txt
+bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197  protocol.md
+efbfb6e8f2bd63c5f19473f8093f01696937ef453d647b3c7a92620f5873b845  wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+WHEEL_METADATA={"base_dependencies": ["numpy"], "license_expression": "Apache-2.0", "license_files": ["LICENSE", "LICENSES_THIRD_PARTY.md"], "name": "mujoco-core", "notices": ["mujoco_core-4.0.1.dist-info/licenses/LICENSES_THIRD_PARTY.md", "mujoco_core-4.0.1.dist-info/licenses/LICENSE"], "requires_python": ">=3.11", "version": "4.0.1"}
+WHEEL_METADATA={"base_dependencies": [], "license_expression": null, "license_files": null, "name": "numpy", "notices": ["numpy/_core/include/numpy/random/LICENSE.txt", "numpy/ma/LICENSE", "numpy/random/LICENSE.md", "numpy-2.3.5.dist-info/LICENSE.txt"], "requires_python": ">=3.11", "version": "2.3.5"}
+Linux runnervm0j63q 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:36:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Architecture:                            x86_64
+Vendor ID:                               GenuineIntel
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
+CPU family:                              6
+Model:                                   207
+Stepping:                                2
+Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]
+f293e1aba80df52b4c4132c2f944c954bf30f873dc8d9a9e1a3fa1c0a192314a  evaluate.py
+5060d7321079ed81f28a05388b079d2b618e31413f6b50a7471f700fee176ad7  fracture.py
+1a78690dd99af4edf99494e92af8bb1e727cfa4090c055b2de06fbdafb4912c8  regression.py
+6dede79a30ee584c1378d7bfcc17c94e0af403492c82a23f331db61cf40e3353  regression_guard.py
+08c49c3e01eedbe524bdb62151e69ed32a8b084b582d9d9d912da7d8c8756019  run.py
+831743dfb2a22d0bd6c23a92dc9873bf84b0b607d0e38725f800cc525496989f  config.json
+51f5754e1ebf1a603747818797973d33c610c6d682fba808a84c37803a0b8ed1  protocol.md
+4461ee0cce58a32c2600b277250f040cd6b9deffe5352e2ab9376950b07336f9  ../T01-C01/run.py
+9aea7542b5ae7f631e6f2c9f2d4fd22a51d1515ec1db87055ef9b65139a4d9ad  ../T01-C01/runtime.py
+74c6e375cb6920d0ad6998523527a72fc1d946408c901425d84dfd92e8cb97fc  ../T01-C01/config.json
+33517190c9a46bf7aec1797a14346a84b87346e2ae626018f0809b015138308e  ../T01-C01/evaluate.py
+9a0fc81fd6adc8c2546468478963d0a0952446594f058550a3731f2dbd70b6be  ../T01-D01/run.py
+76fc0224a6e51e82555382099211a1fa3c510999c9336e252c4a0fb36cdfa6a7  ../T01-D01/remodeling.py
+4720d89e37ea0069fde105b8feed65b0166741c1745869456c762ee8bd4b5e40  ../T01-D01/config.json
+1c2772d128eab6bf7861513788578eb06de3e71773c075142b654d46af446755  ../T01-D01/evaluate.py
+9138d813433b77907fae5d2b63889bad040abc7cace3e5a912abd80da5f05bb2  ../T01-D03/guard.py
+c-original_TIME=5.89 66452
+d-original_TIME=29.16 73420
+c-original-replay_TIME=5.63 66284
+d-original-replay_TIME=29.71 73192
+c-subclass_TIME=5.73 67248
+d-subclass_TIME=29.48 77396
+c-subclass-replay_TIME=5.64 66964
+d-subclass-replay_TIME=29.74 76524
+REGRESSION_EVALUATOR_TIME=0.10 38512
+--- contrast ---
+Python 3.12.3
+Linux x86_64
+662ae2fac315573647d8ed4ff8dc97cc1edc4f136f5230a33db529876f536015  run.py
+0fb5ec10c0f4a96647096f7413e989fbc82a3130c2c73d6e8eee32b5cfc9deea  controller.py
+2ef8e1e09f7bfa3996c57fbe776b9f407919f0e42667ce7e1b00667b3bc4b99c  evaluate.py
+b58ca52632e68c94663aa72b77ffbbcd41e927006126dd6f468aad86c8250332  config.json
+e58f8eee9eff0affb1689e26e69efcfd1a2ece7aa58ba496e8c3d887a33cbbc1  requirements.txt
+bcbbf3162cc2e4b7a32c4b2fb924c5eb7a33d89fe9e0744b12ad2a0e2721e197  protocol.md
+efbfb6e8f2bd63c5f19473f8093f01696937ef453d647b3c7a92620f5873b845  wheelhouse/mujoco_core-4.0.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+0d8163f43acde9a73c2a33605353a4f1bc4798745a8b1d73183b28e5b435ae28  wheelhouse/numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+WHEEL_METADATA={"base_dependencies": ["numpy"], "license_expression": "Apache-2.0", "license_files": ["LICENSE", "LICENSES_THIRD_PARTY.md"], "name": "mujoco-core", "notices": ["mujoco_core-4.0.1.dist-info/licenses/LICENSES_THIRD_PARTY.md", "mujoco_core-4.0.1.dist-info/licenses/LICENSE"], "requires_python": ">=3.11", "version": "4.0.1"}
+WHEEL_METADATA={"base_dependencies": [], "license_expression": null, "license_files": null, "name": "numpy", "notices": ["numpy/_core/include/numpy/random/LICENSE.txt", "numpy/ma/LICENSE", "numpy/random/LICENSE.md", "numpy-2.3.5.dist-info/LICENSE.txt"], "requires_python": ">=3.11", "version": "2.3.5"}
+Linux runnervm0j63q 7.0.0-1020-azure #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:36:36 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Architecture:                            x86_64
+Vendor ID:                               AuthenticAMD
+Model name:                              AMD EPYC 7763 64-Core Processor
+CPU family:                              25
+Model:                                   1
+Stepping:                                1
+Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]
+f293e1aba80df52b4c4132c2f944c954bf30f873dc8d9a9e1a3fa1c0a192314a  evaluate.py
+5060d7321079ed81f28a05388b079d2b618e31413f6b50a7471f700fee176ad7  fracture.py
+1a78690dd99af4edf99494e92af8bb1e727cfa4090c055b2de06fbdafb4912c8  regression.py
+6dede79a30ee584c1378d7bfcc17c94e0af403492c82a23f331db61cf40e3353  regression_guard.py
+08c49c3e01eedbe524bdb62151e69ed32a8b084b582d9d9d912da7d8c8756019  run.py
+831743dfb2a22d0bd6c23a92dc9873bf84b0b607d0e38725f800cc525496989f  config.json
+51f5754e1ebf1a603747818797973d33c610c6d682fba808a84c37803a0b8ed1  protocol.md
+4461ee0cce58a32c2600b277250f040cd6b9deffe5352e2ab9376950b07336f9  ../T01-C01/run.py
+9aea7542b5ae7f631e6f2c9f2d4fd22a51d1515ec1db87055ef9b65139a4d9ad  ../T01-C01/runtime.py
+74c6e375cb6920d0ad6998523527a72fc1d946408c901425d84dfd92e8cb97fc  ../T01-C01/config.json
+33517190c9a46bf7aec1797a14346a84b87346e2ae626018f0809b015138308e  ../T01-C01/evaluate.py
+9a0fc81fd6adc8c2546468478963d0a0952446594f058550a3731f2dbd70b6be  ../T01-D01/run.py
+76fc0224a6e51e82555382099211a1fa3c510999c9336e252c4a0fb36cdfa6a7  ../T01-D01/remodeling.py
+4720d89e37ea0069fde105b8feed65b0166741c1745869456c762ee8bd4b5e40  ../T01-D01/config.json
+1c2772d128eab6bf7861513788578eb06de3e71773c075142b654d46af446755  ../T01-D01/evaluate.py
+9138d813433b77907fae5d2b63889bad040abc7cace3e5a912abd80da5f05bb2  ../T01-D03/guard.py
+raw_TIME=raw_SHA256=5824d6616ed8fe5acdde8e18b0618ea92cb24c56e2158f05581207bc5592ff9b
+raw exit=124
+##[error]Process completed with exit code 124.

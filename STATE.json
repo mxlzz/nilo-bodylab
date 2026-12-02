@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E01-run",
+  "current_task": "T01-E02-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -338,7 +338,10 @@
     "T01-fracture-repair-screen",
     "T01-E01-preregistration",
     "T01-E01-implementation",
-    "T01-E01-ci-trigger"
+    "T01-E01-ci-trigger",
+    "T01-E01-run-incomplete",
+    "T01-E01-review-incomplete",
+    "T01-E02-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -372,17 +375,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E01-run",
-    "plan": "experiments/T01-E01/protocol.md",
-    "deliverable": "Read exact-revision CI jobs, preserve raw/provenance/negative verdicts and independently review C1-C7",
-    "acceptance": "Frozen C1-C7 and original caps; no acceptance on incomplete run",
-    "on_acceptance": "T01-E01-review"
+    "task": "T01-E02-implementation",
+    "plan": "experiments/T01-E02/protocol.md",
+    "deliverable": "Verify partial archive and instrument bounded same-host diagnostic; preserve exact physical law and original caps",
+    "acceptance": "Exact observables and hashes, quantified cost; no acceptance of E01 until full repeat",
+    "on_acceptance": "T01-E02-run"
   },
   "last_change": {
-    "task": "T01-E01-ci-trigger",
-    "parent_commit": "0beccb262233294a13d951bc61a57699902ee79d",
+    "task": "T01-E02-preregistration",
+    "parent_commit": "26f3c432149ecdae492fe26e8dcd2e04f9de8e3b",
     "log": "LOG.md",
-    "note": "Preflight scalar residual ratios .4973-.5001, separate 4min regression and contrast jobs, verified wheel pin reuse, compact restart trace (all digests preserved), original protocol unchanged; native result pending"
+    "note": "Regression passed; native contrast first process timed out at 60s, partial raw retained, no replay/evaluator; diagnosis before acceptance"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1741,5 +1744,22 @@
       21.93
     ],
     "maxrss_KiB": 74928
+  },
+  "t01_e01": {
+    "run": 46919024481,
+    "regression_job": 143594961301,
+    "contrast_job": 143596892340,
+    "head": "26f3c432149ecdae492fe26e8dcd2e04f9de8e3b",
+    "criteria": {
+      "C1": null,
+      "C2": null,
+      "C3": null,
+      "C4": null,
+      "C5": null,
+      "C6": true,
+      "C7": false
+    },
+    "raw_sha256": "5824d6616ed8fe5acdde8e18b0618ea92cb24c56e2158f05581207bc5592ff9b",
+    "complete": false
   }
 }
