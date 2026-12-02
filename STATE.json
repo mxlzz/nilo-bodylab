@@ -372,15 +372,15 @@
   "next_action": {
     "task": "T01-E01-implementation",
     "plan": "experiments/T01-E01/protocol.md",
-    "deliverable": "Complete pinned CI regression verifier and preflight static review, including evaluator resource cap and archive preservation",
+    "deliverable": "Review draft CI budget and native/evaluator completeness before activating exact revision; resolve remaining preflight issues",
     "acceptance": "All protocol criteria before CI; no changes to frozen baseline",
     "on_acceptance": "T01-E01-run"
   },
   "last_change": {
-    "task": "T01-E01-implementation-evaluator",
-    "parent_commit": "d493f352dd232dffe72054c02b3bd49b4f05a05f",
+    "task": "T01-E01-implementation-harness",
+    "parent_commit": "8e4316462172f7ef7c0610bfddba6e18fab3a9d8",
     "log": "LOG.md",
-    "note": "Separate scalar recurrence, transaction/physiology/checkpoint/causal criteria and replay/resource evaluator; CI regression verifier and preflight remain; no execution"
+    "note": "Frozen no-option original/subclass/replay archival guard and non-triggering CI draft; fixed evaluator units (one repair costs two energy units), streaming digest; preflight remains, no native execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

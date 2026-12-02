@@ -783,3 +783,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-E01 deterministic paired driver and no-option regression adapter implemented; explicit subclass checkpoint readback, frozen original child drivers retained. Independent evaluator/CI harness pending, no execution. Parent 27225c22f1b0f000a921f9a92ab2ebe4a9bfe475.
 
 - T01-E01 separate scalar evaluator implemented; criteria include native force/pose, topology, material and energy, physiology, finite repair and negative controls, fresh checkpoint, replay. CI regression verifier/preflight pending; no execution. Parent d493f352dd232dffe72054c02b3bd49b4f05a05f.
+
+- T01-E01 preflight: scalar reference-only arithmetic confirms fast local one repair (2 energy units), second fracture and final defect at both dt; evaluator corrected paid-count translation before native execution, no threshold change. Streaming SHA; regression guard and non-triggering CI draft added. Review cumulative job cap and instrumentation before activation. Parent 8e4316462172f7ef7c0610bfddba6e18fab3a9d8.

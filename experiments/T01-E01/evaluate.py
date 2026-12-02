@@ -10,7 +10,8 @@ def near(a,b):
         return len(a)==len(b) and all(near(x,y) for x,y in zip(a,b))
     if a is None or b is None:return a is b
     return math.isfinite(a) and math.isfinite(b) and abs(a-b)<=TOL
-def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def sha(p):
+    with open(p,"rb") as stream:return hashlib.file_digest(stream,"sha256").hexdigest()
 def canon(x):return json.dumps(x,sort_keys=True,separators=(",",":"),allow_nan=False).encode()
 def reference(c,dt):
     f=c["fracture"];u=f["u"];D=.85;rest=.85;connected=True;prec=f["precursor"];waste=0;sink=0.;broken=None;reject={};deficits=0
@@ -100,7 +101,7 @@ def contrast(by,dt):
     def s(id):return by[(id,dt)]
     def first(id,kind):return next((i*dt for i,k,r in s(id)["events"] if k==kind and r is None),None)
     a=s("nominal-local");o=s("nominal-off");sl=first("slow-local","repair");ss=first("slow-scheduled","repair");fast=s("fast-local");fs=s("fast-scheduled");sc=s("scarce-local");scs=s("scarce-scheduled")
-    ok=a["connected"] and a["force"]>.1 and o["u"]-a["u"]>=.02 and not o["connected"] and sl is not None and ss is not None and ss-sl>=.04 and fast["paid"]==2 and not fast["connected"] and not fs["connected"] and fs["paid"]==0 and not s("fast-off")["connected"] and sc["deficits"]==2 and scs["deficits"]==0 and not sc["connected"] and not scs["connected"]
+    ok=a["connected"] and a["force"]>.1 and o["u"]-a["u"]>=.02 and not o["connected"] and sl is not None and ss is not None and ss-sl>=.04 and fast["paid"]==1 and not fast["connected"] and not fs["connected"] and fs["paid"]==0 and not s("fast-off")["connected"] and sc["deficits"]==2 and scs["deficits"]==0 and not sc["connected"] and not scs["connected"]
     for id,reason in (("dry-local","precursor"),("empty-local","reserve")):
         ok &= any(k=="repair" and r==reason for _,k,r in s(id)["events"]) and s(id)["paid"]==0 and not s(id)["connected"]
     for id in ("low-load-local","tough-local"):ok &= s(id)["events"]==[] and s(id)["connected"]
