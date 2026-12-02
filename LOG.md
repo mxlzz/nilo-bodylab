@@ -779,3 +779,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-E01 preregistration: unequal mass native tendon, local/scheduled/off finite repair, repeated fracture and scarce negative, exact active checkpoint and inherited regression. No execution. Parent 40e813ec9356ca103f6d000c2ab720295c86ee80.
 
 - 2026-12-02 T01-E01 partial implementation: native compliant Scene extension, stable satellite ownership, finite connector ledger, checkpoint validation and 14 fixture descriptions. Driver/evaluator/regression harness pending; no execution or acceptance. Parent cb167e6dd6fbe97bc3782ec7491af8993ed3a0d2.
+
+- T01-E01 deterministic paired driver and no-option regression adapter implemented; explicit subclass checkpoint readback, frozen original child drivers retained. Independent evaluator/CI harness pending, no execution. Parent 27225c22f1b0f000a921f9a92ab2ebe4a9bfe475.

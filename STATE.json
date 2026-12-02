@@ -372,15 +372,15 @@
   "next_action": {
     "task": "T01-E01-implementation",
     "plan": "experiments/T01-E01/protocol.md",
-    "deliverable": "Complete fresh-process driver, independent scalar evaluator and regression harness; static review of native Scene before CI",
+    "deliverable": "Complete independent scalar evaluator and CI regression/resource harness; review all frozen acceptance clauses",
     "acceptance": "All protocol criteria before CI; no changes to frozen baseline",
     "on_acceptance": "T01-E01-run"
   },
   "last_change": {
-    "task": "T01-E01-implementation-partial",
-    "parent_commit": "cb167e6dd6fbe97bc3782ec7491af8993ed3a0d2",
+    "task": "T01-E01-implementation-driver",
+    "parent_commit": "27225c22f1b0f000a921f9a92ab2ebe4a9bfe475",
     "log": "LOG.md",
-    "note": "Native Scene extension and 14 frozen fixture descriptions; driver, evaluator and regression harness pending; no execution"
+    "note": "Deterministic continuous/restart driver and inherited no-option regression adapter added; independent evaluator and CI harness remain; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
