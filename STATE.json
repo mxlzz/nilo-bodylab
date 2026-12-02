@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D01-run",
+  "current_task": "T01-D01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -321,7 +321,8 @@
     "T01-C01-review",
     "T01-D01-screen",
     "T01-D01-preregistration",
-    "T01-D01-implementation"
+    "T01-D01-implementation",
+    "T01-D01-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -355,17 +356,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D01-run",
+    "task": "T01-D01-review",
     "plan": "experiments/T01-D01/protocol.md",
-    "deliverable": "Pinned CPU matched-history remodeling, fresh restore and C01 regression",
-    "acceptance": "C1–C7 unchanged protocol and exact C01 raw comparison",
-    "on_acceptance": "T01-D01-review"
+    "deliverable": "Read exact CI outcome and preserve raw, regression and negative evidence",
+    "acceptance": "All original C1–C7, including exact C01 regression; no threshold changes",
+    "on_acceptance": "T01-fracture-repair-screen"
   },
   "last_change": {
-    "task": "T01-D01-implementation",
-    "parent_commit": "83c7723369ff03db70ae7c0b621fdb57b86a3bd8",
+    "task": "T01-D01-ci-trigger",
+    "parent_commit": "3d084acc128ab144fae61f31ebb1eaaf4565e838",
     "log": "LOG.md",
-    "note": "Separate analytic evaluator frozen; no execution"
+    "note": "Pinned CPU CI trigger; verdict pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

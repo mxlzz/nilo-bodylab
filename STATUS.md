@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T01-D01 implementation and separate evaluator frozen; CPU CI next. T.01 open.
+Stage VI / GT open. T01-D01 matched-history remodeling and growth regression CI triggered; verdict pending. T.01 open.

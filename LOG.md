@@ -757,3 +757,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-D01 Scene extension and driver implemented; separate evaluator still pending, no execution. Parent f7c05890e1ad6a7fbe99fbb2aff75948c79a45cd.
 
 - T01-D01 independent-formula same-author evaluator frozen, no execution. Parent 83c7723369ff03db70ae7c0b621fdb57b86a3bd8.
+
+- T01-D01 pinned CPU CI trigger; 45s/process, 30s regression, replay, original C01 evaluator and raw identity. Parent 3d084acc128ab144fae61f31ebb1eaaf4565e838.
