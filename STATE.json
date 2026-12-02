@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D03-run",
+  "current_task": "T01-D03-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -331,7 +331,8 @@
     "T01-D02-run",
     "T01-D02-review",
     "T01-D03-preregistration",
-    "T01-D03-implementation"
+    "T01-D03-implementation",
+    "T01-D03-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -365,17 +366,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D03-run",
+    "task": "T01-D03-review",
     "plan": "experiments/T01-D03/protocol.md",
-    "deliverable": "Exact repeat pinned CPU CI",
-    "acceptance": "Unchanged D01 evaluator and full archival guard",
-    "on_acceptance": "T01-D03-review"
+    "deliverable": "Verify unchanged full repeat and four archive guards; retain raw and negative evidence",
+    "acceptance": "D01 C1–C7 and guard criteria, unchanged thresholds",
+    "on_acceptance": "T01-fracture-repair-screen"
   },
   "last_change": {
-    "task": "T01-D03-implementation",
-    "parent_commit": "2039d85f5f184db730243525ec2a50698213e161",
+    "task": "T01-D03-ci-trigger",
+    "parent_commit": "2c5aa1469a8f9afc5c83b05d5b11d4506725cc0a",
     "log": "LOG.md",
-    "note": "Frozen archival guard evaluator reuses D02 exact comparator, no changes to physics/evaluator D01"
+    "note": "Full repeat triggered with four exact regressions and host fingerprints; verdict pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

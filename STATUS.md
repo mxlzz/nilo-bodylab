@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T01-D03 full unchanged repeat guard frozen; CPU CI next. Prior negative retained.
+Stage VI / GT open. T01-D03 full repeat CI triggered; verdict pending. Original T01-D01 negative retained.

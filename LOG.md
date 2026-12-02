@@ -769,3 +769,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-D02 CI46881843493/job143462660138 5/5, four exact archived C01 matches; original mismatch not reproduced/cause unknown. D03 full unchanged repeat preregistered. Parent ba9292630206013237395f689a7956371b9017e7.
 
 - T01-D03 guard implemented with frozen D02 comparator; original D01 evaluator unchanged. No execution. Parent 2039d85f5f184db730243525ec2a50698213e161.
+
+- T01-D03 full pinned CPU repeat trigger; original D01 evaluator unchanged, four before/after archival regression controls and distinct raw retention. Parent 2c5aa1469a8f9afc5c83b05d5b11d4506725cc0a.
