@@ -785,3 +785,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-E01 separate scalar evaluator implemented; criteria include native force/pose, topology, material and energy, physiology, finite repair and negative controls, fresh checkpoint, replay. CI regression verifier/preflight pending; no execution. Parent d493f352dd232dffe72054c02b3bd49b4f05a05f.
 
 - T01-E01 preflight: scalar reference-only arithmetic confirms fast local one repair (2 energy units), second fracture and final defect at both dt; evaluator corrected paid-count translation before native execution, no threshold change. Streaming SHA; regression guard and non-triggering CI draft added. Review cumulative job cap and instrumentation before activation. Parent 8e4316462172f7ef7c0610bfddba6e18fab3a9d8.
+
+- T01-E01 preflight completed; scalar residual bounds checked, actual-event contrasts and initial/checkpoint reference checks, compact split trace with all record hashes; split pinned free CPU CI activated. No native result yet. Parent 0beccb262233294a13d951bc61a57699902ee79d.

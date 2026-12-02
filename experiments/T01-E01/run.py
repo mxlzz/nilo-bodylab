@@ -9,24 +9,28 @@ def write(path,obj):
 def sample(r):
     f=r["fracture"];z=r["physical"];q=r["connector"]
     return dict(step=r["step"],t=z["t"],pos=z["pos"],bodies=z["bodies"],P=z["P"],L=z["L"],K=z["K"],contacts=z["contacts"],connector=q,owner=r["topology"]["owners"]["S"],inert=("S" in r["topology"]["roles"]["A"]),sat_inventory=r["states"]["A"]["nodes"].get("S"),connected=f["connected"],rest=f["rest"],sink=f["sink"],material=[f[k] for k in ("bulk_units","precursor","link","waste")],broken=f["broken"],rejections=f["rejections"],deficits=f["deficits"],A=[r["states"]["A"][k] for k in ("E","Q")],B=[r["states"]["B"][k] for k in ("E","Q")],stock=r["stock"],fuel=sum(n["fuel"] for s in r["states"].values() for n in s["nodes"].values()))
-def evolve(s,stop):
+def evolve(s,stop,detail=True):
     records=[];trace=[];rounds=[];transactions=[]
     while s.step<stop:
         s.advance()
-        pre=s.record();events=None
+        events=None;pretransition=None
         if s.step%round(.02/s.dt)==0:
-            events=s.react();rounds.append(dict(step=s.step,pre=pre,events=events,after_react=s.record()))
-        pretransition=s.record();tx=s.transition();r=s.record()
-        trace.append(dict(pre=sample(pretransition),post=sample(r)))
-        transactions.extend(tx)
+            pre=s.record() if detail else None;events=s.react()
+            if detail:
+                pretransition=s.record();rounds.append(dict(step=s.step,pre=pre,events=events,after_react=pretransition))
+        if detail and pretransition is None:pretransition=s.record()
+        tx=s.transition();r=s.record()
+        if detail:
+            trace.append(dict(pre=sample(pretransition),post=sample(r)));transactions.extend(tx)
         records.append(digest(canon(dict(record=r,events=events,transactions=tx))))
     return dict(records=records,trace=trace,rounds=rounds,transactions=transactions,final=s.record())
 def case(c,index,dt):
     stop=round(.4/dt);cut=round(.2/dt);s=Scene(c,dt);initial=s.record();baseline=evolve(s,stop)
-    s=Scene(c,dt);prefix=evolve(s,cut);obj=envelope(s.payload());neg={}
+    s=Scene(c,dt);prefix=evolve(s,cut,False);obj=envelope(s.payload());neg={}
     with tempfile.TemporaryDirectory() as td:
         path=Path(td)/"checkpoint.json";write(path,obj);size=path.stat().st_size
-        proc=subprocess.run([sys.executable,str(HERE/"run.py"),"--child",str(path),str(index),repr(dt),str(os.getpid())],capture_output=True,text=True,check=True,timeout=8)
+        proc=subprocess.run([sys.executable,str(HERE/"run.py"),"--child",str(path),str(index),repr(dt),str(os.getpid())],capture_output=True,text=True,check=False,timeout=8)
+        if proc.returncode:raise RuntimeError("fresh child failed: "+proc.stderr)
         child=json.loads(proc.stdout)
         for name in ("digest","wrong-ownership","wrong-partition","negative-precursor","wrong-rest-connected","cursor","truncated-vector"):
             bad=copy.deepcopy(obj);p=bad["payload"];r=p["record"]
@@ -48,7 +52,7 @@ def main():
     if len(sys.argv)>1:
         _,_,path,i,dt,parent=sys.argv;c=cfg[int(i)];dt=float(dt);obj=json.loads(Path(path).read_bytes())
         s=Scene.restore(c,dt,obj,round(.2/dt));exact=s.record()==obj["payload"]["record"]
-        print(canon(dict(fresh=os.getpid()!=int(parent),exact=exact,suffix=evolve(s,round(.4/dt)))).decode());return
+        print(canon(dict(fresh=os.getpid()!=int(parent),exact=exact,suffix=evolve(s,round(.4/dt),False))).decode());return
     for i,c in enumerate(cfg):
         for dt in (.001,.0005):print(canon(case(c,i,dt)).decode(),flush=True)
 if __name__=="__main__":main()

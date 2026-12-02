@@ -56,6 +56,9 @@ def check_sample(a,r,dt):
     structural=(a["owner"]==("A" if r["connected"] else "environment") and a["inert"]==r["connected"] and a["connected"]==r["connected"] and near(a["rest"],r["rest"]) and a["material"]==r["material"] and sum(a["material"])==50 and a["broken"]==r["broken"] and a["rejections"]==r["rejections"] and a["sat_inventory"]==(dict(fuel=0,integrity=0,precursor=0,waste=0) if r["connected"] else None))
     physiological=(a["A"]==r["A"] and a["B"]==r["B"] and a["stock"]==r["stock"] and a["fuel"]==0 and a["deficits"]==r["deficits"] and near(a["sink"],r["sink"]))
     return physical,structural,physiological
+def project_record(r):
+    z=r["physical"];f=r["fracture"]
+    return dict(step=r["step"],t=z["t"],pos=z["pos"],bodies=z["bodies"],P=z["P"],L=z["L"],K=z["K"],contacts=z["contacts"],connector=r["connector"],owner=r["topology"]["owners"]["S"],inert="S" in r["topology"]["roles"]["A"],sat_inventory=r["states"]["A"]["nodes"].get("S"),connected=f["connected"],rest=f["rest"],sink=f["sink"],material=[f[k] for k in ("bulk_units","precursor","link","waste")],broken=f["broken"],rejections=f["rejections"],deficits=f["deficits"],A=[r["states"]["A"][k] for k in ("E","Q")],B=[r["states"]["B"][k] for k in ("E","Q")],stock=r["stock"],fuel=sum(n["fuel"] for s in r["states"].values() for n in s["nodes"].values()))
 def check_transaction(tx):
     a,b=tx["pre"],tx["post"];p,z=a["physical"],b["physical"];f,g=a["fracture"],b["fracture"]
     ok=p["t"]==z["t"] and all(near(p["pos"][n],z["pos"][n]) for n in p["pos"]) and all(near(x[k],y[k]) for x,y in zip(p["bodies"],z["bodies"]) for k in ("M","I","C","V","w","K","P","L","angle")) and a["stock"]==b["stock"] and a["states"]["B"]==b["states"]["B"]
@@ -80,6 +83,7 @@ def check(row,c):
     dt=row["dt"];b=row["baseline"];initial,expected,events,rounds,history=reference(c,dt)
     C={f"C{i}":True for i in range(1,6)}
     C["C1"] &= len(b["trace"])==len(expected)==len(b["records"])
+    p,s,f=check_sample(project_record(row["initial"]),initial,dt);C["C1"] &= p;C["C2"] &= s;C["C3"] &= f
     maxE=0.;maxD=0.;maxu=0.;elastic=False
     for pair,(pr,po) in zip(b["trace"],expected):
         for key,r in (("pre",pr),("post",po)):
@@ -94,9 +98,10 @@ def check(row,c):
     C["C2"] &= len(actual_history)==len(history) and all(x["kind"]==y["kind"] and x["step"]==y["step"] and near(x["rest"],y["rest"]) and near(x["energy"],y["energy"]) for x,y in zip(actual_history,history))
     C["C3"] &= len(b["rounds"])==len(rounds)==20 and all(check_round(rd,ex) for rd,ex in zip(b["rounds"],rounds)) and maxE<=dt
     cp=row["checkpoint"]["payload"];cr=cp["record"];cut=round(.2/dt);at=expected[cut-1][1]
+    C["C5"] &= all(check_sample(project_record(cr),at,dt))
     C["C5"] &= all(row[k] for k in ("fresh","native_exact","prefix_equal","suffix_equal","all_equal","final_equal")) and len(row["negative"])==7 and all(v.startswith("checkpoint rejected:") for v in row["negative"].values()) and cr["step"]==cut and near(cr["physical"]["t"],.2) and cr["fracture"]["connected"]==at["connected"] and near(cr["fracture"]["rest"],at["rest"]) and cr["fracture"]["broken"]==at["broken"] and cp["core"]=="4.0.1" and cp["numpy"]=="2.3.5" and cp["size"]*8==len(base64.b64decode(cr["vector"])) and hashlib.sha256(canon(cp)).hexdigest()==row["checkpoint"]["sha256"] and all(sha(ROOT/p)==v for p,v in cp["sources"].items())
     last=b["trace"][-1]["post"]
-    return dict(id=row["id"],dt=dt,criteria={k:bool(v) for k,v in C.items()},maxE=maxE,maxD=maxD,maxu=maxu,elastic=elastic,events=events,connected=last["connected"],deficits=last["deficits"],paid=c["fracture"]["precursor"]-last["material"][1],u=last["bodies"][0]["V"][1]-last["bodies"][3]["V"][1],force=abs(last["connector"]["passive"][1]))
+    return dict(id=row["id"],dt=dt,criteria={k:bool(v) for k,v in C.items()},maxE=maxE,maxD=maxD,maxu=maxu,elastic=elastic,events=[(t["step"],t["kind"],t.get("reason")) for t in tx],connected=last["connected"],deficits=last["deficits"],paid=c["fracture"]["precursor"]-last["material"][1],u=last["bodies"][0]["V"][1]-last["bodies"][3]["V"][1],force=abs(last["connector"]["passive"][1]))
 def contrast(by,dt):
     def s(id):return by[(id,dt)]
     def first(id,kind):return next((i*dt for i,k,r in s(id)["events"] if k==kind and r is None),None)

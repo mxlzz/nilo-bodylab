@@ -239,3 +239,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [T01-E01 screen](evidence/T01-E01-screen.md): shared compliant fracture/repair, local physiology, topology and checkpoint; preregistration next.
 
 [T01-E01 protocol](experiments/T01-E01/protocol.md): native elastic fracture/repair, shared resource and material ledger, fresh checkpoint and exact regression. Implementation next.
+
+[T01-E01 preflight](evidence/T01-E01-preflight.md): frozen implementation, split pinned CI jobs, no native evidence yet. T.01 open.

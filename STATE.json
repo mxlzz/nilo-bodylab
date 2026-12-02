@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E01-implementation",
+  "current_task": "T01-E01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -336,7 +336,9 @@
     "T01-D03-run",
     "T01-D03-review",
     "T01-fracture-repair-screen",
-    "T01-E01-preregistration"
+    "T01-E01-preregistration",
+    "T01-E01-implementation",
+    "T01-E01-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -370,17 +372,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E01-implementation",
+    "task": "T01-E01-run",
     "plan": "experiments/T01-E01/protocol.md",
-    "deliverable": "Review draft CI budget and native/evaluator completeness before activating exact revision; resolve remaining preflight issues",
-    "acceptance": "All protocol criteria before CI; no changes to frozen baseline",
-    "on_acceptance": "T01-E01-run"
+    "deliverable": "Read exact-revision CI jobs, preserve raw/provenance/negative verdicts and independently review C1-C7",
+    "acceptance": "Frozen C1-C7 and original caps; no acceptance on incomplete run",
+    "on_acceptance": "T01-E01-review"
   },
   "last_change": {
-    "task": "T01-E01-implementation-harness",
-    "parent_commit": "8e4316462172f7ef7c0610bfddba6e18fab3a9d8",
+    "task": "T01-E01-ci-trigger",
+    "parent_commit": "0beccb262233294a13d951bc61a57699902ee79d",
     "log": "LOG.md",
-    "note": "Frozen no-option original/subclass/replay archival guard and non-triggering CI draft; fixed evaluator units (one repair costs two energy units), streaming digest; preflight remains, no native execution"
+    "note": "Preflight scalar residual ratios .4973-.5001, separate 4min regression and contrast jobs, verified wheel pin reuse, compact restart trace (all digests preserved), original protocol unchanged; native result pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
