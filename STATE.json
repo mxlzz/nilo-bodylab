@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E01-preregistration",
+  "current_task": "T01-E01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -335,7 +335,8 @@
     "T01-D03-ci-trigger",
     "T01-D03-run",
     "T01-D03-review",
-    "T01-fracture-repair-screen"
+    "T01-fracture-repair-screen",
+    "T01-E01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -369,17 +370,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E01-preregistration",
-    "plan": "evidence/T01-E01-screen.md",
-    "deliverable": "Frozen native compliant fracture, local repair and shared physiology protocol",
-    "acceptance": "Independent axial recurrence, finite material/energy, defect timing, actual force/ownership, exact restart and inherited regression",
-    "on_acceptance": "T01-E01-implementation"
+    "task": "T01-E01-implementation",
+    "plan": "experiments/T01-E01/protocol.md",
+    "deliverable": "Frozen native tendon Scene extension, fresh restart, independent scalar evaluator and regression harness",
+    "acceptance": "All protocol criteria before CI; no changes to frozen baseline",
+    "on_acceptance": "T01-E01-run"
   },
   "last_change": {
-    "task": "T01-fracture-repair-screen",
-    "parent_commit": "bff502b88fe7cafd00b66e29c5c1768c4ea3348c",
+    "task": "T01-E01-preregistration",
+    "parent_commit": "40e813ec9356ca103f6d000c2ab720295c86ee80",
     "log": "LOG.md",
-    "note": "Reuse native tendon and D07 local defect rule, no new dependencies; no experiment"
+    "note": "28 paired trajectories with local/scheduled/off, finite repair and exact regression; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

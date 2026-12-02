@@ -775,3 +775,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-D03 CI46885883373/job143476802523 unchanged repeat7/7, archival guard4/4, identical D01 and C01 raw SHA; original mismatch unexplained, retained; restricted acceptance, fracture/repair screen next. Parent 1f0509eaa33f0becaf8adc3a411490c1471a91d7.
 
 - T01-E01 compatibility screen: native tendon D06/D07, actual ownership change, finite local repair in same Scene, preserve C01/D03 regressions. No execution. Parent bff502b88fe7cafd00b66e29c5c1768c4ea3348c.
+
+- T01-E01 preregistration: unequal mass native tendon, local/scheduled/off finite repair, repeated fracture and scarce negative, exact active checkpoint and inherited regression. No execution. Parent 40e813ec9356ca103f6d000c2ab720295c86ee80.
