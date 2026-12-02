@@ -759,3 +759,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-D01 independent-formula same-author evaluator frozen, no execution. Parent 83c7723369ff03db70ae7c0b621fdb57b86a3bd8.
 
 - T01-D01 pinned CPU CI trigger; 45s/process, 30s regression, replay, original C01 evaluator and raw identity. Parent 3d084acc128ab144fae61f31ebb1eaaf4565e838.
+
+- 2026-12-02 T01-D01 CI 46881064427/job143459931169: C5 false due historical byte mismatch, all other C true, original C01 evaluator7/7; original raw and machine verdict preserved. T01-D02 same-host regression diagnostic preregistered. Parent ec7d58a22bc3b4665b76722535fd2e2c7ef96b80.

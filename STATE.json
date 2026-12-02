@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D01-review",
+  "current_task": "T01-D02-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -322,7 +322,10 @@
     "T01-D01-screen",
     "T01-D01-preregistration",
     "T01-D01-implementation",
-    "T01-D01-ci-trigger"
+    "T01-D01-ci-trigger",
+    "T01-D01-run",
+    "T01-D01-review",
+    "T01-D02-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -356,17 +359,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D01-review",
-    "plan": "experiments/T01-D01/protocol.md",
-    "deliverable": "Read exact CI outcome and preserve raw, regression and negative evidence",
-    "acceptance": "All original C1–C7, including exact C01 regression; no threshold changes",
-    "on_acceptance": "T01-fracture-repair-screen"
+    "task": "T01-D02-implementation",
+    "plan": "experiments/T01-D02/protocol.md",
+    "deliverable": "Frozen same-host original/subclass regression identity diagnostic",
+    "acceptance": "Complete exact difference localization with archived raw integrity, no physics change",
+    "on_acceptance": "T01-D02-run"
   },
   "last_change": {
-    "task": "T01-D01-ci-trigger",
-    "parent_commit": "3d084acc128ab144fae61f31ebb1eaaf4565e838",
+    "task": "T01-D01-review/T01-D02-preregistration",
+    "parent_commit": "ec7d58a22bc3b4665b76722535fd2e2c7ef96b80",
     "log": "LOG.md",
-    "note": "Pinned CPU CI trigger; verdict pending"
+    "note": "6/7, historical exact regression C5 false; same-host diagnostic preregistered"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1599,5 +1602,53 @@
       0.06,
       27000
     ]
+  },
+  "t01_d01": {
+    "run": 46881064427,
+    "job": 143459931169,
+    "head": "ec7d58a22bc3b4665b76722535fd2e2c7ef96b80",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": false,
+      "C6": true,
+      "C7": true
+    },
+    "raw_sha256": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+    "prior_hash": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "regression_hash": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+    "elapsed_s": [
+      36,
+      35.87
+    ],
+    "maxrss_KiB": 75020,
+    "evaluator": [
+      0.33,
+      89020
+    ],
+    "raw_files": [
+      "results/T01-D01/raw-00.gz.b64",
+      "results/T01-D01/raw-01.gz.b64",
+      "results/T01-D01/raw-02.gz.b64",
+      "results/T01-D01/raw-03.gz.b64",
+      "results/T01-D01/raw-04.gz.b64",
+      "results/T01-D01/raw-05.gz.b64",
+      "results/T01-D01/raw-06.gz.b64",
+      "results/T01-D01/raw-07.gz.b64",
+      "results/T01-D01/raw-08.gz.b64",
+      "results/T01-D01/raw-09.gz.b64",
+      "results/T01-D01/raw-10.gz.b64",
+      "results/T01-D01/raw-11.gz.b64",
+      "results/T01-D01/raw-12.gz.b64",
+      "results/T01-D01/raw-13.gz.b64",
+      "results/T01-D01/raw-14.gz.b64",
+      "results/T01-D01/raw-15.gz.b64",
+      "results/T01-D01/raw-16.gz.b64",
+      "results/T01-D01/raw-17.gz.b64",
+      "results/T01-D01/raw-18.gz.b64"
+    ],
+    "raw_chunks": 225
   }
 }

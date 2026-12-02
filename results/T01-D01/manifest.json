@@ -1,0 +1,48 @@
+{
+  "run": 46881064427,
+  "job": 143459931169,
+  "head": "ec7d58a22bc3b4665b76722535fd2e2c7ef96b80",
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": false,
+    "C6": true,
+    "C7": true
+  },
+  "raw_sha256": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+  "prior_hash": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+  "regression_hash": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+  "elapsed_s": [
+    36,
+    35.87
+  ],
+  "maxrss_KiB": 75020,
+  "evaluator": [
+    0.33,
+    89020
+  ],
+  "raw_files": [
+    "results/T01-D01/raw-00.gz.b64",
+    "results/T01-D01/raw-01.gz.b64",
+    "results/T01-D01/raw-02.gz.b64",
+    "results/T01-D01/raw-03.gz.b64",
+    "results/T01-D01/raw-04.gz.b64",
+    "results/T01-D01/raw-05.gz.b64",
+    "results/T01-D01/raw-06.gz.b64",
+    "results/T01-D01/raw-07.gz.b64",
+    "results/T01-D01/raw-08.gz.b64",
+    "results/T01-D01/raw-09.gz.b64",
+    "results/T01-D01/raw-10.gz.b64",
+    "results/T01-D01/raw-11.gz.b64",
+    "results/T01-D01/raw-12.gz.b64",
+    "results/T01-D01/raw-13.gz.b64",
+    "results/T01-D01/raw-14.gz.b64",
+    "results/T01-D01/raw-15.gz.b64",
+    "results/T01-D01/raw-16.gz.b64",
+    "results/T01-D01/raw-17.gz.b64",
+    "results/T01-D01/raw-18.gz.b64"
+  ],
+  "raw_chunks": 225
+}
