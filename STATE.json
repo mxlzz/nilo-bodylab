@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D03-implementation",
+  "current_task": "T01-D03-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -330,7 +330,8 @@
     "T01-D02-ci-trigger",
     "T01-D02-run",
     "T01-D02-review",
-    "T01-D03-preregistration"
+    "T01-D03-preregistration",
+    "T01-D03-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -364,17 +365,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D03-implementation",
+    "task": "T01-D03-run",
     "plan": "experiments/T01-D03/protocol.md",
-    "deliverable": "Frozen exact-repeat CI with complete regression provenance",
-    "acceptance": "Original D01 C1–C7 and all four archival exact regression comparisons",
-    "on_acceptance": "T01-D03-run"
+    "deliverable": "Exact repeat pinned CPU CI",
+    "acceptance": "Unchanged D01 evaluator and full archival guard",
+    "on_acceptance": "T01-D03-review"
   },
   "last_change": {
-    "task": "T01-D02-review/T01-D03-preregistration",
-    "parent_commit": "ba9292630206013237395f689a7956371b9017e7",
+    "task": "T01-D03-implementation",
+    "parent_commit": "2039d85f5f184db730243525ec2a50698213e161",
     "log": "LOG.md",
-    "note": "5/5 and four archival exact matches; original mismatch not reproduced, full repeat preregistered"
+    "note": "Frozen archival guard evaluator reuses D02 exact comparator, no changes to physics/evaluator D01"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

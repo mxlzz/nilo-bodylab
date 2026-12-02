@@ -767,3 +767,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-D02 pinned CPU CI trigger, four fresh runs, exact difference paths and original evaluator, 30s/process. Parent 2c33069304677cdf6b9346ea9e3fc660a8d9535a.
 
 - T01-D02 CI46881843493/job143462660138 5/5, four exact archived C01 matches; original mismatch not reproduced/cause unknown. D03 full unchanged repeat preregistered. Parent ba9292630206013237395f689a7956371b9017e7.
+
+- T01-D03 guard implemented with frozen D02 comparator; original D01 evaluator unchanged. No execution. Parent 2039d85f5f184db730243525ec2a50698213e161.
