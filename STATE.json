@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D02-review",
+  "current_task": "T01-D03-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -327,7 +327,10 @@
     "T01-D01-review",
     "T01-D02-preregistration",
     "T01-D02-implementation",
-    "T01-D02-ci-trigger"
+    "T01-D02-ci-trigger",
+    "T01-D02-run",
+    "T01-D02-review",
+    "T01-D03-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -361,17 +364,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D02-review",
-    "plan": "experiments/T01-D02/protocol.md",
-    "deliverable": "Read exact regression diagnostic and archive differences",
-    "acceptance": "C1–C5, distinguish actual physical and metadata mismatch",
-    "on_acceptance": "T01-D01-correction-preregistration"
+    "task": "T01-D03-implementation",
+    "plan": "experiments/T01-D03/protocol.md",
+    "deliverable": "Frozen exact-repeat CI with complete regression provenance",
+    "acceptance": "Original D01 C1–C7 and all four archival exact regression comparisons",
+    "on_acceptance": "T01-D03-run"
   },
   "last_change": {
-    "task": "T01-D02-ci-trigger",
-    "parent_commit": "2c33069304677cdf6b9346ea9e3fc660a8d9535a",
+    "task": "T01-D02-review/T01-D03-preregistration",
+    "parent_commit": "ba9292630206013237395f689a7956371b9017e7",
     "log": "LOG.md",
-    "note": "Pinned exact provenance diagnostic triggered; verdict pending"
+    "note": "5/5 and four archival exact matches; original mismatch not reproduced, full repeat preregistered"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1652,5 +1655,34 @@
       "results/T01-D01/raw-18.gz.b64"
     ],
     "raw_chunks": 225
+  },
+  "t01_d02": {
+    "run": 46881843493,
+    "job": 143462660138,
+    "head": "ba9292630206013237395f689a7956371b9017e7",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true
+    },
+    "hashes": {
+      "original": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "original-replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "subclass": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "subclass-replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+    },
+    "elapsed_s": [
+      4.16,
+      4.13,
+      4.13,
+      4.16
+    ],
+    "maxrss_KiB": 66536,
+    "evaluator": [
+      0.64,
+      44880
+    ]
   }
 }

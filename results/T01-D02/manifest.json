@@ -1,0 +1,29 @@
+{
+  "run": 46881843493,
+  "job": 143462660138,
+  "head": "ba9292630206013237395f689a7956371b9017e7",
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true
+  },
+  "hashes": {
+    "original": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "original-replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "subclass": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "subclass-replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+  },
+  "elapsed_s": [
+    4.16,
+    4.13,
+    4.13,
+    4.16
+  ],
+  "maxrss_KiB": 66536,
+  "evaluator": [
+    0.64,
+    44880
+  ]
+}
