@@ -372,15 +372,15 @@
   "next_action": {
     "task": "T01-E01-implementation",
     "plan": "experiments/T01-E01/protocol.md",
-    "deliverable": "Complete independent scalar evaluator and CI regression/resource harness; review all frozen acceptance clauses",
+    "deliverable": "Complete pinned CI regression verifier and preflight static review, including evaluator resource cap and archive preservation",
     "acceptance": "All protocol criteria before CI; no changes to frozen baseline",
     "on_acceptance": "T01-E01-run"
   },
   "last_change": {
-    "task": "T01-E01-implementation-driver",
-    "parent_commit": "27225c22f1b0f000a921f9a92ab2ebe4a9bfe475",
+    "task": "T01-E01-implementation-evaluator",
+    "parent_commit": "d493f352dd232dffe72054c02b3bd49b4f05a05f",
     "log": "LOG.md",
-    "note": "Deterministic continuous/restart driver and inherited no-option regression adapter added; independent evaluator and CI harness remain; no execution"
+    "note": "Separate scalar recurrence, transaction/physiology/checkpoint/causal criteria and replay/resource evaluator; CI regression verifier and preflight remain; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

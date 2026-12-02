@@ -781,3 +781,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-02 T01-E01 partial implementation: native compliant Scene extension, stable satellite ownership, finite connector ledger, checkpoint validation and 14 fixture descriptions. Driver/evaluator/regression harness pending; no execution or acceptance. Parent cb167e6dd6fbe97bc3782ec7491af8993ed3a0d2.
 
 - T01-E01 deterministic paired driver and no-option regression adapter implemented; explicit subclass checkpoint readback, frozen original child drivers retained. Independent evaluator/CI harness pending, no execution. Parent 27225c22f1b0f000a921f9a92ab2ebe4a9bfe475.
+
+- T01-E01 separate scalar evaluator implemented; criteria include native force/pose, topology, material and energy, physiology, finite repair and negative controls, fresh checkpoint, replay. CI regression verifier/preflight pending; no execution. Parent d493f352dd232dffe72054c02b3bd49b4f05a05f.
