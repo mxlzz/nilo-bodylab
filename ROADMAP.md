@@ -233,3 +233,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [T01-D01 negative](evidence/T01-D01-review.md), [T01-D02](experiments/T01-D02/protocol.md): physical/physiological contrast passed, exact historical regression failed; diagnose before further mechanisms.
 
 [T01-D02 review](evidence/T01-D02-review.md), [T01-D03](experiments/T01-D03/protocol.md): exact original/extension/archive equivalence; full repeat with provenance, original negative retained.
+
+[T01-D03 review](evidence/T01-D03-review.md): full unchanged repeat accepted restrictedly; T01-fracture-repair-screen next. T.01 open.

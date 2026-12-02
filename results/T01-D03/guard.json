@@ -1,0 +1,59 @@
+{
+  "criteria": {
+    "archive_integrity": true,
+    "caps": true,
+    "exact_all": true,
+    "frozen_regression": true
+  },
+  "diffs": {
+    "after-original": {
+      "byte_equal": true,
+      "count": 0,
+      "paths": {},
+      "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+    },
+    "after-subclass": {
+      "byte_equal": true,
+      "count": 0,
+      "paths": {},
+      "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+    },
+    "before-original": {
+      "byte_equal": true,
+      "count": 0,
+      "paths": {},
+      "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+    },
+    "before-subclass": {
+      "byte_equal": true,
+      "count": 0,
+      "paths": {},
+      "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+      "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+    }
+  },
+  "pass_all": true,
+  "verdicts": {
+    "original": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "subclass": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    }
+  }
+}

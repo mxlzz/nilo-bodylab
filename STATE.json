@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D03-review",
+  "current_task": "T01-fracture-repair-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -332,7 +332,9 @@
     "T01-D02-review",
     "T01-D03-preregistration",
     "T01-D03-implementation",
-    "T01-D03-ci-trigger"
+    "T01-D03-ci-trigger",
+    "T01-D03-run",
+    "T01-D03-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -366,17 +368,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D03-review",
-    "plan": "experiments/T01-D03/protocol.md",
-    "deliverable": "Verify unchanged full repeat and four archive guards; retain raw and negative evidence",
-    "acceptance": "D01 C1–C7 and guard criteria, unchanged thresholds",
-    "on_acceptance": "T01-fracture-repair-screen"
+    "task": "T01-fracture-repair-screen",
+    "plan": "audits/GV.md",
+    "deliverable": "Compatibility screen for shared native compliant fracture/repair and physiology, prior runtime controls",
+    "acceptance": "Explicit topology/ownership, energy/material, checkpoint, alternative mechanisms and minimum causal contrast",
+    "on_acceptance": "T01-E01-preregistration"
   },
   "last_change": {
-    "task": "T01-D03-ci-trigger",
-    "parent_commit": "2c5aa1469a8f9afc5c83b05d5b11d4506725cc0a",
+    "task": "T01-D03-review",
+    "parent_commit": "1f0509eaa33f0becaf8adc3a411490c1471a91d7",
     "log": "LOG.md",
-    "note": "Full repeat triggered with four exact regressions and host fingerprints; verdict pending"
+    "note": "Full unchanged repeat 7/7 plus archival guard4/4; original negative retained, restricted acceptance"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1686,5 +1688,54 @@
       0.64,
       44880
     ]
+  },
+  "t01_d03": {
+    "run": 46885883373,
+    "job": 143476802523,
+    "head": "1f0509eaa33f0becaf8adc3a411490c1471a91d7",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "guard": {
+      "archive_integrity": true,
+      "caps": true,
+      "exact_all": true,
+      "frozen_regression": true
+    },
+    "raw_sha256": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+    "raw_files": [
+      "results/T01-D01/raw-00.gz.b64",
+      "results/T01-D01/raw-01.gz.b64",
+      "results/T01-D01/raw-02.gz.b64",
+      "results/T01-D01/raw-03.gz.b64",
+      "results/T01-D01/raw-04.gz.b64",
+      "results/T01-D01/raw-05.gz.b64",
+      "results/T01-D01/raw-06.gz.b64",
+      "results/T01-D01/raw-07.gz.b64",
+      "results/T01-D01/raw-08.gz.b64",
+      "results/T01-D01/raw-09.gz.b64",
+      "results/T01-D01/raw-10.gz.b64",
+      "results/T01-D01/raw-11.gz.b64",
+      "results/T01-D01/raw-12.gz.b64",
+      "results/T01-D01/raw-13.gz.b64",
+      "results/T01-D01/raw-14.gz.b64",
+      "results/T01-D01/raw-15.gz.b64",
+      "results/T01-D01/raw-16.gz.b64",
+      "results/T01-D01/raw-17.gz.b64",
+      "results/T01-D01/raw-18.gz.b64"
+    ],
+    "regression_raw": "results/T01-D02/raw.jsonl.gz.b64",
+    "regression_sha256": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "elapsed_s": [
+      21.63,
+      21.93
+    ],
+    "maxrss_KiB": 74928
   }
 }

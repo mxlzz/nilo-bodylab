@@ -1,0 +1,49 @@
+{
+  "run": 46885883373,
+  "job": 143476802523,
+  "head": "1f0509eaa33f0becaf8adc3a411490c1471a91d7",
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "guard": {
+    "archive_integrity": true,
+    "caps": true,
+    "exact_all": true,
+    "frozen_regression": true
+  },
+  "raw_sha256": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+  "raw_files": [
+    "results/T01-D01/raw-00.gz.b64",
+    "results/T01-D01/raw-01.gz.b64",
+    "results/T01-D01/raw-02.gz.b64",
+    "results/T01-D01/raw-03.gz.b64",
+    "results/T01-D01/raw-04.gz.b64",
+    "results/T01-D01/raw-05.gz.b64",
+    "results/T01-D01/raw-06.gz.b64",
+    "results/T01-D01/raw-07.gz.b64",
+    "results/T01-D01/raw-08.gz.b64",
+    "results/T01-D01/raw-09.gz.b64",
+    "results/T01-D01/raw-10.gz.b64",
+    "results/T01-D01/raw-11.gz.b64",
+    "results/T01-D01/raw-12.gz.b64",
+    "results/T01-D01/raw-13.gz.b64",
+    "results/T01-D01/raw-14.gz.b64",
+    "results/T01-D01/raw-15.gz.b64",
+    "results/T01-D01/raw-16.gz.b64",
+    "results/T01-D01/raw-17.gz.b64",
+    "results/T01-D01/raw-18.gz.b64"
+  ],
+  "regression_raw": "results/T01-D02/raw.jsonl.gz.b64",
+  "regression_sha256": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+  "elapsed_s": [
+    21.63,
+    21.93
+  ],
+  "maxrss_KiB": 74928
+}
