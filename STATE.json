@@ -372,15 +372,15 @@
   "next_action": {
     "task": "T01-E01-implementation",
     "plan": "experiments/T01-E01/protocol.md",
-    "deliverable": "Frozen native tendon Scene extension, fresh restart, independent scalar evaluator and regression harness",
+    "deliverable": "Complete fresh-process driver, independent scalar evaluator and regression harness; static review of native Scene before CI",
     "acceptance": "All protocol criteria before CI; no changes to frozen baseline",
     "on_acceptance": "T01-E01-run"
   },
   "last_change": {
-    "task": "T01-E01-preregistration",
-    "parent_commit": "40e813ec9356ca103f6d000c2ab720295c86ee80",
+    "task": "T01-E01-implementation-partial",
+    "parent_commit": "cb167e6dd6fbe97bc3782ec7491af8993ed3a0d2",
     "log": "LOG.md",
-    "note": "28 paired trajectories with local/scheduled/off, finite repair and exact regression; no execution"
+    "note": "Native Scene extension and 14 frozen fixture descriptions; driver, evaluator and regression harness pending; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

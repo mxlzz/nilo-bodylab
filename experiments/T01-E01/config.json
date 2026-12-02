@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "nominal-local",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.13333333333333333,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.4,
+      "mode": "local",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "nominal-scheduled",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.13333333333333333,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.4,
+      "mode": "scheduled",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "nominal-off",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.13333333333333333,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.4,
+      "mode": "off",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "slow-local",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.10666666666666667,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.32,
+      "mode": "local",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "slow-scheduled",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.10666666666666667,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.32,
+      "mode": "scheduled",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "fast-local",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.26666666666666666,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.8,
+      "mode": "local",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "fast-scheduled",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.26666666666666666,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.8,
+      "mode": "scheduled",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "fast-off",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.26666666666666666,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.8,
+      "mode": "off",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "scarce-local",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.26666666666666666,
+          0
+        ],
+        "E": 20
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.8,
+      "mode": "local",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "scarce-scheduled",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.26666666666666666,
+          0
+        ],
+        "E": 20
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.8,
+      "mode": "scheduled",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "dry-local",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.13333333333333333,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.4,
+      "mode": "local",
+      "precursor": 0,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "empty-local",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.13333333333333333,
+          0
+        ],
+        "E": 0
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.4,
+      "mode": "local",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "low-load-local",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.03333333333333333,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.1,
+      "mode": "local",
+      "precursor": 2,
+      "threshold": 0.01
+    }
+  },
+  {
+    "id": "tough-local",
+    "organisms": [
+      {
+        "id": "A",
+        "nodes": [
+          {
+            "id": "AP",
+            "p": [
+              0,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "AC",
+            "p": [
+              0,
+              -0.5
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "links": [
+          [
+            "AP",
+            "AC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0.13333333333333333,
+          0
+        ],
+        "E": 40
+      },
+      {
+        "id": "B",
+        "nodes": [
+          {
+            "id": "BP",
+            "p": [
+              1,
+              0
+            ],
+            "role": "port"
+          },
+          {
+            "id": "BC",
+            "p": [
+              1.5,
+              0
+            ],
+            "role": "converter"
+          }
+        ],
+        "edges": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "links": [
+          [
+            "BP",
+            "BC"
+          ]
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "E": 0
+      }
+    ],
+    "raw": [],
+    "donor": {
+      "p": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "x": 100
+    },
+    "requests": [],
+    "rounds": 20,
+    "fracture": {
+      "u": 0.4,
+      "mode": "local",
+      "precursor": 2,
+      "threshold": 0.1
+    }
+  }
+]
