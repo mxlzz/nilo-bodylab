@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D01-implementation",
+  "current_task": "T01-D01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -320,7 +320,8 @@
     "T01-C01-run",
     "T01-C01-review",
     "T01-D01-screen",
-    "T01-D01-preregistration"
+    "T01-D01-preregistration",
+    "T01-D01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -354,17 +355,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D01-implementation",
+    "task": "T01-D01-run",
     "plan": "experiments/T01-D01/protocol.md",
-    "deliverable": "Frozen remodeling Scene extension, evaluator and restart regression",
-    "acceptance": "Same shared runtime; typed lock, measured history, finite escrow, exact restart and C01 regression",
-    "on_acceptance": "T01-D01-run"
+    "deliverable": "Pinned CPU matched-history remodeling, fresh restore and C01 regression",
+    "acceptance": "C1–C7 unchanged protocol and exact C01 raw comparison",
+    "on_acceptance": "T01-D01-review"
   },
   "last_change": {
-    "task": "T01-D01-runtime-draft",
-    "parent_commit": "f7c05890e1ad6a7fbe99fbb2aff75948c79a45cd",
+    "task": "T01-D01-implementation",
+    "parent_commit": "83c7723369ff03db70ae7c0b621fdb57b86a3bd8",
     "log": "LOG.md",
-    "note": "Scene extension and deterministic driver implemented; independent evaluator pending; no execution"
+    "note": "Separate analytic evaluator frozen; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

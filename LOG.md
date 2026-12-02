@@ -755,3 +755,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-D01 pre-implementation analytic correction: plus/minus w difference ~.00147 rad/s, bound .001, exact reference unchanged; angular torque balance explicit. No code/experiment yet. Parent 6adff5a72ea875c9d4b56c88496f56a844f038cf.
 
 - T01-D01 Scene extension and driver implemented; separate evaluator still pending, no execution. Parent f7c05890e1ad6a7fbe99fbb2aff75948c79a45cd.
+
+- T01-D01 independent-formula same-author evaluator frozen, no execution. Parent 83c7723369ff03db70ae7c0b621fdb57b86a3bd8.
