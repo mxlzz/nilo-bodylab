@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D02-run",
+  "current_task": "T01-D02-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -326,7 +326,8 @@
     "T01-D01-run",
     "T01-D01-review",
     "T01-D02-preregistration",
-    "T01-D02-implementation"
+    "T01-D02-implementation",
+    "T01-D02-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -360,17 +361,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D02-run",
+    "task": "T01-D02-review",
     "plan": "experiments/T01-D02/protocol.md",
-    "deliverable": "Exact same-host comparison and historical difference paths",
-    "acceptance": "Diagnostic C1–C5",
-    "on_acceptance": "T01-D02-review"
+    "deliverable": "Read exact regression diagnostic and archive differences",
+    "acceptance": "C1–C5, distinguish actual physical and metadata mismatch",
+    "on_acceptance": "T01-D01-correction-preregistration"
   },
   "last_change": {
-    "task": "T01-D02-implementation",
-    "parent_commit": "2883f241d88c3a6e8fa1b4d4e186c066462e70f9",
+    "task": "T01-D02-ci-trigger",
+    "parent_commit": "2c33069304677cdf6b9346ea9e3fc660a8d9535a",
     "log": "LOG.md",
-    "note": "Frozen recursive exact comparator, no execution"
+    "note": "Pinned exact provenance diagnostic triggered; verdict pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

@@ -763,3 +763,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-02 T01-D01 CI 46881064427/job143459931169: C5 false due historical byte mismatch, all other C true, original C01 evaluator7/7; original raw and machine verdict preserved. T01-D02 same-host regression diagnostic preregistered. Parent ec7d58a22bc3b4665b76722535fd2e2c7ef96b80.
 
 - T01-D02 exact leaf-difference evaluator frozen. No execution. Parent 2883f241d88c3a6e8fa1b4d4e186c066462e70f9.
+
+- T01-D02 pinned CPU CI trigger, four fresh runs, exact difference paths and original evaluator, 30s/process. Parent 2c33069304677cdf6b9346ea9e3fc660a8d9535a.
