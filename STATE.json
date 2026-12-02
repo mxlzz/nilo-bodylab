@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-D02-implementation",
+  "current_task": "T01-D02-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -325,7 +325,8 @@
     "T01-D01-ci-trigger",
     "T01-D01-run",
     "T01-D01-review",
-    "T01-D02-preregistration"
+    "T01-D02-preregistration",
+    "T01-D02-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -359,17 +360,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-D02-implementation",
+    "task": "T01-D02-run",
     "plan": "experiments/T01-D02/protocol.md",
-    "deliverable": "Frozen same-host original/subclass regression identity diagnostic",
-    "acceptance": "Complete exact difference localization with archived raw integrity, no physics change",
-    "on_acceptance": "T01-D02-run"
+    "deliverable": "Exact same-host comparison and historical difference paths",
+    "acceptance": "Diagnostic C1–C5",
+    "on_acceptance": "T01-D02-review"
   },
   "last_change": {
-    "task": "T01-D01-review/T01-D02-preregistration",
-    "parent_commit": "ec7d58a22bc3b4665b76722535fd2e2c7ef96b80",
+    "task": "T01-D02-implementation",
+    "parent_commit": "2883f241d88c3a6e8fa1b4d4e186c066462e70f9",
     "log": "LOG.md",
-    "note": "6/7, historical exact regression C5 false; same-host diagnostic preregistered"
+    "note": "Frozen recursive exact comparator, no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
