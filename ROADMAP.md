@@ -243,3 +243,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [T01-E01 preflight](evidence/T01-E01-preflight.md): frozen implementation, split pinned CI jobs, no native evidence yet. T.01 open.
 
 [T01-E01 incomplete](evidence/T01-E01-review.md), [T01-E02 diagnostic](experiments/T01-E02/protocol.md): original regression passed; native contrast exceeded cap. Diagnose instrumentation before unchanged full repeat. T.01 open.
+
+
+[D004](decisions/D004.md): user-approved separation of mechanism evidence and operational budgets; [T01-E03](experiments/T01-E03/protocol.md) full unchanged repeat with 180s/process and original C7 preserved. T01-E02 instrumentation diagnostic deferred, not closed, conditional on extended repeat or actual integrated runtime need. T.01 open, GT unchanged.

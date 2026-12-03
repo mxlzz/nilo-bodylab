@@ -789,3 +789,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - T01-E01 preflight completed; scalar residual bounds checked, actual-event contrasts and initial/checkpoint reference checks, compact split trace with all record hashes; split pinned free CPU CI activated. No native result yet. Parent 0beccb262233294a13d951bc61a57699902ee79d.
 
 - T01-E01 CI46919024481 regression job143594961301 passed exact archived C01/D01 controls, contrast job143596892340 raw timeout124 at60s, no replay/evaluator. Partial raw and provenance retained; T01-E02 diagnosis preregistered. Parent 26f3c432149ecdae492fe26e8dcd2e04f9de8e3b.
+
+
+- 2026-12-03 D004 user-approved budget separation; T01-E03 preregistered and CI activated using unchanged original driver/evaluator/regressions, 180s contrast process cap, 10min contrast job, original scientific and replay criteria and C7 retained; verify original partial archive before contrast. T01-E02 deferred, not closed. No new native evidence. Parent d6a0f7d6d8091d2fc52f994dd61d7fd8de8a98a4.

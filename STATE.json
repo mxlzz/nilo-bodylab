@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E02-implementation",
+  "current_task": "T01-E03-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -341,12 +341,17 @@
     "T01-E01-ci-trigger",
     "T01-E01-run-incomplete",
     "T01-E01-review-incomplete",
-    "T01-E02-preregistration"
+    "T01-E02-preregistration",
+    "D004-approved",
+    "T01-E03-preregistration",
+    "T01-E03-implementation",
+    "T01-E03-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
     "decisions/D002.md",
-    "decisions/D003.md"
+    "decisions/D003.md",
+    "decisions/D004.md"
   ],
   "initial_evidence": [
     "RESEARCH.md",
@@ -375,17 +380,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E02-implementation",
-    "plan": "experiments/T01-E02/protocol.md",
-    "deliverable": "Verify partial archive and instrument bounded same-host diagnostic; preserve exact physical law and original caps",
-    "acceptance": "Exact observables and hashes, quantified cost; no acceptance of E01 until full repeat",
-    "on_acceptance": "T01-E02-run"
+    "task": "T01-E03-run",
+    "plan": "experiments/T01-E03/protocol.md",
+    "deliverable": "Retrieve pinned CI full repeat, partial archive verification, original verdict, separate scientific/replay/cost verdict and durable raw",
+    "acceptance": "All unchanged C1–C6, 28 cases with exact replay, extended caps; original C7 preserved; no GT closure",
+    "on_acceptance": "T01-E03-review"
   },
   "last_change": {
-    "task": "T01-E02-preregistration",
-    "parent_commit": "26f3c432149ecdae492fe26e8dcd2e04f9de8e3b",
+    "task": "T01-E03-ci-trigger",
+    "parent_commit": "d6a0f7d6d8091d2fc52f994dd61d7fd8de8a98a4",
     "log": "LOG.md",
-    "note": "Regression passed; native contrast first process timed out at 60s, partial raw retained, no replay/evaluator; diagnosis before acceptance"
+    "note": "D004 approved; extended unchanged repeat triggered; original failure and original C7 retained; E02 deferred, no native result yet"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -1761,5 +1766,18 @@
     },
     "raw_sha256": "5824d6616ed8fe5acdde8e18b0618ea92cb24c56e2158f05581207bc5592ff9b",
     "complete": false
+  },
+  "t01_e02": {
+    "status": "deferred",
+    "protocol": "experiments/T01-E02/protocol.md",
+    "reopen": "Extended repeat incomplete or measured integrated workload warrants diagnosis"
+  },
+  "t01_e03": {
+    "status": "awaiting_ci",
+    "parent": "d6a0f7d6d8091d2fc52f994dd61d7fd8de8a98a4",
+    "process_cap_s": 180,
+    "original_cap_s": 60,
+    "contrast_job_cap_min": 10,
+    "original_evaluator_unchanged": true
   }
 }

@@ -23,3 +23,7 @@ Guardar protocolo, config, código, logs, resultados y hash/enlace de artefactos
 
 ## D003 — exploración discriminante y producto
 Explorar en amplitud a baja definición, profundizar solo por evidencia. Separar representación física, materialidad y arquitectura; comparar alternativas bajo fronteras y recursos equivalentes. Registrar imposibilidad de comparación, no inventar equivalencias. Medir coste temprano. En cambios de masa/configuración contabilizar transferencias de momento, energía, restricciones y trabajo de unión/reacción; remodelación puede conservar masa. Muerte integral operacional requiere más que fallo parcial; definir conjunto y operaciones admisibles por protocolo, sin contador ni supervivencia impuesta. Validar morfologías reservadas y producto; no confundir cierre negativo con producto apto.
+
+
+## D004 — Scientific validation versus operational budget (2026-12-03)
+See [D004](decisions/D004.md). Distinguish physical/causal failure, incomplete observation, exact reproducibility and performance. Retain original verdict and limits; preregister any bounded successor budget before execution, with independent cost verdict and unchanged scientific thresholds. A resource timeout cannot establish physical failure. Defer optimization when a bounded free repeat can answer the physical question; reopen upon actual need. GT final PC-domain performance and product requirements remain mandatory.
