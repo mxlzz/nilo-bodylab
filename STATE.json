@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E07-implementation",
+  "current_task": "T01-E07-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -376,7 +376,8 @@
     "T01-E06-review",
     "F01-archive-integrity",
     "T02-A01-archive-integrity",
-    "T01-E07-preregistration"
+    "T01-E07-preregistration",
+    "T01-E07-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -412,17 +413,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E07-implementation",
+    "task": "T01-E07-run",
     "plan": "experiments/T01-E07/protocol.md",
-    "deliverable": "Run full isolated C01 norm-only contrast with original evaluator and exact provenance translation",
-    "acceptance": "C1-C6, two CPU models or mark incomplete, no historical edits",
-    "on_acceptance": "T01-E07-run"
+    "deliverable": "Verify original and candidate C01 raw, provenance translation and dual-host coverage; preserve negatives",
+    "acceptance": "C1-C6 as preregistered; no historical or shared runtime edits",
+    "on_acceptance": "T01-E07-review"
   },
   "last_change": {
-    "task": "T01-E06-review",
-    "parent_commit": "627ce2d4bae832dd7c72ed7727b095513fe82c98",
+    "task": "T01-E07-implementation",
+    "parent_commit": "27482a8dddf747006dc2b89da44b0cfc7a8a601c",
     "log": "LOG.md",
-    "note": "E06 5/5, hypot selected; independent B/C archive integrity verified; E07 preregistered"
+    "note": "Isolated norm-only patch, unchanged native evaluator and exact provenance checker implemented; bounded CI triggered"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -433,8 +434,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E07-implementation",
-          "status": "preregistered",
+          "task": "T01-E07-run",
+          "status": "awaiting_ci",
           "base": "627ce2d4bae832dd7c72ed7727b095513fe82c98",
           "depends": [
             "T01-E06-review"
@@ -490,7 +491,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 8,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 0,
+        "active_jobs": 2,
         "condition": "two separate free single-thread jobs, no dependent native work"
       }
     }
@@ -2010,5 +2011,9 @@
       "Intel(R) Xeon(R) 6975P-C",
       "AMD EPYC 7763 64-Core Processor"
     ]
+  },
+  "t01_e07": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-E07/protocol.md"
   }
 }

@@ -814,3 +814,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-04 E06 witness and independent B/C archive verifier implemented; two pinned free single-thread CI jobs activated, six runner-min cap. No new results yet. Parent dc99a3744964f0f7bfa03a8a86653ca1afda6579.
 
 - 2026-12-04 E06 CI47390242349/jobs145241340265/145241340366 5/5; Intel/AMD original norm differs one ULP on identical input, hypot exact Decimal ref across 16 cases on both, replay exact. F01/T02 raw hashes independently recomputed exact. E07 full C01 norm-only contrast preregistered; no shared edit. Parent 627ce2d4bae832dd7c72ed7727b095513fe82c98.
+
+- 2026-12-04 E07 implemented exact one-line patch in temporary checkout, unchanged original C01 evaluator, exact provenance translation and raw retention, bounded two-runner CI activated. No native result yet. Parent 27482a8dddf747006dc2b89da44b0cfc7a8a601c.
