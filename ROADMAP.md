@@ -261,3 +261,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E06 preregistration](experiments/T01-E06/protocol.md): numerical witness with bounded dual-runner coverage and B/C archive verification; no shared edit, joint gates unchanged.
+
+
+[E06 review](evidence/T01-E06-review.md): cross-CPU norm discrepancy reproduced on identical inputs; hypot selected by reference accuracy. B/C archive SHA checks passed. [E07](experiments/T01-E07/protocol.md) full isolated C01 contrast next; all original tolerances and historical evidence retained. T.01/T.02 remain open.

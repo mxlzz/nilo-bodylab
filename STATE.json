@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E06-run",
+  "current_task": "T01-E07-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -371,7 +371,12 @@
     "T01-E06-screen",
     "T02-gap-analysis",
     "T01-E06-preregistration",
-    "T01-E06-implementation"
+    "T01-E06-implementation",
+    "T01-E06-run",
+    "T01-E06-review",
+    "F01-archive-integrity",
+    "T02-A01-archive-integrity",
+    "T01-E07-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -407,17 +412,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E06-run",
-    "plan": "experiments/T01-E06/protocol.md",
-    "deliverable": "Verify both CI results, candidate cross-model coverage and stored B/C SHA checks",
-    "acceptance": "C1-C5 and independent archive integrity; preserve negatives",
-    "on_acceptance": "T01-E06-review"
+    "task": "T01-E07-implementation",
+    "plan": "experiments/T01-E07/protocol.md",
+    "deliverable": "Run full isolated C01 norm-only contrast with original evaluator and exact provenance translation",
+    "acceptance": "C1-C6, two CPU models or mark incomplete, no historical edits",
+    "on_acceptance": "T01-E07-run"
   },
   "last_change": {
-    "task": "T01-E06-implementation",
-    "parent_commit": "dc99a3744964f0f7bfa03a8a86653ca1afda6579",
+    "task": "T01-E06-review",
+    "parent_commit": "627ce2d4bae832dd7c72ed7727b095513fe82c98",
     "log": "LOG.md",
-    "note": "Witness and B/C verifier implemented; bounded two-runner CI triggered"
+    "note": "E06 5/5, hypot selected; independent B/C archive integrity verified; E07 preregistered"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -428,19 +433,18 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E06-run",
-          "status": "awaiting_ci",
-          "base": "c38f02ca9c4e0050d3899a117754a69d6e79b769",
+          "task": "T01-E07-implementation",
+          "status": "preregistered",
+          "base": "627ce2d4bae832dd7c72ed7727b095513fe82c98",
           "depends": [
-            "T01-E05-review",
-            "T01-E06-screen"
+            "T01-E06-review"
           ],
           "writes": [
-            "experiments/T01-E06",
-            "results/T01-E06",
-            "evidence/T01-E06*"
+            "experiments/T01-E07",
+            "results/T01-E07",
+            "evidence/T01-E07*"
           ],
-          "cpu_job_cap_min": 6
+          "cpu_job_cap_min": 8
         },
         {
           "id": "B",
@@ -484,10 +488,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 6,
+        "aggregate_job_cap_min": 8,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 2,
-        "condition": "two independent free single-thread runners for E06; B/C integrity checks bundled, no dependent experiments"
+        "active_jobs": 0,
+        "condition": "two separate free single-thread jobs, no dependent native work"
       }
     }
   },
@@ -1946,7 +1950,8 @@
       0.13,
       0.11
     ],
-    "maxrss_KiB": 61292
+    "maxrss_KiB": 61292,
+    "archive_verified": true
   },
   "t01_f01": {
     "status": "accepted_isolated",
@@ -1978,10 +1983,32 @@
       2.41
     ],
     "maxrss_KiB": 65268,
-    "historical_exact": true
+    "historical_exact": true,
+    "archive_verified": true
   },
   "t01_e06": {
-    "status": "awaiting_ci",
-    "protocol": "experiments/T01-E06/protocol.md"
+    "status": "accepted_diagnostic",
+    "run": 47390242349,
+    "jobs": [
+      145241340265,
+      145241340366
+    ],
+    "head": "627ce2d4bae832dd7c72ed7727b095513fe82c98",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true
+    },
+    "selected": "math.hypot",
+    "archive_checks": {
+      "B": true,
+      "C": true
+    },
+    "cpu_models": [
+      "Intel(R) Xeon(R) 6975P-C",
+      "AMD EPYC 7763 64-Core Processor"
+    ]
   }
 }

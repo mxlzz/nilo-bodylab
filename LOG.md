@@ -812,3 +812,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-04 E06 preregistered frozen archived point inputs, original and explicit norms vs Decimal, threshold controls, dual CPU coverage and independent B/C evidence hashes. Six runner-min maximum; no execution. Parent c38f02ca9c4e0050d3899a117754a69d6e79b769.
 
 - 2026-12-04 E06 witness and independent B/C archive verifier implemented; two pinned free single-thread CI jobs activated, six runner-min cap. No new results yet. Parent dc99a3744964f0f7bfa03a8a86653ca1afda6579.
+
+- 2026-12-04 E06 CI47390242349/jobs145241340265/145241340366 5/5; Intel/AMD original norm differs one ULP on identical input, hypot exact Decimal ref across 16 cases on both, replay exact. F01/T02 raw hashes independently recomputed exact. E07 full C01 norm-only contrast preregistered; no shared edit. Parent 627ce2d4bae832dd7c72ed7727b095513fe82c98.

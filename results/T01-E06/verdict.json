@@ -1,0 +1,1078 @@
+{
+  "run": 47390242349,
+  "head": "627ce2d4bae832dd7c72ed7727b095513fe82c98",
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true
+  },
+  "archive_checks": {
+    "B": true,
+    "C": true
+  },
+  "selected": "math.hypot",
+  "records": [
+    {
+      "id": 145241340265,
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "env": [
+        "﻿2026-12-04T17:44:34.4781247Z Current runner version: '2.338.2'",
+        "Python 3.12.3",
+        "Architecture:                            x86_64",
+        "Vendor ID:                               GenuineIntel",
+        "Model name:                              Intel(R) Xeon(R) 6975P-C",
+        "Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+      ],
+      "times": {
+        "WITNESS": [
+          0.09,
+          41924
+        ],
+        "REPLAY": [
+          0.09,
+          41964
+        ],
+        "ARCHIVES": [
+          0.19,
+          85244
+        ]
+      },
+      "hashes": {
+        "witness": "fa82828a169221bed9893f1225f0d5149b270cd9cf3f9357655ade9ac45cbae3",
+        "replay": "fa82828a169221bed9893f1225f0d5149b270cd9cf3f9357655ade9ac45cbae3",
+        "archives": "1c083e262ff98d87cd458cf1079e64ee64af6ff2a012bfc60f8a80827eca4ff2"
+      },
+      "witness": {
+        "cases": [
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "approach-0.001",
+            "input": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 1
+            },
+            "values": {
+              "hypot": "0x1.4d7251582c7b3p-5",
+              "numpy": "0x1.4d7251582c7b3p-5",
+              "reference": "0x1.4d7251582c7b3p-5",
+              "scalar": "0x1.4d7251582c7b4p-5"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "approach-0.0005",
+            "input": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 1
+            },
+            "values": {
+              "hypot": "0x1.4d7251582c7b3p-5",
+              "numpy": "0x1.4d7251582c7b3p-5",
+              "reference": "0x1.4d7251582c7b3p-5",
+              "scalar": "0x1.4d7251582c7b4p-5"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "zero",
+            "input": [
+              "0x0.0p+0",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x0.0p+0",
+              "numpy": "0x0.0p+0",
+              "reference": "0x0.0p+0",
+              "scalar": "0x0.0p+0"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "signed-zero",
+            "input": [
+              "-0x0.0p+0",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x0.0p+0",
+              "numpy": "0x0.0p+0",
+              "reference": "0x0.0p+0",
+              "scalar": "0x0.0p+0"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "345",
+            "input": [
+              "0x1.3333333333333p-2",
+              "0x1.999999999999ap-2"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p-1",
+              "numpy": "0x1.0000000000000p-1",
+              "reference": "0x1.0000000000000p-1",
+              "scalar": "0x1.0000000000000p-1"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "negative-x",
+            "input": [
+              "-0x1.3333333333333p-2",
+              "0x1.999999999999ap-2"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p-1",
+              "numpy": "0x1.0000000000000p-1",
+              "reference": "0x1.0000000000000p-1",
+              "scalar": "0x1.0000000000000p-1"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "negative-y",
+            "input": [
+              "0x1.3333333333333p-2",
+              "-0x1.999999999999ap-2"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p-1",
+              "numpy": "0x1.0000000000000p-1",
+              "reference": "0x1.0000000000000p-1",
+              "scalar": "0x1.0000000000000p-1"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "swap",
+            "input": [
+              "0x1.999999999999ap-2",
+              "0x1.3333333333333p-2"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p-1",
+              "numpy": "0x1.0000000000000p-1",
+              "reference": "0x1.0000000000000p-1",
+              "scalar": "0x1.0000000000000p-1"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "unit",
+            "input": [
+              "0x1.3333333333333p-1",
+              "0x1.999999999999ap-1"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p+0",
+              "numpy": "0x1.0000000000000p+0",
+              "reference": "0x1.0000000000000p+0",
+              "scalar": "0x1.0000000000000p+0"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "boundary",
+            "input": [
+              "0x1.5798ee2308c3ap-27",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.5798ee2308c3ap-27",
+              "numpy": "0x1.5798ee2308c3ap-27",
+              "reference": "0x1.5798ee2308c3ap-27",
+              "scalar": "0x1.5798ee2308c3ap-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "below",
+            "input": [
+              "0x1.5798ee2308c39p-27",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.5798ee2308c39p-27",
+              "numpy": "0x1.5798ee2308c39p-27",
+              "reference": "0x1.5798ee2308c39p-27",
+              "scalar": "0x1.5798ee2308c39p-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "above",
+            "input": [
+              "0x1.5798ee2308c3bp-27",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.5798ee2308c3bp-27",
+              "numpy": "0x1.5798ee2308c3bp-27",
+              "reference": "0x1.5798ee2308c3bp-27",
+              "scalar": "0x1.5798ee2308c3bp-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "negative-axis",
+            "input": [
+              "0x0.0p+0",
+              "-0x1.5798ee2308c3ap-27"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.5798ee2308c3ap-27",
+              "numpy": "0x1.5798ee2308c3ap-27",
+              "reference": "0x1.5798ee2308c3ap-27",
+              "scalar": "0x1.5798ee2308c3ap-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "diagonal-in",
+            "input": [
+              "0x1.9c511dc3a41dfp-28",
+              "0x1.9c511dc3a41dfp-28"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.238d53047ff27p-27",
+              "numpy": "0x1.238d53047ff27p-27",
+              "reference": "0x1.238d53047ff27p-27",
+              "scalar": "0x1.238d53047ff27p-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "diagonal-out",
+            "input": [
+              "0x1.12e0be826d695p-27",
+              "0x1.12e0be826d695p-27"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.84bc6eb0aa98ap-27",
+              "numpy": "0x1.84bc6eb0aa98ap-27",
+              "reference": "0x1.84bc6eb0aa98ap-27",
+              "scalar": "0x1.84bc6eb0aa98ap-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "negative-in",
+            "input": [
+              "-0x1.12e0be826d695p-27",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.12e0be826d695p-27",
+              "numpy": "0x1.12e0be826d695p-27",
+              "reference": "0x1.12e0be826d695p-27",
+              "scalar": "0x1.12e0be826d695p-27"
+            }
+          }
+        ],
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true
+        },
+        "e03_sha": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+        "historical_sha": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+        "pass_local": true,
+        "qualifies": {
+          "hypot": true,
+          "scalar": true
+        },
+        "witness": [
+          {
+            "ap": [
+              "0x1.7db69bfbf629fp-4",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "donor": [
+              "0x1.999999999999ap-4",
+              "0x0.0p+0"
+            ],
+            "dt": 0.001,
+            "e03": "0x1.4d7251582c7b4p-5",
+            "historical": "0x1.4d7251582c7b3p-5",
+            "pre_sha": "45ff27b83c70d86cfa3819636b400bab41b2147ba2ba87141409ce5875ec8689",
+            "same": true,
+            "scalar_vector": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "vector": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ]
+          },
+          {
+            "ap": [
+              "0x1.7db69bfbf629fp-4",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "donor": [
+              "0x1.999999999999ap-4",
+              "0x0.0p+0"
+            ],
+            "dt": 0.0005,
+            "e03": "0x1.4d7251582c7b4p-5",
+            "historical": "0x1.4d7251582c7b3p-5",
+            "pre_sha": "4967ec00ad3e42466b8b9d748bbf0a855336513c2be7f05c7d06508981caf41f",
+            "same": true,
+            "scalar_vector": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "vector": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ]
+          }
+        ]
+      },
+      "archives": {
+        "B": {
+          "expected": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+          "pass_all": true,
+          "rows": 26,
+          "sha256": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+          "trace_complete": true,
+          "unique": 26
+        },
+        "C": {
+          "expected": "f15c11ed527e8e7512b7ef70519a06c62a5440fb8f3fe562c8ba213c242ba778",
+          "invalid": 17,
+          "pass_all": true,
+          "rows": 25,
+          "sha256": "f15c11ed527e8e7512b7ef70519a06c62a5440fb8f3fe562c8ba213c242ba778",
+          "valid": 8
+        }
+      },
+      "replay_exact": true
+    },
+    {
+      "id": 145241340366,
+      "cpu": "AMD EPYC 7763 64-Core Processor",
+      "env": [
+        "﻿2026-12-04T17:44:33.7147750Z Current runner version: '2.338.2'",
+        "Python 3.12.3",
+        "Architecture:                            x86_64",
+        "Vendor ID:                               AuthenticAMD",
+        "Model name:                              AMD EPYC 7763 64-Core Processor",
+        "Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+      ],
+      "times": {
+        "WITNESS": [
+          0.14,
+          41904
+        ],
+        "REPLAY": [
+          0.13,
+          41920
+        ],
+        "ARCHIVES": [
+          0.34,
+          85152
+        ]
+      },
+      "hashes": {
+        "witness": "bd67adaf23eb58a7b1661511b743cb592f481ec46b0e343b922d965456f97272",
+        "replay": "bd67adaf23eb58a7b1661511b743cb592f481ec46b0e343b922d965456f97272",
+        "archives": "1c083e262ff98d87cd458cf1079e64ee64af6ff2a012bfc60f8a80827eca4ff2"
+      },
+      "witness": {
+        "cases": [
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "approach-0.001",
+            "input": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 1,
+              "reference": 0,
+              "scalar": 1
+            },
+            "values": {
+              "hypot": "0x1.4d7251582c7b3p-5",
+              "numpy": "0x1.4d7251582c7b4p-5",
+              "reference": "0x1.4d7251582c7b3p-5",
+              "scalar": "0x1.4d7251582c7b4p-5"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "approach-0.0005",
+            "input": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 1,
+              "reference": 0,
+              "scalar": 1
+            },
+            "values": {
+              "hypot": "0x1.4d7251582c7b3p-5",
+              "numpy": "0x1.4d7251582c7b4p-5",
+              "reference": "0x1.4d7251582c7b3p-5",
+              "scalar": "0x1.4d7251582c7b4p-5"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "zero",
+            "input": [
+              "0x0.0p+0",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x0.0p+0",
+              "numpy": "0x0.0p+0",
+              "reference": "0x0.0p+0",
+              "scalar": "0x0.0p+0"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "signed-zero",
+            "input": [
+              "-0x0.0p+0",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x0.0p+0",
+              "numpy": "0x0.0p+0",
+              "reference": "0x0.0p+0",
+              "scalar": "0x0.0p+0"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "345",
+            "input": [
+              "0x1.3333333333333p-2",
+              "0x1.999999999999ap-2"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p-1",
+              "numpy": "0x1.0000000000000p-1",
+              "reference": "0x1.0000000000000p-1",
+              "scalar": "0x1.0000000000000p-1"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "negative-x",
+            "input": [
+              "-0x1.3333333333333p-2",
+              "0x1.999999999999ap-2"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p-1",
+              "numpy": "0x1.0000000000000p-1",
+              "reference": "0x1.0000000000000p-1",
+              "scalar": "0x1.0000000000000p-1"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "negative-y",
+            "input": [
+              "0x1.3333333333333p-2",
+              "-0x1.999999999999ap-2"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p-1",
+              "numpy": "0x1.0000000000000p-1",
+              "reference": "0x1.0000000000000p-1",
+              "scalar": "0x1.0000000000000p-1"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "swap",
+            "input": [
+              "0x1.999999999999ap-2",
+              "0x1.3333333333333p-2"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p-1",
+              "numpy": "0x1.0000000000000p-1",
+              "reference": "0x1.0000000000000p-1",
+              "scalar": "0x1.0000000000000p-1"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "unit",
+            "input": [
+              "0x1.3333333333333p-1",
+              "0x1.999999999999ap-1"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.0000000000000p+0",
+              "numpy": "0x1.0000000000000p+0",
+              "reference": "0x1.0000000000000p+0",
+              "scalar": "0x1.0000000000000p+0"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "boundary",
+            "input": [
+              "0x1.5798ee2308c3ap-27",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.5798ee2308c3ap-27",
+              "numpy": "0x1.5798ee2308c3ap-27",
+              "reference": "0x1.5798ee2308c3ap-27",
+              "scalar": "0x1.5798ee2308c3ap-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "below",
+            "input": [
+              "0x1.5798ee2308c39p-27",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.5798ee2308c39p-27",
+              "numpy": "0x1.5798ee2308c39p-27",
+              "reference": "0x1.5798ee2308c39p-27",
+              "scalar": "0x1.5798ee2308c39p-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "above",
+            "input": [
+              "0x1.5798ee2308c3bp-27",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.5798ee2308c3bp-27",
+              "numpy": "0x1.5798ee2308c3bp-27",
+              "reference": "0x1.5798ee2308c3bp-27",
+              "scalar": "0x1.5798ee2308c3bp-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "negative-axis",
+            "input": [
+              "0x0.0p+0",
+              "-0x1.5798ee2308c3ap-27"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.5798ee2308c3ap-27",
+              "numpy": "0x1.5798ee2308c3ap-27",
+              "reference": "0x1.5798ee2308c3ap-27",
+              "scalar": "0x1.5798ee2308c3ap-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "diagonal-in",
+            "input": [
+              "0x1.9c511dc3a41dfp-28",
+              "0x1.9c511dc3a41dfp-28"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.238d53047ff27p-27",
+              "numpy": "0x1.238d53047ff27p-27",
+              "reference": "0x1.238d53047ff27p-27",
+              "scalar": "0x1.238d53047ff27p-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": false,
+              "numpy": false,
+              "reference": false,
+              "scalar": false
+            },
+            "expected": false,
+            "id": "diagonal-out",
+            "input": [
+              "0x1.12e0be826d695p-27",
+              "0x1.12e0be826d695p-27"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.84bc6eb0aa98ap-27",
+              "numpy": "0x1.84bc6eb0aa98ap-27",
+              "reference": "0x1.84bc6eb0aa98ap-27",
+              "scalar": "0x1.84bc6eb0aa98ap-27"
+            }
+          },
+          {
+            "eligible": {
+              "hypot": true,
+              "numpy": true,
+              "reference": true,
+              "scalar": true
+            },
+            "expected": true,
+            "id": "negative-in",
+            "input": [
+              "-0x1.12e0be826d695p-27",
+              "0x0.0p+0"
+            ],
+            "ulp": {
+              "hypot": 0,
+              "numpy": 0,
+              "reference": 0,
+              "scalar": 0
+            },
+            "values": {
+              "hypot": "0x1.12e0be826d695p-27",
+              "numpy": "0x1.12e0be826d695p-27",
+              "reference": "0x1.12e0be826d695p-27",
+              "scalar": "0x1.12e0be826d695p-27"
+            }
+          }
+        ],
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true
+        },
+        "e03_sha": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+        "historical_sha": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+        "pass_local": true,
+        "qualifies": {
+          "hypot": true,
+          "scalar": true
+        },
+        "witness": [
+          {
+            "ap": [
+              "0x1.7db69bfbf629fp-4",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "donor": [
+              "0x1.999999999999ap-4",
+              "0x0.0p+0"
+            ],
+            "dt": 0.001,
+            "e03": "0x1.4d7251582c7b4p-5",
+            "historical": "0x1.4d7251582c7b3p-5",
+            "pre_sha": "45ff27b83c70d86cfa3819636b400bab41b2147ba2ba87141409ce5875ec8689",
+            "same": true,
+            "scalar_vector": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "vector": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ]
+          },
+          {
+            "ap": [
+              "0x1.7db69bfbf629fp-4",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "donor": [
+              "0x1.999999999999ap-4",
+              "0x0.0p+0"
+            ],
+            "dt": 0.0005,
+            "e03": "0x1.4d7251582c7b4p-5",
+            "historical": "0x1.4d7251582c7b3p-5",
+            "pre_sha": "4967ec00ad3e42466b8b9d748bbf0a855336513c2be7f05c7d06508981caf41f",
+            "same": true,
+            "scalar_vector": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ],
+            "vector": [
+              "-0x1.be2fd9da36fb0p-8",
+              "-0x1.48bfc18d0e74cp-5"
+            ]
+          }
+        ]
+      },
+      "archives": {
+        "B": {
+          "expected": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+          "pass_all": true,
+          "rows": 26,
+          "sha256": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+          "trace_complete": true,
+          "unique": 26
+        },
+        "C": {
+          "expected": "f15c11ed527e8e7512b7ef70519a06c62a5440fb8f3fe562c8ba213c242ba778",
+          "invalid": 17,
+          "pass_all": true,
+          "rows": 25,
+          "sha256": "f15c11ed527e8e7512b7ef70519a06c62a5440fb8f3fe562c8ba213c242ba778",
+          "valid": 8
+        }
+      },
+      "replay_exact": true
+    }
+  ]
+}
