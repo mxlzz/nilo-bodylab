@@ -1,0 +1,38 @@
+name: T01-E04 archive and historical regression diagnostic
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-e04.yml']
+permissions: {}
+jobs:
+  offline-diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    env:
+      PYTHONHASHSEED: '0'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Verify exact public revision and run offline evidence diagnostic
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -VV
+          python3 -c 'import sys; assert sys.version_info[:2]==(3,12)'
+          uname -a
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          cd checkout
+          sha256sum experiments/T01-E04/{diagnose.py,protocol.md} experiments/T01-D02/evaluate.py results/T01-E03/manifest.json
+          set +e
+          timeout 20s /usr/bin/time -q -o "$RUNNER_TEMP/diagnostic.time" -f '%e %M' python3 experiments/T01-E04/diagnose.py
+          rc=$?
+          set -e
+          cat "$RUNNER_TEMP/diagnostic.time"
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' "$RUNNER_TEMP/diagnostic.time"
+          test "$rc" = 0

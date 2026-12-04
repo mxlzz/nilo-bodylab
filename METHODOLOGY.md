@@ -27,3 +27,7 @@ Explorar en amplitud a baja definición, profundizar solo por evidencia. Separar
 
 ## D004 — Scientific validation versus operational budget (2026-12-03)
 See [D004](decisions/D004.md). Distinguish physical/causal failure, incomplete observation, exact reproducibility and performance. Retain original verdict and limits; preregister any bounded successor budget before execution, with independent cost verdict and unchanged scientific thresholds. A resource timeout cannot establish physical failure. Defer optimization when a bounded free repeat can answer the physical question; reopen upon actual need. GT final PC-domain performance and product requirements remain mandatory.
+
+
+## D005 — Paralelización selectiva (2026-12-04)
+Ver [D005](decisions/D005.md). Registrar dependencias, bases congeladas, presupuesto agregado, conjuntos de lectura/escritura y próxima unidad por línea. Máximo tres líneas y tres runners de un hilo inicialmente, sin contención en mediciones comparativas; reconciliar HEAD y validar composición antes de cierre. No abrir trabajo dependiente antes de evidencia ni multiplicar experimentos por ocupar capacidad.

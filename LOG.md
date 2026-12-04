@@ -792,3 +792,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-03 D004 user-approved budget separation; T01-E03 preregistered and CI activated using unchanged original driver/evaluator/regressions, 180s contrast process cap, 10min contrast job, original scientific and replay criteria and C7 retained; verify original partial archive before contrast. T01-E02 deferred, not closed. No new native evidence. Parent d6a0f7d6d8091d2fc52f994dd61d7fd8de8a98a4.
+
+
+- 2026-12-04 D005 approved. E03 CI47196645363 regression failed recurring C01 archive mismatch plus guard timing parse; contrast aborted before native execution on corrupted prior archive. Exact omitted fragment located, replacement separate, raw C01 and evaluator verdicts preserved; E04 offline diagnostic preregistered/activated, not yet verified. B/C independent source screens completed; next preregistration. Parent 7449bdcd1332633977861c667177000394ddcb4b.

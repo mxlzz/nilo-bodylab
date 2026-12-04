@@ -11,3 +11,5 @@ Leer [coordinación Nilo](https://github.com/mxlzz/Nilo_public/blob/main/docs/PR
 7. «Continuá»: una unidad verificable; si pide continuidad, unidades sucesivas dentro de capacidades y gates, sin iniciar dependientes hasta verificar resultado anterior. No prometer trabajo de fondo. Resumen breve del avance real, bloqueos y próximo paso.
 
 8. Preferencia operativa de usuario (2026-11-28): si no se requiere intervención, finalizar respuesta con botón «Continúa» que envíe ese mensaje al chat, cuando la interfaz lo permita. No equivale a ejecución autónoma ni autorización de cambios sustantivos.
+
+9. D005: máximo tres líneas activas dentro de la misma campaña, DAG de dependencias, base congelada y conjuntos de escritura; trabajar en unidades listas sin bloquear independientes. Coordinar presupuesto y aceptación conjunta; no saltar gates.

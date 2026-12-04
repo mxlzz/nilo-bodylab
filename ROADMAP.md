@@ -246,3 +246,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [D004](decisions/D004.md): user-approved separation of mechanism evidence and operational budgets; [T01-E03](experiments/T01-E03/protocol.md) full unchanged repeat with 180s/process and original C7 preserved. T01-E02 instrumentation diagnostic deferred, not closed, conditional on extended repeat or actual integrated runtime need. T.01 open, GT unchanged.
+
+
+[D005](decisions/D005.md): selective parallel DAG, three workstreams. A [E03 review](evidence/T01-E03-review.md) -> [E04 offline diagnostic](experiments/T01-E04/protocol.md) -> regression/contrast disposition; B [T01-F screen](evidence/T01-F-parallel-screen.md) -> isolated preregistration/transfer; C [T02 screen](evidence/T02-parallel-screen.md) -> isolated provisional generator compatibility. B/C may advance on frozen accepted baseline; combined T.01 audit and final T.02 acceptance await dependencies. GT unchanged.

@@ -1,0 +1,77 @@
+{
+  "run": 47196645363,
+  "revision": "7449bdcd1332633977861c667177000394ddcb4b",
+  "regression": {
+    "job": 144576502529,
+    "conclusion": "failure",
+    "c01_sha256": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+    "d01_sha256": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+    "c01_raw_files": [
+      "results/T01-E03/c01-00.gz.b64",
+      "results/T01-E03/c01-01.gz.b64"
+    ],
+    "timings_s_KiB": [
+      [
+        6.17,
+        66436
+      ],
+      [
+        33.45,
+        72888
+      ],
+      [
+        6.15,
+        66228
+      ],
+      [
+        33.88,
+        73080
+      ],
+      [
+        6.27,
+        67080
+      ],
+      [
+        33.98,
+        77552
+      ],
+      [
+        6.25,
+        66448
+      ],
+      [
+        33.95,
+        76024
+      ]
+    ],
+    "guard_error": "ValueError: could not convert string to float: 'Command'",
+    "verdicts": "results/T01-E03/frozen-verdicts.json"
+  },
+  "contrast": {
+    "job": 144578456914,
+    "conclusion": "failure",
+    "native_started": false,
+    "error": "zlib.error: invalid code lengths set",
+    "criteria": {
+      "C1": null,
+      "C2": null,
+      "C3": null,
+      "C4": null,
+      "C5": null,
+      "C6": false,
+      "C7": null
+    },
+    "extended_budget": null
+  },
+  "archive_recovery": {
+    "original_files_preserved": true,
+    "source_job": 143596892340,
+    "expected_sha256": "5824d6616ed8fe5acdde8e18b0618ea92cb24c56e2158f05581207bc5592ff9b",
+    "original_log_chunks": 501,
+    "original_log_chars": 4101768,
+    "missing_chars": 8192,
+    "offset": 2072576,
+    "replacement": "results/T01-E04/recovered-partial-21.gz.b64",
+    "verified": false
+  }
+}

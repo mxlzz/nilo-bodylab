@@ -1,0 +1,1648 @@
+[
+  {
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "pass_all": true,
+    "prior_hash": "fa25ebeb8da9faa95562a0087189cce0ba5eb4c138e10601055d6d48361756bf",
+    "summary": [
+      {
+        "B_E": 12,
+        "E": 8,
+        "I": 0.850000000000005,
+        "Q": 22,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          true,
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "repeated",
+        "loss": 0,
+        "mass": 4,
+        "maxE": 0,
+        "maxL": 6.93889390390727e-18,
+        "maxP": 1.1102230246251565e-16,
+        "reasons": [
+          null,
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 8,
+        "I": 0.850000000000005,
+        "Q": 22,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          true,
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "repeated",
+        "loss": 0,
+        "mass": 4,
+        "maxE": 0,
+        "maxL": 6.93889390390727e-18,
+        "maxP": 1.1102230246251565e-16,
+        "reasons": [
+          null,
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 12,
+        "I": 0.17500000000000093,
+        "Q": 18,
+        "checkpoint_nodes": 2,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          false,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "fixed",
+        "loss": 0,
+        "mass": 2,
+        "maxE": 0,
+        "maxL": 0,
+        "maxP": 0,
+        "reasons": [
+          "disabled",
+          "disabled"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 12,
+        "I": 0.17500000000000093,
+        "Q": 18,
+        "checkpoint_nodes": 2,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          false,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "fixed",
+        "loss": 0,
+        "mass": 2,
+        "maxE": 0,
+        "maxL": 0,
+        "maxP": 0,
+        "reasons": [
+          "disabled",
+          "disabled"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 0,
+        "E": 0,
+        "I": 0.40833333333333577,
+        "Q": 3,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 0,
+          "B": 0
+        },
+        "dt": 0.001,
+        "events": [
+          true,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "energy-limited",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          null,
+          "energy"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 0,
+        "E": 0,
+        "I": 0.40833333333333577,
+        "Q": 3,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 0,
+          "B": 0
+        },
+        "dt": 0.0005,
+        "events": [
+          true,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "energy-limited",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          null,
+          "energy"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 10,
+        "I": 0.4083333333333357,
+        "Q": 20,
+        "checkpoint_nodes": 2,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          false,
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "remote",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          "remote",
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 10,
+        "I": 0.4083333333333357,
+        "Q": 20,
+        "checkpoint_nodes": 2,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          false,
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "remote",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          "remote",
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 10,
+        "I": 0.40833333333333577,
+        "Q": 20,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          true,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "duplicate",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          null,
+          "owned"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 10,
+        "I": 0.40833333333333577,
+        "Q": 20,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          true,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "duplicate",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          null,
+          "owned"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 0,
+        "I": 0.4083333333333356,
+        "Q": 5,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 1,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "approach",
+        "loss": 0.0029931972789115635,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 1.3877787807814457e-16,
+        "maxP": 0,
+        "reasons": [
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 0,
+        "I": 0.4083333333333356,
+        "Q": 5,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 1,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "approach",
+        "loss": 0.0029931972789115635,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 1.3877787807814457e-16,
+        "maxP": 0,
+        "reasons": [
+          null
+        ],
+        "replay": true
+      }
+    ]
+  },
+  {
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": false,
+      "C6": true,
+      "C7": true
+    },
+    "pass_all": false,
+    "prior_hash": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "regression_hash": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+    "summary": [
+      {
+        "E": 4,
+        "H": 0.0030000000000000473,
+        "I": 0.7164426816666687,
+        "checkpoint_escrow": 0.072425,
+        "counts": {
+          "A": 1,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "accepted",
+        "dt": 0.001,
+        "heat": 0.09985000000000004,
+        "id": "plus",
+        "maxE": 0.0004506978925356009,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.00045069789253593346,
+        "w": 0.013957850719804831,
+        "work": 0.03015000000000001
+      },
+      {
+        "E": 4,
+        "H": 0.0030000000000000443,
+        "I": 0.7163546704166683,
+        "checkpoint_escrow": 0.07246249999999994,
+        "counts": {
+          "A": 1,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "accepted",
+        "dt": 0.0005,
+        "heat": 0.09992500000000014,
+        "id": "plus",
+        "maxE": 0.0002253489891383964,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.0002253489891395692,
+        "w": 0.013959565579691862,
+        "work": 0.030074999999999907
+      },
+      {
+        "E": 4,
+        "H": -0.0029999999999999593,
+        "I": 0.6481026816666686,
+        "checkpoint_escrow": 0.072425,
+        "counts": {
+          "A": 1,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "accepted",
+        "dt": 0.001,
+        "heat": 0.09985000000000004,
+        "id": "minus",
+        "maxE": 0.0004507714826882392,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0004507714826895522,
+        "w": 0.0154296537923341,
+        "work": 0.03015000000000001
+      },
+      {
+        "E": 4,
+        "H": -0.0029999999999999537,
+        "I": 0.6481846704166686,
+        "checkpoint_escrow": 0.07246249999999992,
+        "counts": {
+          "A": 1,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "accepted",
+        "dt": 0.0005,
+        "heat": 0.09992500000000014,
+        "id": "minus",
+        "maxE": 0.00022538569255026175,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00022538569255263867,
+        "w": 0.015427702098495788,
+        "work": 0.030074999999999907
+      },
+      {
+        "E": 95,
+        "H": 4.4408920985006295e-17,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 30,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "zero",
+        "maxE": 7.334963321170562e-7,
+        "maxforce": 0,
+        "maxpath": 0,
+        "maxpen": 0,
+        "residual": -7.334963325185092e-7,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 95,
+        "H": 4.4408920985006295e-17,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 30,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "zero",
+        "maxE": 3.667481660585281e-7,
+        "maxforce": 0,
+        "maxpath": 0,
+        "maxpen": 0,
+        "residual": -3.667481662594308e-7,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": 0.0030000000000000473,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "fixed",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "fixed-plus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": 0.0030000000000000443,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "fixed",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "fixed-plus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816646496,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": -0.0029999999999999593,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "fixed",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "fixed-minus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": -0.0029999999999999537,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "fixed",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "fixed-minus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816657598,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": 0.0030000000000000473,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "ablated-plus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": 0.0030000000000000443,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "ablated-plus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816646496,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": -0.0029999999999999593,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "ablated-minus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": -0.0029999999999999537,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "ablated-minus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816657598,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 17,
+        "H": 0.0030000000000000473,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "reserve",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "low-plus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 17,
+        "H": 0.0030000000000000443,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "reserve",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "low-plus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816646496,
+        "w": 0.014669926650366668,
+        "work": 0
+      }
+    ]
+  },
+  {
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "pass_all": true,
+    "prior_hash": "fa25ebeb8da9faa95562a0087189cce0ba5eb4c138e10601055d6d48361756bf",
+    "summary": [
+      {
+        "B_E": 12,
+        "E": 8,
+        "I": 0.850000000000005,
+        "Q": 22,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          true,
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "repeated",
+        "loss": 0,
+        "mass": 4,
+        "maxE": 0,
+        "maxL": 6.93889390390727e-18,
+        "maxP": 1.1102230246251565e-16,
+        "reasons": [
+          null,
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 8,
+        "I": 0.850000000000005,
+        "Q": 22,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          true,
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "repeated",
+        "loss": 0,
+        "mass": 4,
+        "maxE": 0,
+        "maxL": 6.93889390390727e-18,
+        "maxP": 1.1102230246251565e-16,
+        "reasons": [
+          null,
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 12,
+        "I": 0.17500000000000093,
+        "Q": 18,
+        "checkpoint_nodes": 2,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          false,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "fixed",
+        "loss": 0,
+        "mass": 2,
+        "maxE": 0,
+        "maxL": 0,
+        "maxP": 0,
+        "reasons": [
+          "disabled",
+          "disabled"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 12,
+        "I": 0.17500000000000093,
+        "Q": 18,
+        "checkpoint_nodes": 2,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          false,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "fixed",
+        "loss": 0,
+        "mass": 2,
+        "maxE": 0,
+        "maxL": 0,
+        "maxP": 0,
+        "reasons": [
+          "disabled",
+          "disabled"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 0,
+        "E": 0,
+        "I": 0.40833333333333577,
+        "Q": 3,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 0,
+          "B": 0
+        },
+        "dt": 0.001,
+        "events": [
+          true,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "energy-limited",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          null,
+          "energy"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 0,
+        "E": 0,
+        "I": 0.40833333333333577,
+        "Q": 3,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 0,
+          "B": 0
+        },
+        "dt": 0.0005,
+        "events": [
+          true,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "energy-limited",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          null,
+          "energy"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 10,
+        "I": 0.4083333333333357,
+        "Q": 20,
+        "checkpoint_nodes": 2,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          false,
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "remote",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          "remote",
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 10,
+        "I": 0.4083333333333357,
+        "Q": 20,
+        "checkpoint_nodes": 2,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          false,
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "remote",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          "remote",
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 10,
+        "I": 0.40833333333333577,
+        "Q": 20,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          true,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "duplicate",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          null,
+          "owned"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 10,
+        "I": 0.40833333333333577,
+        "Q": 20,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 6,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          true,
+          false
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "duplicate",
+        "loss": -6.938893903907228e-18,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 6.938893903907228e-18,
+        "maxP": 0,
+        "reasons": [
+          null,
+          "owned"
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 0,
+        "I": 0.4083333333333356,
+        "Q": 5,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 1,
+          "B": 6
+        },
+        "dt": 0.001,
+        "events": [
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "approach",
+        "loss": 0.0029931972789115635,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 1.3877787807814457e-16,
+        "maxP": 0,
+        "reasons": [
+          null
+        ],
+        "replay": true
+      },
+      {
+        "B_E": 12,
+        "E": 0,
+        "I": 0.4083333333333356,
+        "Q": 5,
+        "checkpoint_nodes": 3,
+        "counts": {
+          "A": 1,
+          "B": 6
+        },
+        "dt": 0.0005,
+        "events": [
+          true
+        ],
+        "exact": true,
+        "fresh": true,
+        "id": "approach",
+        "loss": 0.0029931972789115635,
+        "mass": 3,
+        "maxE": 0,
+        "maxL": 1.3877787807814457e-16,
+        "maxP": 0,
+        "reasons": [
+          null
+        ],
+        "replay": true
+      }
+    ]
+  },
+  {
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": false,
+      "C6": true,
+      "C7": true
+    },
+    "pass_all": false,
+    "prior_hash": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "regression_hash": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+    "summary": [
+      {
+        "E": 4,
+        "H": 0.0030000000000000473,
+        "I": 0.7164426816666687,
+        "checkpoint_escrow": 0.072425,
+        "counts": {
+          "A": 1,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "accepted",
+        "dt": 0.001,
+        "heat": 0.09985000000000004,
+        "id": "plus",
+        "maxE": 0.0004506978925356009,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.00045069789253593346,
+        "w": 0.013957850719804831,
+        "work": 0.03015000000000001
+      },
+      {
+        "E": 4,
+        "H": 0.0030000000000000443,
+        "I": 0.7163546704166683,
+        "checkpoint_escrow": 0.07246249999999994,
+        "counts": {
+          "A": 1,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "accepted",
+        "dt": 0.0005,
+        "heat": 0.09992500000000014,
+        "id": "plus",
+        "maxE": 0.0002253489891383964,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.0002253489891395692,
+        "w": 0.013959565579691862,
+        "work": 0.030074999999999907
+      },
+      {
+        "E": 4,
+        "H": -0.0029999999999999593,
+        "I": 0.6481026816666686,
+        "checkpoint_escrow": 0.072425,
+        "counts": {
+          "A": 1,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "accepted",
+        "dt": 0.001,
+        "heat": 0.09985000000000004,
+        "id": "minus",
+        "maxE": 0.0004507714826882392,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0004507714826895522,
+        "w": 0.0154296537923341,
+        "work": 0.03015000000000001
+      },
+      {
+        "E": 4,
+        "H": -0.0029999999999999537,
+        "I": 0.6481846704166686,
+        "checkpoint_escrow": 0.07246249999999992,
+        "counts": {
+          "A": 1,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "accepted",
+        "dt": 0.0005,
+        "heat": 0.09992500000000014,
+        "id": "minus",
+        "maxE": 0.00022538569255026175,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00022538569255263867,
+        "w": 0.015427702098495788,
+        "work": 0.030074999999999907
+      },
+      {
+        "E": 95,
+        "H": 4.4408920985006295e-17,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 30,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "zero",
+        "maxE": 7.334963321170562e-7,
+        "maxforce": 0,
+        "maxpath": 0,
+        "maxpen": 0,
+        "residual": -7.334963325185092e-7,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 95,
+        "H": 4.4408920985006295e-17,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 30,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "zero",
+        "maxE": 3.667481660585281e-7,
+        "maxforce": 0,
+        "maxpath": 0,
+        "maxpen": 0,
+        "residual": -3.667481662594308e-7,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": 0.0030000000000000473,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "fixed",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "fixed-plus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": 0.0030000000000000443,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "fixed",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "fixed-plus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816646496,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": -0.0029999999999999593,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "fixed",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "fixed-minus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": -0.0029999999999999537,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "fixed",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "fixed-minus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816657598,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": 0.0030000000000000473,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "ablated-plus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": 0.0030000000000000443,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "ablated-plus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816646496,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": -0.0029999999999999593,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "ablated-minus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 38,
+        "H": -0.0029999999999999537,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "signal",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "ablated-minus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816657598,
+        "w": 0.014669926650366668,
+        "work": 0
+      },
+      {
+        "E": 17,
+        "H": 0.0030000000000000473,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "reserve",
+        "dt": 0.001,
+        "heat": 0,
+        "id": "low-plus",
+        "maxE": 0.0003007334963314179,
+        "maxforce": 0,
+        "maxpath": 4.996003610813204e-16,
+        "maxpen": 0,
+        "residual": -0.0003007334963324855,
+        "w": 0.014669926650366686,
+        "work": 0
+      },
+      {
+        "E": 17,
+        "H": 0.0030000000000000443,
+        "I": 0.6816666666666686,
+        "checkpoint_escrow": 0,
+        "counts": {
+          "A": 11,
+          "B": 35
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true
+        },
+        "decision": "reserve",
+        "dt": 0.0005,
+        "heat": 0,
+        "id": "low-plus",
+        "maxE": 0.00015036674816570894,
+        "maxforce": 0,
+        "maxpath": 4.440892098500626e-16,
+        "maxpen": 0,
+        "residual": -0.00015036674816646496,
+        "w": 0.014669926650366668,
+        "work": 0
+      }
+    ]
+  }
+]
