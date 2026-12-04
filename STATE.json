@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E04-run",
+  "current_task": "T01-E05-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -353,7 +353,12 @@
     "T01-E04-implementation",
     "T01-E04-ci-trigger",
     "T01-F-parallel-screen",
-    "T02-parallel-screen"
+    "T02-parallel-screen",
+    "T01-E04-run",
+    "T01-E04-review",
+    "T01-E05-preregistration",
+    "T01-F01-preregistration",
+    "T02-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -389,17 +394,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E04-run",
-    "plan": "experiments/T01-E04/protocol.md",
-    "deliverable": "Verify recovered E01 archive and classify E03 exact C01 leaf differences; in parallel preregister B and C isolated tests on frozen validated base",
-    "acceptance": "All E04 criteria and caps; preserve E03 negative; B/C independent only",
-    "on_acceptance": "T01-E04-review"
+    "task": "T01-E05-implementation",
+    "plan": "experiments/T01-E05/protocol.md",
+    "deliverable": "Implement indexed offline diagnostic; independently implement isolated F01 and T02-A01 after frozen protocol preflight",
+    "acceptance": "Protocol criteria and caps; original negatives retained; no shared runtime modifications",
+    "on_acceptance": "T01-E05-run"
   },
   "last_change": {
-    "task": "D005-parallel-dispatch",
-    "parent_commit": "7449bdcd1332633977861c667177000394ddcb4b",
+    "task": "D005-three-line-preregistration",
+    "parent_commit": "c137d51d361a654faed75070fadb0a6bca9318b2",
     "log": "LOG.md",
-    "note": "E03 incomplete before native contrast; recover missing archive chunk and diagnose recurring historical C01 mismatch; B/C independent static screens completed"
+    "note": "E04 accepted diagnostic; freeze A/B/C next experiments; no new native result"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -410,23 +415,23 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E04-run",
-          "status": "awaiting_ci",
-          "base": "7449bdcd1332633977861c667177000394ddcb4b",
+          "task": "T01-E05-implementation",
+          "status": "preregistered",
+          "base": "c137d51d361a654faed75070fadb0a6bca9318b2",
           "depends": [
-            "T01-E03-review-incomplete"
+            "T01-E04-review"
           ],
           "writes": [
-            "experiments/T01-E04",
-            "results/T01-E04",
-            "evidence/T01-E04-review.md"
+            "experiments/T01-E05",
+            "results/T01-E05",
+            "evidence/T01-E05*"
           ],
           "cpu_job_cap_min": 2
         },
         {
           "id": "B",
-          "task": "T01-F01-preregistration",
-          "status": "screen_complete",
+          "task": "T01-F01-implementation",
+          "status": "preregistered",
           "base": "7449bdcd1332633977861c667177000394ddcb4b",
           "depends": [
             "T01-C01-review",
@@ -435,14 +440,15 @@
           ],
           "writes": [
             "experiments/T01-F01",
+            "results/T01-F01",
             "evidence/T01-F01*"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 5
         },
         {
           "id": "C",
-          "task": "T02-A01-preregistration",
-          "status": "screen_complete",
+          "task": "T02-A01-implementation",
+          "status": "preregistered",
           "base": "7449bdcd1332633977861c667177000394ddcb4b",
           "depends": [
             "G07-A01-review",
@@ -451,9 +457,10 @@
           ],
           "writes": [
             "experiments/T02-A01",
+            "results/T02-A01",
             "evidence/T02-A01*"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         }
       ],
       "join": {
@@ -464,6 +471,12 @@
           "C provisional description compatibility",
           "joint mechanics/physiology/regression/viability audit"
         ]
+      },
+      "batch_budget": {
+        "aggregate_job_cap_min": 10,
+        "simultaneous_jobs_max": 3,
+        "active_jobs": 0,
+        "condition": "one thread separate free public runners; no benchmark contention; B/C preflight before activation"
       }
     }
   },
@@ -1863,10 +1876,27 @@
       "C6": false,
       "C7": null
     },
-    "archive_recovery_pending": true
+    "archive_recovery_pending": false
   },
   "t01_e04": {
-    "status": "awaiting_ci",
-    "protocol": "experiments/T01-E04/protocol.md"
+    "status": "accepted_diagnostic",
+    "run": 47320693189,
+    "job": 144999123979,
+    "head": "c137d51d361a654faed75070fadb0a6bca9318b2",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true
+    },
+    "elapsed_s": 1.9,
+    "maxrss_KiB": 141036,
+    "partial_sha256": "5824d6616ed8fe5acdde8e18b0618ea92cb24c56e2158f05581207bc5592ff9b",
+    "difference_count": 8,
+    "complete_rows": 27
+  },
+  "t01_e05": {
+    "status": "preregistered",
+    "protocol": "experiments/T01-E05/protocol.md"
   }
 }

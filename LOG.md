@@ -795,3 +795,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-04 D005 approved. E03 CI47196645363 regression failed recurring C01 archive mismatch plus guard timing parse; contrast aborted before native execution on corrupted prior archive. Exact omitted fragment located, replacement separate, raw C01 and evaluator verdicts preserved; E04 offline diagnostic preregistered/activated, not yet verified. B/C independent source screens completed; next preregistration. Parent 7449bdcd1332633977861c667177000394ddcb4b.
+
+
+- 2026-12-04 E04 CI47320693189/job144999123979 4/4, 1.90s/141036KiB; E01 partial exact reconstruction (27 rows), 2 numerical/6 digest differences in C01; cause unknown, E03 negative retained. A E05/B F01/C T02-A01 isolated preregistrations frozen; aggregate 10 runner-min cap, no new native execution. Parent c137d51d361a654faed75070fadb0a6bca9318b2.

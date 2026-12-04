@@ -1,0 +1,176 @@
+{
+  "complete_rows": [
+    [
+      "nominal-local",
+      0.001
+    ],
+    [
+      "nominal-local",
+      0.0005
+    ],
+    [
+      "nominal-scheduled",
+      0.001
+    ],
+    [
+      "nominal-scheduled",
+      0.0005
+    ],
+    [
+      "nominal-off",
+      0.001
+    ],
+    [
+      "nominal-off",
+      0.0005
+    ],
+    [
+      "slow-local",
+      0.001
+    ],
+    [
+      "slow-local",
+      0.0005
+    ],
+    [
+      "slow-scheduled",
+      0.001
+    ],
+    [
+      "slow-scheduled",
+      0.0005
+    ],
+    [
+      "fast-local",
+      0.001
+    ],
+    [
+      "fast-local",
+      0.0005
+    ],
+    [
+      "fast-scheduled",
+      0.001
+    ],
+    [
+      "fast-scheduled",
+      0.0005
+    ],
+    [
+      "fast-off",
+      0.001
+    ],
+    [
+      "fast-off",
+      0.0005
+    ],
+    [
+      "scarce-local",
+      0.001
+    ],
+    [
+      "scarce-local",
+      0.0005
+    ],
+    [
+      "scarce-scheduled",
+      0.001
+    ],
+    [
+      "scarce-scheduled",
+      0.0005
+    ],
+    [
+      "dry-local",
+      0.001
+    ],
+    [
+      "dry-local",
+      0.0005
+    ],
+    [
+      "empty-local",
+      0.001
+    ],
+    [
+      "empty-local",
+      0.0005
+    ],
+    [
+      "low-load-local",
+      0.001
+    ],
+    [
+      "low-load-local",
+      0.0005
+    ],
+    [
+      "tough-local",
+      0.001
+    ]
+  ],
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+  },
+  "current_c01_sha256": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+  "diff": {
+    "byte_equal": false,
+    "count": 8,
+    "paths": {
+      "baseline/records/[]": {
+        "case": [
+          "approach",
+          0.001
+        ],
+        "classification": "digest",
+        "count": 2,
+        "first_a": "5f17d9829d63906b079367af12fe4f1121990ffbd179264c47e3a411a87cd3e5",
+        "first_b": "ddbfd5f552e6bede6b02dd6c44c75e12f7b1b3ab4fde29e59ffb9f6d6466e7b6",
+        "kind": "value"
+      },
+      "baseline/rounds/[]/events/[]/geometry/relative_speed/AP": {
+        "case": [
+          "approach",
+          0.001
+        ],
+        "classification": "numeric",
+        "count": 2,
+        "first_a": 0.040703925014340746,
+        "first_b": 0.04070392501434075,
+        "kind": "value"
+      },
+      "baseline_digest": {
+        "case": [
+          "approach",
+          0.001
+        ],
+        "classification": "digest",
+        "count": 2,
+        "first_a": "12e2207362b23e834c85aa45e2f4a9db8fedcf494191110a8a7306b34318a052",
+        "first_b": "c95f8c27f2dc19ce1083bd94343d37ff587f5c8d2a4c52361d438a8ca700aebd",
+        "kind": "value"
+      },
+      "restored_digest": {
+        "case": [
+          "approach",
+          0.001
+        ],
+        "classification": "digest",
+        "count": 2,
+        "first_a": "12e2207362b23e834c85aa45e2f4a9db8fedcf494191110a8a7306b34318a052",
+        "first_b": "c95f8c27f2dc19ce1083bd94343d37ff587f5c8d2a4c52361d438a8ca700aebd",
+        "kind": "value"
+      }
+    },
+    "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "sha_b": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577"
+  },
+  "historical_c01_sha256": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+  "incomplete_row_indices": [],
+  "partial_sha256": "5824d6616ed8fe5acdde8e18b0618ea92cb24c56e2158f05581207bc5592ff9b",
+  "pass_all": true,
+  "reverse_count": 8
+}

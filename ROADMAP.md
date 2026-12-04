@@ -249,3 +249,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [D005](decisions/D005.md): selective parallel DAG, three workstreams. A [E03 review](evidence/T01-E03-review.md) -> [E04 offline diagnostic](experiments/T01-E04/protocol.md) -> regression/contrast disposition; B [T01-F screen](evidence/T01-F-parallel-screen.md) -> isolated preregistration/transfer; C [T02 screen](evidence/T02-parallel-screen.md) -> isolated provisional generator compatibility. B/C may advance on frozen accepted baseline; combined T.01 audit and final T.02 acceptance await dependencies. GT unchanged.
+
+
+[E04 diagnostic review](evidence/T01-E04-review.md): 4/4, reconstructed partial archive exactly; historical numeric/digest difference localized but causal proof pending. [E05](experiments/T01-E05/protocol.md) indexed diagnostic; [F01](experiments/T01-F01/protocol.md) independent isolated perception/actuation; [T02-A01](experiments/T02-A01/protocol.md) independent provisional description intersection. All three preregistered, implementation/preflight next. Aggregate budget 10 runner-min, max three separate one-thread free runners; T.01 joint gate and final T.02 acceptance unchanged.
