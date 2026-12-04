@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-joint-screen",
+  "current_task": "T01-E08a-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -388,7 +388,10 @@
     "T01-E08-implementation",
     "T01-E08-run",
     "T01-E08-review",
-    "T01-E07a-archive-integrity"
+    "T01-E07a-archive-integrity",
+    "T01-joint-screen",
+    "T01-E08a-preregistration",
+    "T01-E08a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -424,17 +427,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-joint-screen",
-    "plan": "evidence/T01-E08-review.md",
-    "deliverable": "Verify E08 stored archive and screen composition of frozen fracture, growth/remodel, perception/actuation and viability mechanisms",
-    "acceptance": "Prerequisite evidence verified, explicit compatibility limits and bounded joint contrast; no shared runtime change before preregistration",
-    "on_acceptance": "T01-joint-preregistration"
+    "task": "T01-E08a-run",
+    "plan": "experiments/T01-E08a/protocol.md",
+    "deliverable": "Verify complete E08 archive and exact original evaluator verdict; then preregister J01",
+    "acceptance": "Exact archive SHA and full 28-row completeness, exact evaluator verdict, caps; no new native claim",
+    "on_acceptance": "T01-J01-preregistration"
   },
   "last_change": {
-    "task": "T01-E08-review",
-    "parent_commit": "0f706c16da7749212b04ccdf569de60f8228252b",
+    "task": "T01-joint-screen/E08a-dispatch",
+    "parent_commit": "d5786efe25b53e47eb4e90737c01ebb4eb068060",
     "log": "LOG.md",
-    "note": "E08 all 7 original criteria pass; B joint screen eligible, stored raw integrity pending; C waiting"
+    "note": "Static compatibility screen completed; archive integrity verifier activated; J01 waits integrity"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -445,31 +448,32 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E08-archive-integrity",
-          "status": "ready",
-          "base": "0f706c16da7749212b04ccdf569de60f8228252b",
+          "task": "T01-E08a-run",
+          "status": "awaiting_ci",
+          "base": "d5786efe25b53e47eb4e90737c01ebb4eb068060",
           "depends": [
             "T01-E08-review"
           ],
           "writes": [
-            "results/T01-E08/manifest.json",
-            "evidence/T01-E08*"
+            "experiments/T01-E08a",
+            "results/T01-E08a",
+            "evidence/T01-E08a*"
           ],
           "cpu_job_cap_min": 2
         },
         {
           "id": "B",
-          "task": "T01-joint-screen",
-          "status": "ready",
-          "base": "0f706c16da7749212b04ccdf569de60f8228252b",
+          "task": "T01-J01-preregistration",
+          "status": "screen_complete_waiting_archive",
+          "base": "d5786efe25b53e47eb4e90737c01ebb4eb068060",
           "depends": [
             "T01-F01-review",
             "T01-E08-review",
-            "T01-E08-archive-integrity before joint execution"
+            "T01-E08a-run"
           ],
           "writes": [
             "evidence/T01-joint-screen.md",
-            "experiments/T01-J*"
+            "experiments/T01-J01"
           ],
           "cpu_job_cap_min": 0
         },
@@ -501,7 +505,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 2,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
+        "active_jobs": 1,
         "condition": "offline E08 integrity check, joint static screen independent; no physical joint test until preregistered"
       }
     }
@@ -2136,5 +2140,9 @@
       "results/T01-E08/raw-52.gz.b64"
     ],
     "archive_verified": false
+  },
+  "t01_e08a": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-E08a/protocol.md"
   }
 }

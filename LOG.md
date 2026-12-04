@@ -824,3 +824,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-04 E08 implemented and activated: strict E01 recovered archive and E07a copy hash precheck, exact original source comparison, GNU time -q, original drivers/evaluators/guard unchanged. D004 caps retained. Parent 1aea7b9940fbbc5d35960e58316c576758dfeb8a.
 
 - 2026-12-04 E08 CI47392077180/jobs145247809225/145249401749 all C1-C7 true, exact C01/D01 regression, 28+28 exact replay, 36.40/36.51s original cap passes, peak85428KiB, evaluator2.27s; E01/E07a archive checks exact. Full E08 raw copied in 53 files, SHA check pending. B joint screen eligible, C waits T.01. Parent 0f706c16da7749212b04ccdf569de60f8228252b.
+
+- 2026-12-04 joint static compatibility screen complete (ownership/group mismatch, conflicting satellite keys, continuous energy ledger, active-force and checkpoint restrictions); first J01 restricted joint contrast preferred. E08a stdlib exact archive verification and unchanged evaluator activated, <=2min free job. C waits joint gate. Parent d5786efe25b53e47eb4e90737c01ebb4eb068060.

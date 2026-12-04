@@ -273,3 +273,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E08 review](evidence/T01-E08-review.md): original native fracture/repair accepted 7/7 including original runtime cap and exact replay/regression. E08 copy verification and joint compatibility screen next; no shared edit, T.01/GT open; C waits joint T.01.
+
+
+[Joint screen](evidence/T01-joint-screen.md): composition conflicts identified; J01 scoped fracture+paid actuation+physiology contrast preferred, before subsequent growth/remodeling/viability audit. [E08a](experiments/T01-E08a/protocol.md) stored archive verifier activated. C waits joint T.01.
