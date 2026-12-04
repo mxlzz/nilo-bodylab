@@ -255,3 +255,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E05 review](evidence/T01-E05-review.md): indexed diagnostic accepted, both values one ULP, E06 deterministic norm screen next; E03 still incomplete. [T02-A01 review](evidence/T02-A01-review.md): provisional intersection accepted, static capability-gap analysis next. F01 implementation still pending. No shared runtime edit or joint gate closure.
+
+
+[F01 isolated review](evidence/T01-F01-review.md): 7/7, exact historical guard on this host; no concurrent physiology/repair. [E06 screen](evidence/T01-E06-screen.md): deterministic norm alternatives, preregistration next. [T02 gap analysis](evidence/T02-gap-analysis.md): full T.02 waits joint T.01; B waits fracture evidence/disposition, C waits joint acceptance. Stored F01/T02 raw copy verification required before gate. D005 batch completed, GT unchanged.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E06-screen",
+  "current_task": "T01-E06-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -365,7 +365,11 @@
     "T01-E05-review",
     "T02-A01-run",
     "T02-A01-review",
-    "T01-F01-implementation"
+    "T01-F01-implementation",
+    "T01-F01-run",
+    "T01-F01-review",
+    "T01-E06-screen",
+    "T02-gap-analysis"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -401,16 +405,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E06-screen",
-    "deliverable": "Screen deterministic norm witness and preregister native comparison; implement F01; C provisional contract gap analysis",
-    "acceptance": "No relaxed historical gate; isolated B and C only; preserve all negatives",
-    "on_acceptance": "T01-E06-preregistration"
+    "task": "T01-E06-preregistration",
+    "plan": "evidence/T01-E06-screen.md",
+    "deliverable": "Preregister deterministic numeric witness, verify stored F01 and T02 archives before joint gate; B/C wait for A-dependent convergence",
+    "acceptance": "No retrospective change; original E03 failure preserved; joint validation only after disposition",
+    "on_acceptance": "T01-E06-implementation"
   },
   "last_change": {
-    "task": "T01-F01-implementation",
-    "parent_commit": "850b8704fe8fc0d4ef8a79ab93cf97f8d696b12a",
+    "task": "D005-batch-review",
+    "parent_commit": "14f7985710f1ac4babac537f4f0a27816b3bf28c",
     "log": "LOG.md",
-    "note": "isolated sensor/actuator implementation and bounded CI activated"
+    "note": "F01 isolated accepted; E06 screen and C gap analysis complete; joint dependencies explicitly waiting"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -421,11 +426,12 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E06-screen",
-          "status": "ready",
-          "base": "c137d51d361a654faed75070fadb0a6bca9318b2",
+          "task": "T01-E06-preregistration",
+          "status": "screen_complete",
+          "base": "14f7985710f1ac4babac537f4f0a27816b3bf28c",
           "depends": [
-            "T01-E05-review"
+            "T01-E05-review",
+            "T01-E06-screen"
           ],
           "writes": [
             "experiments/T01-E06",
@@ -436,28 +442,29 @@
         },
         {
           "id": "B",
-          "task": "T01-F01-run",
-          "status": "awaiting_ci",
+          "task": "T01-joint-validation",
+          "status": "waiting_dependency",
           "base": "7449bdcd1332633977861c667177000394ddcb4b",
           "depends": [
-            "T01-C01-review",
-            "T01-D03-review",
-            "D05-A01-review"
+            "T01-F01-review",
+            "A fracture evidence or explicit disposition"
           ],
           "writes": [
             "experiments/T01-F01",
             "results/T01-F01",
             "evidence/T01-F01*"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 0
         },
         {
           "id": "C",
-          "task": "T02-gap-analysis",
-          "status": "ready",
+          "task": "T02-full-contract-preregistration",
+          "status": "waiting_dependency",
           "base": "7449bdcd1332633977861c667177000394ddcb4b",
           "depends": [
-            "T02-A01-review"
+            "T02-A01-review",
+            "T02-gap-analysis",
+            "T01-joint-validation"
           ],
           "writes": [
             "evidence/T02-gap-analysis.md"
@@ -477,7 +484,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 10,
         "simultaneous_jobs_max": 3,
-        "active_jobs": 1,
+        "active_jobs": 0,
         "condition": "one thread separate free public runners; no benchmark contention; B/C preflight before activation"
       }
     }
@@ -1938,5 +1945,37 @@
       0.11
     ],
     "maxrss_KiB": 61292
+  },
+  "t01_f01": {
+    "status": "accepted_isolated",
+    "run": 47327622513,
+    "job": 145022741283,
+    "head": "14f7985710f1ac4babac537f4f0a27816b3bf28c",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "raw_sha256": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+    "raw_files": [
+      "results/T01-F01/raw-00.gz.b64",
+      "results/T01-F01/raw-01.gz.b64",
+      "results/T01-F01/raw-02.gz.b64",
+      "results/T01-F01/raw-03.gz.b64",
+      "results/T01-F01/raw-04.gz.b64",
+      "results/T01-F01/raw-05.gz.b64",
+      "results/T01-F01/raw-06.gz.b64",
+      "results/T01-F01/raw-07.gz.b64"
+    ],
+    "elapsed_s": [
+      2.43,
+      2.41
+    ],
+    "maxrss_KiB": 65268,
+    "historical_exact": true
   }
 }

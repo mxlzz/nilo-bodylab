@@ -1,0 +1,68 @@
+{
+  "run": 47327622513,
+  "job": 145022741283,
+  "head": "14f7985710f1ac4babac537f4f0a27816b3bf28c",
+  "raw_sha256": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+  "replay_sha256": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+  "raw_files": [
+    "results/T01-F01/raw-00.gz.b64",
+    "results/T01-F01/raw-01.gz.b64",
+    "results/T01-F01/raw-02.gz.b64",
+    "results/T01-F01/raw-03.gz.b64",
+    "results/T01-F01/raw-04.gz.b64",
+    "results/T01-F01/raw-05.gz.b64",
+    "results/T01-F01/raw-06.gz.b64",
+    "results/T01-F01/raw-07.gz.b64"
+  ],
+  "raw_chunks": 92,
+  "base64_chars": 747000,
+  "original_regression": {
+    "archive": "results/T01-C01/manifest.json",
+    "sha256": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+    "all_four_exact": true
+  },
+  "timing": {
+    "main": [
+      2.43,
+      65268
+    ],
+    "replay": [
+      2.41,
+      65156
+    ],
+    "original": [
+      4.74,
+      66240
+    ],
+    "original_replay": [
+      4.69,
+      66508
+    ],
+    "subclass": [
+      4.66,
+      66200
+    ],
+    "subclass_replay": [
+      4.71,
+      65876
+    ],
+    "original_evaluator": [
+      0.05,
+      27008
+    ],
+    "subclass_evaluator": [
+      0.05,
+      27052
+    ],
+    "evaluator": [
+      0.42,
+      87088
+    ]
+  },
+  "cpu": [
+    "2026-12-04T11:42:35.9268953Z Python 3.12.3",
+    "2026-12-04T11:42:43.7486898Z Model name:                              AMD EPYC 9V74 80-Core Processor",
+    "2026-12-04T11:42:43.7496935Z Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  ],
+  "archive_reconstruction": "copied all log chunks with lengths verified; decompressed SHA needs independent reconstruction before subsequent gate"
+}
