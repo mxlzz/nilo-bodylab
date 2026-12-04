@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. A E06 accepted cross-CPU witness; E07 isolated full C01 contrast implemented, dual-runner CI activated (8 free runner-min cap), results pending. B/C archives independently verified; joint T.01 and final T.02 dependency-waiting. E03 original negative retained, no shared runtime changes or fracture acceptance.
+Stage VI / GT open. E06 5/5 cross-CPU numerical witness and B/C raw archive integrity accepted. E07 failed in setup inventory before native run; preserved. E07a clean-tree correction, identical physical protocol and evaluator, dual free CI activated (8 runner-min cap). No new physical result or shared runtime edit. E03 failure retained; joint T.01 and final T.02 dependency-waiting.

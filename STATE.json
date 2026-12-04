@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E07-run",
+  "current_task": "T01-E07a-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -377,7 +377,11 @@
     "F01-archive-integrity",
     "T02-A01-archive-integrity",
     "T01-E07-preregistration",
-    "T01-E07-implementation"
+    "T01-E07-implementation",
+    "T01-E07-run-incomplete",
+    "T01-E07-review-incomplete",
+    "T01-E07a-preregistration",
+    "T01-E07a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -413,17 +417,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E07-run",
-    "plan": "experiments/T01-E07/protocol.md",
-    "deliverable": "Verify original and candidate C01 raw, provenance translation and dual-host coverage; preserve negatives",
-    "acceptance": "C1-C6 as preregistered; no historical or shared runtime edits",
-    "on_acceptance": "T01-E07-review"
+    "task": "T01-E07a-run",
+    "plan": "experiments/T01-E07a/protocol.md",
+    "deliverable": "Verify unchanged full C01 norm contrast from two clean tracked trees",
+    "acceptance": "Frozen E07 C1-C6; preserve setup failure and scientific negatives; B/C still wait",
+    "on_acceptance": "T01-E07a-review"
   },
   "last_change": {
-    "task": "T01-E07-implementation",
-    "parent_commit": "27482a8dddf747006dc2b89da44b0cfc7a8a601c",
+    "task": "T01-E07a-dispatch",
+    "parent_commit": "e693373d98167154af2097750960fe87d4089656",
     "log": "LOG.md",
-    "note": "Isolated norm-only patch, unchanged native evaluator and exact provenance checker implemented; bounded CI triggered"
+    "note": "E07 setup failure preserved, clean-tree correction only; E07a CI activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -434,16 +438,17 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E07-run",
+          "task": "T01-E07a-run",
           "status": "awaiting_ci",
-          "base": "627ce2d4bae832dd7c72ed7727b095513fe82c98",
+          "base": "e693373d98167154af2097750960fe87d4089656",
           "depends": [
-            "T01-E06-review"
+            "T01-E06-review",
+            "T01-E07-review-incomplete"
           ],
           "writes": [
-            "experiments/T01-E07",
-            "results/T01-E07",
-            "evidence/T01-E07*"
+            "experiments/T01-E07a",
+            "results/T01-E07a",
+            "evidence/T01-E07a*"
           ],
           "cpu_job_cap_min": 8
         },
@@ -492,7 +497,7 @@
         "aggregate_job_cap_min": 8,
         "simultaneous_jobs_max": 2,
         "active_jobs": 2,
-        "condition": "two separate free single-thread jobs, no dependent native work"
+        "condition": "setup-only corrected repeat; two separate free single-thread runners"
       }
     }
   },
@@ -2013,7 +2018,18 @@
     ]
   },
   "t01_e07": {
+    "status": "setup_failed",
+    "run": 47390756184,
+    "jobs": [
+      145243143195,
+      145243143967
+    ],
+    "head": "e693373d98167154af2097750960fe87d4089656",
+    "native_started": false,
+    "reason": "source inventory includes untracked wheelhouse in baseline checkout; key assertion failed"
+  },
+  "t01_e07a": {
     "status": "awaiting_ci",
-    "protocol": "experiments/T01-E07/protocol.md"
+    "protocol": "experiments/T01-E07a/protocol.md"
   }
 }

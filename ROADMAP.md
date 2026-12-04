@@ -264,3 +264,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E06 review](evidence/T01-E06-review.md): cross-CPU norm discrepancy reproduced on identical inputs; hypot selected by reference accuracy. B/C archive SHA checks passed. [E07](experiments/T01-E07/protocol.md) full isolated C01 contrast next; all original tolerances and historical evidence retained. T.01/T.02 remain open.
+
+
+[E07 setup failure](evidence/T01-E07-review-incomplete.md) preserved; [E07a](experiments/T01-E07a/protocol.md) two clean checkout trees, unchanged criteria and source intervention, native CI next. No scientific observation yet.
