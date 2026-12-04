@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E08-implementation",
+  "current_task": "T01-E08-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -384,7 +384,8 @@
     "T01-E07a-implementation",
     "T01-E07a-run",
     "T01-E07a-review",
-    "T01-E08-preregistration"
+    "T01-E08-preregistration",
+    "T01-E08-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -420,17 +421,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E08-implementation",
+    "task": "T01-E08-run",
     "plan": "experiments/T01-E08/protocol.md",
-    "deliverable": "Correct E03 archive and time harness only; repeat unchanged fracture contrast and strict regression",
-    "acceptance": "Original C1-C6 and exact replay, extended cap and original C7 separate",
-    "on_acceptance": "T01-E08-run"
+    "deliverable": "Verify exact original regression and complete 28+28 fracture run, report original C7 separately",
+    "acceptance": "Original C1-C6 plus exact replay and 180s cap, no threshold changes",
+    "on_acceptance": "T01-E08-review"
   },
   "last_change": {
-    "task": "T01-E07a-review",
-    "parent_commit": "a1d638d9df92c7f5994407d6ee8daadc608bb8d6",
+    "task": "T01-E08-implementation",
+    "parent_commit": "1aea7b9940fbbc5d35960e58316c576758dfeb8a",
     "log": "LOG.md",
-    "note": "Local exact equivalence, cross-model coverage incomplete; E08 corrected unchanged original fracture preregistered"
+    "note": "Recovered archive precheck, frozen original source diff, quiet GNU time and exact original evaluator; bounded CI activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -441,8 +442,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E08-implementation",
-          "status": "preregistered",
+          "task": "T01-E08-run",
+          "status": "awaiting_ci",
           "base": "a1d638d9df92c7f5994407d6ee8daadc608bb8d6",
           "depends": [
             "T01-E04-review",
@@ -500,7 +501,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 14,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 0,
+        "active_jobs": 1,
         "condition": "D004 unchanged original E03 retry; 4min regression and 10min contrast, one thread, no paid resources"
       }
     }
@@ -2060,7 +2061,7 @@
     ]
   },
   "t01_e08": {
-    "status": "preregistered",
+    "status": "awaiting_ci",
     "protocol": "experiments/T01-E08/protocol.md"
   }
 }
