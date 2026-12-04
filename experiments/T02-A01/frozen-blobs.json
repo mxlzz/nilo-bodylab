@@ -1,0 +1,11 @@
+{
+  "T01-C01/runtime.py": "6973655ac804224d338e35dd577dcc568da3768f",
+  "T01-C01/config.json": "d2bacc225f6b4f12664870a605684a21e8a7e8a7",
+  "T01-C01/evaluate.py": "51399a390489ecf9f084065c5c5f16439e68a828",
+  "V01-A01a/run.py": "691d1d29458305e936a53ddb07e6d571c5ef7020",
+  "G07-A01/compiler.py": "0d0a502768775b5d2cedd484a1f3ea249ad119f6",
+  "T01-C01/run.py": "1e972731ddb9501c7000ada7bd4276dd1518975b",
+  "D01-A01/run.py": "edae1b6394737ba12f9a6f62a060f563658427d2",
+  "V01-A01a/controller.py": "eb0ad88aa42adc345f47a88e6992de8d2abe639f",
+  "U3-C01/requirements.txt": "dfd55d77039ffec5f748c041432f7a7850e300f0"
+}

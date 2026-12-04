@@ -359,7 +359,8 @@
     "T01-E05-preregistration",
     "T01-F01-preregistration",
     "T02-A01-preregistration",
-    "T01-E05-implementation"
+    "T01-E05-implementation",
+    "T02-A01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -402,10 +403,10 @@
     "on_acceptance": "T01-E05-review"
   },
   "last_change": {
-    "task": "T01-E05-implementation",
-    "parent_commit": "253274e9aa440125dab26e734eb2d551cb4213b6",
+    "task": "T02-A01-implementation",
+    "parent_commit": "c0b7d66ce9ef6d33e83eaa3ea4d7669a85b09c2d",
     "log": "LOG.md",
-    "note": "offline indexed diagnostic implemented and bounded CI activated"
+    "note": "strict isolated description adapter, frozen fixtures, separate evaluator and bounded CI activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -448,8 +449,8 @@
         },
         {
           "id": "C",
-          "task": "T02-A01-implementation",
-          "status": "preregistered",
+          "task": "T02-A01-run",
+          "status": "awaiting_ci",
           "base": "7449bdcd1332633977861c667177000394ddcb4b",
           "depends": [
             "G07-A01-review",
@@ -476,7 +477,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 10,
         "simultaneous_jobs_max": 3,
-        "active_jobs": 1,
+        "active_jobs": 2,
         "condition": "one thread separate free public runners; no benchmark contention; B/C preflight before activation"
       }
     }

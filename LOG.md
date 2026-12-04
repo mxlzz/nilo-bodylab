@@ -800,3 +800,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-04 E04 CI47320693189/job144999123979 4/4, 1.90s/141036KiB; E01 partial exact reconstruction (27 rows), 2 numerical/6 digest differences in C01; cause unknown, E03 negative retained. A E05/B F01/C T02-A01 isolated preregistrations frozen; aggregate 10 runner-min cap, no new native execution. Parent c137d51d361a654faed75070fadb0a6bca9318b2.
 
 - 2026-12-04 E05 indexed offline diagnostic implemented and bounded CI activated; full leaf paths, ULP/control checks, deterministic replay. No native result. B/C still preregistered. Parent 253274e9aa440125dab26e734eb2d551cb4213b6.
+
+- 2026-12-04 T02-A01 strict description adapter, frozen valid/permuted/invalid cases, native dual-compiler driver and separate scalar evaluator implemented; pinned CPU CI activated. Frozen dependency blob checks; no native result yet. Parent c0b7d66ce9ef6d33e83eaa3ea4d7669a85b09c2d.
