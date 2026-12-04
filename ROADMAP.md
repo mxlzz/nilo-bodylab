@@ -270,3 +270,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E07a review](evidence/T01-E07a-review.md): restricted local C01 equivalence, cross-model coverage incomplete. Defer optional numerical migration; [E08](experiments/T01-E08/protocol.md) original fracture repeat with recovered archive and corrected timing harness, original guard intact. B/C wait, GT open.
+
+
+[E08 review](evidence/T01-E08-review.md): original native fracture/repair accepted 7/7 including original runtime cap and exact replay/regression. E08 copy verification and joint compatibility screen next; no shared edit, T.01/GT open; C waits joint T.01.

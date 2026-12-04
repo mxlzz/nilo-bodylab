@@ -1,0 +1,346 @@
+{
+  "run": 47392077180,
+  "head": "0f706c16da7749212b04ccdf569de60f8228252b",
+  "regression": {
+    "job": 145247809225,
+    "cpu": "Intel Xeon Platinum 8573C",
+    "verdict": {
+      "criteria": {
+        "c": true,
+        "d": true
+      },
+      "details": {
+        "c": {
+          "archive": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "archive_integrity": true,
+          "caps": true,
+          "criteria": {
+            "original": {
+              "C1": true,
+              "C2": true,
+              "C3": true,
+              "C4": true,
+              "C5": true,
+              "C6": true,
+              "C7": true
+            },
+            "subclass": {
+              "C1": true,
+              "C2": true,
+              "C3": true,
+              "C4": true,
+              "C5": true,
+              "C6": true,
+              "C7": true
+            }
+          },
+          "eval_caps": true,
+          "hashes": {
+            "c-original": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+            "c-original-replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+            "c-subclass": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+            "c-subclass-replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+          }
+        },
+        "d": {
+          "archive": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+          "archive_integrity": true,
+          "caps": true,
+          "criteria": {
+            "original": {
+              "C1": true,
+              "C2": true,
+              "C3": true,
+              "C4": true,
+              "C5": true,
+              "C6": true,
+              "C7": true
+            },
+            "subclass": {
+              "C1": true,
+              "C2": true,
+              "C3": true,
+              "C4": true,
+              "C5": true,
+              "C6": true,
+              "C7": true
+            }
+          },
+          "eval_caps": true,
+          "hashes": {
+            "d-original": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+            "d-original-replay": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+            "d-subclass": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5",
+            "d-subclass-replay": "a89b5bf87e89b0e5753e9baf63cf9defec5aa2e493e921072c5f0f6787ff0fc5"
+          }
+        }
+      },
+      "pass_all": true
+    },
+    "timings": {
+      "c-original": [
+        5.45,
+        66460
+      ],
+      "d-original": [
+        28.54,
+        73512
+      ],
+      "c-original-replay": [
+        5.47,
+        66224
+      ],
+      "d-original-replay": [
+        28.57,
+        73376
+      ],
+      "c-subclass": [
+        5.6,
+        67220
+      ],
+      "d-subclass": [
+        28.89,
+        77452
+      ],
+      "c-subclass-replay": [
+        5.6,
+        67012
+      ],
+      "d-subclass-replay": [
+        28.47,
+        76236
+      ],
+      "REGRESSION_EVALUATOR": [
+        0.1,
+        38556
+      ]
+    }
+  },
+  "contrast": {
+    "job": 145249401749,
+    "cpu": "Intel Xeon 6975P-C",
+    "original_criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "extended": {
+      "complete_replay": true,
+      "evaluator_budget": true,
+      "extended_resource_budget": true,
+      "original_C7": true,
+      "original_all": true,
+      "raw_sha256": "8b45b8940946536f481f5f9117d2742a7a622b08f98e73f78e6612447e08655f",
+      "replay_sha256": "8b45b8940946536f481f5f9117d2742a7a622b08f98e73f78e6612447e08655f",
+      "restricted_acceptance": true,
+      "scientific_all": true,
+      "scientific_criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true
+      },
+      "timings_s_KiB": [
+        [
+          36.4,
+          85428
+        ],
+        [
+          36.51,
+          84248
+        ],
+        [
+          2.27,
+          45316
+        ]
+      ]
+    },
+    "raw_sha256": "8b45b8940946536f481f5f9117d2742a7a622b08f98e73f78e6612447e08655f",
+    "replay_sha256": "8b45b8940946536f481f5f9117d2742a7a622b08f98e73f78e6612447e08655f",
+    "raw_files": [
+      "results/T01-E08/raw-00.gz.b64",
+      "results/T01-E08/raw-01.gz.b64",
+      "results/T01-E08/raw-02.gz.b64",
+      "results/T01-E08/raw-03.gz.b64",
+      "results/T01-E08/raw-04.gz.b64",
+      "results/T01-E08/raw-05.gz.b64",
+      "results/T01-E08/raw-06.gz.b64",
+      "results/T01-E08/raw-07.gz.b64",
+      "results/T01-E08/raw-08.gz.b64",
+      "results/T01-E08/raw-09.gz.b64",
+      "results/T01-E08/raw-10.gz.b64",
+      "results/T01-E08/raw-11.gz.b64",
+      "results/T01-E08/raw-12.gz.b64",
+      "results/T01-E08/raw-13.gz.b64",
+      "results/T01-E08/raw-14.gz.b64",
+      "results/T01-E08/raw-15.gz.b64",
+      "results/T01-E08/raw-16.gz.b64",
+      "results/T01-E08/raw-17.gz.b64",
+      "results/T01-E08/raw-18.gz.b64",
+      "results/T01-E08/raw-19.gz.b64",
+      "results/T01-E08/raw-20.gz.b64",
+      "results/T01-E08/raw-21.gz.b64",
+      "results/T01-E08/raw-22.gz.b64",
+      "results/T01-E08/raw-23.gz.b64",
+      "results/T01-E08/raw-24.gz.b64",
+      "results/T01-E08/raw-25.gz.b64",
+      "results/T01-E08/raw-26.gz.b64",
+      "results/T01-E08/raw-27.gz.b64",
+      "results/T01-E08/raw-28.gz.b64",
+      "results/T01-E08/raw-29.gz.b64",
+      "results/T01-E08/raw-30.gz.b64",
+      "results/T01-E08/raw-31.gz.b64",
+      "results/T01-E08/raw-32.gz.b64",
+      "results/T01-E08/raw-33.gz.b64",
+      "results/T01-E08/raw-34.gz.b64",
+      "results/T01-E08/raw-35.gz.b64",
+      "results/T01-E08/raw-36.gz.b64",
+      "results/T01-E08/raw-37.gz.b64",
+      "results/T01-E08/raw-38.gz.b64",
+      "results/T01-E08/raw-39.gz.b64",
+      "results/T01-E08/raw-40.gz.b64",
+      "results/T01-E08/raw-41.gz.b64",
+      "results/T01-E08/raw-42.gz.b64",
+      "results/T01-E08/raw-43.gz.b64",
+      "results/T01-E08/raw-44.gz.b64",
+      "results/T01-E08/raw-45.gz.b64",
+      "results/T01-E08/raw-46.gz.b64",
+      "results/T01-E08/raw-47.gz.b64",
+      "results/T01-E08/raw-48.gz.b64",
+      "results/T01-E08/raw-49.gz.b64",
+      "results/T01-E08/raw-50.gz.b64",
+      "results/T01-E08/raw-51.gz.b64",
+      "results/T01-E08/raw-52.gz.b64"
+    ],
+    "chunks": 530,
+    "base64_chars": 4339484,
+    "archive_copy_verified": false
+  },
+  "archive_checks": {
+    "E01": {
+      "complete_cases": [
+        [
+          "nominal-local",
+          0.001
+        ],
+        [
+          "nominal-local",
+          0.0005
+        ],
+        [
+          "nominal-scheduled",
+          0.001
+        ],
+        [
+          "nominal-scheduled",
+          0.0005
+        ],
+        [
+          "nominal-off",
+          0.001
+        ],
+        [
+          "nominal-off",
+          0.0005
+        ],
+        [
+          "slow-local",
+          0.001
+        ],
+        [
+          "slow-local",
+          0.0005
+        ],
+        [
+          "slow-scheduled",
+          0.001
+        ],
+        [
+          "slow-scheduled",
+          0.0005
+        ],
+        [
+          "fast-local",
+          0.001
+        ],
+        [
+          "fast-local",
+          0.0005
+        ],
+        [
+          "fast-scheduled",
+          0.001
+        ],
+        [
+          "fast-scheduled",
+          0.0005
+        ],
+        [
+          "fast-off",
+          0.001
+        ],
+        [
+          "fast-off",
+          0.0005
+        ],
+        [
+          "scarce-local",
+          0.001
+        ],
+        [
+          "scarce-local",
+          0.0005
+        ],
+        [
+          "scarce-scheduled",
+          0.001
+        ],
+        [
+          "scarce-scheduled",
+          0.0005
+        ],
+        [
+          "dry-local",
+          0.001
+        ],
+        [
+          "dry-local",
+          0.0005
+        ],
+        [
+          "empty-local",
+          0.001
+        ],
+        [
+          "empty-local",
+          0.0005
+        ],
+        [
+          "low-load-local",
+          0.001
+        ],
+        [
+          "low-load-local",
+          0.0005
+        ],
+        [
+          "tough-local",
+          0.001
+        ]
+      ],
+      "rows": 27,
+      "sha256": "5824d6616ed8fe5acdde8e18b0618ea92cb24c56e2158f05581207bc5592ff9b"
+    },
+    "E07a": {
+      "rows": 12,
+      "sha256": "5d55f33ffc277a93d5f450a4a273d5d551814bd086f3a3c86c64cc957a82374e"
+    }
+  },
+  "seeds": []
+}

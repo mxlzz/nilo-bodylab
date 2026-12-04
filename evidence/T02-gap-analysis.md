@@ -7,3 +7,5 @@
 - Viability/persistence/coexistence: prior D08/D09/V03-V05 scoped evidence; require composed loss of automaintenance, multi-organism finite stock and checkpoint tests on consolidated runtime. No arbitrary death counter. No claim of final body or API.
 - Product: T.03 library, T.04 candidate, T.05 interfaces, T.06 package, T.07 GT follow full T.02, not concurrent substitute. No new implementation justified before T.01 convergence; C ready for conditional contract design only after joint gate. Avoid speculative final morphology or separate generator framework. X remains nonblocking.
 Disposition: static gap analysis complete, C provisional acceptance preserved; wait for T.01 joint validation before full T.02 preregistration. 
+
+2026-12-04 update: E08 original fracture/repair contrast 7/7 in restricted axial domain; joint validation now eligible for B screen after evidence checks. No final contract until joint T.01. Mutable owner/group/connector state distinct from immutable initial description; no universal capability claim.

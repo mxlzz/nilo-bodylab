@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E08-run",
+  "current_task": "T01-joint-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -385,7 +385,10 @@
     "T01-E07a-run",
     "T01-E07a-review",
     "T01-E08-preregistration",
-    "T01-E08-implementation"
+    "T01-E08-implementation",
+    "T01-E08-run",
+    "T01-E08-review",
+    "T01-E07a-archive-integrity"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -421,17 +424,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E08-run",
-    "plan": "experiments/T01-E08/protocol.md",
-    "deliverable": "Verify exact original regression and complete 28+28 fracture run, report original C7 separately",
-    "acceptance": "Original C1-C6 plus exact replay and 180s cap, no threshold changes",
-    "on_acceptance": "T01-E08-review"
+    "task": "T01-joint-screen",
+    "plan": "evidence/T01-E08-review.md",
+    "deliverable": "Verify E08 stored archive and screen composition of frozen fracture, growth/remodel, perception/actuation and viability mechanisms",
+    "acceptance": "Prerequisite evidence verified, explicit compatibility limits and bounded joint contrast; no shared runtime change before preregistration",
+    "on_acceptance": "T01-joint-preregistration"
   },
   "last_change": {
-    "task": "T01-E08-implementation",
-    "parent_commit": "1aea7b9940fbbc5d35960e58316c576758dfeb8a",
+    "task": "T01-E08-review",
+    "parent_commit": "0f706c16da7749212b04ccdf569de60f8228252b",
     "log": "LOG.md",
-    "note": "Recovered archive precheck, frozen original source diff, quiet GNU time and exact original evaluator; bounded CI activated"
+    "note": "E08 all 7 original criteria pass; B joint screen eligible, stored raw integrity pending; C waiting"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -442,34 +445,31 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E08-run",
-          "status": "awaiting_ci",
-          "base": "a1d638d9df92c7f5994407d6ee8daadc608bb8d6",
+          "task": "T01-E08-archive-integrity",
+          "status": "ready",
+          "base": "0f706c16da7749212b04ccdf569de60f8228252b",
           "depends": [
-            "T01-E04-review",
-            "T01-E06-review",
-            "T01-E07a-review"
+            "T01-E08-review"
           ],
           "writes": [
-            "experiments/T01-E08",
-            "results/T01-E08",
+            "results/T01-E08/manifest.json",
             "evidence/T01-E08*"
           ],
-          "cpu_job_cap_min": 14
+          "cpu_job_cap_min": 2
         },
         {
           "id": "B",
-          "task": "T01-joint-validation",
-          "status": "waiting_dependency",
-          "base": "7449bdcd1332633977861c667177000394ddcb4b",
+          "task": "T01-joint-screen",
+          "status": "ready",
+          "base": "0f706c16da7749212b04ccdf569de60f8228252b",
           "depends": [
             "T01-F01-review",
-            "A fracture evidence or explicit disposition"
+            "T01-E08-review",
+            "T01-E08-archive-integrity before joint execution"
           ],
           "writes": [
-            "experiments/T01-F01",
-            "results/T01-F01",
-            "evidence/T01-F01*"
+            "evidence/T01-joint-screen.md",
+            "experiments/T01-J*"
           ],
           "cpu_job_cap_min": 0
         },
@@ -499,10 +499,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 14,
-        "simultaneous_jobs_max": 2,
-        "active_jobs": 1,
-        "condition": "D004 unchanged original E03 retry; 4min regression and 10min contrast, one thread, no paid resources"
+        "aggregate_job_cap_min": 2,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 0,
+        "condition": "offline E08 integrity check, joint static screen independent; no physical joint test until preregistered"
       }
     }
   },
@@ -2058,10 +2058,83 @@
       "results/T01-E07a/candidate-00.gz.b64",
       "results/T01-E07a/candidate-01.gz.b64",
       "results/T01-E07a/candidate-02.gz.b64"
-    ]
+    ],
+    "archive_verified": true
   },
   "t01_e08": {
-    "status": "awaiting_ci",
-    "protocol": "experiments/T01-E08/protocol.md"
+    "status": "accepted_restricted_native_contrast",
+    "run": 47392077180,
+    "jobs": [
+      145247809225,
+      145249401749
+    ],
+    "head": "0f706c16da7749212b04ccdf569de60f8228252b",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "extended_acceptance": true,
+    "raw_sha256": "8b45b8940946536f481f5f9117d2742a7a622b08f98e73f78e6612447e08655f",
+    "raw_files": [
+      "results/T01-E08/raw-00.gz.b64",
+      "results/T01-E08/raw-01.gz.b64",
+      "results/T01-E08/raw-02.gz.b64",
+      "results/T01-E08/raw-03.gz.b64",
+      "results/T01-E08/raw-04.gz.b64",
+      "results/T01-E08/raw-05.gz.b64",
+      "results/T01-E08/raw-06.gz.b64",
+      "results/T01-E08/raw-07.gz.b64",
+      "results/T01-E08/raw-08.gz.b64",
+      "results/T01-E08/raw-09.gz.b64",
+      "results/T01-E08/raw-10.gz.b64",
+      "results/T01-E08/raw-11.gz.b64",
+      "results/T01-E08/raw-12.gz.b64",
+      "results/T01-E08/raw-13.gz.b64",
+      "results/T01-E08/raw-14.gz.b64",
+      "results/T01-E08/raw-15.gz.b64",
+      "results/T01-E08/raw-16.gz.b64",
+      "results/T01-E08/raw-17.gz.b64",
+      "results/T01-E08/raw-18.gz.b64",
+      "results/T01-E08/raw-19.gz.b64",
+      "results/T01-E08/raw-20.gz.b64",
+      "results/T01-E08/raw-21.gz.b64",
+      "results/T01-E08/raw-22.gz.b64",
+      "results/T01-E08/raw-23.gz.b64",
+      "results/T01-E08/raw-24.gz.b64",
+      "results/T01-E08/raw-25.gz.b64",
+      "results/T01-E08/raw-26.gz.b64",
+      "results/T01-E08/raw-27.gz.b64",
+      "results/T01-E08/raw-28.gz.b64",
+      "results/T01-E08/raw-29.gz.b64",
+      "results/T01-E08/raw-30.gz.b64",
+      "results/T01-E08/raw-31.gz.b64",
+      "results/T01-E08/raw-32.gz.b64",
+      "results/T01-E08/raw-33.gz.b64",
+      "results/T01-E08/raw-34.gz.b64",
+      "results/T01-E08/raw-35.gz.b64",
+      "results/T01-E08/raw-36.gz.b64",
+      "results/T01-E08/raw-37.gz.b64",
+      "results/T01-E08/raw-38.gz.b64",
+      "results/T01-E08/raw-39.gz.b64",
+      "results/T01-E08/raw-40.gz.b64",
+      "results/T01-E08/raw-41.gz.b64",
+      "results/T01-E08/raw-42.gz.b64",
+      "results/T01-E08/raw-43.gz.b64",
+      "results/T01-E08/raw-44.gz.b64",
+      "results/T01-E08/raw-45.gz.b64",
+      "results/T01-E08/raw-46.gz.b64",
+      "results/T01-E08/raw-47.gz.b64",
+      "results/T01-E08/raw-48.gz.b64",
+      "results/T01-E08/raw-49.gz.b64",
+      "results/T01-E08/raw-50.gz.b64",
+      "results/T01-E08/raw-51.gz.b64",
+      "results/T01-E08/raw-52.gz.b64"
+    ],
+    "archive_verified": false
   }
 }

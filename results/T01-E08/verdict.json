@@ -1,0 +1,928 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "raw_sha256": "8b45b8940946536f481f5f9117d2742a7a622b08f98e73f78e6612447e08655f",
+  "replay_sha256": "8b45b8940946536f481f5f9117d2742a7a622b08f98e73f78e6612447e08655f",
+  "summary": [
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ],
+        [
+          203,
+          "repair",
+          null
+        ]
+      ],
+      "force": 0.2733242322658462,
+      "id": "nominal-local",
+      "maxD": 7.771561172376096e-16,
+      "maxE": 0.00009474756526266226,
+      "maxu": 3.885780586188048e-16,
+      "paid": 1,
+      "u": 0.31971296318745157
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ],
+        [
+          406,
+          "repair",
+          null
+        ]
+      ],
+      "force": 0.27324359730505465,
+      "id": "nominal-local",
+      "maxD": 1.4432899320127035e-15,
+      "maxE": 0.000047346380964312373,
+      "maxu": 7.771561172376096e-16,
+      "paid": 1,
+      "u": 0.3195164264478073
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ],
+        [
+          206,
+          "repair",
+          null
+        ]
+      ],
+      "force": 0.26948278757365424,
+      "id": "nominal-scheduled",
+      "maxD": 7.771561172376096e-16,
+      "maxE": 0.00009429765967940151,
+      "maxu": 3.885780586188048e-16,
+      "paid": 1,
+      "u": 0.3209314027838638
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ],
+        [
+          412,
+          "repair",
+          null
+        ]
+      ],
+      "force": 0.2694032857774036,
+      "id": "nominal-scheduled",
+      "maxD": 1.4432899320127035e-15,
+      "maxE": 0.00004712175603207441,
+      "maxu": 7.216449660063518e-16,
+      "paid": 1,
+      "u": 0.32073594715962983
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ]
+      ],
+      "force": 0,
+      "id": "nominal-off",
+      "maxD": 2.3314683517128287e-15,
+      "maxE": 0.0000510549151583467,
+      "maxu": 3.3306690738754696e-16,
+      "paid": 0,
+      "u": 0.36069391713567983
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ]
+      ],
+      "force": 0,
+      "id": "nominal-off",
+      "maxD": 8.326672684688674e-15,
+      "maxE": 0.00002551992652403967,
+      "maxu": 6.661338147750939e-16,
+      "paid": 0,
+      "u": 0.3605877718492875
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          234,
+          "fracture",
+          null
+        ],
+        [
+          254,
+          "repair",
+          null
+        ]
+      ],
+      "force": 0.15380898982707114,
+      "id": "slow-local",
+      "maxD": 1.3322676295501878e-15,
+      "maxE": 0.000057517879206263334,
+      "maxu": 3.3306690738754696e-16,
+      "paid": 1,
+      "u": 0.25216168453601184
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          467,
+          "fracture",
+          null
+        ],
+        [
+          507,
+          "repair",
+          null
+        ]
+      ],
+      "force": 0.15437357856270184,
+      "id": "slow-local",
+      "maxD": 1.5543122344752192e-15,
+      "maxE": 0.00002876296916641541,
+      "maxu": 1.1657341758564144e-15,
+      "paid": 1,
+      "u": 0.2520878189232717
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          234,
+          "fracture",
+          null
+        ],
+        [
+          306,
+          "repair",
+          null
+        ]
+      ],
+      "force": 0.10027893223127204,
+      "id": "slow-scheduled",
+      "maxD": 2.220446049250313e-15,
+      "maxE": 0.00005126427754822277,
+      "maxu": 3.3306690738754696e-16,
+      "paid": 1,
+      "u": 0.2620443803182632
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          467,
+          "fracture",
+          null
+        ],
+        [
+          612,
+          "repair",
+          null
+        ]
+      ],
+      "force": 0.10031831931684199,
+      "id": "slow-scheduled",
+      "maxD": 3.1086244689504383e-15,
+      "maxE": 0.00002560765024231526,
+      "maxu": 1.1657341758564144e-15,
+      "paid": 1,
+      "u": 0.2621098838380708
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          90,
+          "fracture",
+          null
+        ],
+        [
+          110,
+          "repair",
+          null
+        ],
+        [
+          202,
+          "fracture",
+          null
+        ],
+        [
+          222,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "fast-local",
+      "maxD": 1.554312234475219e-14,
+      "maxE": 0.00021999550171897253,
+      "maxu": 1.1102230246251565e-15,
+      "paid": 1,
+      "u": 0.7613228882041023
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          179,
+          "fracture",
+          null
+        ],
+        [
+          219,
+          "repair",
+          null
+        ],
+        [
+          402,
+          "fracture",
+          null
+        ],
+        [
+          442,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "fast-local",
+      "maxD": 2.9531932455029164e-14,
+      "maxE": 0.00010943273839258971,
+      "maxu": 1.5543122344752192e-15,
+      "paid": 1,
+      "u": 0.7615319289577078
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          90,
+          "fracture",
+          null
+        ],
+        [
+          206,
+          "repair",
+          "reach"
+        ],
+        [
+          306,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "fast-scheduled",
+      "maxD": 1.4210854715202004e-14,
+      "maxE": 0.00011153434533853201,
+      "maxu": 3.3306690738754696e-16,
+      "paid": 0,
+      "u": 0.7808528497833211
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          179,
+          "fracture",
+          null
+        ],
+        [
+          412,
+          "repair",
+          "reach"
+        ],
+        [
+          612,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "fast-scheduled",
+      "maxD": 3.042011087472929e-14,
+      "maxE": 0.000055469833596832885,
+      "maxu": 1.5543122344752192e-15,
+      "paid": 0,
+      "u": 0.7809588130857694
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          90,
+          "fracture",
+          null
+        ]
+      ],
+      "force": 0,
+      "id": "fast-off",
+      "maxD": 1.4210854715202004e-14,
+      "maxE": 0.00011153434533853201,
+      "maxu": 3.3306690738754696e-16,
+      "paid": 0,
+      "u": 0.7808528497833211
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          179,
+          "fracture",
+          null
+        ]
+      ],
+      "force": 0,
+      "id": "fast-off",
+      "maxD": 3.042011087472929e-14,
+      "maxE": 0.000055469833596832885,
+      "maxu": 1.5543122344752192e-15,
+      "paid": 0,
+      "u": 0.7809588130857694
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 2,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          90,
+          "fracture",
+          null
+        ],
+        [
+          110,
+          "repair",
+          null
+        ],
+        [
+          202,
+          "fracture",
+          null
+        ],
+        [
+          222,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "scarce-local",
+      "maxD": 1.554312234475219e-14,
+      "maxE": 0.00021999550171897253,
+      "maxu": 1.1102230246251565e-15,
+      "paid": 1,
+      "u": 0.7613228882041023
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 2,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          179,
+          "fracture",
+          null
+        ],
+        [
+          219,
+          "repair",
+          null
+        ],
+        [
+          402,
+          "fracture",
+          null
+        ],
+        [
+          442,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "scarce-local",
+      "maxD": 2.9531932455029164e-14,
+      "maxE": 0.00010943273839258971,
+      "maxu": 1.5543122344752192e-15,
+      "paid": 1,
+      "u": 0.7615319289577078
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          90,
+          "fracture",
+          null
+        ],
+        [
+          206,
+          "repair",
+          "reach"
+        ],
+        [
+          306,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "scarce-scheduled",
+      "maxD": 1.4210854715202004e-14,
+      "maxE": 0.00011153434533853201,
+      "maxu": 3.3306690738754696e-16,
+      "paid": 0,
+      "u": 0.7808528497833211
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          179,
+          "fracture",
+          null
+        ],
+        [
+          412,
+          "repair",
+          "reach"
+        ],
+        [
+          612,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "scarce-scheduled",
+      "maxD": 3.042011087472929e-14,
+      "maxE": 0.000055469833596832885,
+      "maxu": 1.5543122344752192e-15,
+      "paid": 0,
+      "u": 0.7809588130857694
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ],
+        [
+          203,
+          "repair",
+          "precursor"
+        ],
+        [
+          292,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "dry-local",
+      "maxD": 2.3314683517128287e-15,
+      "maxE": 0.0000510549151583467,
+      "maxu": 3.3306690738754696e-16,
+      "paid": 0,
+      "u": 0.36069391713567983
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ],
+        [
+          406,
+          "repair",
+          "precursor"
+        ],
+        [
+          584,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "dry-local",
+      "maxD": 8.326672684688674e-15,
+      "maxE": 0.00002551992652403967,
+      "maxu": 6.661338147750939e-16,
+      "paid": 0,
+      "u": 0.3605877718492875
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 20,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ],
+        [
+          203,
+          "repair",
+          "reserve"
+        ],
+        [
+          292,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "empty-local",
+      "maxD": 2.3314683517128287e-15,
+      "maxE": 0.0000510549151583467,
+      "maxu": 3.3306690738754696e-16,
+      "paid": 0,
+      "u": 0.36069391713567983
+    },
+    {
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 20,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ],
+        [
+          406,
+          "repair",
+          "reserve"
+        ],
+        [
+          584,
+          "repair",
+          "reach"
+        ]
+      ],
+      "force": 0,
+      "id": "empty-local",
+      "maxD": 8.326672684688674e-15,
+      "maxE": 0.00002551992652403967,
+      "maxu": 6.661338147750939e-16,
+      "paid": 0,
+      "u": 0.3605877718492875
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [],
+      "force": 0.13560120837465517,
+      "id": "low-load-local",
+      "maxD": 1.3322676295501878e-15,
+      "maxE": 0.000004087488414491851,
+      "maxu": 1.672273430841642e-15,
+      "paid": 0,
+      "u": 0.055820884773458646
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [],
+      "force": 0.1356011153831509,
+      "id": "low-load-local",
+      "maxD": 1.1102230246251565e-15,
+      "maxE": 0.0000020424908358570443,
+      "maxu": 5.967448757360216e-16,
+      "paid": 0,
+      "u": 0.05577004954058279
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [],
+      "force": 0.5424048334986207,
+      "id": "tough-local",
+      "maxD": 7.771561172376096e-16,
+      "maxE": 0.00006539981463202227,
+      "maxu": 3.885780586188048e-16,
+      "paid": 0,
+      "u": 0.22328353909383536
+    },
+    {
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [],
+      "force": 0.5424044615326027,
+      "id": "tough-local",
+      "maxD": 1.7763568394002505e-15,
+      "maxE": 0.000032679853373858425,
+      "maxu": 1.3877787807814457e-15,
+      "paid": 0,
+      "u": 0.22308019816233193
+    }
+  ]
+}
