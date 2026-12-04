@@ -258,3 +258,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [F01 isolated review](evidence/T01-F01-review.md): 7/7, exact historical guard on this host; no concurrent physiology/repair. [E06 screen](evidence/T01-E06-screen.md): deterministic norm alternatives, preregistration next. [T02 gap analysis](evidence/T02-gap-analysis.md): full T.02 waits joint T.01; B waits fracture evidence/disposition, C waits joint acceptance. Stored F01/T02 raw copy verification required before gate. D005 batch completed, GT unchanged.
+
+
+[E06 preregistration](experiments/T01-E06/protocol.md): numerical witness with bounded dual-runner coverage and B/C archive verification; no shared edit, joint gates unchanged.

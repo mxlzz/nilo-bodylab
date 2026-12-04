@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. A E05 accepted 5/5 (both speed changes 1 ULP), E06 norm alternatives screened; preregistration next; E03 negative retained and native fracture unresolved. B F01 isolated transfer accepted 7/7, 26+26 exact replay, C01 historical guard exact on this host; joint T.01 waits A disposition. C T02-A01 provisional intersection accepted 7/7, 8 valid/17 rejected, static capability gap analysis completed; full T.02 waits joint T.01. Stored F01 and T02 raw copy SHA verification pending before joint gate. No shared runtime changes, no jobs pending; no final product claim. All three isolated units of D005 initial batch completed within caps.
+Stage VI / GT open. A E06 frozen-input norm witness preregistered (two free runner jobs max, 6 runner-min); implementation next. B/C independent stored archive checks bundled; B joint T.01 and C full T.02 still dependency-waiting. E03 failure retained; no fracture acceptance or shared runtime edit.

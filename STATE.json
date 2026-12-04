@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E06-preregistration",
+  "current_task": "T01-E06-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -369,7 +369,8 @@
     "T01-F01-run",
     "T01-F01-review",
     "T01-E06-screen",
-    "T02-gap-analysis"
+    "T02-gap-analysis",
+    "T01-E06-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -405,17 +406,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E06-preregistration",
-    "plan": "evidence/T01-E06-screen.md",
-    "deliverable": "Preregister deterministic numeric witness, verify stored F01 and T02 archives before joint gate; B/C wait for A-dependent convergence",
-    "acceptance": "No retrospective change; original E03 failure preserved; joint validation only after disposition",
-    "on_acceptance": "T01-E06-implementation"
+    "task": "T01-E06-implementation",
+    "plan": "experiments/T01-E06/protocol.md",
+    "deliverable": "Implement frozen-input numerical witness and independent B/C archive checks",
+    "acceptance": "C1-C5 as preregistered; distinct CPU coverage reported; no historical criterion change",
+    "on_acceptance": "T01-E06-run"
   },
   "last_change": {
-    "task": "D005-batch-review",
-    "parent_commit": "14f7985710f1ac4babac537f4f0a27816b3bf28c",
+    "task": "T01-E06-preregistration",
+    "parent_commit": "c38f02ca9c4e0050d3899a117754a69d6e79b769",
     "log": "LOG.md",
-    "note": "F01 isolated accepted; E06 screen and C gap analysis complete; joint dependencies explicitly waiting"
+    "note": "Frozen numerical witness and archive checks; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -426,9 +427,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E06-preregistration",
-          "status": "screen_complete",
-          "base": "14f7985710f1ac4babac537f4f0a27816b3bf28c",
+          "task": "T01-E06-implementation",
+          "status": "preregistered",
+          "base": "c38f02ca9c4e0050d3899a117754a69d6e79b769",
           "depends": [
             "T01-E05-review",
             "T01-E06-screen"
@@ -438,7 +439,7 @@
             "results/T01-E06",
             "evidence/T01-E06*"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 6
         },
         {
           "id": "B",
@@ -482,10 +483,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 10,
-        "simultaneous_jobs_max": 3,
+        "aggregate_job_cap_min": 6,
+        "simultaneous_jobs_max": 2,
         "active_jobs": 0,
-        "condition": "one thread separate free public runners; no benchmark contention; B/C preflight before activation"
+        "condition": "two independent free single-thread runners for E06; B/C integrity checks bundled, no dependent experiments"
       }
     }
   },
@@ -1977,5 +1978,9 @@
     ],
     "maxrss_KiB": 65268,
     "historical_exact": true
+  },
+  "t01_e06": {
+    "status": "preregistered",
+    "protocol": "experiments/T01-E06/protocol.md"
   }
 }

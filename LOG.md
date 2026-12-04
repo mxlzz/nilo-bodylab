@@ -808,3 +808,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-04 F01 isolated sensor/actuator driver, separate scalar evaluator and original no-option regression implemented; pinned source and wheel checks; bounded CI activated. No native results. Parent 850b8704fe8fc0d4ef8a79ab93cf97f8d696b12a.
 
 - 2026-12-04 F01 CI47327622513/job145022741283 7/7, 26+26 replay exact, four C01 historical regressions exact, 2.43/2.41s peak65268KiB; original E03 negative unchanged. Raw 92 chunks preserved (decompression verification pending). E06 alternatives screen completed; C static gap analysis complete; B/C joint gates await A disposition. Parent 14f7985710f1ac4babac537f4f0a27816b3bf28c.
+
+- 2026-12-04 E06 preregistered frozen archived point inputs, original and explicit norms vs Decimal, threshold controls, dual CPU coverage and independent B/C evidence hashes. Six runner-min maximum; no execution. Parent c38f02ca9c4e0050d3899a117754a69d6e79b769.
