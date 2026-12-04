@@ -267,3 +267,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E07 setup failure](evidence/T01-E07-review-incomplete.md) preserved; [E07a](experiments/T01-E07a/protocol.md) two clean checkout trees, unchanged criteria and source intervention, native CI next. No scientific observation yet.
+
+
+[E07a review](evidence/T01-E07a-review.md): restricted local C01 equivalence, cross-model coverage incomplete. Defer optional numerical migration; [E08](experiments/T01-E08/protocol.md) original fracture repeat with recovered archive and corrected timing harness, original guard intact. B/C wait, GT open.

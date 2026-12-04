@@ -1,0 +1,218 @@
+{
+  "run": 47390957069,
+  "head": "a1d638d9df92c7f5994407d6ee8daadc608bb8d6",
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": null,
+    "C6": true
+  },
+  "cross_cpu_coverage": "unobserved_same_model",
+  "records": [
+    {
+      "id": 145243861352,
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "times": {
+        "original": [
+          4.13,
+          66260
+        ],
+        "original-replay": [
+          4.14,
+          66020
+        ],
+        "candidate": [
+          4.16,
+          67872
+        ],
+        "candidate-replay": [
+          4.17,
+          65804
+        ],
+        "original_EVAL": [
+          0.04,
+          26904
+        ],
+        "candidate_EVAL": [
+          0.05,
+          26952
+        ],
+        "CHECKER": [
+          0.69,
+          50436
+        ]
+      },
+      "verdict": {
+        "candidate_criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true,
+          "C6": true,
+          "C7": true
+        },
+        "candidate_translated_diff": {
+          "byte_equal": true,
+          "count": 0,
+          "paths": {},
+          "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C6_process": true
+        },
+        "original_criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true,
+          "C6": true,
+          "C7": true
+        },
+        "original_diff": {
+          "byte_equal": true,
+          "count": 0,
+          "paths": {},
+          "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+        },
+        "original_exact": true,
+        "pass_local": true,
+        "raw_sha": {
+          "archive": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "candidate": "5d55f33ffc277a93d5f450a4a273d5d551814bd086f3a3c86c64cc957a82374e",
+          "candidate_replay": "5d55f33ffc277a93d5f450a4a273d5d551814bd086f3a3c86c64cc957a82374e",
+          "original": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "original_replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "translated": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+        },
+        "rows": 12,
+        "same_host_translated_diff": {
+          "byte_equal": true,
+          "count": 0,
+          "paths": {},
+          "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+        },
+        "source_sha": {
+          "candidate": "a6d10e8a9095f177b8bbab7ecad83892e557940b41aa769441ca9c1907f62a61",
+          "original": "9aea7542b5ae7f631e6f2c9f2d4fd22a51d1515ec1db87055ef9b65139a4d9ad"
+        },
+        "translation_verified": true
+      }
+    },
+    {
+      "id": 145243862024,
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "times": {
+        "original": [
+          4.19,
+          66360
+        ],
+        "original-replay": [
+          4.22,
+          65976
+        ],
+        "candidate": [
+          4.23,
+          67712
+        ],
+        "candidate-replay": [
+          4.19,
+          65896
+        ],
+        "original_EVAL": [
+          0.05,
+          26836
+        ],
+        "candidate_EVAL": [
+          0.05,
+          26936
+        ],
+        "CHECKER": [
+          0.7,
+          50484
+        ]
+      },
+      "verdict": {
+        "candidate_criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true,
+          "C6": true,
+          "C7": true
+        },
+        "candidate_translated_diff": {
+          "byte_equal": true,
+          "count": 0,
+          "paths": {},
+          "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+        },
+        "criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C6_process": true
+        },
+        "original_criteria": {
+          "C1": true,
+          "C2": true,
+          "C3": true,
+          "C4": true,
+          "C5": true,
+          "C6": true,
+          "C7": true
+        },
+        "original_diff": {
+          "byte_equal": true,
+          "count": 0,
+          "paths": {},
+          "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+        },
+        "original_exact": true,
+        "pass_local": true,
+        "raw_sha": {
+          "archive": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "candidate": "5d55f33ffc277a93d5f450a4a273d5d551814bd086f3a3c86c64cc957a82374e",
+          "candidate_replay": "5d55f33ffc277a93d5f450a4a273d5d551814bd086f3a3c86c64cc957a82374e",
+          "original": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "original_replay": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "translated": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+        },
+        "rows": 12,
+        "same_host_translated_diff": {
+          "byte_equal": true,
+          "count": 0,
+          "paths": {},
+          "sha_a": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+          "sha_b": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17"
+        },
+        "source_sha": {
+          "candidate": "a6d10e8a9095f177b8bbab7ecad83892e557940b41aa769441ca9c1907f62a61",
+          "original": "9aea7542b5ae7f631e6f2c9f2d4fd22a51d1515ec1db87055ef9b65139a4d9ad"
+        },
+        "translation_verified": true
+      }
+    }
+  ],
+  "raw_files": [
+    "results/T01-E07a/candidate-00.gz.b64",
+    "results/T01-E07a/candidate-01.gz.b64",
+    "results/T01-E07a/candidate-02.gz.b64"
+  ],
+  "raw_sha256": "5d55f33ffc277a93d5f450a4a273d5d551814bd086f3a3c86c64cc957a82374e",
+  "archive_reconstruction": "identical CI compressed payloads; copied raw SHA verification pending"
+}

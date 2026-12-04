@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E07a-run",
+  "current_task": "T01-E08-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -381,7 +381,10 @@
     "T01-E07-run-incomplete",
     "T01-E07-review-incomplete",
     "T01-E07a-preregistration",
-    "T01-E07a-implementation"
+    "T01-E07a-implementation",
+    "T01-E07a-run",
+    "T01-E07a-review",
+    "T01-E08-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -417,17 +420,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E07a-run",
-    "plan": "experiments/T01-E07a/protocol.md",
-    "deliverable": "Verify unchanged full C01 norm contrast from two clean tracked trees",
-    "acceptance": "Frozen E07 C1-C6; preserve setup failure and scientific negatives; B/C still wait",
-    "on_acceptance": "T01-E07a-review"
+    "task": "T01-E08-implementation",
+    "plan": "experiments/T01-E08/protocol.md",
+    "deliverable": "Correct E03 archive and time harness only; repeat unchanged fracture contrast and strict regression",
+    "acceptance": "Original C1-C6 and exact replay, extended cap and original C7 separate",
+    "on_acceptance": "T01-E08-run"
   },
   "last_change": {
-    "task": "T01-E07a-dispatch",
-    "parent_commit": "e693373d98167154af2097750960fe87d4089656",
+    "task": "T01-E07a-review",
+    "parent_commit": "a1d638d9df92c7f5994407d6ee8daadc608bb8d6",
     "log": "LOG.md",
-    "note": "E07 setup failure preserved, clean-tree correction only; E07a CI activated"
+    "note": "Local exact equivalence, cross-model coverage incomplete; E08 corrected unchanged original fracture preregistered"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -438,19 +441,20 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E07a-run",
-          "status": "awaiting_ci",
-          "base": "e693373d98167154af2097750960fe87d4089656",
+          "task": "T01-E08-implementation",
+          "status": "preregistered",
+          "base": "a1d638d9df92c7f5994407d6ee8daadc608bb8d6",
           "depends": [
+            "T01-E04-review",
             "T01-E06-review",
-            "T01-E07-review-incomplete"
+            "T01-E07a-review"
           ],
           "writes": [
-            "experiments/T01-E07a",
-            "results/T01-E07a",
-            "evidence/T01-E07a*"
+            "experiments/T01-E08",
+            "results/T01-E08",
+            "evidence/T01-E08*"
           ],
-          "cpu_job_cap_min": 8
+          "cpu_job_cap_min": 14
         },
         {
           "id": "B",
@@ -494,10 +498,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 8,
+        "aggregate_job_cap_min": 14,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 2,
-        "condition": "setup-only corrected repeat; two separate free single-thread runners"
+        "active_jobs": 0,
+        "condition": "D004 unchanged original E03 retry; 4min regression and 10min contrast, one thread, no paid resources"
       }
     }
   },
@@ -2029,7 +2033,34 @@
     "reason": "source inventory includes untracked wheelhouse in baseline checkout; key assertion failed"
   },
   "t01_e07a": {
-    "status": "awaiting_ci",
-    "protocol": "experiments/T01-E07a/protocol.md"
+    "status": "restricted_local_evidence_cross_model_unobserved",
+    "run": 47390957069,
+    "jobs": [
+      145243861352,
+      145243862024
+    ],
+    "head": "a1d638d9df92c7f5994407d6ee8daadc608bb8d6",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": null,
+      "C6": true
+    },
+    "cpu_models": [
+      "Intel(R) Xeon(R) 6975P-C",
+      "Intel(R) Xeon(R) 6975P-C"
+    ],
+    "raw_sha256": "5d55f33ffc277a93d5f450a4a273d5d551814bd086f3a3c86c64cc957a82374e",
+    "raw_files": [
+      "results/T01-E07a/candidate-00.gz.b64",
+      "results/T01-E07a/candidate-01.gz.b64",
+      "results/T01-E07a/candidate-02.gz.b64"
+    ]
+  },
+  "t01_e08": {
+    "status": "preregistered",
+    "protocol": "experiments/T01-E08/protocol.md"
   }
 }

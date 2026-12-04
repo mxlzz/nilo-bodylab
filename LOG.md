@@ -818,3 +818,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-04 E07 implemented exact one-line patch in temporary checkout, unchanged original C01 evaluator, exact provenance translation and raw retention, bounded two-runner CI activated. No native result yet. Parent 27482a8dddf747006dc2b89da44b0cfc7a8a601c.
 
 - 2026-12-04 E07 CI47390756184/jobs145243143195/145243143967 failed at pre-native source inventory assertion (checkout wheelhouse vs clean archive). E07a preregistered and activated clean-tree setup correction only, same E07 patch/evaluator/criteria, separate 8 runner-min cap. Parent e693373d98167154af2097750960fe87d4089656.
+
+- 2026-12-04 E07a CI47390957069/jobs145243861352/145243862024 C1-C4/C6 true, C5 unobserved (same CPU model). Actual candidate and replay identical, provenance translation exactly archived C01, no shared edits. E08 original E03 repeat preregistered with harness-only corrections, D004 caps unchanged. Parent a1d638d9df92c7f5994407d6ee8daadc608bb8d6.
