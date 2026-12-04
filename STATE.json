@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E06-implementation",
+  "current_task": "T01-E06-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -370,7 +370,8 @@
     "T01-F01-review",
     "T01-E06-screen",
     "T02-gap-analysis",
-    "T01-E06-preregistration"
+    "T01-E06-preregistration",
+    "T01-E06-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -406,17 +407,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E06-implementation",
+    "task": "T01-E06-run",
     "plan": "experiments/T01-E06/protocol.md",
-    "deliverable": "Implement frozen-input numerical witness and independent B/C archive checks",
-    "acceptance": "C1-C5 as preregistered; distinct CPU coverage reported; no historical criterion change",
-    "on_acceptance": "T01-E06-run"
+    "deliverable": "Verify both CI results, candidate cross-model coverage and stored B/C SHA checks",
+    "acceptance": "C1-C5 and independent archive integrity; preserve negatives",
+    "on_acceptance": "T01-E06-review"
   },
   "last_change": {
-    "task": "T01-E06-preregistration",
-    "parent_commit": "c38f02ca9c4e0050d3899a117754a69d6e79b769",
+    "task": "T01-E06-implementation",
+    "parent_commit": "dc99a3744964f0f7bfa03a8a86653ca1afda6579",
     "log": "LOG.md",
-    "note": "Frozen numerical witness and archive checks; no execution"
+    "note": "Witness and B/C verifier implemented; bounded two-runner CI triggered"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -427,8 +428,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E06-implementation",
-          "status": "preregistered",
+          "task": "T01-E06-run",
+          "status": "awaiting_ci",
           "base": "c38f02ca9c4e0050d3899a117754a69d6e79b769",
           "depends": [
             "T01-E05-review",
@@ -485,7 +486,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 6,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 0,
+        "active_jobs": 2,
         "condition": "two independent free single-thread runners for E06; B/C integrity checks bundled, no dependent experiments"
       }
     }
@@ -1980,7 +1981,7 @@
     "historical_exact": true
   },
   "t01_e06": {
-    "status": "preregistered",
+    "status": "awaiting_ci",
     "protocol": "experiments/T01-E06/protocol.md"
   }
 }
