@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. E04 diagnostic 4/4: original E01 partial archive reconstructed exactly (27 complete rows), C01 historical mismatch localized to two numerical and six digest leaves; cause not established. E03 negative/incomplete preserved. A E05 indexed diagnosis, B F01 isolated sensory/actuator transfer, C T02-A01 provisional description compatibility preregistered on immutable bases; implementation and preflight next. Aggregate cap 10 free runner-min, max three separate single-thread jobs, currently none. No native fracture result, T.01 and GT open; no final T.02 acceptance.
+Stage VI / GT open. A E05 indexed diagnostic implemented and CI activated (2min cap), no result yet; E04 archive recovery and original E03 negative retained. B F01 and C T02-A01 independent preregistrations frozen, implementation/preflight next. Maximum 10 runner-min aggregate, 3 separate single-thread jobs. T.01 and T.02 acceptance pending.

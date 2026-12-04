@@ -1,0 +1,44 @@
+name: T01-E05 indexed historical regression diagnosis
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-e05.yml']
+permissions: {}
+jobs:
+  offline-diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    env:
+      PYTHONHASHSEED: '0'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Verify exact public revision and run offline evidence diagnostic
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -VV
+          python3 -c 'import sys; assert sys.version_info[:2]==(3,12)'
+          uname -a
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          cd checkout
+          sha256sum experiments/T01-E05/{diagnose.py,protocol.md} results/T01-E03/manifest.json results/T01-C01/manifest.json
+          set +e
+          timeout 20s /usr/bin/time -q -o main.time -f '%e %M' python3 experiments/T01-E05/diagnose.py > main.json
+          rc=$?
+          timeout 20s /usr/bin/time -q -o replay.time -f '%e %M' python3 experiments/T01-E05/diagnose.py > replay.json
+          rr=$?
+          set -e
+          printf 'E05_RESULT='; cat main.json
+          printf 'E05_REPLAY='; cat replay.json
+          cat main.time replay.time
+          sha256sum main.json replay.json
+          cmp main.json replay.json
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' main.time replay.time
+          test "$rc" = 0 && test "$rr" = 0

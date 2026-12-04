@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E05-implementation",
+  "current_task": "T01-E05-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -358,7 +358,8 @@
     "T01-E04-review",
     "T01-E05-preregistration",
     "T01-F01-preregistration",
-    "T02-A01-preregistration"
+    "T02-A01-preregistration",
+    "T01-E05-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -394,17 +395,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E05-implementation",
+    "task": "T01-E05-run",
     "plan": "experiments/T01-E05/protocol.md",
-    "deliverable": "Implement indexed offline diagnostic; independently implement isolated F01 and T02-A01 after frozen protocol preflight",
-    "acceptance": "Protocol criteria and caps; original negatives retained; no shared runtime modifications",
-    "on_acceptance": "T01-E05-run"
+    "deliverable": "Verify indexed diagnostic CI, independently implement F01 and T02-A01",
+    "acceptance": "E05 C1-C5, preserved original criteria; B/C isolated",
+    "on_acceptance": "T01-E05-review"
   },
   "last_change": {
-    "task": "D005-three-line-preregistration",
-    "parent_commit": "c137d51d361a654faed75070fadb0a6bca9318b2",
+    "task": "T01-E05-implementation",
+    "parent_commit": "253274e9aa440125dab26e734eb2d551cb4213b6",
     "log": "LOG.md",
-    "note": "E04 accepted diagnostic; freeze A/B/C next experiments; no new native result"
+    "note": "offline indexed diagnostic implemented and bounded CI activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -415,8 +416,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E05-implementation",
-          "status": "preregistered",
+          "task": "T01-E05-run",
+          "status": "awaiting_ci",
           "base": "c137d51d361a654faed75070fadb0a6bca9318b2",
           "depends": [
             "T01-E04-review"
@@ -475,7 +476,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 10,
         "simultaneous_jobs_max": 3,
-        "active_jobs": 0,
+        "active_jobs": 1,
         "condition": "one thread separate free public runners; no benchmark contention; B/C preflight before activation"
       }
     }
@@ -1896,7 +1897,7 @@
     "complete_rows": 27
   },
   "t01_e05": {
-    "status": "preregistered",
+    "status": "awaiting_ci",
     "protocol": "experiments/T01-E05/protocol.md"
   }
 }
