@@ -364,7 +364,8 @@
     "T01-E05-run",
     "T01-E05-review",
     "T02-A01-run",
-    "T02-A01-review"
+    "T02-A01-review",
+    "T01-F01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -406,10 +407,10 @@
     "on_acceptance": "T01-E06-preregistration"
   },
   "last_change": {
-    "task": "D005-A-C-evidence-review",
-    "parent_commit": "ac80c022caa64584c3e0185b6e69daf007f35cc7",
+    "task": "T01-F01-implementation",
+    "parent_commit": "850b8704fe8fc0d4ef8a79ab93cf97f8d696b12a",
     "log": "LOG.md",
-    "note": "E05 diagnostic and T02-A01 provisional acceptance; B implementation next"
+    "note": "isolated sensor/actuator implementation and bounded CI activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -435,8 +436,8 @@
         },
         {
           "id": "B",
-          "task": "T01-F01-implementation",
-          "status": "preregistered",
+          "task": "T01-F01-run",
+          "status": "awaiting_ci",
           "base": "7449bdcd1332633977861c667177000394ddcb4b",
           "depends": [
             "T01-C01-review",
@@ -476,7 +477,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 10,
         "simultaneous_jobs_max": 3,
-        "active_jobs": 0,
+        "active_jobs": 1,
         "condition": "one thread separate free public runners; no benchmark contention; B/C preflight before activation"
       }
     }

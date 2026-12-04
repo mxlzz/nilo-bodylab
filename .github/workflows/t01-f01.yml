@@ -1,0 +1,112 @@
+name: T01-F01 isolated perception and paid actuation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-f01.yml']
+permissions: {}
+jobs:
+  contrast:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+      PIP_NO_INPUT: '1'
+    steps:
+      - name: Fetch exact public revision and prepare verified wheels
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 --version
+          python3 -c 'import sys; assert sys.version_info[:2]==(3,12)'
+          uname -sm
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          cd checkout/experiments/U3-C01
+          sha256sum run.py controller.py evaluate.py config.json requirements.txt protocol.md
+          python3 -m venv "$RUNNER_TEMP/bodylab-venv"
+          PY="$RUNNER_TEMP/bodylab-venv/bin/python"
+          "$PY" -m pip download --no-deps --require-hashes --only-binary=:all: --retries 1 --timeout 15 --dest wheelhouse -r requirements.txt
+          sha256sum wheelhouse/*.whl
+          "$PY" - <<'PY'
+          import zipfile, pathlib, email, json
+          files=list(pathlib.Path("wheelhouse").glob("*.whl"))
+          assert len(files)==2
+          expected={"mujoco-core":"4.0.1","numpy":"2.3.5"}
+          for f in files:
+              assert "cp312-cp312" in f.name and "x86_64" in f.name
+              with zipfile.ZipFile(f) as z:
+                  paths=z.namelist()
+                  assert all(not pathlib.PurePosixPath(p).is_absolute() and ".." not in pathlib.PurePosixPath(p).parts and "\\" not in p and not p.lower().endswith(".pth") for p in paths)
+                  assert sum(i.file_size for i in z.infolist())<300_000_000
+                  md=[p for p in paths if p.endswith(".dist-info/METADATA")]
+                  assert len(md)==1
+                  msg=email.message_from_bytes(z.read(md[0]))
+                  name=msg["Name"].lower().replace("_","-")
+                  assert expected.pop(name)==msg["Version"]
+                  deps=msg.get_all("Requires-Dist") or []
+                  base=[d for d in deps if "extra ==" not in d and "extra==" not in d]
+                  assert base==(["numpy"] if name=="mujoco-core" else [])
+                  notices=[p for p in paths if not p.endswith("/") and any(k in p.lower() for k in ("license","notice","copying"))]
+                  assert notices
+                  assert any(z.getinfo(p).file_size>0 for p in notices)
+                  print("WHEEL_METADATA="+json.dumps(dict(name=name,version=msg["Version"],requires_python=msg["Requires-Python"],base_dependencies=base,license_expression=msg["License-Expression"],license_files=msg.get_all("License-File"),notices=notices),sort_keys=True))
+          assert not expected
+          PY
+          "$PY" -m pip install --no-index --no-deps --require-hashes --find-links wheelhouse -r requirements.txt
+          "$PY" -m pip check
+      - name: Run isolated adapter and unchanged baseline
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd checkout/experiments/T01-F01
+          export PYTHONHASHSEED=0
+          PY="$RUNNER_TEMP/bodylab-venv/bin/python"
+          uname -a
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          "$PY" -VV
+          "$PY" - <<'PY'
+          import json,subprocess
+          for p,h in json.load(open("frozen-blobs.json")).items():
+              assert subprocess.check_output(["git","hash-object","../"+p],text=True).strip()==h,p
+          PY
+          sha256sum *.py *.json protocol.md
+          preserve() {
+            local file="$1" name="$2" h
+            h=$(sha256sum "$file" | cut -d' ' -f1)
+            printf '%s_SHA256=%s\n' "$name" "$h"
+            if [[ ! -e "seen-$h" ]]; then
+              touch "seen-$h"
+              gzip -n -c "$file" | base64 -w 8192 | while IFS= read -r line; do printf '%s_GZIP_B64=%s\n' "$name" "$line"; done
+            fi
+          }
+          run_case() {
+            local n="$1" cap="$2" script="$3" rc=0
+            timeout "${cap}s" /usr/bin/time -q -o "$n.time" -f '%e %M' "$PY" "$script" > "$n.jsonl" || rc=$?
+            printf '%s_TIME=' "$n"; cat "$n.time"
+            preserve "$n.jsonl" "$n"
+            test "$rc" = 0
+          }
+          run_case main 15 run.py
+          run_case replay 15 run.py
+          run_case original 30 ../T01-C01/run.py
+          run_case original-replay 30 ../T01-C01/run.py
+          run_case subclass 30 baseline.py
+          run_case subclass-replay 30 baseline.py
+          for n in original subclass; do
+            rc=0
+            timeout 10s /usr/bin/time -q -o "$n-eval.time" -f '%e %M' "$PY" ../T01-C01/evaluate.py "$n.jsonl" "$n-replay.jsonl" "$n.time" "$n-replay.time" > "$n-eval.log" || rc=$?
+            cat "$n-eval.log"
+            sed -n 's/^VERDICT=//p' "$n-eval.log" > "$n-verdict.json"
+            echo "$n-eval-exit=$rc"; cat "$n-eval.time"
+          done
+          rc=0
+          timeout 10s /usr/bin/time -q -o evaluator.time -f '%e %M' "$PY" evaluate.py main.jsonl replay.jsonl main.time replay.time original.jsonl original-replay.jsonl subclass.jsonl subclass-replay.jsonl original-verdict.json subclass-verdict.json original.time original-replay.time subclass.time subclass-replay.time original-eval.time subclass-eval.time || rc=$?
+          cat evaluator.time
+          awk 'NF!=2 || $1>10 || $2>131072 {exit 1}' evaluator.time
+          test "$rc" = 0
