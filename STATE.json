@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E05-run",
+  "current_task": "T01-E06-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -360,7 +360,11 @@
     "T01-F01-preregistration",
     "T02-A01-preregistration",
     "T01-E05-implementation",
-    "T02-A01-implementation"
+    "T02-A01-implementation",
+    "T01-E05-run",
+    "T01-E05-review",
+    "T02-A01-run",
+    "T02-A01-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -396,17 +400,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E05-run",
-    "plan": "experiments/T01-E05/protocol.md",
-    "deliverable": "Verify indexed diagnostic CI, independently implement F01 and T02-A01",
-    "acceptance": "E05 C1-C5, preserved original criteria; B/C isolated",
-    "on_acceptance": "T01-E05-review"
+    "task": "T01-E06-screen",
+    "deliverable": "Screen deterministic norm witness and preregister native comparison; implement F01; C provisional contract gap analysis",
+    "acceptance": "No relaxed historical gate; isolated B and C only; preserve all negatives",
+    "on_acceptance": "T01-E06-preregistration"
   },
   "last_change": {
-    "task": "T02-A01-implementation",
-    "parent_commit": "c0b7d66ce9ef6d33e83eaa3ea4d7669a85b09c2d",
+    "task": "D005-A-C-evidence-review",
+    "parent_commit": "ac80c022caa64584c3e0185b6e69daf007f35cc7",
     "log": "LOG.md",
-    "note": "strict isolated description adapter, frozen fixtures, separate evaluator and bounded CI activated"
+    "note": "E05 diagnostic and T02-A01 provisional acceptance; B implementation next"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -417,18 +420,18 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E05-run",
-          "status": "awaiting_ci",
+          "task": "T01-E06-screen",
+          "status": "ready",
           "base": "c137d51d361a654faed75070fadb0a6bca9318b2",
           "depends": [
-            "T01-E04-review"
+            "T01-E05-review"
           ],
           "writes": [
-            "experiments/T01-E05",
-            "results/T01-E05",
-            "evidence/T01-E05*"
+            "experiments/T01-E06",
+            "results/T01-E06",
+            "evidence/T01-E06*"
           ],
-          "cpu_job_cap_min": 2
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
@@ -449,20 +452,16 @@
         },
         {
           "id": "C",
-          "task": "T02-A01-run",
-          "status": "awaiting_ci",
+          "task": "T02-gap-analysis",
+          "status": "ready",
           "base": "7449bdcd1332633977861c667177000394ddcb4b",
           "depends": [
-            "G07-A01-review",
-            "V02-A01-review",
-            "T01-C01-review"
+            "T02-A01-review"
           ],
           "writes": [
-            "experiments/T02-A01",
-            "results/T02-A01",
-            "evidence/T02-A01*"
+            "evidence/T02-gap-analysis.md"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
@@ -477,7 +476,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 10,
         "simultaneous_jobs_max": 3,
-        "active_jobs": 2,
+        "active_jobs": 0,
         "condition": "one thread separate free public runners; no benchmark contention; B/C preflight before activation"
       }
     }
@@ -1898,7 +1897,45 @@
     "complete_rows": 27
   },
   "t01_e05": {
-    "status": "awaiting_ci",
-    "protocol": "experiments/T01-E05/protocol.md"
+    "status": "accepted_diagnostic",
+    "run": 47326810587,
+    "job": 145019954601,
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true
+    },
+    "elapsed_s": [
+      0.74,
+      0.74
+    ],
+    "maxrss_KiB": 22056,
+    "difference_ulp": [
+      1,
+      1
+    ]
+  },
+  "t02_a01": {
+    "status": "accepted_provisional",
+    "run": 47327026366,
+    "job": 145020698759,
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "C7": true
+    },
+    "valid": 8,
+    "invalid": 17,
+    "elapsed_s": [
+      0.13,
+      0.11
+    ],
+    "maxrss_KiB": 61292
   }
 }

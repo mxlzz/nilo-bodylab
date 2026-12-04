@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. A E05 indexed diagnostic and C T02-A01 isolated initial-description compatibility implemented, CI activated (2/3min job caps), no results verified yet. B F01 independent preregistration frozen, implementation/preflight next. Maximum 10 runner-min aggregate, 3 separate single-thread jobs. E03 negative retained; T.01 and final T.02 acceptance pending.
+Stage VI / GT open. A E05 diagnostic accepted 5/5: both C01 relative-speed changes 1 ULP; next E06 deterministic norm screen, E03 negative and fracture unresolved. B F01 independent preregistration frozen, implementation next. C T02-A01 provisional initial description compatibility accepted 7/7 (8 valid variants,17 invalid), static gap analysis next, no final generator acceptance. T.01 joint and GT open. Max 10 runner-min batch, 3 single-thread separate runners; no job pending.

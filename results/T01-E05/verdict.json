@@ -1,0 +1,152 @@
+{
+  "controls": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true
+  },
+  "current_sha": "201ed9535bd739e0a62df3fca24de8f022bc561ca71f201c58189591103ab577",
+  "differences": [
+    {
+      "case": [
+        10,
+        "approach",
+        0.001
+      ],
+      "kind": "digest",
+      "new": "ddbfd5f552e6bede6b02dd6c44c75e12f7b1b3ab4fde29e59ffb9f6d6466e7b6",
+      "old": "5f17d9829d63906b079367af12fe4f1121990ffbd179264c47e3a411a87cd3e5",
+      "path": [
+        "baseline",
+        "records",
+        39
+      ]
+    },
+    {
+      "abs_error": 6.938893903907228e-18,
+      "case": [
+        10,
+        "approach",
+        0.001
+      ],
+      "kind": "speed",
+      "new": 0.04070392501434075,
+      "new_hex": "0x1.4d7251582c7b4p-5",
+      "old": 0.040703925014340746,
+      "old_hex": "0x1.4d7251582c7b3p-5",
+      "path": [
+        "baseline",
+        "rounds",
+        1,
+        "events",
+        0,
+        "geometry",
+        "relative_speed",
+        "AP"
+      ],
+      "ulp": 1
+    },
+    {
+      "case": [
+        10,
+        "approach",
+        0.001
+      ],
+      "kind": "digest",
+      "new": "c95f8c27f2dc19ce1083bd94343d37ff587f5c8d2a4c52361d438a8ca700aebd",
+      "old": "12e2207362b23e834c85aa45e2f4a9db8fedcf494191110a8a7306b34318a052",
+      "path": [
+        "baseline_digest"
+      ]
+    },
+    {
+      "case": [
+        10,
+        "approach",
+        0.001
+      ],
+      "kind": "digest",
+      "new": "c95f8c27f2dc19ce1083bd94343d37ff587f5c8d2a4c52361d438a8ca700aebd",
+      "old": "12e2207362b23e834c85aa45e2f4a9db8fedcf494191110a8a7306b34318a052",
+      "path": [
+        "restored_digest"
+      ]
+    },
+    {
+      "case": [
+        11,
+        "approach",
+        0.0005
+      ],
+      "kind": "digest",
+      "new": "14d9e5c7e1e18825c8646f6c2e3507c2c7e19f2f3031068a99bf4026f1fa07e0",
+      "old": "272e98dae6657f28b91a6b9e7d1516cc0458b4f04c469c0392cd5e4e58513353",
+      "path": [
+        "baseline",
+        "records",
+        79
+      ]
+    },
+    {
+      "abs_error": 6.938893903907228e-18,
+      "case": [
+        11,
+        "approach",
+        0.0005
+      ],
+      "kind": "speed",
+      "new": 0.04070392501434075,
+      "new_hex": "0x1.4d7251582c7b4p-5",
+      "old": 0.040703925014340746,
+      "old_hex": "0x1.4d7251582c7b3p-5",
+      "path": [
+        "baseline",
+        "rounds",
+        1,
+        "events",
+        0,
+        "geometry",
+        "relative_speed",
+        "AP"
+      ],
+      "ulp": 1
+    },
+    {
+      "case": [
+        11,
+        "approach",
+        0.0005
+      ],
+      "kind": "digest",
+      "new": "7033efe1c418d8d08431d9ba8f47820e949bf617fdaa244c7326807efacd6e08",
+      "old": "3f995e2ba8fd5cdcb987351bbf117ed8e5bc1f5067af49e6bc496a95aed81c53",
+      "path": [
+        "baseline_digest"
+      ]
+    },
+    {
+      "case": [
+        11,
+        "approach",
+        0.0005
+      ],
+      "kind": "digest",
+      "new": "7033efe1c418d8d08431d9ba8f47820e949bf617fdaa244c7326807efacd6e08",
+      "old": "3f995e2ba8fd5cdcb987351bbf117ed8e5bc1f5067af49e6bc496a95aed81c53",
+      "path": [
+        "restored_digest"
+      ]
+    }
+  ],
+  "historical_sha": "e50c3263612d3fc6da11f665e3197a27f805bfb16a361c8569b637a14a2e2f17",
+  "pass_all": true,
+  "reverse": true
+}

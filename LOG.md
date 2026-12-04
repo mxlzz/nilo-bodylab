@@ -802,3 +802,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-04 E05 indexed offline diagnostic implemented and bounded CI activated; full leaf paths, ULP/control checks, deterministic replay. No native result. B/C still preregistered. Parent 253274e9aa440125dab26e734eb2d551cb4213b6.
 
 - 2026-12-04 T02-A01 strict description adapter, frozen valid/permuted/invalid cases, native dual-compiler driver and separate scalar evaluator implemented; pinned CPU CI activated. Frozen dependency blob checks; no native result yet. Parent c0b7d66ce9ef6d33e83eaa3ea4d7669a85b09c2d.
+
+- 2026-12-04 E05 CI47326810587/job145019954601 5/5, two one-ULP speed leaves, replay exact, .74/.74s peak22056KiB; no historical criterion change. C T02-A01 CI47327026366/job145020698759 7/7, 8 valid/17 rejected, .13/.11s peak61292KiB, provisional acceptance. Parent ac80c022caa64584c3e0185b6e69daf007f35cc7.

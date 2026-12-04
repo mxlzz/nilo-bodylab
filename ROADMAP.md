@@ -252,3 +252,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E04 diagnostic review](evidence/T01-E04-review.md): 4/4, reconstructed partial archive exactly; historical numeric/digest difference localized but causal proof pending. [E05](experiments/T01-E05/protocol.md) indexed diagnostic; [F01](experiments/T01-F01/protocol.md) independent isolated perception/actuation; [T02-A01](experiments/T02-A01/protocol.md) independent provisional description intersection. All three preregistered, implementation/preflight next. Aggregate budget 10 runner-min, max three separate one-thread free runners; T.01 joint gate and final T.02 acceptance unchanged.
+
+
+[E05 review](evidence/T01-E05-review.md): indexed diagnostic accepted, both values one ULP, E06 deterministic norm screen next; E03 still incomplete. [T02-A01 review](evidence/T02-A01-review.md): provisional intersection accepted, static capability-gap analysis next. F01 implementation still pending. No shared runtime edit or joint gate closure.
