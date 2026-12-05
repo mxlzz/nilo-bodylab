@@ -288,3 +288,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [J01 evaluator checkpoint](evidence/T01-J01-evaluator.md): scalar evaluator and reference-only preflight script written; regression/witness harness and actual preflight next. No native result.
+
+
+[J01 CI dispatch](evidence/T01-J01-ci.md): reference preflight/regression and dependent native contrast activated under original caps; review required before further work.

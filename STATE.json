@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J01-regression-preflight",
+  "current_task": "T01-J01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -399,7 +399,8 @@
     "T01-E08b-review",
     "T01-J01-preregistration",
     "T01-J01-adapter-driver-implementation",
-    "T01-J01-evaluator-implementation"
+    "T01-J01-evaluator-implementation",
+    "T01-J01-regression-harness-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -435,17 +436,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J01-regression-preflight",
+    "task": "T01-J01-run",
     "plan": "experiments/T01-J01/protocol.md",
-    "deliverable": "Frozen regression harness, F01 ray witnesses, static/reference preflight and bounded CI configuration",
-    "acceptance": "All C1-C8 checks covered, reference-only checks pass, source hashes unchanged before native execution",
-    "on_acceptance": "T01-J01-run"
+    "deliverable": "Verify reference preflight and regression/witness job then native contrast only on success; preserve raw and criteria",
+    "acceptance": "C1-C8 true, exact archives/replay, all process/job caps and complete evidence",
+    "on_acceptance": "T01-J01-review"
   },
   "last_change": {
-    "task": "T01-J01-evaluator-implementation",
-    "parent_commit": "51641e52641c00d5ed08b2520bcf541d28229a33",
+    "task": "T01-J01-regression-harness/dispatch",
+    "parent_commit": "64eec99876992179efe276750f3644d43050b8b6",
     "log": "LOG.md",
-    "note": "Scalar evaluator and reference-only preflight script implemented, no execution; regression/witness harness pending"
+    "note": "Bounded regression and contrast CI activated; reference preflight gates native execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -471,8 +472,8 @@
         },
         {
           "id": "B",
-          "task": "T01-J01-regression-preflight",
-          "status": "implementation_partial",
+          "task": "T01-J01-run",
+          "status": "awaiting_ci",
           "base": "b6a22da868020176d1de9ec03f359dfd65258d03",
           "depends": [
             "T01-F01-review",
@@ -514,9 +515,9 @@
       },
       "batch_budget": {
         "aggregate_job_cap_min": 14,
-        "simultaneous_jobs_max": 2,
-        "active_jobs": 0,
-        "condition": "J01 preregistered; native contrast and regression only after implementation/preflight; free single-thread runners"
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "J01 8min regression then 6min contrast only after preflight and accepted regression/witness; free single-thread runners"
       }
     }
   },
