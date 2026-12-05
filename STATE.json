@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E08a-run",
+  "current_task": "T01-E08b-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -391,7 +391,10 @@
     "T01-E07a-archive-integrity",
     "T01-joint-screen",
     "T01-E08a-preregistration",
-    "T01-E08a-implementation"
+    "T01-E08a-implementation",
+    "T01-E08a-run-incomplete",
+    "T01-E08b-preregistration",
+    "T01-E08b-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -427,17 +430,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E08a-run",
-    "plan": "experiments/T01-E08a/protocol.md",
-    "deliverable": "Verify complete E08 archive and exact original evaluator verdict; then preregister J01",
-    "acceptance": "Exact archive SHA and full 28-row completeness, exact evaluator verdict, caps; no new native claim",
+    "task": "T01-E08b-run",
+    "plan": "experiments/T01-E08b/protocol.md",
+    "deliverable": "Verify exact E08 archive and original evaluator verdict under unchanged E08a caps, then preregister J01",
+    "acceptance": "Same E08a exact archive/row/evaluator criteria and caps",
     "on_acceptance": "T01-J01-preregistration"
   },
   "last_change": {
-    "task": "T01-joint-screen/E08a-dispatch",
-    "parent_commit": "d5786efe25b53e47eb4e90737c01ebb4eb068060",
+    "task": "T01-E08a-review/E08b-dispatch",
+    "parent_commit": "d9ba6ac88bb05ee2995548d436a4e3841c03407e",
     "log": "LOG.md",
-    "note": "Static compatibility screen completed; archive integrity verifier activated; J01 waits integrity"
+    "note": "Archive exact, RAM cap failed before evaluator; stream one row at a time, unchanged caps"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -448,16 +451,16 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E08a-run",
+          "task": "T01-E08b-run",
           "status": "awaiting_ci",
-          "base": "d5786efe25b53e47eb4e90737c01ebb4eb068060",
+          "base": "d9ba6ac88bb05ee2995548d436a4e3841c03407e",
           "depends": [
             "T01-E08-review"
           ],
           "writes": [
-            "experiments/T01-E08a",
-            "results/T01-E08a",
-            "evidence/T01-E08a*"
+            "experiments/T01-E08b",
+            "results/T01-E08b",
+            "evidence/T01-E08b*"
           ],
           "cpu_job_cap_min": 2
         },
@@ -469,7 +472,7 @@
           "depends": [
             "T01-F01-review",
             "T01-E08-review",
-            "T01-E08a-run"
+            "T01-E08b-run"
           ],
           "writes": [
             "evidence/T01-joint-screen.md",

@@ -826,3 +826,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-04 E08 CI47392077180/jobs145247809225/145249401749 all C1-C7 true, exact C01/D01 regression, 28+28 exact replay, 36.40/36.51s original cap passes, peak85428KiB, evaluator2.27s; E01/E07a archive checks exact. Full E08 raw copied in 53 files, SHA check pending. B joint screen eligible, C waits T.01. Parent 0f706c16da7749212b04ccdf569de60f8228252b.
 
 - 2026-12-04 joint static compatibility screen complete (ownership/group mismatch, conflicting satellite keys, continuous energy ledger, active-force and checkpoint restrictions); first J01 restricted joint contrast preferred. E08a stdlib exact archive verification and unchanged evaluator activated, <=2min free job. C waits joint gate. Parent d5786efe25b53e47eb4e90737c01ebb4eb068060.
+
+- 2026-12-04 E08a CI47431996377/job145387391387 exact archive SHA, 28 rows, 50919827 bytes, 2.06s/458000KiB; RAM cap failed before original evaluator. E08b streaming row validation preregistered and activated, same criteria and caps, one free runner. B/C wait dependencies. Parent d9ba6ac88bb05ee2995548d436a4e3841c03407e.

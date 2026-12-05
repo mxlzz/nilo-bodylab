@@ -276,3 +276,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [Joint screen](evidence/T01-joint-screen.md): composition conflicts identified; J01 scoped fracture+paid actuation+physiology contrast preferred, before subsequent growth/remodeling/viability audit. [E08a](experiments/T01-E08a/protocol.md) stored archive verifier activated. C waits joint T.01.
+
+
+[E08a incomplete review](evidence/T01-E08a-review.md): exact stored archive and completeness observed; verifier exceeded RAM cap before evaluator. [E08b](experiments/T01-E08b/protocol.md) streaming successor under unchanged caps, J01 waits full verification.
