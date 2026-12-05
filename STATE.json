@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J01a-run",
+  "current_task": "T01-J02-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -404,7 +404,10 @@
     "T01-J01-run",
     "T01-J01-native-review",
     "T01-J01a-preregistration",
-    "T01-J01a-implementation"
+    "T01-J01a-implementation",
+    "T01-J01a-run",
+    "T01-J01a-review",
+    "T01-J02-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -440,17 +443,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J01a-run",
-    "plan": "experiments/T01-J01a/protocol.md",
-    "deliverable": "Exact stored J01 raw reconstruction and unchanged evaluator verification; then J02 screen",
-    "acceptance": "Exact SHA and entire verdict, 16 complete trajectories, 14 negative controls each, unchanged scientific thresholds, both caps met",
-    "on_acceptance": "T01-J02-screen"
+    "task": "T01-J02-preregistration",
+    "plan": "evidence/T01-J02-screen.md",
+    "deliverable": "Freeze discriminating group-specific growth contrast, material attachment invariant and joint ledger/checkpoint controls before implementation",
+    "acceptance": "Analytic feasible fixture, exact phase and group admission, independent balance references, frozen C01/D03/J01 controls, explicit thresholds and bounded free CPU budget",
+    "on_acceptance": "T01-J02-growth-implementation"
   },
   "last_change": {
-    "task": "T01-J01a-dispatch",
-    "parent_commit": "1eaba1c0e43098bc5110ba6f08dafdd1ab0d8d21",
+    "task": "T01-J02-screen",
+    "parent_commit": "2ffbf2e9f2ace73b6425b1aadf19772e55ebec2c",
     "log": "LOG.md",
-    "note": "Bounded offline archive verification, no native repeat"
+    "note": "J01a exact archive accepted; static J02 compatibility screen completed; no new native execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -461,8 +464,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J01a-run",
-          "status": "awaiting_ci",
+          "task": "T01-J01a-review",
+          "status": "accepted_waiting_joint",
           "base": "1eaba1c0e43098bc5110ba6f08dafdd1ab0d8d21",
           "depends": [
             "T01-J01-native-review"
@@ -472,19 +475,20 @@
             "evidence/T01-J01a*",
             ".github/workflows/t01-j01a.yml"
           ],
-          "cpu_job_cap_min": 2
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
-          "task": "T01-J02-screen",
-          "status": "waiting_archive",
-          "base": "b6a22da868020176d1de9ec03f359dfd65258d03",
+          "task": "T01-J02-preregistration",
+          "status": "ready",
+          "base": "2ffbf2e9f2ace73b6425b1aadf19772e55ebec2c",
           "depends": [
-            "T01-J01-native-review",
-            "T01-J01a-run"
+            "T01-J01a-review",
+            "T01-J02-screen"
           ],
           "writes": [
-            "evidence/T01-J02-screen.md"
+            "experiments/T01-J02",
+            "evidence/T01-J02*"
           ],
           "cpu_job_cap_min": 0
         },
@@ -514,10 +518,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 2,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "J01 offline archive only, no dependent execution before acceptance"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "J01a accepted; J02 screen completed; preregistration only next, C waits T.01"
       }
     }
   },
@@ -2155,5 +2159,23 @@
   "t01_e08a": {
     "status": "awaiting_ci",
     "protocol": "experiments/T01-E08a/protocol.md"
+  },
+  "t01_j01a": {
+    "status": "accepted_archive_integrity_only",
+    "run": 47575705964,
+    "job": 145848410327,
+    "head": "2ffbf2e9f2ace73b6425b1aadf19772e55ebec2c",
+    "raw_sha256": "209782fdaeac190b0b2d6c96b0e620b420873ab360e7267c591feac29b1943d2",
+    "rows": 16,
+    "bytes": 31526972,
+    "verify_seconds": 0.82,
+    "verify_peak_kib": 86956,
+    "evaluate_seconds": 1.91,
+    "evaluate_peak_kib": 47592,
+    "exact_original_verdict": true
+  },
+  "t01_j02": {
+    "status": "static_screen_complete",
+    "screen": "evidence/T01-J02-screen.md"
   }
 }

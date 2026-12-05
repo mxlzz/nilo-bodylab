@@ -13,3 +13,5 @@ Disposition: static gap analysis complete, C provisional acceptance preserved; w
 2026-12-05 update: E08b exact archive and original evaluator verified within caps. J01 scoped joint contrast preregistered; C still waits actual T.01 joint audit, no final contract or schema implementation.
 
 2026-12-05 J01 joint actuation/fracture/physiology C1-C8 native pass. Archive verification and J02/J03 joint growth/remodeling/viability remain before full T.02. No final generator contract.
+
+2026-12-05 J01a archive accepted exactly; J02 static screen identifies group-specific growth and material attachment invariance before remodeling. Full T.02 still waits joint T.01 audit.

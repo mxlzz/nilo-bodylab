@@ -297,3 +297,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [J01a protocol](experiments/T01-J01a/protocol.md): exact archived J01 integrity/evaluator check activated; J02 screen follows acceptance.
+
+[J01a review](evidence/T01-J01a-review.md): exact archive and original 8/8 verdict verified. [J02 screen](evidence/T01-J02-screen.md): phase-restricted group-specific growth and invariant material attachment before remodeling and viability audit; preregistration next. T.01/GT open.
