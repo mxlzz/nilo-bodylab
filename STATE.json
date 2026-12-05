@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-R01-run",
+  "current_task": "T01-J02-checkpoint-driver-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -410,7 +410,10 @@
     "T01-J02-screen",
     "T01-J02-preregistration",
     "T01-J02-reference-local-attempt",
-    "T01-J02-R01-preregistration"
+    "T01-J02-R01-preregistration",
+    "T01-J02-R01-run",
+    "T01-J02-R01-review",
+    "T01-J02-growth-transaction-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -446,17 +449,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-R01-run",
-    "plan": "experiments/T01-J02-R01/protocol.md",
-    "deliverable": "Original scalar assertions and resource limits under isolated runner; exact archive check",
-    "acceptance": "Exact script and local stdout SHA, original scalar assertions and original 5s/64MiB limits, compare output; resolve discrepancy if any",
-    "on_acceptance": "T01-J02-growth-implementation"
+    "task": "T01-J02-checkpoint-driver-implementation",
+    "plan": "experiments/T01-J02/protocol.md",
+    "deliverable": "Strict composed checkpoint, fresh-process driver and malformed controls for isolated growth transaction",
+    "acceptance": "Explicit actual ledger/partition/history validation, two cuts, no parent restore bypass, exact native readback, deterministic driver; evaluator and regression before activation",
+    "on_acceptance": "T01-J02-evaluator-implementation"
   },
   "last_change": {
-    "task": "T01-J02-R01-dispatch",
-    "parent_commit": "d12a7f5678e2e791f55393bab994808f067e56b5",
+    "task": "T01-J02-growth-transaction-implementation",
+    "parent_commit": "3e8ac79fd659324f0443fdce0ce71641489f205d",
     "log": "LOG.md",
-    "note": "Local scalar feasibility positive but RAM cap failed; original evidence retained, unchanged isolated retry"
+    "note": "R01 exact scalar acceptance; isolated growth transaction and fixture implemented; strict checkpoint and driver pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -482,21 +485,18 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-R01-run",
-          "status": "awaiting_ci",
-          "base": "d12a7f5678e2e791f55393bab994808f067e56b5",
+          "task": "T01-J02-checkpoint-driver-implementation",
+          "status": "ready",
+          "base": "3e8ac79fd659324f0443fdce0ce71641489f205d",
           "depends": [
-            "T01-J02-reference-local-attempt",
-            "T01-J02-R01-preregistration"
+            "T01-J02-R01-review",
+            "T01-J02-growth-transaction-implementation"
           ],
           "writes": [
             "experiments/T01-J02",
-            "experiments/T01-J02-R01",
-            "results/T01-J02",
-            "evidence/T01-J02*",
-            ".github/workflows/t01-j02-r01.yml"
+            "evidence/T01-J02*"
           ],
-          "cpu_job_cap_min": 2
+          "cpu_job_cap_min": 0
         },
         {
           "id": "C",
@@ -524,10 +524,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 2,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "isolated reference only, original caps; no native until C1"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "C1 accepted, implementation only; native jobs await complete checkpoint/driver/evaluator/guard"
       }
     }
   },
@@ -2181,7 +2181,7 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "reference_numeric_pass_operational_fail_retry",
+    "status": "transaction_implemented_unexecuted",
     "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md",
     "local_reference": {
@@ -2191,7 +2191,17 @@
       "rows": 18,
       "stdout_sha256": "6f3823f52db63430c02b1f002c98861e95a3e9ab25077e4dc3b5004adf56b209",
       "archive": "results/T01-J02/local-reference.json.gz.b64",
-      "archive_verified": false
+      "archive_verified": true
+    },
+    "reference_retry": {
+      "run": 47576752649,
+      "job": 145851713913,
+      "head": "3e8ac79fd659324f0443fdce0ce71641489f205d",
+      "seconds": 0.03,
+      "peak_kib": 11792,
+      "exact_local_reference": true,
+      "rows": 18,
+      "accepted_C1": true
     }
   }
 }

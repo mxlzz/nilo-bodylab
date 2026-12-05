@@ -846,3 +846,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-05 J02 growth preregistration frozen: nine cases, two dt, explicit material anchor and mass/momentum projection; independent scalar feasibility gate before native code. Initial analytic design sizing only. C waits T.01. Parent 59aad9297d2733fc07dee0382d25c44b6c5bcb4a.
 
 - 2026-12-05 J02 local scalar attempt 18 rows/positive assertions, max residual 4.9895e-5/2.4914e-5J; 1.20s/96668KiB exceeds 64MiB cap. Complete stdout preserved compressed, J02-R01 unchanged isolated reference retry preregistered/dispatched; no native result. Parent d12a7f5678e2e791f55393bab994808f067e56b5.
+
+- 2026-12-05 J02-R01 CI47576752649/job145851713913 exact script/archive/stdout, 18/18, .03s/11792KiB, original cap passes; C1 accepted. J02 isolated group-specific native transaction and archived fixture adapter implemented, no native execution; strict checkpoint, driver/evaluator/guard pending. Parent 3e8ac79fd659324f0443fdce0ce71641489f205d.
