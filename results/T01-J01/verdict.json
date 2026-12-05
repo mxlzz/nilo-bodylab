@@ -1,0 +1,707 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true,
+    "C8": true
+  },
+  "pass_all": true,
+  "raw_sha256": "209782fdaeac190b0b2d6c96b0e620b420873ab360e7267c591feac29b1943d2",
+  "replay_sha256": "209782fdaeac190b0b2d6c96b0e620b420873ab360e7267c591feac29b1943d2",
+  "summary": [
+    {
+      "actuator": {
+        "command": 0,
+        "debit": 0,
+        "escrow": 0,
+        "heat": 0,
+        "phase": "settled",
+        "reason": "no-command",
+        "work": 0
+      },
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ],
+        [
+          203,
+          "repair",
+          null
+        ]
+      ],
+      "id": "nominal-zero",
+      "maxD": 7.771561172376096e-16,
+      "maxE": 0.00009474756526266226,
+      "maxu": 3.885780586188048e-16,
+      "repairs": 1,
+      "reserve": 18
+    },
+    {
+      "actuator": {
+        "command": 0,
+        "debit": 0,
+        "escrow": 0,
+        "heat": 0,
+        "phase": "settled",
+        "reason": "no-command",
+        "work": 0
+      },
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ],
+        [
+          406,
+          "repair",
+          null
+        ]
+      ],
+      "id": "nominal-zero",
+      "maxD": 1.4432899320127035e-15,
+      "maxE": 0.000047346380964312373,
+      "maxu": 7.771561172376096e-16,
+      "repairs": 1,
+      "reserve": 18
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 4,
+        "escrow": 0,
+        "heat": 0.07334629980273502,
+        "phase": "settled",
+        "reason": null,
+        "work": 0.026653700197264985
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          null
+        ],
+        [
+          332,
+          "fracture",
+          null
+        ],
+        [
+          352,
+          "repair",
+          "reach"
+        ]
+      ],
+      "id": "nominal-pulse",
+      "maxD": 8.881784197001252e-16,
+      "maxE": 0.00008236245229277517,
+      "maxu": 5.551115123125783e-16,
+      "repairs": 1,
+      "reserve": 14
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 4,
+        "escrow": 0,
+        "heat": 0.07336873784115963,
+        "phase": "settled",
+        "reason": null,
+        "work": 0.026631262158840374
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          null
+        ],
+        [
+          664,
+          "fracture",
+          null
+        ],
+        [
+          704,
+          "repair",
+          "reach"
+        ]
+      ],
+      "id": "nominal-pulse",
+      "maxD": 7.549516567451064e-15,
+      "maxE": 0.00004114186385757723,
+      "maxu": 1.0547118733938987e-15,
+      "repairs": 1,
+      "reserve": 14
+    },
+    {
+      "actuator": {
+        "command": 0,
+        "debit": 0,
+        "escrow": 0,
+        "heat": 0,
+        "phase": "settled",
+        "reason": "no-command",
+        "work": 0
+      },
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ],
+        [
+          203,
+          "repair",
+          null
+        ]
+      ],
+      "id": "scarce-zero",
+      "maxD": 7.771561172376096e-16,
+      "maxE": 0.00009474756526266226,
+      "maxu": 3.885780586188048e-16,
+      "repairs": 1,
+      "reserve": 0
+    },
+    {
+      "actuator": {
+        "command": 0,
+        "debit": 0,
+        "escrow": 0,
+        "heat": 0,
+        "phase": "settled",
+        "reason": "no-command",
+        "work": 0
+      },
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ],
+        [
+          406,
+          "repair",
+          null
+        ]
+      ],
+      "id": "scarce-zero",
+      "maxD": 1.4432899320127035e-15,
+      "maxE": 0.000047346380964312373,
+      "maxu": 7.771561172376096e-16,
+      "repairs": 1,
+      "reserve": 0
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 4,
+        "escrow": 0,
+        "heat": 0.07334629980273502,
+        "phase": "settled",
+        "reason": null,
+        "work": 0.026653700197264985
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 4,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          null
+        ],
+        [
+          332,
+          "fracture",
+          null
+        ],
+        [
+          352,
+          "repair",
+          "reach"
+        ]
+      ],
+      "id": "scarce-pulse",
+      "maxD": 8.881784197001252e-16,
+      "maxE": 0.00008236245229277517,
+      "maxu": 5.551115123125783e-16,
+      "repairs": 1,
+      "reserve": 0
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 4,
+        "escrow": 0,
+        "heat": 0.07336873784115963,
+        "phase": "settled",
+        "reason": null,
+        "work": 0.026631262158840374
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 4,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          null
+        ],
+        [
+          664,
+          "fracture",
+          null
+        ],
+        [
+          704,
+          "repair",
+          "reach"
+        ]
+      ],
+      "id": "scarce-pulse",
+      "maxD": 7.549516567451064e-15,
+      "maxE": 0.00004114186385757723,
+      "maxu": 1.0547118733938987e-15,
+      "repairs": 1,
+      "reserve": 0
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 4,
+        "escrow": 0,
+        "heat": 0.07334629980273502,
+        "phase": "settled",
+        "reason": null,
+        "work": 0.026653700197264985
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          "precursor"
+        ],
+        [
+          239,
+          "repair",
+          "reach"
+        ]
+      ],
+      "id": "dry-pulse",
+      "maxD": 4.6629367034256575e-15,
+      "maxE": 0.00002209616289751415,
+      "maxu": 3.3306690738754696e-16,
+      "repairs": 0,
+      "reserve": 16
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 4,
+        "escrow": 0,
+        "heat": 0.07336873784115963,
+        "phase": "settled",
+        "reason": null,
+        "work": 0.026631262158840374
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          "precursor"
+        ],
+        [
+          478,
+          "repair",
+          "reach"
+        ]
+      ],
+      "id": "dry-pulse",
+      "maxD": 9.103828801926284e-15,
+      "maxE": 0.000011130744669830828,
+      "maxu": 8.326672684688674e-16,
+      "repairs": 0,
+      "reserve": 16
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 0,
+        "escrow": 0,
+        "heat": 0,
+        "phase": "settled",
+        "reason": "reserve",
+        "work": 0
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 17,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ],
+        [
+          203,
+          "repair",
+          "reserve"
+        ],
+        [
+          292,
+          "repair",
+          "reach"
+        ]
+      ],
+      "id": "low-reserve",
+      "maxD": 2.3314683517128287e-15,
+      "maxE": 0.0000510549151583467,
+      "maxu": 3.3306690738754696e-16,
+      "repairs": 0,
+      "reserve": 0
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 0,
+        "escrow": 0,
+        "heat": 0,
+        "phase": "settled",
+        "reason": "reserve",
+        "work": 0
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 17,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ],
+        [
+          406,
+          "repair",
+          "reserve"
+        ],
+        [
+          584,
+          "repair",
+          "reach"
+        ]
+      ],
+      "id": "low-reserve",
+      "maxD": 8.326672684688674e-15,
+      "maxE": 0.00002551992652403967,
+      "maxu": 6.661338147750939e-16,
+      "repairs": 0,
+      "reserve": 0
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 4,
+        "escrow": 0,
+        "heat": 0.07334629980273502,
+        "phase": "settled",
+        "reason": null,
+        "work": 0.026653700197264985
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ]
+      ],
+      "id": "repair-off",
+      "maxD": 4.6629367034256575e-15,
+      "maxE": 0.00002209616289751415,
+      "maxu": 3.3306690738754696e-16,
+      "repairs": 0,
+      "reserve": 16
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 4,
+        "escrow": 0,
+        "heat": 0.07336873784115963,
+        "phase": "settled",
+        "reason": null,
+        "work": 0.026631262158840374
+      },
+      "connected": false,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ]
+      ],
+      "id": "repair-off",
+      "maxD": 9.103828801926284e-15,
+      "maxE": 0.000011130744669830828,
+      "maxu": 8.326672684688674e-16,
+      "repairs": 0,
+      "reserve": 16
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 0,
+        "escrow": 0,
+        "heat": 0,
+        "phase": "settled",
+        "reason": "disabled",
+        "work": 0
+      },
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.001,
+      "elastic": true,
+      "events": [
+        [
+          183,
+          "fracture",
+          null
+        ],
+        [
+          203,
+          "repair",
+          null
+        ]
+      ],
+      "id": "disabled",
+      "maxD": 7.771561172376096e-16,
+      "maxE": 0.00009474756526266226,
+      "maxu": 3.885780586188048e-16,
+      "repairs": 1,
+      "reserve": 18
+    },
+    {
+      "actuator": {
+        "command": 1,
+        "debit": 0,
+        "escrow": 0,
+        "heat": 0,
+        "phase": "settled",
+        "reason": "disabled",
+        "work": 0
+      },
+      "connected": true,
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C5": true,
+        "C6": true
+      },
+      "deficits": 0,
+      "dt": 0.0005,
+      "elastic": true,
+      "events": [
+        [
+          366,
+          "fracture",
+          null
+        ],
+        [
+          406,
+          "repair",
+          null
+        ]
+      ],
+      "id": "disabled",
+      "maxD": 1.4432899320127035e-15,
+      "maxE": 0.000047346380964312373,
+      "maxu": 7.771561172376096e-16,
+      "repairs": 1,
+      "reserve": 18
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "run": 47558735444,
+  "head": "4f2e6fb90ac02caa9c3b9ba70c8383b11b551d49",
+  "jobs": {
+    "regression": 145794849549,
+    "contrast": 145796152463
+  },
+  "cpu": {
+    "regression": "AMD EPYC 9V74",
+    "contrast": "Intel Xeon 6975P-C"
+  },
+  "python": "3.12.3",
+  "core": "4.0.1",
+  "numpy": "2.3.5",
+  "seeds": [],
+  "raw_sha256": "209782fdaeac190b0b2d6c96b0e620b420873ab360e7267c591feac29b1943d2",
+  "replay_sha256": "209782fdaeac190b0b2d6c96b0e620b420873ab360e7267c591feac29b1943d2",
+  "raw_files": [
+    "results/T01-J01/raw-000.b64",
+    "results/T01-J01/raw-001.b64",
+    "results/T01-J01/raw-002.b64",
+    "results/T01-J01/raw-003.b64",
+    "results/T01-J01/raw-004.b64",
+    "results/T01-J01/raw-005.b64",
+    "results/T01-J01/raw-006.b64",
+    "results/T01-J01/raw-007.b64",
+    "results/T01-J01/raw-008.b64",
+    "results/T01-J01/raw-009.b64",
+    "results/T01-J01/raw-010.b64",
+    "results/T01-J01/raw-011.b64",
+    "results/T01-J01/raw-012.b64",
+    "results/T01-J01/raw-013.b64",
+    "results/T01-J01/raw-014.b64",
+    "results/T01-J01/raw-015.b64",
+    "results/T01-J01/raw-016.b64",
+    "results/T01-J01/raw-017.b64",
+    "results/T01-J01/raw-018.b64",
+    "results/T01-J01/raw-019.b64",
+    "results/T01-J01/raw-020.b64",
+    "results/T01-J01/raw-021.b64",
+    "results/T01-J01/raw-022.b64",
+    "results/T01-J01/raw-023.b64",
+    "results/T01-J01/raw-024.b64",
+    "results/T01-J01/raw-025.b64",
+    "results/T01-J01/raw-026.b64",
+    "results/T01-J01/raw-027.b64",
+    "results/T01-J01/raw-028.b64",
+    "results/T01-J01/raw-029.b64",
+    "results/T01-J01/raw-030.b64",
+    "results/T01-J01/raw-031.b64",
+    "results/T01-J01/raw-032.b64"
+  ],
+  "raw_chunks": 329,
+  "base64_chars": 2688536,
+  "timing": {
+    "regression": {
+      "c-original_TIME": [
+        4.84,
+        66604
+      ],
+      "d-original_TIME": [
+        26.59,
+        73708
+      ],
+      "c-original-replay_TIME": [
+        4.91,
+        66564
+      ],
+      "d-original-replay_TIME": [
+        26.24,
+        73520
+      ],
+      "c-subclass_TIME": [
+        4.88,
+        67216
+      ],
+      "d-subclass_TIME": [
+        26.35,
+        77476
+      ],
+      "c-subclass-replay_TIME": [
+        4.98,
+        67016
+      ],
+      "d-subclass-replay_TIME": [
+        26.39,
+        76812
+      ],
+      "REGRESSION_EVALUATOR_TIME": [
+        0.08,
+        38456
+      ],
+      "e-original_TIME": [
+        43.22,
+        84592
+      ],
+      "e-replay_TIME": [
+        43,
+        84476
+      ],
+      "f-original_TIME": [
+        2.42,
+        65304
+      ],
+      "f-replay_TIME": [
+        2.42,
+        65136
+      ],
+      "f-subclass_TIME": [
+        4.87,
+        65760
+      ],
+      "f-subclass-replay_TIME": [
+        4.77,
+        65668
+      ]
+    },
+    "contrast": {
+      "raw_TIME": [
+        23.22,
+        87144
+      ],
+      "replay_TIME": [
+        23.26,
+        86416
+      ],
+      "EVALUATOR_TIME": [
+        1.44,
+        47136
+      ]
+    },
+    "evaluator": [
+      1.44,
+      47136
+    ]
+  },
+  "archive_reconstruction": "pending independent decompressed SHA and evaluator replay"
+}

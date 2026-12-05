@@ -291,3 +291,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [J01 CI dispatch](evidence/T01-J01-ci.md): reference preflight/regression and dependent native contrast activated under original caps; review required before further work.
+
+
+[J01 native review](evidence/T01-J01-review.md): 8/8, restricted joint contrast passed; exact stored archive verification and J02 growth/remodeling screen next. T.01/GT remain open.

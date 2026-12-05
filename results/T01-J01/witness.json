@@ -1,0 +1,60 @@
+{
+  "archive_sha": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+  "cases": 6,
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "raw_sha": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+  "replay_sha": "a53b7a445659ce21fe639f6615d789e048758b2d645b193c95a67df17cbc60ee",
+  "rows": [
+    {
+      "dt": 0.001,
+      "expected": 0.5,
+      "id": "horizontal",
+      "pass_case": true,
+      "range": 0.5
+    },
+    {
+      "dt": 0.0005,
+      "expected": 0.5,
+      "id": "horizontal",
+      "pass_case": true,
+      "range": 0.5
+    },
+    {
+      "dt": 0.001,
+      "expected": 0.3,
+      "id": "occluded-a",
+      "pass_case": true,
+      "range": 0.30000000000000004
+    },
+    {
+      "dt": 0.0005,
+      "expected": 0.3,
+      "id": "occluded-a",
+      "pass_case": true,
+      "range": 0.30000000000000004
+    },
+    {
+      "dt": 0.001,
+      "expected": null,
+      "id": "far",
+      "pass_case": true,
+      "range": null
+    },
+    {
+      "dt": 0.0005,
+      "expected": null,
+      "id": "far",
+      "pass_case": true,
+      "range": null
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J01-run",
+  "current_task": "T01-J01-archive-verification",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -400,7 +400,9 @@
     "T01-J01-preregistration",
     "T01-J01-adapter-driver-implementation",
     "T01-J01-evaluator-implementation",
-    "T01-J01-regression-harness-implementation"
+    "T01-J01-regression-harness-implementation",
+    "T01-J01-run",
+    "T01-J01-native-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -436,17 +438,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J01-run",
-    "plan": "experiments/T01-J01/protocol.md",
-    "deliverable": "Verify reference preflight and regression/witness job then native contrast only on success; preserve raw and criteria",
-    "acceptance": "C1-C8 true, exact archives/replay, all process/job caps and complete evidence",
-    "on_acceptance": "T01-J01-review"
+    "task": "T01-J01-archive-verification",
+    "plan": "evidence/T01-J01-review.md",
+    "deliverable": "Verify exact stored raw and evaluator verdict, then screen J02 growth/remodeling transaction composition",
+    "acceptance": "Stored decompressed SHA exact, 16 complete cases, unchanged evaluator exact verdict within preregistered bounds",
+    "on_acceptance": "T01-J02-screen"
   },
   "last_change": {
-    "task": "T01-J01-regression-harness/dispatch",
-    "parent_commit": "64eec99876992179efe276750f3644d43050b8b6",
+    "task": "T01-J01-native-review",
+    "parent_commit": "4f2e6fb90ac02caa9c3b9ba70c8383b11b551d49",
     "log": "LOG.md",
-    "note": "Bounded regression and contrast CI activated; reference preflight gates native execution"
+    "note": "J01 8/8 native, full raw copied; archive integrity pending before dependent execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -472,8 +474,8 @@
         },
         {
           "id": "B",
-          "task": "T01-J01-run",
-          "status": "awaiting_ci",
+          "task": "T01-J01-archive-verification",
+          "status": "native_pass_archive_pending",
           "base": "b6a22da868020176d1de9ec03f359dfd65258d03",
           "depends": [
             "T01-F01-review",
@@ -486,7 +488,7 @@
             "evidence/T01-J01*",
             ".github/workflows/t01-j01.yml"
           ],
-          "cpu_job_cap_min": 14
+          "cpu_job_cap_min": 0
         },
         {
           "id": "C",
@@ -514,10 +516,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 14,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "J01 8min regression then 6min contrast only after preflight and accepted regression/witness; free single-thread runners"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "J01 native jobs complete; archive verification and J02 screen next"
       }
     }
   },
