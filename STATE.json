@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-checkpoint-driver-implementation",
+  "current_task": "T01-J02-evaluator-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -413,7 +413,8 @@
     "T01-J02-R01-preregistration",
     "T01-J02-R01-run",
     "T01-J02-R01-review",
-    "T01-J02-growth-transaction-implementation"
+    "T01-J02-growth-transaction-implementation",
+    "T01-J02-checkpoint-driver-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -449,17 +450,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-checkpoint-driver-implementation",
+    "task": "T01-J02-evaluator-implementation",
     "plan": "experiments/T01-J02/protocol.md",
-    "deliverable": "Strict composed checkpoint, fresh-process driver and malformed controls for isolated growth transaction",
-    "acceptance": "Explicit actual ledger/partition/history validation, two cuts, no parent restore bypass, exact native readback, deterministic driver; evaluator and regression before activation",
-    "on_acceptance": "T01-J02-evaluator-implementation"
+    "deliverable": "Separate stdlib evaluator checking native trajectory, transactions, exact ledger, paired controls and both checkpoint cuts; then frozen regression guard and compile/preflight",
+    "acceptance": "Independent scalar references and all C1-C7 predicates before activation; original thresholds and caps, no native imports in evaluator",
+    "on_acceptance": "T01-J02-regression-harness-implementation"
   },
   "last_change": {
-    "task": "T01-J02-growth-transaction-implementation",
-    "parent_commit": "3e8ac79fd659324f0443fdce0ce71641489f205d",
+    "task": "T01-J02-checkpoint-driver-implementation",
+    "parent_commit": "4c346d3e032c14603d1d013499f29a3b4a72cedb",
     "log": "LOG.md",
-    "note": "R01 exact scalar acceptance; isolated growth transaction and fixture implemented; strict checkpoint and driver pending"
+    "note": "Strict composed checkpoint and two-cut driver implemented, not run; separate evaluator/guard pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -485,12 +486,11 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-checkpoint-driver-implementation",
+          "task": "T01-J02-evaluator-implementation",
           "status": "ready",
-          "base": "3e8ac79fd659324f0443fdce0ce71641489f205d",
+          "base": "4c346d3e032c14603d1d013499f29a3b4a72cedb",
           "depends": [
-            "T01-J02-R01-review",
-            "T01-J02-growth-transaction-implementation"
+            "T01-J02-checkpoint-driver-implementation"
           ],
           "writes": [
             "experiments/T01-J02",
@@ -527,7 +527,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "C1 accepted, implementation only; native jobs await complete checkpoint/driver/evaluator/guard"
+        "condition": "implementation only; separate evaluator/guard and preflight before native"
       }
     }
   },
@@ -2181,7 +2181,7 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "transaction_implemented_unexecuted",
+    "status": "checkpoint_driver_implemented_unexecuted",
     "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md",
     "local_reference": {

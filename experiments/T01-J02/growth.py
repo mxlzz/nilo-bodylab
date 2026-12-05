@@ -143,15 +143,16 @@ class Joint(Pulse):
         raise NotImplementedError("J02 strict composed checkpoint pending; no parent fallback")
     def advance_transaction(self):
         act=self.advance();s=self.s
+        pre=s.record();after_react=None
         obs=None;events=None
         if s.step%round(.02/s.dt)==0:
             public,private=observe(s,self.c["sensor"])
             obs=dict(public=public,private=private)
-            events=s.react()
+            events=s.react();after_react=s.record()
         tx=s.transition();growth=[]
         req=self.c["growth"]
         if s.step==round(req["time"]/s.dt):
             growth.append(s.grow_group(req,self.a))
             if self.c["id"]=="attached-grow" and growth[0]["accepted"]:
                 growth.append(s.grow_group(req,self.a))
-        return dict(actuation=act,observation=obs,physiology=events,fracture=tx,growth=growth,record=self.record())
+        return dict(actuation=act,pre=pre,after_react=after_react,observation=obs,physiology=events,fracture=tx,growth=growth,record=self.record())
