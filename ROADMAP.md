@@ -294,3 +294,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [J01 native review](evidence/T01-J01-review.md): 8/8, restricted joint contrast passed; exact stored archive verification and J02 growth/remodeling screen next. T.01/GT remain open.
+
+
+[J01a protocol](experiments/T01-J01a/protocol.md): exact archived J01 integrity/evaluator check activated; J02 screen follows acceptance.

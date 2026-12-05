@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J01-archive-verification",
+  "current_task": "T01-J01a-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -402,7 +402,9 @@
     "T01-J01-evaluator-implementation",
     "T01-J01-regression-harness-implementation",
     "T01-J01-run",
-    "T01-J01-native-review"
+    "T01-J01-native-review",
+    "T01-J01a-preregistration",
+    "T01-J01a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -438,17 +440,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J01-archive-verification",
-    "plan": "evidence/T01-J01-review.md",
-    "deliverable": "Verify exact stored raw and evaluator verdict, then screen J02 growth/remodeling transaction composition",
-    "acceptance": "Stored decompressed SHA exact, 16 complete cases, unchanged evaluator exact verdict within preregistered bounds",
+    "task": "T01-J01a-run",
+    "plan": "experiments/T01-J01a/protocol.md",
+    "deliverable": "Exact stored J01 raw reconstruction and unchanged evaluator verification; then J02 screen",
+    "acceptance": "Exact SHA and entire verdict, 16 complete trajectories, 14 negative controls each, unchanged scientific thresholds, both caps met",
     "on_acceptance": "T01-J02-screen"
   },
   "last_change": {
-    "task": "T01-J01-native-review",
-    "parent_commit": "4f2e6fb90ac02caa9c3b9ba70c8383b11b551d49",
+    "task": "T01-J01a-dispatch",
+    "parent_commit": "1eaba1c0e43098bc5110ba6f08dafdd1ab0d8d21",
     "log": "LOG.md",
-    "note": "J01 8/8 native, full raw copied; archive integrity pending before dependent execution"
+    "note": "Bounded offline archive verification, no native repeat"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -459,34 +461,30 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E08b-review",
-          "status": "accepted_waiting_joint",
-          "base": "d9ba6ac88bb05ee2995548d436a4e3841c03407e",
+          "task": "T01-J01a-run",
+          "status": "awaiting_ci",
+          "base": "1eaba1c0e43098bc5110ba6f08dafdd1ab0d8d21",
           "depends": [
-            "T01-E08-review"
+            "T01-J01-native-review"
           ],
           "writes": [
-            "experiments/T01-E08b",
-            "results/T01-E08b",
-            "evidence/T01-E08b*"
+            "experiments/T01-J01a",
+            "evidence/T01-J01a*",
+            ".github/workflows/t01-j01a.yml"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 2
         },
         {
           "id": "B",
-          "task": "T01-J01-archive-verification",
-          "status": "native_pass_archive_pending",
+          "task": "T01-J02-screen",
+          "status": "waiting_archive",
           "base": "b6a22da868020176d1de9ec03f359dfd65258d03",
           "depends": [
-            "T01-F01-review",
-            "T01-E08-review",
-            "T01-E08b-review"
+            "T01-J01-native-review",
+            "T01-J01a-run"
           ],
           "writes": [
-            "experiments/T01-J01",
-            "results/T01-J01",
-            "evidence/T01-J01*",
-            ".github/workflows/t01-j01.yml"
+            "evidence/T01-J02-screen.md"
           ],
           "cpu_job_cap_min": 0
         },
@@ -516,10 +514,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "J01 native jobs complete; archive verification and J02 screen next"
+        "aggregate_job_cap_min": 2,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "J01 offline archive only, no dependent execution before acceptance"
       }
     }
   },

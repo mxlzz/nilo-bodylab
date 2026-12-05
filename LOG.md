@@ -838,3 +838,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-05 J01 frozen regression/witness harness and bounded CI activated: static compile and scalar preflight before native, C01/D01/E01 exact archives, F01 unchanged evaluator and six ray witnesses, then dependent native contrast. 14 runner-min aggregate unchanged. No native result. Parent 64eec99876992179efe276750f3644d43050b8b6.
 
 - 2026-12-05 J01 CI47558735444/jobs145794849549/145796152463 C1-C8 true, 16+16 exact replay, 23.22/23.26s peak87144KiB, evaluator1.44s/47136KiB, exact C01/D01/E01/F01 archives. Scarce pulse 4 deficits vs0, second fracture only pulse. Raw 329 chunks copied to 33 files, independent hash verification pending. Parent 4f2e6fb90ac02caa9c3b9ba70c8383b11b551d49.
+
+- 2026-12-05 J01a preregistered and dispatched offline archive integrity, exact J01 evaluator verdict under fixed caps, one free runner <=2min. J02 waits verified archive; C waits T.01. Parent 1eaba1c0e43098bc5110ba6f08dafdd1ab0d8d21.

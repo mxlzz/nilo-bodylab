@@ -1,0 +1,42 @@
+name: T01-J01a offline evidence integrity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j01a.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - name: Reconstruct exact stored raw and independently re-evaluate
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          cd checkout
+          timeout 20s /usr/bin/time -q -o verify.time -f '%e %M' python3 experiments/T01-J01a/verify.py "$RUNNER_TEMP/j01"
+          cat verify.time
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' verify.time
+          cd "$RUNNER_TEMP/j01"
+          timeout 15s /usr/bin/time -q -o evaluate.time -f '%e %M' python3 "$GITHUB_WORKSPACE/checkout/experiments/T01-J01/evaluate.py" raw.jsonl raw.jsonl raw.time replay.time regression.json witness.json > verdict.log
+          cat verdict.log
+          cat evaluate.time
+          awk 'NF!=2 || $1>15 || $2>131072 {exit 1}' evaluate.time
+          python3 - "$GITHUB_WORKSPACE/checkout/results/T01-J01/verdict.json" <<'PY'
+          import json,sys
+          expected=json.load(open(sys.argv[1]))
+          observed=json.loads(open("verdict.log").read().strip().removeprefix("VERDICT="))
+          assert observed==expected
+          print("EXACT_ORIGINAL_VERDICT=true")
+          PY
