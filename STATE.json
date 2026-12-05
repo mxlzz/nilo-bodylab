@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J01-implementation",
+  "current_task": "T01-J01-evaluator-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -397,7 +397,8 @@
     "T01-E08b-implementation",
     "T01-E08b-run",
     "T01-E08b-review",
-    "T01-J01-preregistration"
+    "T01-J01-preregistration",
+    "T01-J01-adapter-driver-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -433,17 +434,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J01-implementation",
+    "task": "T01-J01-evaluator-implementation",
     "plan": "experiments/T01-J01/protocol.md",
-    "deliverable": "Isolated joint adapter, driver, independent scalar evaluator and preflight",
-    "acceptance": "Frozen sources unchanged; protocol C1-C8 implemented before native run",
+    "deliverable": "Separate scalar evaluator, frozen regression harness and preflight; no native run before completion",
+    "acceptance": "All C1-C8 implemented and preflight checked, no frozen dependency modification",
     "on_acceptance": "T01-J01-run"
   },
   "last_change": {
-    "task": "T01-E08b-review/J01-preregistration",
-    "parent_commit": "b6a22da868020176d1de9ec03f359dfd65258d03",
+    "task": "T01-J01-adapter-driver-implementation",
+    "parent_commit": "1e547815849235988c2e2ad365df0d2af3cc51ee",
     "log": "LOG.md",
-    "note": "E08b exact archive/verdict and caps accepted; J01 frozen before implementation"
+    "note": "Isolated force/ledger/observation wrapper and paired driver; evaluator/regression/preflight pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -469,8 +470,8 @@
         },
         {
           "id": "B",
-          "task": "T01-J01-implementation",
-          "status": "ready",
+          "task": "T01-J01-evaluator-implementation",
+          "status": "implementation_partial",
           "base": "b6a22da868020176d1de9ec03f359dfd65258d03",
           "depends": [
             "T01-F01-review",

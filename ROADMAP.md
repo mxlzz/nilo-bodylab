@@ -282,3 +282,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E08b review](evidence/T01-E08b-review.md): exact stored archive and original evaluator verdict, both caps satisfied. [J01 protocol](experiments/T01-J01/protocol.md): joint paid force, fracture/repair and metabolism, implementation next; full T.01 remains open. C waits joint gate.
+
+
+[J01 implementation checkpoint](evidence/T01-J01-implementation.md): isolated adapter/driver/config written; evaluator, regression and preflight next. No experimental result.

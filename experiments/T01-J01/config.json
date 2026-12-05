@@ -1,0 +1,882 @@
+[
+  {
+    "id": "nominal-zero",
+    "body": {
+      "id": "nominal-local",
+      "organisms": [
+        {
+          "id": "A",
+          "nodes": [
+            {
+              "id": "AP",
+              "p": [
+                0,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "AC",
+              "p": [
+                0,
+                -0.5
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "links": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0.13333333333333333,
+            0
+          ],
+          "E": 40
+        },
+        {
+          "id": "B",
+          "nodes": [
+            {
+              "id": "BP",
+              "p": [
+                1,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "BC",
+              "p": [
+                1.5,
+                0
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "links": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "E": 0
+        }
+      ],
+      "raw": [],
+      "donor": {
+        "p": [
+          0.5,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "x": 100
+      },
+      "requests": [],
+      "rounds": 20,
+      "fracture": {
+        "u": 0.4,
+        "mode": "local",
+        "precursor": 2,
+        "threshold": 0.01
+      }
+    },
+    "command": 0,
+    "motor": true,
+    "sensor": true
+  },
+  {
+    "id": "nominal-pulse",
+    "body": {
+      "id": "nominal-local",
+      "organisms": [
+        {
+          "id": "A",
+          "nodes": [
+            {
+              "id": "AP",
+              "p": [
+                0,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "AC",
+              "p": [
+                0,
+                -0.5
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "links": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0.13333333333333333,
+            0
+          ],
+          "E": 40
+        },
+        {
+          "id": "B",
+          "nodes": [
+            {
+              "id": "BP",
+              "p": [
+                1,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "BC",
+              "p": [
+                1.5,
+                0
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "links": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "E": 0
+        }
+      ],
+      "raw": [],
+      "donor": {
+        "p": [
+          0.5,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "x": 100
+      },
+      "requests": [],
+      "rounds": 20,
+      "fracture": {
+        "u": 0.4,
+        "mode": "local",
+        "precursor": 2,
+        "threshold": 0.01
+      }
+    },
+    "command": 1,
+    "motor": true,
+    "sensor": true
+  },
+  {
+    "id": "scarce-zero",
+    "body": {
+      "id": "nominal-local",
+      "organisms": [
+        {
+          "id": "A",
+          "nodes": [
+            {
+              "id": "AP",
+              "p": [
+                0,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "AC",
+              "p": [
+                0,
+                -0.5
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "links": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0.13333333333333333,
+            0
+          ],
+          "E": 22
+        },
+        {
+          "id": "B",
+          "nodes": [
+            {
+              "id": "BP",
+              "p": [
+                1,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "BC",
+              "p": [
+                1.5,
+                0
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "links": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "E": 0
+        }
+      ],
+      "raw": [],
+      "donor": {
+        "p": [
+          0.5,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "x": 100
+      },
+      "requests": [],
+      "rounds": 20,
+      "fracture": {
+        "u": 0.4,
+        "mode": "local",
+        "precursor": 2,
+        "threshold": 0.01
+      }
+    },
+    "command": 0,
+    "motor": true,
+    "sensor": true
+  },
+  {
+    "id": "scarce-pulse",
+    "body": {
+      "id": "nominal-local",
+      "organisms": [
+        {
+          "id": "A",
+          "nodes": [
+            {
+              "id": "AP",
+              "p": [
+                0,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "AC",
+              "p": [
+                0,
+                -0.5
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "links": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0.13333333333333333,
+            0
+          ],
+          "E": 22
+        },
+        {
+          "id": "B",
+          "nodes": [
+            {
+              "id": "BP",
+              "p": [
+                1,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "BC",
+              "p": [
+                1.5,
+                0
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "links": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "E": 0
+        }
+      ],
+      "raw": [],
+      "donor": {
+        "p": [
+          0.5,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "x": 100
+      },
+      "requests": [],
+      "rounds": 20,
+      "fracture": {
+        "u": 0.4,
+        "mode": "local",
+        "precursor": 2,
+        "threshold": 0.01
+      }
+    },
+    "command": 1,
+    "motor": true,
+    "sensor": true
+  },
+  {
+    "id": "dry-pulse",
+    "body": {
+      "id": "nominal-local",
+      "organisms": [
+        {
+          "id": "A",
+          "nodes": [
+            {
+              "id": "AP",
+              "p": [
+                0,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "AC",
+              "p": [
+                0,
+                -0.5
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "links": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0.13333333333333333,
+            0
+          ],
+          "E": 40
+        },
+        {
+          "id": "B",
+          "nodes": [
+            {
+              "id": "BP",
+              "p": [
+                1,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "BC",
+              "p": [
+                1.5,
+                0
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "links": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "E": 0
+        }
+      ],
+      "raw": [],
+      "donor": {
+        "p": [
+          0.5,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "x": 100
+      },
+      "requests": [],
+      "rounds": 20,
+      "fracture": {
+        "u": 0.4,
+        "mode": "local",
+        "precursor": 0,
+        "threshold": 0.01
+      }
+    },
+    "command": 1,
+    "motor": true,
+    "sensor": true
+  },
+  {
+    "id": "low-reserve",
+    "body": {
+      "id": "nominal-local",
+      "organisms": [
+        {
+          "id": "A",
+          "nodes": [
+            {
+              "id": "AP",
+              "p": [
+                0,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "AC",
+              "p": [
+                0,
+                -0.5
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "links": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0.13333333333333333,
+            0
+          ],
+          "E": 3
+        },
+        {
+          "id": "B",
+          "nodes": [
+            {
+              "id": "BP",
+              "p": [
+                1,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "BC",
+              "p": [
+                1.5,
+                0
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "links": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "E": 0
+        }
+      ],
+      "raw": [],
+      "donor": {
+        "p": [
+          0.5,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "x": 100
+      },
+      "requests": [],
+      "rounds": 20,
+      "fracture": {
+        "u": 0.4,
+        "mode": "local",
+        "precursor": 2,
+        "threshold": 0.01
+      }
+    },
+    "command": 1,
+    "motor": true,
+    "sensor": true
+  },
+  {
+    "id": "repair-off",
+    "body": {
+      "id": "nominal-local",
+      "organisms": [
+        {
+          "id": "A",
+          "nodes": [
+            {
+              "id": "AP",
+              "p": [
+                0,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "AC",
+              "p": [
+                0,
+                -0.5
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "links": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0.13333333333333333,
+            0
+          ],
+          "E": 40
+        },
+        {
+          "id": "B",
+          "nodes": [
+            {
+              "id": "BP",
+              "p": [
+                1,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "BC",
+              "p": [
+                1.5,
+                0
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "links": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "E": 0
+        }
+      ],
+      "raw": [],
+      "donor": {
+        "p": [
+          0.5,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "x": 100
+      },
+      "requests": [],
+      "rounds": 20,
+      "fracture": {
+        "u": 0.4,
+        "mode": "off",
+        "precursor": 2,
+        "threshold": 0.01
+      }
+    },
+    "command": 1,
+    "motor": true,
+    "sensor": true
+  },
+  {
+    "id": "disabled",
+    "body": {
+      "id": "nominal-local",
+      "organisms": [
+        {
+          "id": "A",
+          "nodes": [
+            {
+              "id": "AP",
+              "p": [
+                0,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "AC",
+              "p": [
+                0,
+                -0.5
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "links": [
+            [
+              "AP",
+              "AC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0.13333333333333333,
+            0
+          ],
+          "E": 40
+        },
+        {
+          "id": "B",
+          "nodes": [
+            {
+              "id": "BP",
+              "p": [
+                1,
+                0
+              ],
+              "role": "port"
+            },
+            {
+              "id": "BC",
+              "p": [
+                1.5,
+                0
+              ],
+              "role": "converter"
+            }
+          ],
+          "edges": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "links": [
+            [
+              "BP",
+              "BC"
+            ]
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "E": 0
+        }
+      ],
+      "raw": [],
+      "donor": {
+        "p": [
+          0.5,
+          0
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "x": 100
+      },
+      "requests": [],
+      "rounds": 20,
+      "fracture": {
+        "u": 0.4,
+        "mode": "local",
+        "precursor": 2,
+        "threshold": 0.01
+      }
+    },
+    "command": 1,
+    "motor": false,
+    "sensor": false
+  }
+]

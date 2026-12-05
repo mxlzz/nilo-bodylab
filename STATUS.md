@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. E08b archive 28 rows exact SHA and original evaluator exact 7/7, both caps met. A restricted evidence accepted. B J01 joint paid actuation/fracture/physiology preregistered; implementation and preflight next. C full T.02 waits actual joint T.01 validation and audit. No shared runtime edit or new native claim.
+Stage VI / GT open. A E08b accepted. B J01 isolated adapter, eight frozen cases and paired checkpoint driver implemented, not executed; separate evaluator/regression/preflight pending. C full T.02 awaits joint T.01 validation and audit. No shared runtime edit or new native claim.
