@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. A E08b accepted. B J01 isolated adapter, eight frozen cases and paired checkpoint driver implemented, not executed; separate evaluator/regression/preflight pending. C full T.02 awaits joint T.01 validation and audit. No shared runtime edit or new native claim.
+Stage VI / GT open. A E08b accepted. B J01 adapter, paired driver, scalar evaluator and reference-only preflight script written; regression/witness harness and preflight execution pending. No native run. C full T.02 awaits joint T.01 validation and audit. No shared runtime edit.

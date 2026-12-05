@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J01-evaluator-implementation",
+  "current_task": "T01-J01-regression-preflight",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -398,7 +398,8 @@
     "T01-E08b-run",
     "T01-E08b-review",
     "T01-J01-preregistration",
-    "T01-J01-adapter-driver-implementation"
+    "T01-J01-adapter-driver-implementation",
+    "T01-J01-evaluator-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -434,17 +435,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J01-evaluator-implementation",
+    "task": "T01-J01-regression-preflight",
     "plan": "experiments/T01-J01/protocol.md",
-    "deliverable": "Separate scalar evaluator, frozen regression harness and preflight; no native run before completion",
-    "acceptance": "All C1-C8 implemented and preflight checked, no frozen dependency modification",
+    "deliverable": "Frozen regression harness, F01 ray witnesses, static/reference preflight and bounded CI configuration",
+    "acceptance": "All C1-C8 checks covered, reference-only checks pass, source hashes unchanged before native execution",
     "on_acceptance": "T01-J01-run"
   },
   "last_change": {
-    "task": "T01-J01-adapter-driver-implementation",
-    "parent_commit": "1e547815849235988c2e2ad365df0d2af3cc51ee",
+    "task": "T01-J01-evaluator-implementation",
+    "parent_commit": "51641e52641c00d5ed08b2520bcf541d28229a33",
     "log": "LOG.md",
-    "note": "Isolated force/ledger/observation wrapper and paired driver; evaluator/regression/preflight pending"
+    "note": "Scalar evaluator and reference-only preflight script implemented, no execution; regression/witness harness pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -470,7 +471,7 @@
         },
         {
           "id": "B",
-          "task": "T01-J01-evaluator-implementation",
+          "task": "T01-J01-regression-preflight",
           "status": "implementation_partial",
           "base": "b6a22da868020176d1de9ec03f359dfd65258d03",
           "depends": [

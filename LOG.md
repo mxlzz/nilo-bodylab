@@ -832,3 +832,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-05 E08b CI47451619924/job145454566018 exact archive and original evaluator 7/7, 1.55s/130404KiB, evaluator3.76s/45336KiB; both caps met. J01 joint contrast preregistered with scalar-only sizing predictions, no native run. A accepted restrictedly, C waits T.01. Parent b6a22da868020176d1de9ec03f359dfd65258d03.
 
 - 2026-12-05 J01 isolated adapter, eight fixture config and paired driver with settled checkpoint and 14 malformed controls implemented; no native run. Separate evaluator, regression harness and preflight pending. Parent 1e547815849235988c2e2ad365df0d2af3cc51ee.
+
+- 2026-12-05 J01 stdlib scalar evaluator and reference-only preflight script implemented, reuse frozen E01 predicates; no execution. Regression/witness harness and preflight remain. Parent 51641e52641c00d5ed08b2520bcf541d28229a33.

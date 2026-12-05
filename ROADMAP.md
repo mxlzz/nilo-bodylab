@@ -285,3 +285,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [J01 implementation checkpoint](evidence/T01-J01-implementation.md): isolated adapter/driver/config written; evaluator, regression and preflight next. No experimental result.
+
+
+[J01 evaluator checkpoint](evidence/T01-J01-evaluator.md): scalar evaluator and reference-only preflight script written; regression/witness harness and actual preflight next. No native result.
