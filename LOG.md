@@ -842,3 +842,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-05 J01a preregistered and dispatched offline archive integrity, exact J01 evaluator verdict under fixed caps, one free runner <=2min. J02 waits verified archive; C waits T.01. Parent 1eaba1c0e43098bc5110ba6f08dafdd1ab0d8d21.
 
 - 2026-12-05 J01a CI47575705964/job145848410327 exact 31,526,972 bytes/16 rows, 224 negatives, original verdict 8/8 identical; .82s/86956KiB, evaluator1.91s/47592KiB. Both caps pass. J02 static screen: group-specific growth and invariant material anchor before remodeling; no native execution or shared runtime edit. C waits T.01. Parent 2ffbf2e9f2ace73b6425b1aadf19772e55ebec2c.
+
+- 2026-12-05 J02 growth preregistration frozen: nine cases, two dt, explicit material anchor and mass/momentum projection; independent scalar feasibility gate before native code. Initial analytic design sizing only. C waits T.01. Parent 59aad9297d2733fc07dee0382d25c44b6c5bcb4a.

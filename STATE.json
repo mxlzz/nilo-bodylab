@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-preregistration",
+  "current_task": "T01-J02-reference-preflight",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -407,7 +407,8 @@
     "T01-J01a-implementation",
     "T01-J01a-run",
     "T01-J01a-review",
-    "T01-J02-screen"
+    "T01-J02-screen",
+    "T01-J02-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -443,17 +444,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-preregistration",
-    "plan": "evidence/T01-J02-screen.md",
-    "deliverable": "Freeze discriminating group-specific growth contrast, material attachment invariant and joint ledger/checkpoint controls before implementation",
-    "acceptance": "Analytic feasible fixture, exact phase and group admission, independent balance references, frozen C01/D03/J01 controls, explicit thresholds and bounded free CPU budget",
+    "task": "T01-J02-reference-preflight",
+    "plan": "experiments/T01-J02/protocol.md",
+    "deliverable": "Execute frozen independent scalar feasibility, gap, momentum, material anchor and ledger sizing before native implementation",
+    "acceptance": "All prescribed cases satisfy C1 and positive-gate/rejection predictions within fixed reference limits; preserve raw and exact provenance",
     "on_acceptance": "T01-J02-growth-implementation"
   },
   "last_change": {
-    "task": "T01-J02-screen",
-    "parent_commit": "2ffbf2e9f2ace73b6425b1aadf19772e55ebec2c",
+    "task": "T01-J02-preregistration",
+    "parent_commit": "59aad9297d2733fc07dee0382d25c44b6c5bcb4a",
     "log": "LOG.md",
-    "note": "J01a exact archive accepted; static J02 compatibility screen completed; no new native execution"
+    "note": "Freeze physically feasible group-specific growth candidate and analytical gate before native implementation"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -479,18 +480,18 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-preregistration",
+          "task": "T01-J02-reference-preflight",
           "status": "ready",
-          "base": "2ffbf2e9f2ace73b6425b1aadf19772e55ebec2c",
+          "base": "59aad9297d2733fc07dee0382d25c44b6c5bcb4a",
           "depends": [
-            "T01-J01a-review",
-            "T01-J02-screen"
+            "T01-J02-preregistration"
           ],
           "writes": [
             "experiments/T01-J02",
-            "evidence/T01-J02*"
+            "evidence/T01-J02*",
+            "results/T01-J02"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 2
         },
         {
           "id": "C",
@@ -518,10 +519,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
+        "aggregate_job_cap_min": 2,
+        "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "J01a accepted; J02 screen completed; preregistration only next, C waits T.01"
+        "condition": "reference-only preflight; native jobs not authorized before C1"
       }
     }
   },
@@ -2175,7 +2176,8 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "static_screen_complete",
+    "status": "preregistered",
+    "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md"
   }
 }
