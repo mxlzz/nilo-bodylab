@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-E08b-run",
+  "current_task": "T01-J01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -394,7 +394,10 @@
     "T01-E08a-implementation",
     "T01-E08a-run-incomplete",
     "T01-E08b-preregistration",
-    "T01-E08b-implementation"
+    "T01-E08b-implementation",
+    "T01-E08b-run",
+    "T01-E08b-review",
+    "T01-J01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -430,17 +433,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-E08b-run",
-    "plan": "experiments/T01-E08b/protocol.md",
-    "deliverable": "Verify exact E08 archive and original evaluator verdict under unchanged E08a caps, then preregister J01",
-    "acceptance": "Same E08a exact archive/row/evaluator criteria and caps",
-    "on_acceptance": "T01-J01-preregistration"
+    "task": "T01-J01-implementation",
+    "plan": "experiments/T01-J01/protocol.md",
+    "deliverable": "Isolated joint adapter, driver, independent scalar evaluator and preflight",
+    "acceptance": "Frozen sources unchanged; protocol C1-C8 implemented before native run",
+    "on_acceptance": "T01-J01-run"
   },
   "last_change": {
-    "task": "T01-E08a-review/E08b-dispatch",
-    "parent_commit": "d9ba6ac88bb05ee2995548d436a4e3841c03407e",
+    "task": "T01-E08b-review/J01-preregistration",
+    "parent_commit": "b6a22da868020176d1de9ec03f359dfd65258d03",
     "log": "LOG.md",
-    "note": "Archive exact, RAM cap failed before evaluator; stream one row at a time, unchanged caps"
+    "note": "E08b exact archive/verdict and caps accepted; J01 frozen before implementation"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -451,8 +454,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-E08b-run",
-          "status": "awaiting_ci",
+          "task": "T01-E08b-review",
+          "status": "accepted_waiting_joint",
           "base": "d9ba6ac88bb05ee2995548d436a4e3841c03407e",
           "depends": [
             "T01-E08-review"
@@ -462,23 +465,25 @@
             "results/T01-E08b",
             "evidence/T01-E08b*"
           ],
-          "cpu_job_cap_min": 2
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
-          "task": "T01-J01-preregistration",
-          "status": "screen_complete_waiting_archive",
-          "base": "d5786efe25b53e47eb4e90737c01ebb4eb068060",
+          "task": "T01-J01-implementation",
+          "status": "ready",
+          "base": "b6a22da868020176d1de9ec03f359dfd65258d03",
           "depends": [
             "T01-F01-review",
             "T01-E08-review",
-            "T01-E08b-run"
+            "T01-E08b-review"
           ],
           "writes": [
-            "evidence/T01-joint-screen.md",
-            "experiments/T01-J01"
+            "experiments/T01-J01",
+            "results/T01-J01",
+            "evidence/T01-J01*",
+            ".github/workflows/t01-j01.yml"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 14
         },
         {
           "id": "C",
@@ -506,10 +511,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 2,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "offline E08 integrity check, joint static screen independent; no physical joint test until preregistered"
+        "aggregate_job_cap_min": 14,
+        "simultaneous_jobs_max": 2,
+        "active_jobs": 0,
+        "condition": "J01 preregistered; native contrast and regression only after implementation/preflight; free single-thread runners"
       }
     }
   },

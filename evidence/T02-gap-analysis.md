@@ -9,3 +9,5 @@
 Disposition: static gap analysis complete, C provisional acceptance preserved; wait for T.01 joint validation before full T.02 preregistration. 
 
 2026-12-04 update: E08 original fracture/repair contrast 7/7 in restricted axial domain; joint validation now eligible for B screen after evidence checks. No final contract until joint T.01. Mutable owner/group/connector state distinct from immutable initial description; no universal capability claim.
+
+2026-12-05 update: E08b exact archive and original evaluator verified within caps. J01 scoped joint contrast preregistered; C still waits actual T.01 joint audit, no final contract or schema implementation.

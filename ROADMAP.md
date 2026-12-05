@@ -279,3 +279,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [E08a incomplete review](evidence/T01-E08a-review.md): exact stored archive and completeness observed; verifier exceeded RAM cap before evaluator. [E08b](experiments/T01-E08b/protocol.md) streaming successor under unchanged caps, J01 waits full verification.
+
+
+[E08b review](evidence/T01-E08b-review.md): exact stored archive and original evaluator verdict, both caps satisfied. [J01 protocol](experiments/T01-J01/protocol.md): joint paid force, fracture/repair and metabolism, implementation next; full T.01 remains open. C waits joint gate.
