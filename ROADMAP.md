@@ -301,3 +301,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J01a review](evidence/T01-J01a-review.md): exact archive and original 8/8 verdict verified. [J02 screen](evidence/T01-J02-screen.md): phase-restricted group-specific growth and invariant material attachment before remodeling and viability audit; preregistration next. T.01/GT open.
 
 [J02 growth protocol](experiments/T01-J02/protocol.md): frozen group-specific growth and material anchor, scalar feasibility gate before native implementation; T.01/GT open.
+
+[J02 local attempt](evidence/T01-J02-reference-local.md): numerical feasibility pass, RAM cap failed. [R01](experiments/T01-J02-R01/protocol.md) unchanged isolated reference retry before native implementation.

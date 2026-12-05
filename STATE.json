@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-reference-preflight",
+  "current_task": "T01-J02-R01-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -408,7 +408,9 @@
     "T01-J01a-run",
     "T01-J01a-review",
     "T01-J02-screen",
-    "T01-J02-preregistration"
+    "T01-J02-preregistration",
+    "T01-J02-reference-local-attempt",
+    "T01-J02-R01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -444,17 +446,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-reference-preflight",
-    "plan": "experiments/T01-J02/protocol.md",
-    "deliverable": "Execute frozen independent scalar feasibility, gap, momentum, material anchor and ledger sizing before native implementation",
-    "acceptance": "All prescribed cases satisfy C1 and positive-gate/rejection predictions within fixed reference limits; preserve raw and exact provenance",
+    "task": "T01-J02-R01-run",
+    "plan": "experiments/T01-J02-R01/protocol.md",
+    "deliverable": "Original scalar assertions and resource limits under isolated runner; exact archive check",
+    "acceptance": "Exact script and local stdout SHA, original scalar assertions and original 5s/64MiB limits, compare output; resolve discrepancy if any",
     "on_acceptance": "T01-J02-growth-implementation"
   },
   "last_change": {
-    "task": "T01-J02-preregistration",
-    "parent_commit": "59aad9297d2733fc07dee0382d25c44b6c5bcb4a",
+    "task": "T01-J02-R01-dispatch",
+    "parent_commit": "d12a7f5678e2e791f55393bab994808f067e56b5",
     "log": "LOG.md",
-    "note": "Freeze physically feasible group-specific growth candidate and analytical gate before native implementation"
+    "note": "Local scalar feasibility positive but RAM cap failed; original evidence retained, unchanged isolated retry"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -480,16 +482,19 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-reference-preflight",
-          "status": "ready",
-          "base": "59aad9297d2733fc07dee0382d25c44b6c5bcb4a",
+          "task": "T01-J02-R01-run",
+          "status": "awaiting_ci",
+          "base": "d12a7f5678e2e791f55393bab994808f067e56b5",
           "depends": [
-            "T01-J02-preregistration"
+            "T01-J02-reference-local-attempt",
+            "T01-J02-R01-preregistration"
           ],
           "writes": [
             "experiments/T01-J02",
+            "experiments/T01-J02-R01",
+            "results/T01-J02",
             "evidence/T01-J02*",
-            "results/T01-J02"
+            ".github/workflows/t01-j02-r01.yml"
           ],
           "cpu_job_cap_min": 2
         },
@@ -521,8 +526,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 2,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "reference-only preflight; native jobs not authorized before C1"
+        "active_jobs": 1,
+        "condition": "isolated reference only, original caps; no native until C1"
       }
     }
   },
@@ -2176,8 +2181,17 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "preregistered",
+    "status": "reference_numeric_pass_operational_fail_retry",
     "protocol": "experiments/T01-J02/protocol.md",
-    "screen": "evidence/T01-J02-screen.md"
+    "screen": "evidence/T01-J02-screen.md",
+    "local_reference": {
+      "seconds": 1.2,
+      "peak_kib": 96668,
+      "cap_kib": 65536,
+      "rows": 18,
+      "stdout_sha256": "6f3823f52db63430c02b1f002c98861e95a3e9ab25077e4dc3b5004adf56b209",
+      "archive": "results/T01-J02/local-reference.json.gz.b64",
+      "archive_verified": false
+    }
   }
 }

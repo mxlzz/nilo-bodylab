@@ -1,0 +1,36 @@
+name: T01-J02-R01 isolated scalar reference
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j02-r01.yml']
+permissions: {}
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Check exact local archive and run unchanged isolated reference
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          echo '6caca220278cd4784c244bc49b5efd16d7dd1b971bc99ff0673cd334dbcdc5d7  experiments/T01-J02/reference.py' | sha256sum -c -
+          base64 -d results/T01-J02/local-reference.json.gz.b64 | gzip -d > local.json
+          echo '6f3823f52db63430c02b1f002c98861e95a3e9ab25077e4dc3b5004adf56b209  local.json' | sha256sum -c -
+          timeout 5s /usr/bin/time -q -o reference.time -f '%e %M' python3 -I -S experiments/T01-J02/reference.py > reference.json
+          cat reference.json
+          sha256sum reference.json
+          cat reference.time
+          awk 'NF!=2 || $1>5 || $2>65536 {exit 1}' reference.time
+          cmp reference.json local.json
+          echo EXACT_LOCAL_REFERENCE=true
