@@ -17,3 +17,5 @@ Disposition: static gap analysis complete, C provisional acceptance preserved; w
 2026-12-05 J01a archive accepted exactly; J02 static screen identifies group-specific growth and material attachment invariance before remodeling. Full T.02 still waits joint T.01 audit.
 
 2026-12-06 J02a exact archive and 7/7 verdict accepted restrictedly. J03 remodeling screen completed, feasibility preregistration next; joint viability and T.01 audit remain prerequisites for full T.02.
+
+2026-12-06 J03a exact archived J03 verdict accepted, restricted native remodeling verified. Joint viability audit and any required contrasts still precede full T.02 contract; no new capability claim for concurrent positive sensing or operational terminal viability.

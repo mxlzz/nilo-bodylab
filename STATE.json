@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J03a-review",
+  "current_task": "T01-joint-viability-audit",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -446,7 +446,9 @@
     "T01-J03-native-run",
     "T01-J03-native-review",
     "T01-J03a-preregistration",
-    "T01-J03a-implementation"
+    "T01-J03a-implementation",
+    "T01-J03a-run",
+    "T01-J03a-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -479,20 +481,20 @@
     "audits/GD.md",
     "audits/GV.md"
   ],
-  "pending_audit": null,
+  "pending_audit": "T.01 joint viability audit",
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J03a-review",
-    "plan": "experiments/T01-J03a/protocol.md",
-    "deliverable": "Exact stored raw SHA, completeness and full unchanged J03 verdict",
-    "acceptance": "All archive and resource predicates pass",
-    "on_acceptance": "T.01 joint viability audit"
+    "task": "T01-joint-viability-audit",
+    "plan": "evidence/T01-joint-screen.md",
+    "deliverable": "Audit composed native mechanisms, common runtime, viability reachability, joint sensor/access and finite resource controls against D003/GV; identify precise remaining tests or restricted exclusions",
+    "acceptance": "Evidence-backed compatibility and viability disposition; do not close T.01 if required joint evidence missing",
+    "on_acceptance": "T02 full contract only after T.01 joint validation"
   },
   "last_change": {
-    "task": "T01-J03a-implementation",
-    "parent_commit": "7e312c3715e2c150a42effc6201843f866f23af2",
+    "task": "T01-J03a-review",
+    "parent_commit": "ba4422ee194b1e845ed608734e26bf67f8eb0704",
     "log": "LOG.md",
-    "note": "Native J03 C1-C7 pass; indexed copy preserved, offline verification activated"
+    "note": "Exact archived J03 raw and full original evaluator verdict verified within caps; restricted remodeling acceptance, joint viability audit next"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -518,18 +520,18 @@
         },
         {
           "id": "B",
-          "task": "T01-J03a-review",
-          "status": "awaiting_ci",
-          "base": "7e312c3715e2c150a42effc6201843f866f23af2",
+          "task": "T01-joint-viability-audit",
+          "status": "ready",
+          "base": "ba4422ee194b1e845ed608734e26bf67f8eb0704",
           "depends": [
-            "T01-J03-native-review"
+            "T01-J03a-review",
+            "T01-J01a-review",
+            "T01-J02a-review"
           ],
           "writes": [
-            "experiments/T01-J03a",
-            "evidence/T01-J03a*",
-            ".github/workflows/t01-j03a.yml"
+            "evidence/T01-joint-viability-audit.md"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         },
         {
           "id": "C",
@@ -557,10 +559,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Offline J03a archive and original evaluator only"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Documentary joint audit first; no new run authorized by this review"
       }
     }
   },
@@ -2379,7 +2381,7 @@
     "evaluate_peak_kib": 45336
   },
   "t01_j03": {
-    "status": "native_pass_archive_pending",
+    "status": "accepted_restricted_remodeling",
     "protocol": "experiments/T01-J03/protocol.md",
     "cases": 22,
     "reference_cap_seconds": 10,
@@ -2546,12 +2548,24 @@
         "C6": true,
         "C7": true
       },
-      "archive_verified": false
+      "archive_verified": true
     }
   },
   "t01_j03a": {
-    "status": "awaiting_ci",
+    "status": "accepted_archive_integrity_only",
     "protocol": "experiments/T01-J03a/protocol.md",
-    "job_cap_min": 3
+    "job_cap_min": 3,
+    "run": 47662537668,
+    "job": 146123096096,
+    "head": "ba4422ee194b1e845ed608734e26bf67f8eb0704",
+    "raw_sha256": "b0641bde0aa3fbd50426a5d348561e3793ad27ca44911159cc1379b156a6069d",
+    "rows": 22,
+    "bytes": 127806312,
+    "negatives": 1188,
+    "verify_seconds": 2,
+    "verify_peak_kib": 94116,
+    "evaluate_seconds": 6.95,
+    "evaluate_peak_kib": 140304,
+    "exact_original_verdict": true
   }
 }
