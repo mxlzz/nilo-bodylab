@@ -969,3 +969,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 renamed archive copied 81/81 indexed chunks; stored SHA verification pending. Parent 67bb7e9a990096e502797309176ee613791baf71.
+
+
+- 2026-12-06 K01 bent-competitor archive copied 80/80 indexed chunks; stored SHA verification pending. Parent f2157191af80c2f5d1c8656289439b63bde79461.

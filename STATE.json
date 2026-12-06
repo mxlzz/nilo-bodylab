@@ -558,9 +558,9 @@
   },
   "last_change": {
     "task": "T01-K01-native-full-archive-transfer",
-    "parent_commit": "67bb7e9a990096e502797309176ee613791baf71",
+    "parent_commit": "f2157191af80c2f5d1c8656289439b63bde79461",
     "log": "LOG.md",
-    "note": "Copied 81/81 renamed archive chunks; readback pending"
+    "note": "Copied 80/80 bent archive chunks; readback pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -3181,7 +3181,7 @@
         "variant": "bent-competitor",
         "job": 146262013102,
         "chunks": 80,
-        "stored_chunks": 0
+        "stored_chunks": 80
       }
     ],
     "summary": "results/T01-K01-native-full/summary.json"
