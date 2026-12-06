@@ -356,3 +356,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J05-R02 implementation](evidence/T01-J05-R02-implementation.md): paired driver and independent evaluator written; preflight/native dispatch pending. J04 driver/evaluator next.
 
 [J04 implementation](evidence/T01-J04-driver-evaluator.md): continuation driver, exact witnesses and separate evaluator complete; both tracks ready for full preflight and native dispatch.
+
+[Native dispatch](evidence/T01-J04-J05-R02-dispatch.md): independent guarded J04 and J05-R02 workflows activated; review, archive verification, then joint audit. T.01 open.

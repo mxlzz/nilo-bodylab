@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-J05-R02-native-preflight",
+  "current_task": "T01-J04-J05-R02-native-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -469,7 +469,8 @@
     "T01-J04-J05-preflight-review",
     "T01-J05-R02-preregistration",
     "T01-J05-R02-driver-evaluator-implementation",
-    "T01-J04-driver-evaluator-implementation"
+    "T01-J04-driver-evaluator-implementation",
+    "T01-J04-J05-R02-native-ci-trigger"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -505,17 +506,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-J05-R02-native-preflight",
+    "task": "T01-J04-J05-R02-native-review",
     "plan": "experiments/T01-J04/protocol.md and experiments/T01-J05-R02/protocol.md",
-    "deliverable": "Full frozen archive/source/compile preflight and bounded independent native jobs",
-    "acceptance": "Original J04 C1–C6 and J05-R02 C1–C6; preserve all negative evidence",
-    "on_acceptance": "Review independent native results, archive verification, joint gate audit"
+    "deliverable": "Review both independent CI logs and scientific/operational verdicts, preserve complete or partial evidence, verify archive integrity before joint audit",
+    "acceptance": "C1–C6 both or explicit disposition; no joint acceptance from incomplete runs",
+    "on_acceptance": "Joint T.01 audit and capability contract"
   },
   "last_change": {
-    "task": "T01-J04-driver-evaluator-implementation",
-    "parent_commit": "e9dd26f0dc1044f2c54976f709ed3b1e4bc11fc3",
+    "task": "T01-J04-J05-R02-native-ci-trigger",
+    "parent_commit": "898b08cf3d5b5dda0020936efac13354f8f4d4e0",
     "log": "LOG.md",
-    "note": "Both native drivers and independent evaluators written; no native execution"
+    "note": "Independent jobs with guarded preflight activated; no result yet"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -526,8 +527,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-native-preflight",
-          "status": "ready",
+          "task": "T01-J04-native-review",
+          "status": "awaiting_ci",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J04-R01-review",
@@ -540,12 +541,12 @@
             ".github/workflows/t01-j04-native.yml",
             "results/T01-J04"
           ],
-          "cpu_job_cap_min": 8
+          "cpu_job_cap_min": 7
         },
         {
           "id": "B",
-          "task": "T01-J05-R02-native-preflight",
-          "status": "ready",
+          "task": "T01-J05-R02-native-review",
+          "status": "awaiting_ci",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J05-R01-review",
@@ -560,7 +561,7 @@
             "evidence/T01-J05-R02*",
             "results/T01-J05-R02"
           ],
-          "cpu_job_cap_min": 8
+          "cpu_job_cap_min": 7
         },
         {
           "id": "C",
@@ -590,8 +591,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 16,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 0,
-        "condition": "Offline preflight completed; actual execution spans ~6s plus checkout. Native caps as preregistered; aggregate accounting before dispatch."
+        "active_jobs": 2,
+        "condition": "Two 7min isolated native jobs, prior shared offline job completed ~6s compute; original per-process caps unchanged, no paid resources"
       }
     }
   },
@@ -2653,7 +2654,7 @@
     "archive_verified": true
   },
   "t01_j04": {
-    "status": "driver_evaluator_written_preflight_pending",
+    "status": "awaiting_native_ci",
     "protocol": "experiments/T01-J04/protocol.md",
     "job_cap_min": 8,
     "cases": 6,
@@ -2717,7 +2718,7 @@
     }
   },
   "t01_j05_r02": {
-    "status": "driver_evaluator_written_preflight_pending",
+    "status": "awaiting_native_ci",
     "protocol": "experiments/T01-J05-R02/protocol.md",
     "cases": 8,
     "job_cap_min": 8

@@ -898,3 +898,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J05-R02 paired sensing driver and separate evaluator written, frozen J03, exact non-observation state hashes and fresh cut/negatives; no compile/native run. J04 driver/evaluator next. Parent eee9b422883ca85773b8d8ed0785f199feb4417d.
 
 - 2026-12-06 J04 continuation driver and independent physical/ledger evaluator written, two fresh cuts and 15 malformed controls; both native drivers complete, full preflight/dispatch next. No native execution. Parent e9dd26f0dc1044f2c54976f709ed3b1e4bc11fc3.
+
+- 2026-12-06 J04 and J05-R02 separate frozen native workflows activated, individual full source/archive/compile guards precede treatment, 7 free runner-min each, original process caps. No result yet. Parent 898b08cf3d5b5dda0020936efac13354f8f4d4e0.
