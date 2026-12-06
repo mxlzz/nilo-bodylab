@@ -1,0 +1,68 @@
+{
+  "run": 47639122702,
+  "job": 146049182213,
+  "head": "653680a3815723592157f69abe38c6aa1d819a00",
+  "raw_sha256": "db9721b5afe45e582397cc4ba1e635984ce362fca71af766425879aa47c7aa65",
+  "replay_sha256": "db9721b5afe45e582397cc4ba1e635984ce362fca71af766425879aa47c7aa65",
+  "raw_chunks": 292,
+  "base64_chars": 2387320,
+  "files": [
+    "results/T01-J02/R03-raw-00.gz.b64",
+    "results/T01-J02/R03-raw-01.gz.b64",
+    "results/T01-J02/R03-raw-02.gz.b64",
+    "results/T01-J02/R03-raw-03.gz.b64",
+    "results/T01-J02/R03-raw-04.gz.b64",
+    "results/T01-J02/R03-raw-05.gz.b64",
+    "results/T01-J02/R03-raw-06.gz.b64",
+    "results/T01-J02/R03-raw-07.gz.b64",
+    "results/T01-J02/R03-raw-08.gz.b64",
+    "results/T01-J02/R03-raw-09.gz.b64",
+    "results/T01-J02/R03-raw-10.gz.b64",
+    "results/T01-J02/R03-raw-11.gz.b64",
+    "results/T01-J02/R03-raw-12.gz.b64",
+    "results/T01-J02/R03-raw-13.gz.b64",
+    "results/T01-J02/R03-raw-14.gz.b64",
+    "results/T01-J02/R03-raw-15.gz.b64",
+    "results/T01-J02/R03-raw-16.gz.b64",
+    "results/T01-J02/R03-raw-17.gz.b64",
+    "results/T01-J02/R03-raw-18.gz.b64",
+    "results/T01-J02/R03-raw-19.gz.b64",
+    "results/T01-J02/R03-raw-20.gz.b64",
+    "results/T01-J02/R03-raw-21.gz.b64",
+    "results/T01-J02/R03-raw-22.gz.b64",
+    "results/T01-J02/R03-raw-23.gz.b64",
+    "results/T01-J02/R03-raw-24.gz.b64",
+    "results/T01-J02/R03-raw-25.gz.b64",
+    "results/T01-J02/R03-raw-26.gz.b64",
+    "results/T01-J02/R03-raw-27.gz.b64",
+    "results/T01-J02/R03-raw-28.gz.b64",
+    "results/T01-J02/R03-raw-29.gz.b64"
+  ],
+  "rows": 18,
+  "raw_seconds": 57.49,
+  "raw_peak_kib": 86060,
+  "replay_seconds": 58.17,
+  "replay_peak_kib": 86200,
+  "evaluator_seconds": 2.41,
+  "evaluator_peak_kib": 46752,
+  "witness_count": 72,
+  "changed_count": 4,
+  "prior_archive": {
+    "sha": "c88ed343dc76b834e214dde83ba39e2c31c9bd799b288a07dfbb5814b29549c9",
+    "rows": [
+      [
+        "attached-grow",
+        0.001
+      ],
+      [
+        "attached-fixed",
+        0.001
+      ],
+      [
+        "attached-inelastic",
+        0.001
+      ]
+    ]
+  },
+  "archive_verified": false
+}

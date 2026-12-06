@@ -1,0 +1,44 @@
+name: T01-J02a offline evidence integrity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j02a.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - name: Verify stored archive and frozen evaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git 653680a3815723592157f69abe38c6aa1d819a00
+          git -C checkout diff --exit-code 653680a3815723592157f69abe38c6aa1d819a00 "$GITHUB_SHA" -- experiments/T01-J02 experiments/T01-E01 experiments/T01-J01 experiments/T01-F01 experiments/T01-C01 experiments/T01-D01 experiments/T01-D03 results/T01-J02/local-reference.json.gz.b64 results/T01-J02/original-regression.json
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          cd checkout
+          timeout 20s /usr/bin/time -q -o verify.time -f '%e %M' python3 experiments/T01-J02a/verify.py "$RUNNER_TEMP/j02"
+          printf 'VERIFY_TIME='; cat verify.time
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' verify.time
+          cd "$RUNNER_TEMP/j02"
+          timeout 30s /usr/bin/time -q -o evaluate.time -f '%e %M' python3 "$GITHUB_WORKSPACE/checkout/experiments/T01-J02/evaluate.py" raw.jsonl raw.jsonl raw.time replay.time regression.json > verdict.log
+          cat verdict.log
+          printf 'EVALUATE_TIME='; cat evaluate.time
+          awk 'NF!=2 || $1>30 || $2>131072 {exit 1}' evaluate.time
+          python3 - "$GITHUB_WORKSPACE/checkout/results/T01-J02/R03-verdict.json" <<'PY'
+          import json,sys
+          expected=json.load(open(sys.argv[1]))
+          observed=json.loads(open("verdict.log").read().strip().removeprefix("VERDICT="))
+          assert observed==expected
+          print("EXACT_ORIGINAL_VERDICT=true")
+          PY

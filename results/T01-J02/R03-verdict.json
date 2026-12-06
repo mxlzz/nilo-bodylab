@@ -1,0 +1,648 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true
+  },
+  "pass_all": true,
+  "raw_sha256": "db9721b5afe45e582397cc4ba1e635984ce362fca71af766425879aa47c7aa65",
+  "replay_sha256": "db9721b5afe45e582397cc4ba1e635984ce362fca71af766425879aa47c7aa65",
+  "summary": [
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 20,
+      "final_mass": 3,
+      "growth": [
+        [
+          145,
+          "accept"
+        ],
+        [
+          145,
+          "owned"
+        ]
+      ],
+      "id": "attached-grow",
+      "loss": 1.3877787807814457e-17,
+      "maxD": 1.5543122344752192e-15,
+      "maxE": 0.0000498949886334199
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 2,
+      "growth": [
+        [
+          145,
+          "disabled"
+        ]
+      ],
+      "id": "attached-fixed",
+      "loss": 0,
+      "maxD": 1.1102230246251565e-15,
+      "maxE": 0.00004974247817950139
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          154,
+          "fracture",
+          null
+        ],
+        [
+          174,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 20,
+      "final_mass": 3,
+      "growth": [
+        [
+          145,
+          "accept"
+        ]
+      ],
+      "id": "attached-inelastic",
+      "loss": 0.000008333333333332416,
+      "maxD": 8.881784197001252e-16,
+      "maxE": 0.00004958993490405961
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          "precursor"
+        ],
+        [
+          239,
+          "repair",
+          "reach"
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 3,
+      "growth": [
+        [
+          200,
+          "accept"
+        ]
+      ],
+      "id": "detached-grow",
+      "loss": 0,
+      "maxD": 4.773959005888173e-15,
+      "maxE": 0.000022096162897528027
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          "precursor"
+        ],
+        [
+          239,
+          "repair",
+          "reach"
+        ]
+      ],
+      "final_E": 24,
+      "final_mass": 2,
+      "growth": [
+        [
+          200,
+          "disabled"
+        ]
+      ],
+      "id": "detached-fixed",
+      "loss": 0,
+      "maxD": 4.884981308350689e-15,
+      "maxE": 0.000022096162897528027
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 2,
+      "growth": [
+        [
+          145,
+          "remote"
+        ]
+      ],
+      "id": "remote",
+      "loss": 0,
+      "maxD": 1.1102230246251565e-15,
+      "maxE": 0.00004974247817950139
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          "reserve"
+        ],
+        [
+          239,
+          "repair",
+          "reach"
+        ]
+      ],
+      "final_E": 0,
+      "final_mass": 2,
+      "growth": [
+        [
+          145,
+          "reserve"
+        ]
+      ],
+      "id": "scarce",
+      "loss": 0,
+      "maxD": 4.884981308350689e-15,
+      "maxE": 0.000022096162897528027
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 2,
+      "growth": [
+        [
+          145,
+          "wrong-group"
+        ]
+      ],
+      "id": "wrong-group",
+      "loss": 0,
+      "maxD": 1.1102230246251565e-15,
+      "maxE": 0.00004974247817950139
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.001,
+      "events": [
+        [
+          153,
+          "fracture",
+          null
+        ],
+        [
+          173,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 2,
+      "growth": [
+        [
+          40,
+          "active"
+        ]
+      ],
+      "id": "active",
+      "loss": 0,
+      "maxD": 1.1102230246251565e-15,
+      "maxE": 0.00004974247817950139
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 20,
+      "final_mass": 3,
+      "growth": [
+        [
+          290,
+          "accept"
+        ],
+        [
+          290,
+          "owned"
+        ]
+      ],
+      "id": "attached-grow",
+      "loss": 0,
+      "maxD": 4.440892098500626e-15,
+      "maxE": 0.000024913816608324035
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 2,
+      "growth": [
+        [
+          290,
+          "disabled"
+        ]
+      ],
+      "id": "attached-fixed",
+      "loss": 0,
+      "maxD": 2.4424906541753444e-15,
+      "maxE": 0.000024834955081667887
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 20,
+      "final_mass": 3,
+      "growth": [
+        [
+          290,
+          "accept"
+        ]
+      ],
+      "id": "attached-inelastic",
+      "loss": 0.000008333333333346293,
+      "maxD": 7.771561172376096e-16,
+      "maxE": 0.000024801028876281217
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          "precursor"
+        ],
+        [
+          478,
+          "repair",
+          "reach"
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 3,
+      "growth": [
+        [
+          400,
+          "accept"
+        ]
+      ],
+      "id": "detached-grow",
+      "loss": 0,
+      "maxD": 1.0325074129013956e-14,
+      "maxE": 0.000011130744669837767
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          "precursor"
+        ],
+        [
+          478,
+          "repair",
+          "reach"
+        ]
+      ],
+      "final_E": 24,
+      "final_mass": 2,
+      "growth": [
+        [
+          400,
+          "disabled"
+        ]
+      ],
+      "id": "detached-fixed",
+      "loss": 0,
+      "maxD": 1.0325074129013956e-14,
+      "maxE": 0.000011130744669837767
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 2,
+      "growth": [
+        [
+          290,
+          "remote"
+        ]
+      ],
+      "id": "remote",
+      "loss": 0,
+      "maxD": 2.4424906541753444e-15,
+      "maxE": 0.000024834955081667887
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          "reserve"
+        ],
+        [
+          478,
+          "repair",
+          "reach"
+        ]
+      ],
+      "final_E": 0,
+      "final_mass": 2,
+      "growth": [
+        [
+          290,
+          "reserve"
+        ]
+      ],
+      "id": "scarce",
+      "loss": 0,
+      "maxD": 1.0325074129013956e-14,
+      "maxE": 0.000011130744669837767
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 2,
+      "growth": [
+        [
+          290,
+          "wrong-group"
+        ]
+      ],
+      "id": "wrong-group",
+      "loss": 0,
+      "maxD": 2.4424906541753444e-15,
+      "maxE": 0.000024834955081667887
+    },
+    {
+      "criteria": {
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "dt": 0.0005,
+      "events": [
+        [
+          307,
+          "fracture",
+          null
+        ],
+        [
+          347,
+          "repair",
+          null
+        ]
+      ],
+      "final_E": 22,
+      "final_mass": 2,
+      "growth": [
+        [
+          80,
+          "active"
+        ]
+      ],
+      "id": "active",
+      "loss": 0,
+      "maxD": 2.4424906541753444e-15,
+      "maxE": 0.000024834955081667887
+    }
+  ]
+}

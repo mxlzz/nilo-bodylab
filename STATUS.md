@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. A J01a accepted, frozen J02 regression passed. B R02 compiled anchor diagnostic passed; full native contrast incomplete at parent checkpoint recipe validation. R03 canonical serialized boundary successor dispatched, no native acceptance. C waits T.01 joint validation/audit.
+Stage VI / GT open. A J01a accepted. B J02-R03 native growth contrast C1-C7 passed, exact replay; archive integrity J02a dispatched, restricted acceptance pending. C waits T.01 joint validation/audit.

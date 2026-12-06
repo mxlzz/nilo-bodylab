@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-R03-run",
+  "current_task": "T01-J02a-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -424,7 +424,11 @@
     "T01-J02-R02-run",
     "T01-J02-R02-incomplete-review",
     "T01-J02-R03-preregistration",
-    "T01-J02-R03-implementation"
+    "T01-J02-R03-implementation",
+    "T01-J02-R03-run",
+    "T01-J02-R03-native-review",
+    "T01-J02a-preregistration",
+    "T01-J02a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -460,17 +464,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-R03-run",
-    "plan": "experiments/T01-J02-R03/protocol.md",
-    "deliverable": "Verify R02 partial archive, checkpoint boundary witness, native contrast/replay/evaluator",
-    "acceptance": "Exact archive SHA and original C1-C7; full raw verification",
-    "on_acceptance": "T01-J02-native-review"
+    "task": "T01-J02a-run",
+    "plan": "experiments/T01-J02a/protocol.md",
+    "deliverable": "Exact stored native archive reconstruction and original evaluator verdict",
+    "acceptance": "SHA, complete rows/cuts/controls, exact verdict and caps",
+    "on_acceptance": "T01-J02a-review then remodeling screen"
   },
   "last_change": {
-    "task": "T01-J02-R03-dispatch",
-    "parent_commit": "9be6cb12ce76791577dad7ccc71f246bfe2d936c",
+    "task": "T01-J02a-dispatch",
+    "parent_commit": "653680a3815723592157f69abe38c6aa1d819a00",
     "log": "LOG.md",
-    "note": "R02 anchor witness accepted; incomplete native checkpoint failure archived; canonical JSON harness successor dispatched"
+    "note": "R03 native C1-C7 pass, exact replay, archive verification dispatched"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -496,22 +500,18 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-R03-run",
+          "task": "T01-J02a-run",
           "status": "awaiting_ci",
-          "base": "9be6cb12ce76791577dad7ccc71f246bfe2d936c",
+          "base": "653680a3815723592157f69abe38c6aa1d819a00",
           "depends": [
-            "T01-J02-R02-incomplete-review",
-            "T01-J02-R03-preregistration",
-            "T01-J02-R03-implementation"
+            "T01-J02-R03-native-review"
           ],
           "writes": [
-            "experiments/T01-J02/driver.py",
-            "experiments/T01-J02-R03",
-            "evidence/T01-J02*",
-            "results/T01-J02",
-            ".github/workflows/t01-j02-r03.yml"
+            "experiments/T01-J02a",
+            "evidence/T01-J02a*",
+            ".github/workflows/t01-j02a.yml"
           ],
-          "cpu_job_cap_min": 8
+          "cpu_job_cap_min": 2
         },
         {
           "id": "C",
@@ -539,10 +539,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 8,
+        "aggregate_job_cap_min": 2,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "verify R02 raw, canonical checkpoint boundary witness then unchanged contrast"
+        "condition": "offline archive exact verdict before remodeling"
       }
     }
   },
@@ -2196,7 +2196,7 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "r02_anchor_witness_pass_checkpoint_incomplete_r03_dispatched",
+    "status": "r03_native_pass_archive_pending",
     "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md",
     "local_reference": {
@@ -2249,8 +2249,87 @@
         "results/T01-J02/R02-partial-04.gz.b64",
         "results/T01-J02/R02-partial-05.gz.b64"
       ],
+      "archive_verified": true,
+      "reason": "parent-process checkpoint recipe rejection",
+      "complete_rows": 3
+    },
+    "r03": {
+      "run": 47639122702,
+      "job": 146049182213,
+      "head": "653680a3815723592157f69abe38c6aa1d819a00",
+      "raw_sha256": "db9721b5afe45e582397cc4ba1e635984ce362fca71af766425879aa47c7aa65",
+      "replay_sha256": "db9721b5afe45e582397cc4ba1e635984ce362fca71af766425879aa47c7aa65",
+      "raw_chunks": 292,
+      "base64_chars": 2387320,
+      "files": [
+        "results/T01-J02/R03-raw-00.gz.b64",
+        "results/T01-J02/R03-raw-01.gz.b64",
+        "results/T01-J02/R03-raw-02.gz.b64",
+        "results/T01-J02/R03-raw-03.gz.b64",
+        "results/T01-J02/R03-raw-04.gz.b64",
+        "results/T01-J02/R03-raw-05.gz.b64",
+        "results/T01-J02/R03-raw-06.gz.b64",
+        "results/T01-J02/R03-raw-07.gz.b64",
+        "results/T01-J02/R03-raw-08.gz.b64",
+        "results/T01-J02/R03-raw-09.gz.b64",
+        "results/T01-J02/R03-raw-10.gz.b64",
+        "results/T01-J02/R03-raw-11.gz.b64",
+        "results/T01-J02/R03-raw-12.gz.b64",
+        "results/T01-J02/R03-raw-13.gz.b64",
+        "results/T01-J02/R03-raw-14.gz.b64",
+        "results/T01-J02/R03-raw-15.gz.b64",
+        "results/T01-J02/R03-raw-16.gz.b64",
+        "results/T01-J02/R03-raw-17.gz.b64",
+        "results/T01-J02/R03-raw-18.gz.b64",
+        "results/T01-J02/R03-raw-19.gz.b64",
+        "results/T01-J02/R03-raw-20.gz.b64",
+        "results/T01-J02/R03-raw-21.gz.b64",
+        "results/T01-J02/R03-raw-22.gz.b64",
+        "results/T01-J02/R03-raw-23.gz.b64",
+        "results/T01-J02/R03-raw-24.gz.b64",
+        "results/T01-J02/R03-raw-25.gz.b64",
+        "results/T01-J02/R03-raw-26.gz.b64",
+        "results/T01-J02/R03-raw-27.gz.b64",
+        "results/T01-J02/R03-raw-28.gz.b64",
+        "results/T01-J02/R03-raw-29.gz.b64"
+      ],
+      "rows": 18,
+      "raw_seconds": 57.49,
+      "raw_peak_kib": 86060,
+      "replay_seconds": 58.17,
+      "replay_peak_kib": 86200,
+      "evaluator_seconds": 2.41,
+      "evaluator_peak_kib": 46752,
+      "witness_count": 72,
+      "changed_count": 4,
+      "prior_archive": {
+        "sha": "c88ed343dc76b834e214dde83ba39e2c31c9bd799b288a07dfbb5814b29549c9",
+        "rows": [
+          [
+            "attached-grow",
+            0.001
+          ],
+          [
+            "attached-fixed",
+            0.001
+          ],
+          [
+            "attached-inelastic",
+            0.001
+          ]
+        ]
+      },
       "archive_verified": false,
-      "reason": "parent-process checkpoint recipe rejection"
+      "criteria": {
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "C7": true
+      },
+      "pass_all": true
     }
   }
 }
