@@ -400,3 +400,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [First native preflight review](evidence/T01-K01-native-preflight-review.md): historical physical comparator pass; restore failed, [R01](experiments/T01-K01-native/preflight-r01.md) scoped correction activated. Full native acceptance remains open.
+
+
+[R01 technical preflight review](evidence/T01-K01-native-preflight-r01-review.md): exact historical native trace and all restores/corruptions pass. [Full harness contract](experiments/T01-K01-native/full-harness-contract.md) next evaluator/streaming implementation and archive sizing before full native batches. T.01/GT open.

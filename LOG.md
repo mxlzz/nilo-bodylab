@@ -942,3 +942,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 preflight CI47697708783/job146234402413: raw800/800, 3.04s/69900KiB, comparator .71s/21428KiB, pass; first restore failed with port loop shadowing native record. R01 exact raw SHA and unchanged fresh restore controls activated; AGENTS closing rule updated. Parent 8c395c50a9678a68548d19ea6e9dc0edfb82cda3.
+
+
+- 2026-12-06 K01 preflight R01 CI47704359971/job146255376776 success; original raw SHA exact, 800 steps, 32 valid/14 invalid inputs, 4 dynamic rejections, 3 fresh exact restore suffixes and67 malformed checkpoints rejected. Raw1.56s/69676KiB, max RAM73036KiB; restricted technical acceptance. Full harness contract recorded, evaluator and archive sizing pending; no full dispatch. Parent 5bc8cee6da4c0f0efe992798192e8dc28fb7f230.

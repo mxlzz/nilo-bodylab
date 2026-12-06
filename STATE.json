@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-preflight-r01-review",
+  "current_task": "T01-K01-native-full-evaluator",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -504,7 +504,9 @@
     "T01-K01-native-persistence-implementation",
     "T01-K01-native-technical-preflight-implementation",
     "T01-K01-native-technical-preflight-review",
-    "T01-K01-native-preflight-r01-implementation"
+    "T01-K01-native-preflight-r01-implementation",
+    "T01-K01-native-preflight-r01-review",
+    "T01-K01-native-full-harness-contract"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -541,17 +543,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-preflight-r01-review",
-    "plan": "experiments/T01-K01-native/preflight-r01.md",
-    "deliverable": "Verify unchanged historical native trajectory and all fresh-process restore/corruption controls",
-    "acceptance": "Exact original raw SHA, comparator pass, all3 restores and negatives, same caps; no reserved dispatch",
-    "on_acceptance": "Full independent evaluator and archive sizing"
+    "task": "T01-K01-native-full-evaluator",
+    "plan": "experiments/T01-K01-native/full-harness-contract.md",
+    "deliverable": "Generalize offline scalar/geometry/ledger/viability evaluator and streaming native harness for 32 cases; validate archive sizing/transfer",
+    "acceptance": "Full C2–C5 coverage with typed identity comparison, reserved morphology checks, 72 fresh cuts and applicable negatives; no dispatch until source review and sizing",
+    "on_acceptance": "Reserve bounded full native batches"
   },
   "last_change": {
-    "task": "T01-K01-native-preflight-r01",
-    "parent_commit": "8c395c50a9678a68548d19ea6e9dc0edfb82cda3",
+    "task": "T01-K01-native-preflight-r01-review",
+    "parent_commit": "5bc8cee6da4c0f0efe992798192e8dc28fb7f230",
     "log": "LOG.md",
-    "note": "Preserved partial native success and restore failure; scoped correction dispatched"
+    "note": "Technical preflight accepted; full harness contract frozen, no full run"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -562,9 +564,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-preflight-r01-review",
-          "status": "awaiting_ci",
-          "base": "8c395c50a9678a68548d19ea6e9dc0edfb82cda3",
+          "task": "T01-K01-native-full-evaluator",
+          "status": "ready",
+          "base": "5bc8cee6da4c0f0efe992798192e8dc28fb7f230",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -583,7 +585,7 @@
             ".github/workflows/t01-k01a.yml",
             "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
@@ -634,10 +636,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "K01 R01 one bounded restore bug correction"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Full evaluator and harness implementation before dispatch"
       }
     }
   },
@@ -3033,7 +3035,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "technical_preflight_restore_failed_retry",
+    "status": "technical_preflight_accepted_full_evaluator_pending",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3090,8 +3092,15 @@
     "restore_pass": false
   },
   "t01_k01_native_preflight_r01": {
-    "status": "awaiting_ci",
+    "status": "accepted_restricted",
     "protocol": "experiments/T01-K01-native/preflight-r01.md",
-    "job_cap_min": 3
+    "job_cap_min": 3,
+    "run": 47704359971,
+    "job": 146255376776,
+    "head": "5bc8cee6da4c0f0efe992798192e8dc28fb7f230",
+    "verdict": "results/T01-K01-native-preflight/r01-verdict.json",
+    "restores": 3,
+    "checkpoint_negatives": 67,
+    "raw_sha_exact": true
   }
 }

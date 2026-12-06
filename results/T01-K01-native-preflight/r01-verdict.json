@@ -1,0 +1,180 @@
+{
+  "run": 47704359971,
+  "job": 146255376776,
+  "head": "5bc8cee6da4c0f0efe992798192e8dc28fb7f230",
+  "platform": "Ubuntu 24.04; Python 3.12.3; AMD EPYC 9V45; MuJoCo-core 4.0.1; NumPy 2.3.5",
+  "raw": {
+    "rows": 800,
+    "bytes": 11925896,
+    "sha256": "c34eb46fb937eb58f157c96a71810ea1ea6065b01f3f5637fe57f7c347362593"
+  },
+  "comparator": {
+    "continuation_rounds": 12,
+    "events": [
+      "growth",
+      "fracture",
+      "repair",
+      "fracture",
+      "history-lock",
+      "paid-release",
+      "paid-lock"
+    ],
+    "max_prefix_residual": 0.001583761655864012,
+    "pass_all": true,
+    "steps": 800
+  },
+  "inputs": {
+    "negative": {
+      "dangling-link": "link",
+      "duplicate-material": "node",
+      "duplicate-membership": "group partition",
+      "mass": "fields: id p role",
+      "missing-binding": "fields: core_owner core_group competitor port converter connector_member connector_group core_anchor_members growth_raw raw_group plastic_member plastic_group donor axis sensor_anchor sensor_range_m",
+      "nonfinite": "node",
+      "phase": "unsupported operation schedule",
+      "radius": "fields: id p role",
+      "role": "node",
+      "unknown-option": "fields: times end_s exchange wear_owners",
+      "unsafe-id": "unsafe port",
+      "wear-owner": "wear binding",
+      "wrong-group": "core group",
+      "wrong-owner": "growth phase/binding"
+    },
+    "rows": 32
+  },
+  "dynamic": [
+    {
+      "name": "wear-active",
+      "reason": "wear phase"
+    },
+    {
+      "name": "early-exchange",
+      "reason": "exchange phase/request"
+    },
+    {
+      "name": "invalid-force",
+      "reason": "unexpected native force"
+    },
+    {
+      "name": "second-exchange",
+      "reason": "exchange phase/request"
+    }
+  ],
+  "restores": [
+    {
+      "cut": 490,
+      "exact": true,
+      "negative": {
+        "altered-rest": "checkpoint rejected: connector ledger",
+        "anchor-offset": "checkpoint rejected: anchor offset",
+        "cursor": "checkpoint rejected: clock",
+        "digest": "checkpoint rejected: digest",
+        "drive": "checkpoint rejected: witness ledger/partition",
+        "duplicate-member": "checkpoint rejected: partition",
+        "escrow": "checkpoint rejected: active escrow",
+        "gate-reserve": "checkpoint rejected: gate ledger",
+        "growth-history": "checkpoint rejected: growth ledger",
+        "history-signal": "checkpoint rejected: motion ledger",
+        "input-hash": "checkpoint rejected: metadata",
+        "integrity": "checkpoint rejected: witness ledger/partition",
+        "operation-hash": "checkpoint rejected: metadata",
+        "owner": "checkpoint rejected: witness ledger/partition",
+        "precursor": "checkpoint rejected: witness ledger/partition",
+        "remodel-history": "checkpoint rejected: remodel history",
+        "stock": "checkpoint rejected: witness ledger/partition",
+        "truncated-vector": "checkpoint rejected: vector length",
+        "waste": "checkpoint rejected: witness ledger/partition",
+        "wrong-force": "checkpoint rejected: native force",
+        "wrong-group": "checkpoint rejected: witness ledger/partition"
+      },
+      "suffix": 310
+    },
+    {
+      "cut": 680,
+      "exact": true,
+      "negative": {
+        "altered-rest": "checkpoint rejected: connector ledger",
+        "anchor-offset": "checkpoint rejected: anchor offset",
+        "cursor": "checkpoint rejected: clock",
+        "digest": "checkpoint rejected: digest",
+        "drive": "checkpoint rejected: witness ledger/partition",
+        "duplicate-member": "checkpoint rejected: partition",
+        "escrow": "checkpoint rejected: settled escrow",
+        "exchange-dK": "checkpoint rejected: exchange witness",
+        "exchange-dP": "checkpoint rejected: exchange witness",
+        "gate-reserve": "checkpoint rejected: gate ledger",
+        "growth-history": "checkpoint rejected: growth ledger",
+        "history-signal": "checkpoint rejected: motion ledger",
+        "input-hash": "checkpoint rejected: metadata",
+        "integrity": "checkpoint rejected: witness ledger/partition",
+        "operation-hash": "checkpoint rejected: metadata",
+        "owner": "checkpoint rejected: witness ledger/partition",
+        "precursor": "checkpoint rejected: witness ledger/partition",
+        "remodel-history": "checkpoint rejected: remodel history",
+        "stock": "checkpoint rejected: witness ledger/partition",
+        "truncated-vector": "checkpoint rejected: vector length",
+        "waste": "checkpoint rejected: witness ledger/partition",
+        "wrong-force": "checkpoint rejected: native force",
+        "wrong-group": "checkpoint rejected: witness ledger/partition"
+      },
+      "suffix": 120
+    },
+    {
+      "cut": 760,
+      "exact": true,
+      "negative": {
+        "altered-rest": "checkpoint rejected: connector ledger",
+        "anchor-offset": "checkpoint rejected: anchor offset",
+        "cursor": "checkpoint rejected: clock",
+        "digest": "checkpoint rejected: digest",
+        "drive": "checkpoint rejected: witness ledger/partition",
+        "duplicate-member": "checkpoint rejected: partition",
+        "escrow": "checkpoint rejected: settled escrow",
+        "exchange-dK": "checkpoint rejected: exchange witness",
+        "exchange-dP": "checkpoint rejected: exchange witness",
+        "gate-reserve": "checkpoint rejected: gate ledger",
+        "growth-history": "checkpoint rejected: growth ledger",
+        "history-signal": "checkpoint rejected: motion ledger",
+        "input-hash": "checkpoint rejected: metadata",
+        "integrity": "checkpoint rejected: witness ledger/partition",
+        "operation-hash": "checkpoint rejected: metadata",
+        "owner": "checkpoint rejected: witness ledger/partition",
+        "precursor": "checkpoint rejected: witness ledger/partition",
+        "remodel-history": "checkpoint rejected: remodel history",
+        "stock": "checkpoint rejected: witness ledger/partition",
+        "truncated-vector": "checkpoint rejected: vector length",
+        "waste": "checkpoint rejected: witness ledger/partition",
+        "wrong-force": "checkpoint rejected: native force",
+        "wrong-group": "checkpoint rejected: witness ledger/partition"
+      },
+      "suffix": 40
+    }
+  ],
+  "times": {
+    "RAW": {
+      "seconds": 1.56,
+      "peak_kib": 69676
+    },
+    "EVAL": {
+      "seconds": 0.4,
+      "peak_kib": 21420
+    },
+    "RESTORE_490": {
+      "seconds": 1.26,
+      "peak_kib": 72592
+    },
+    "RESTORE_680": {
+      "seconds": 1.25,
+      "peak_kib": 72520
+    },
+    "RESTORE_760": {
+      "seconds": 1.17,
+      "peak_kib": 73036
+    }
+  },
+  "original_raw_sha_exact": true,
+  "checkpoint_negative_count": 67,
+  "pass_all": true,
+  "raw_archive_stored": false,
+  "scope": "historical legacy .001 local-wear only"
+}
