@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-joint-viability-audit",
+  "current_task": "T01-J04-R01-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -448,7 +448,9 @@
     "T01-J03a-preregistration",
     "T01-J03a-implementation",
     "T01-J03a-run",
-    "T01-J03a-review"
+    "T01-J03a-review",
+    "T01-joint-viability-audit",
+    "T01-J04-R01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -481,20 +483,20 @@
     "audits/GD.md",
     "audits/GV.md"
   ],
-  "pending_audit": "T.01 joint viability audit",
+  "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-joint-viability-audit",
-    "plan": "evidence/T01-joint-screen.md",
-    "deliverable": "Audit composed native mechanisms, common runtime, viability reachability, joint sensor/access and finite resource controls against D003/GV; identify precise remaining tests or restricted exclusions",
-    "acceptance": "Evidence-backed compatibility and viability disposition; do not close T.01 if required joint evidence missing",
-    "on_acceptance": "T02 full contract only after T.01 joint validation"
+    "task": "T01-J04-R01-implementation",
+    "plan": "experiments/T01-J04-R01/protocol.md",
+    "deliverable": "Direct ordered scalar model, independent frozen D09 delta/DFS comparison, exact replay under bounded budget",
+    "acceptance": "C1-C5 all true; preserve any negative",
+    "on_acceptance": "J04 native transfer feasibility screen and preregistration; T.01 open"
   },
   "last_change": {
-    "task": "T01-J03a-review",
-    "parent_commit": "ba4422ee194b1e845ed608734e26bf67f8eb0704",
+    "task": "T01-J04-R01-preregistration",
+    "parent_commit": "c9733c0c20ebe0276a91345175700b0514dee5a2",
     "log": "LOG.md",
-    "note": "Exact archived J03 raw and full original evaluator verdict verified within caps; restricted remodeling acceptance, joint viability audit next"
+    "note": "Joint audit open, wear disabled in composed runtime and checkpoint assumes B-only uptake; scalar feasibility frozen, separate positive sensor screen eligible"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -505,31 +507,29 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J01a-review",
-          "status": "accepted_waiting_joint",
-          "base": "1eaba1c0e43098bc5110ba6f08dafdd1ab0d8d21",
+          "task": "T01-J04-R01-implementation",
+          "status": "ready",
+          "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
           "depends": [
-            "T01-J01-native-review"
+            "T01-joint-viability-audit"
           ],
           "writes": [
-            "experiments/T01-J01a",
-            "evidence/T01-J01a*",
-            ".github/workflows/t01-j01a.yml"
+            "experiments/T01-J04-R01",
+            "evidence/T01-J04-R01*"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         },
         {
           "id": "B",
-          "task": "T01-joint-viability-audit",
+          "task": "T01-J05-sensor-screen",
           "status": "ready",
-          "base": "ba4422ee194b1e845ed608734e26bf67f8eb0704",
+          "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
           "depends": [
             "T01-J03a-review",
-            "T01-J01a-review",
-            "T01-J02a-review"
+            "T01-joint-viability-audit"
           ],
           "writes": [
-            "evidence/T01-joint-viability-audit.md"
+            "evidence/T01-J05-screen.md"
           ],
           "cpu_job_cap_min": 0
         },
@@ -559,10 +559,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "Documentary joint audit first; no new run authorized by this review"
+        "condition": "J04-R01 scalar only after implementation; B static screen independent, C waits"
       }
     }
   },

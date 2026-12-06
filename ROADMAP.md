@@ -338,3 +338,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J03 native review](evidence/T01-J03-review.md): C1-C7 pass, 22+22 exact replay within caps; [J03a](experiments/T01-J03a/protocol.md) stored archive integrity activated before T.01 joint viability audit. GT open.
 
 [J03a review](evidence/T01-J03a-review.md): exact archive and unchanged full 7/7 verdict verified within caps; restricted remodeling accepted. T.01 joint viability audit next, including remaining composition/sensing/terminal viability gaps. GT open; T.02 waits joint acceptance.
+
+[Joint viability audit](evidence/T01-joint-viability-audit.md): T.01 remains open; [J04-R01](experiments/T01-J04-R01/protocol.md) exact scalar transfer reference first, J05 positive sensing screen independent; C waits joint acceptance.

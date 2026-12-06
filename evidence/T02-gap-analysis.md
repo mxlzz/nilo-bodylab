@@ -19,3 +19,5 @@ Disposition: static gap analysis complete, C provisional acceptance preserved; w
 2026-12-06 J02a exact archive and 7/7 verdict accepted restrictedly. J03 remodeling screen completed, feasibility preregistration next; joint viability and T.01 audit remain prerequisites for full T.02.
 
 2026-12-06 J03a exact archived J03 verdict accepted, restricted native remodeling verified. Joint viability audit and any required contrasts still precede full T.02 contract; no new capability claim for concurrent positive sensing or operational terminal viability.
+
+2026-12-06 joint audit OPEN: composed wear disabled, fixed node/stock recurrence in checkpoint, no terminal closure or concurrent positive sensing; J04-R01 and J05 screen before joint acceptance. No generator contract.
