@@ -852,3 +852,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-05 J02 strict composed checkpoint schema2 and two-cut driver implemented; explicit current partition/anchor/history/ledger/native readback and 15 malformed controls per cut. No execution. Separate scalar evaluator and frozen regression harness next. Parent 4c346d3e032c14603d1d013499f29a3b4a72cedb.
 
 - 2026-12-06 J02 independent scalar evaluator implemented, full round vectors retained; original thresholds and checkpoint/contrast predicates, no execution. Frozen regression/CI harness next. Parent 4737b22eea15eb3cf2a6f2bb61c76be162d95dba.
+
+- 2026-12-06 J02 regression and dependent native contrast CI dispatched: frozen C/D/E/F/J, exact scalar archive preflight, two native invocations and separate evaluator under original 16 runner-min total. Review required, no native result. Parent 7e9a2ece495d1414718e6a58cd79b57416d0e760.

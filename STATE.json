@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-regression-harness-implementation",
+  "current_task": "T01-J02-native-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -415,7 +415,8 @@
     "T01-J02-R01-review",
     "T01-J02-growth-transaction-implementation",
     "T01-J02-checkpoint-driver-implementation",
-    "T01-J02-evaluator-implementation"
+    "T01-J02-evaluator-implementation",
+    "T01-J02-regression-harness-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -451,17 +452,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-regression-harness-implementation",
+    "task": "T01-J02-native-run",
     "plan": "experiments/T01-J02/protocol.md",
-    "deliverable": "Reuse frozen J01 regression harness, add J01 exact native/archive replay, static compile/reference preflight and bounded native J02 contrast workflow",
-    "acceptance": "Frozen sources and criteria, original caps, full J02 evaluator and durable raw; regression dependency before contrast",
-    "on_acceptance": "T01-J02-native-run"
+    "deliverable": "Review frozen regression and dependent native contrast jobs, actual raw/evaluator/caps, retain all failures and verify archive",
+    "acceptance": "Original C1-C7 all true, exact same-host replay and frozen archives, all resource caps, raw preserved and verified",
+    "on_acceptance": "T01-J02-native-review"
   },
   "last_change": {
-    "task": "T01-J02-evaluator-implementation",
-    "parent_commit": "4737b22eea15eb3cf2a6f2bb61c76be162d95dba",
+    "task": "T01-J02-regression-harness-implementation",
+    "parent_commit": "7e9a2ece495d1414718e6a58cd79b57416d0e760",
     "log": "LOG.md",
-    "note": "Separate scalar evaluator and full physiology round traces implemented; compile/regression pending"
+    "note": "Bounded regression and dependent contrast dispatched; no native result"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -487,18 +488,19 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-regression-harness-implementation",
-          "status": "ready",
-          "base": "4737b22eea15eb3cf2a6f2bb61c76be162d95dba",
+          "task": "T01-J02-native-run",
+          "status": "awaiting_ci",
+          "base": "7e9a2ece495d1414718e6a58cd79b57416d0e760",
           "depends": [
-            "T01-J02-evaluator-implementation"
+            "T01-J02-regression-harness-implementation"
           ],
           "writes": [
             "experiments/T01-J02",
             "evidence/T01-J02*",
+            "results/T01-J02",
             ".github/workflows/t01-j02.yml"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 16
         },
         {
           "id": "C",
@@ -526,10 +528,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "implementation only; separate evaluator/guard and preflight before native"
+        "aggregate_job_cap_min": 16,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "regression then dependent native J02 contrast, 8min each, original caps"
       }
     }
   },
@@ -2183,7 +2185,7 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "evaluator_implemented_unexecuted",
+    "status": "native_dispatch_pending_review",
     "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md",
     "local_reference": {

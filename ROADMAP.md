@@ -309,3 +309,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J02 checkpoint/driver](evidence/T01-J02-checkpoint-driver.md): strict composed state and two fresh cuts implemented; separate evaluator, regression and compile/preflight next. No native result, T.01/GT open.
 
 [J02 evaluator](evidence/T01-J02-evaluator.md): scalar comparison, ledger/transaction and checkpoint predicates implemented; regression/CI harness next, no native result.
+
+[J02 native dispatch](evidence/T01-J02-ci.md): frozen regression/compile/scalar preflight and dependent contrast activated, original caps; T.01/GT open.
