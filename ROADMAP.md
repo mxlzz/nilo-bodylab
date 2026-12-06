@@ -436,3 +436,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 independent reference](experiments/T02-B01/reference.py): guarded scalar feasibility and exact replay activated; C1 review before adapter. T.02/GT open.
+
+
+[B01 reference review](evidence/T02-B01-reference-review.md): scalar 14/14, exact replay; stored reference verification activated before constructor. No native result.

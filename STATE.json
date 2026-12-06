@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-reference-review",
+  "current_task": "T02-B01-reference-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -520,7 +520,8 @@
     "T.01",
     "T02-full-contract-screen",
     "T02-B01-preregistration",
-    "T02-B01-reference-implementation"
+    "T02-B01-reference-implementation",
+    "T02-B01-reference-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -558,17 +559,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-reference-review",
+    "task": "T02-B01-reference-stored-review",
     "plan": "experiments/T02-B01/protocol.md",
-    "deliverable": "Review scalar reference C1, exact replay and literal manifest/oracle; persist archives and verify hashes before adapter implementation",
-    "acceptance": "14 cases, independent geometry/physiology, all C1 checks and exact replay, <=30s/256MiB per process, <=3min job",
-    "on_acceptance": "T02-B01 adapter implementation"
+    "deliverable": "Verify stored manifest/oracle SHA and unchanged independent reference exact replay from clean checkout",
+    "acceptance": "Both archives exact, 14 rows, unchanged reference, <=30s/256MiB per process, one <=3min job",
+    "on_acceptance": "T02-B01-adapter-implementation"
   },
   "last_change": {
-    "task": "T02-B01-reference-implementation",
-    "parent_commit": "0e41455c90f7375ccb6c151d95ead978929d0f33",
+    "task": "T02-B01-reference-review",
+    "parent_commit": "0fcbc120d660a4f7e71dc6ae2b6a5c91169192b8",
     "log": "LOG.md",
-    "note": "Independent reference source and guarded free CI activated; no observation yet"
+    "note": "C1 runner passes; complete reference archives copied, stored verification activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -579,9 +580,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-reference-review",
+          "task": "T02-B01-reference-stored-review",
           "status": "awaiting_ci",
-          "base": "0e41455c90f7375ccb6c151d95ead978929d0f33",
+          "base": "0fcbc120d660a4f7e71dc6ae2b6a5c91169192b8",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -609,7 +610,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "B01 independent scalar reference only"
+        "condition": "B01 stored scalar reference verification only"
       }
     }
   },
@@ -3178,7 +3179,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "reference_ci_pending",
+    "status": "reference_runner_pass_stored_verification_pending",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
@@ -3187,6 +3188,106 @@
     "prefix": 4,
     "reference_cap_s": 30,
     "reference_job_cap_min": 3,
-    "native_aggregate_cap_min": 24
+    "native_aggregate_cap_min": 24,
+    "reference": {
+      "run": 47718479881,
+      "job": 146300279789,
+      "head": "0fcbc120d660a4f7e71dc6ae2b6a5c91169192b8",
+      "verdict": {
+        "C1": true,
+        "competitor_I": 1.35,
+        "competitor_mass": 4,
+        "final": [
+          {
+            "E_B": 44,
+            "index": 0,
+            "terminal": 8
+          },
+          {
+            "E_B": 44,
+            "index": 1,
+            "terminal": 8
+          },
+          {
+            "E_B": 44,
+            "index": 2,
+            "terminal": 8
+          },
+          {
+            "E_B": 44,
+            "index": 3,
+            "terminal": null
+          },
+          {
+            "E_B": 56,
+            "index": 4,
+            "terminal": null
+          },
+          {
+            "E_B": 56,
+            "index": 5,
+            "terminal": null
+          },
+          {
+            "E_B": 47,
+            "index": 6,
+            "terminal": 8
+          },
+          {
+            "E_B": 44,
+            "index": 7,
+            "terminal": 8
+          },
+          {
+            "E_B": 44,
+            "index": 8,
+            "terminal": 8
+          },
+          {
+            "E_B": 44,
+            "index": 9,
+            "terminal": 8
+          },
+          {
+            "E_B": 44,
+            "index": 10,
+            "terminal": null
+          },
+          {
+            "E_B": 56,
+            "index": 11,
+            "terminal": null
+          },
+          {
+            "E_B": 56,
+            "index": 12,
+            "terminal": null
+          },
+          {
+            "E_B": 47,
+            "index": 13,
+            "terminal": 8
+          }
+        ],
+        "full": 10,
+        "prefix": 4,
+        "reserved_mass": 10,
+        "rows": 14
+      },
+      "raw": {
+        "seconds": 2.97,
+        "peak_kib": 30600
+      },
+      "replay": {
+        "seconds": 2.99,
+        "peak_kib": 29844
+      },
+      "hashes": {
+        "manifest": "2629ce11ed1dca29b1ed8d3b712f94a62c55c93c782f893daa94aea7d5bdb62f",
+        "oracle": "708311e004ac4ee882a1795c92a99d35819dbb37c949e5a8b5225b77922ec7f2"
+      },
+      "exact_replay": true,
+      "stored_readback_pending": true
+    }
   }
 }

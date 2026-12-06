@@ -990,3 +990,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 B01 reference source implemented: frozen K01 manifest/oracle and independent J03/D09 equations, explicit literal descriptions, line geometry/ray and E3 competitor recurrence, exact reference replay. Guarded free <=3min CI activated; no native/adapter execution. Parent 0e41455c90f7375ccb6c151d95ead978929d0f33.
+
+
+- 2026-12-06 B01 scalar CI47718479881/job146300279789 C1 14/14 and exact replay, raw2.97s/30600KiB; literal manifest/oracle copied, clean-checkout verification activated. No native observations. Parent 0fcbc120d660a4f7e71dc6ae2b6a5c91169192b8.
