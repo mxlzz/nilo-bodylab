@@ -987,3 +987,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 T.02 full contract screen and B01 preregistration: strict explicit graph/capability adapter to unchanged K01, 14 frozen rows incl new 4-member line competitor and matched E3 reserve, baseline/direct, fixed/ungrown/wear controls. Independent C1 feasibility before adapter, no native run. Parent 73e674a2c94c8a142cb27ce6c8803f2acd84ab21.
+
+
+- 2026-12-06 B01 reference source implemented: frozen K01 manifest/oracle and independent J03/D09 equations, explicit literal descriptions, line geometry/ray and E3 competitor recurrence, exact reference replay. Guarded free <=3min CI activated; no native/adapter execution. Parent 0e41455c90f7375ccb6c151d95ead978929d0f33.

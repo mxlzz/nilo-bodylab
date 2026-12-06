@@ -433,3 +433,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [T.02 full contract screen](evidence/T02-full-contract-screen.md) and [B01 protocol](experiments/T02-B01/protocol.md): 14 frozen rows, explicit capability adapter, reserved line morphology and reserve contrast; independent C1 reference before implementation. T.02/GT open.
+
+
+[B01 independent reference](experiments/T02-B01/reference.py): guarded scalar feasibility and exact replay activated; C1 review before adapter. T.02/GT open.
