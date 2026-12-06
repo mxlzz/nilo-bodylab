@@ -329,3 +329,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J03 checkpoint/driver](evidence/T01-J03-checkpoint-driver.md): strict current partition, phase and ledgers, three fresh cuts and malformed controls implemented; separate evaluator and regression/preflight next. No native result.
 
 [J03 evaluator](evidence/T01-J03-evaluator.md): detailed scalar trace and separate evaluator implemented; regression/preflight next. No native result.
+
+[J03 preflight](evidence/T01-J03-preflight.md): compile, exact scalar/archive and frozen native regression/no-option guard activated; review before treatment dispatch. T.01/GT open.
