@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-R02-run",
+  "current_task": "T01-J02-R03-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -420,7 +420,11 @@
     "T01-J02-native-run",
     "T01-J02-original-failure-review",
     "T01-J02-R02-preregistration",
-    "T01-J02-R02-implementation"
+    "T01-J02-R02-implementation",
+    "T01-J02-R02-run",
+    "T01-J02-R02-incomplete-review",
+    "T01-J02-R03-preregistration",
+    "T01-J02-R03-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -456,17 +460,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-R02-run",
-    "plan": "experiments/T01-J02-R02/protocol.md",
-    "deliverable": "Review native compiled-site diagnostic and full contrast/replay/evaluator",
-    "acceptance": "Explicit XML diagnostic, original C1-C7, frozen guard and exact archive verification",
+    "task": "T01-J02-R03-run",
+    "plan": "experiments/T01-J02-R03/protocol.md",
+    "deliverable": "Verify R02 partial archive, checkpoint boundary witness, native contrast/replay/evaluator",
+    "acceptance": "Exact archive SHA and original C1-C7; full raw verification",
     "on_acceptance": "T01-J02-native-review"
   },
   "last_change": {
-    "task": "T01-J02-R02-dispatch",
-    "parent_commit": "b99682fee39235994589d285ac06a43a65ab589f",
+    "task": "T01-J02-R03-dispatch",
+    "parent_commit": "9be6cb12ce76791577dad7ccc71f246bfe2d936c",
     "log": "LOG.md",
-    "note": "Original regression pass; contrast anchor placement failure preserved; explicit compiled site successor dispatched"
+    "note": "R02 anchor witness accepted; incomplete native checkpoint failure archived; canonical JSON harness successor dispatched"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -492,20 +496,20 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-R02-run",
+          "task": "T01-J02-R03-run",
           "status": "awaiting_ci",
-          "base": "b99682fee39235994589d285ac06a43a65ab589f",
+          "base": "9be6cb12ce76791577dad7ccc71f246bfe2d936c",
           "depends": [
-            "T01-J02-original-failure-review",
-            "T01-J02-R02-preregistration",
-            "T01-J02-R02-implementation"
+            "T01-J02-R02-incomplete-review",
+            "T01-J02-R03-preregistration",
+            "T01-J02-R03-implementation"
           ],
           "writes": [
-            "experiments/T01-J02",
-            "experiments/T01-J02-R02",
+            "experiments/T01-J02/driver.py",
+            "experiments/T01-J02-R03",
             "evidence/T01-J02*",
             "results/T01-J02",
-            ".github/workflows/t01-j02-r02.yml"
+            ".github/workflows/t01-j02-r03.yml"
           ],
           "cpu_job_cap_min": 8
         },
@@ -538,7 +542,7 @@
         "aggregate_job_cap_min": 8,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "compiled anchor diagnostic then original contrast; exact frozen regression reused"
+        "condition": "verify R02 raw, canonical checkpoint boundary witness then unchanged contrast"
       }
     }
   },
@@ -2192,7 +2196,7 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "original_native_failed_anchor_successor_dispatched",
+    "status": "r02_anchor_witness_pass_checkpoint_incomplete_r03_dispatched",
     "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md",
     "local_reference": {
@@ -2225,6 +2229,28 @@
       "peak_kib": 66588,
       "reason": "anchor placement",
       "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "r02": {
+      "run": 47638267894,
+      "job": 146046423229,
+      "head": "9be6cb12ce76791577dad7ccc71f246bfe2d936c",
+      "diagnostic_pass": true,
+      "diagnostic_seconds": 0.13,
+      "diagnostic_peak_kib": 60504,
+      "raw_exit": 1,
+      "raw_seconds": 4.95,
+      "raw_peak_kib": 75884,
+      "raw_sha256": "c88ed343dc76b834e214dde83ba39e2c31c9bd799b288a07dfbb5814b29549c9",
+      "raw_files": [
+        "results/T01-J02/R02-partial-00.gz.b64",
+        "results/T01-J02/R02-partial-01.gz.b64",
+        "results/T01-J02/R02-partial-02.gz.b64",
+        "results/T01-J02/R02-partial-03.gz.b64",
+        "results/T01-J02/R02-partial-04.gz.b64",
+        "results/T01-J02/R02-partial-05.gz.b64"
+      ],
+      "archive_verified": false,
+      "reason": "parent-process checkpoint recipe rejection"
     }
   }
 }

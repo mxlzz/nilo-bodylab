@@ -58,7 +58,15 @@ def case(c,dt,index):
     baseline=evolve(j,stop,True)
     checkpoints=[]
     for cut in cuts(c,dt):
-        j=Joint(c,dt);prefix=evolve(j,cut,False);obj=envelope(j.payload())
+        j=Joint(c,dt);prefix=evolve(j,cut,False);original=envelope(j.payload())
+        # Use the identical JSON representation in parent and fresh child.
+        obj=json.loads(canon(original))
+        assert canon(obj)==canon(original) and obj["sha256"]==original["sha256"]
+        before=original["payload"]["native"]["record"]["recipe"]
+        after=obj["payload"]["native"]["record"]["recipe"]
+        def scalar_types(recipe):
+            return [[g["key"],[type(x).__module__+"."+type(x).__name__ for x in g["velocity"]],[[type(x).__module__+"."+type(x).__name__ for x in p] for _,p in g["members"]]] for g in recipe]
+        print("JSON_BOUNDARY="+json.dumps(dict(case=c["id"],dt=dt,cut=cut,changed=scalar_types(before)!=scalar_types(after),before=scalar_types(before),after=scalar_types(after))),file=sys.stderr,flush=True)
         with tempfile.TemporaryDirectory() as td:
             path=Path(td)/"checkpoint.json";path.write_bytes(canon(obj))
             proc=subprocess.run([sys.executable,str(HERE/"driver.py"),"--child",str(path),str(index),str(cut),str(os.getpid())],capture_output=True,text=True,timeout=12,check=False)
