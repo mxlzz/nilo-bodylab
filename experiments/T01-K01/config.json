@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
+  "dt": [
+    0.001,
+    0.0005
+  ],
+  "legacy_fixture": "grown-plus",
+  "variants": [
+    {
+      "id": "legacy",
+      "rename": {},
+      "extra": null
+    },
+    {
+      "id": "renamed",
+      "rename": {
+        "A": "zeta",
+        "B": "alpha",
+        "AP": "zz_port",
+        "AC": "aa_converter",
+        "BP": "zz_other",
+        "BC": "aa_other",
+        "R": "matter_7",
+        "S": "elastic_9",
+        "T": "plastic_4",
+        "donor": "carrier_2",
+        "A:satellite": "elastic_group",
+        "A:remodel": "plastic_group",
+        "raw:R": "feed_group"
+      },
+      "extra": null
+    },
+    {
+      "id": "bent-competitor",
+      "rename": {},
+      "extra": {
+        "owner": "B",
+        "node": {
+          "id": "BI",
+          "p": [
+            1.5,
+            0.5
+          ],
+          "role": "inert"
+        },
+        "edge": [
+          "BC",
+          "BI"
+        ],
+        "mass_kg": 1,
+        "radius_m": 0.25
+      }
+    }
+  ],
+  "development_cases": [
+    "grown-plus",
+    "grown-fixed-plus",
+    "ungrown-plus"
+  ],
+  "continuations": [
+    "local-wear",
+    "local-no-wear",
+    "remote-wear"
+  ],
+  "prefix_controls": [
+    "grown-fixed-plus",
+    "ungrown-plus"
+  ],
+  "sensor": true,
+  "wear_sensor_comparison": "local-wear only, paired on/off; legacy variant both dt",
+  "times_s": {
+    "pulse_end": 0.06,
+    "growth": 0.145,
+    "history_start": 0.24,
+    "history_end": 0.44,
+    "remodel_end": 0.54,
+    "exchange": 0.56,
+    "end": 0.8,
+    "physiology_period": 0.02
+  },
+  "cuts_s": [
+    0.49,
+    0.68,
+    0.76
+  ],
+  "priority": [
+    "A",
+    "B"
+  ],
+  "legacy_bindings": {
+    "core_owner": "A",
+    "core_group": "A",
+    "competitor": "B",
+    "port": "AP",
+    "converter": "AC",
+    "connector_member": "S",
+    "connector_group": "A:satellite",
+    "core_anchor_members": [
+      "AP",
+      "AC"
+    ],
+    "growth_raw": "R",
+    "raw_group": "raw:R",
+    "plastic_member": "T",
+    "plastic_group": "A:remodel",
+    "donor": "donor",
+    "axis": [
+      0,
+      1
+    ],
+    "sensor_anchor": "AP",
+    "sensor_range_m": 1
+  },
+  "limits": {
+    "preflight": {
+      "seconds": 30,
+      "peak_kib": 262144,
+      "job_minutes": 3
+    },
+    "native_per_variant": {
+      "seconds_per_process": 300,
+      "peak_kib": 262144,
+      "job_minutes": 12
+    },
+    "evaluator": {
+      "seconds": 60,
+      "peak_kib": 262144
+    },
+    "max_native_jobs": 3,
+    "aggregate_native_runner_minutes": 36
+  }
+}

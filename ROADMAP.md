@@ -370,3 +370,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [J04a review](evidence/T01-J04a-review.md): exact stored evidence and original verdict accepted. [Joint compatibility audit](evidence/T01-joint-compatibility-audit.md): T.01 OPEN; joint mechanism evidence accepted restrictedly, generic common state/operation binding still missing. [K01 screen](evidence/T01-K01-screen.md): minimal extraction and discriminating transfer preregistration next. T.02 waits; GT open.
+
+
+[K01 protocol](experiments/T01-K01/protocol.md): frozen data-bound runtime transfer, identity renaming and reserved bent competitor; C1 independent reference/preflight implementation next. No native dispatch or T.01 closure. T.02 waits.

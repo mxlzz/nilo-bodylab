@@ -912,3 +912,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 J04a CI47681296347/job146182715552 exact 22771475 bytes/6 rows/180 negatives; .54s/56000KiB, unchanged evaluator6.03s/143700KiB, exact original verdict and caps pass. Joint compatibility audit OPEN: J03/J04 fixture-specific bindings, J05 not active during wear continuation; common runtime gap. K01 static extraction screen complete, preregistration next. No native job or scope change. Parent 90ff8da75db116c3707e11ec01292e701a19260f.
+
+
+- 2026-12-06 K01 preregistered on 29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e: legacy, order-reversing renamed and reserved bent competitor, 18 full+12 prefix+2 sensor-off trajectories, original tolerances, explicit one-scene phase boundary, archive/replay/checkpoint controls, bounded free reference/native batches. No implementation, execution or empirical result. C1 reference implementation next.

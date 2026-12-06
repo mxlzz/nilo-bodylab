@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-preregistration",
+  "current_task": "T01-K01-reference-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -487,7 +487,8 @@
     "T01-J04a-run",
     "T01-J04a-review",
     "T01-joint-compatibility-audit",
-    "T01-K01-screen"
+    "T01-K01-screen",
+    "T01-K01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -524,17 +525,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-preregistration",
-    "plan": "evidence/T01-K01-screen.md",
-    "deliverable": "Preregister minimal common native runtime extraction and transfer contrast",
-    "acceptance": "Explicit supported combinations, frozen baseline and renamed/reserved controls, independent reference, strict checkpoint/rejection, justified finite free budget before implementation",
-    "on_acceptance": "Implement bounded isolated K01 contrast"
+    "task": "T01-K01-reference-implementation",
+    "plan": "experiments/T01-K01/protocol.md",
+    "deliverable": "Implement independent reference/preflight and exact frozen case manifest, before native code",
+    "acceptance": "C1 original thresholds, reserved geometry feasibility, exact input mapping, archive integrity and budget",
+    "on_acceptance": "Review C1 before native runtime extraction"
   },
   "last_change": {
-    "task": "T01-J04a-review-joint-audit-K01-screen",
-    "parent_commit": "90ff8da75db116c3707e11ec01292e701a19260f",
+    "task": "T01-K01-preregistration",
+    "parent_commit": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
     "log": "LOG.md",
-    "note": "J04 exact archive accepted; joint audit identifies fixture-bound common runtime gap; K01 screen complete, T.01 open"
+    "note": "Freeze legacy/renamed/bent competitor, phase contract, scientific and resource gates before code"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -545,9 +546,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-preregistration",
+          "task": "T01-K01-reference-implementation",
           "status": "ready",
-          "base": "90ff8da75db116c3707e11ec01292e701a19260f",
+          "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -557,7 +558,8 @@
           "writes": [
             "experiments/T01-K01",
             "evidence/T01-K01*",
-            "results/T01-K01"
+            "results/T01-K01",
+            ".github/workflows/t01-k01*"
           ],
           "cpu_job_cap_min": 0
         },
@@ -613,7 +615,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "K01 documentary preregistration next; no CPU dispatch"
+        "condition": "K01 C1 reference implementation only; no native dispatch"
       }
     }
   },
@@ -3007,5 +3009,17 @@
     "evaluator_seconds": 6.03,
     "evaluator_peak_kib": 143700,
     "exact_original_verdict": true
+  },
+  "t01_k01": {
+    "status": "preregistered_reference_pending",
+    "protocol": "experiments/T01-K01/protocol.md",
+    "config": "experiments/T01-K01/config.json",
+    "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
+    "reference_job_cap_min": 3,
+    "native_batch_cap_min": 12,
+    "native_aggregate_cap_min": 36,
+    "full_cases": 18,
+    "prefix_controls": 12,
+    "sensor_off_controls": 2
   }
 }
