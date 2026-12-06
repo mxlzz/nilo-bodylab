@@ -1,0 +1,37 @@
+{
+  "archive_bytes": 198118574,
+  "continuation_min_gap": -1.1102230246251565e-16,
+  "manifest_rows": 32,
+  "manifest_sha256": "458d15be5d2b664131367edb60efff99791a45837eefc95294b35041989f53ba",
+  "min_gap": -5.551115123125783e-17,
+  "oracle_sha256": "0cba1539094752c58929161765f82cff570129ae47f6cc5f2bb9c2cafec96bb2",
+  "original_scalar_rows": 22,
+  "pass_all": true,
+  "prefix_reference_rows": 18,
+  "reserved_I": 0.4083333333333333,
+  "reserved_mass": 9,
+  "run": 47686782184,
+  "job": 146199990927,
+  "head": "e52ff45b6c783535a800664bff27a8ff8c3345d7",
+  "reference_seconds": 5.74,
+  "reference_peak_kib": 46644,
+  "archives_exact": true,
+  "original_verdicts_exact": true,
+  "files": {
+    "manifest": {
+      "path": "results/T01-K01-R01/manifest.json.gz.b64",
+      "chars": 2136,
+      "chunks": 1,
+      "canonical_sha256": "458d15be5d2b664131367edb60efff99791a45837eefc95294b35041989f53ba",
+      "file_sha256": "bb42cbbc0bab6717d870bd389278a803548378ec75ffae0d2a8961edc3157223"
+    },
+    "oracle": {
+      "path": "results/T01-K01-R01/oracle.json.gz.b64",
+      "chars": 18472,
+      "chunks": 3,
+      "canonical_sha256": "0cba1539094752c58929161765f82cff570129ae47f6cc5f2bb9c2cafec96bb2",
+      "file_sha256": "1c1355ed18a370d30aeab8085fc400f484452216ea7270e57f3c954d860def55"
+    }
+  },
+  "archive_verified": false
+}

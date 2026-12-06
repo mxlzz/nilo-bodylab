@@ -921,3 +921,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 CI47686576687/job146199345932 original reference failed at config_for inverse-ID assertion; J03/J04/J05 archives and original verdicts exact. K01-R01 typed ID-slot rename, schema/donor/priority checks and surfaced timing, original config/criteria frozen. Free <=3min retry activated. No native execution. Parent 63b3d7d0fd97d0003ef181fcfb0b27c8c8b633dd.
+
+
+- 2026-12-06 K01-R01 CI47686782184/job146199990927 C1_PASS=true, 32 input rows, 18 prefix references, original scalar22 and three historical verdicts exact, 5.74s/46644KiB. Stored 4 chunks, exact archive and scalar replay K01a activated, one free <=3min job. No native observations. Parent e52ff45b6c783535a800664bff27a8ff8c3345d7.

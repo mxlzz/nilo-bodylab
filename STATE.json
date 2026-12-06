@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-R01-reference-review",
+  "current_task": "T01-K01a-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -492,7 +492,11 @@
     "T01-K01-reference-implementation",
     "T01-K01-original-reference-review",
     "T01-K01-R01-preregistration",
-    "T01-K01-R01-reference-implementation"
+    "T01-K01-R01-reference-implementation",
+    "T01-K01-R01-reference-run",
+    "T01-K01-R01-reference-review",
+    "T01-K01a-preregistration",
+    "T01-K01a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -529,17 +533,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-R01-reference-review",
-    "plan": "experiments/T01-K01-R01/protocol.md",
-    "deliverable": "Review typed mapping and unchanged full C1 reference; preserve original failure",
-    "acceptance": "Exact archived verdicts, schema/ID controls, complete manifest and reference within caps; verify durable copy",
-    "on_acceptance": "Begin common runtime extraction only after C1 acceptance"
+    "task": "T01-K01a-review",
+    "plan": "experiments/T01-K01a/protocol.md",
+    "deliverable": "Verify exact durable manifest/oracle and unchanged reference replay",
+    "acceptance": "Exact file and canonical hashes, 32-case grid, 18 scalar rows, 18 predictions, exact replay within caps",
+    "on_acceptance": "Start isolated data-bound native runtime extraction"
   },
   "last_change": {
-    "task": "T01-K01-original-reference-review-R01-correction",
-    "parent_commit": "63b3d7d0fd97d0003ef181fcfb0b27c8c8b633dd",
+    "task": "T01-K01-R01-review-K01a",
+    "parent_commit": "e52ff45b6c783535a800664bff27a8ff8c3345d7",
     "log": "LOG.md",
-    "note": "Original C1 mapping assertion; typed rename retry, unchanged criteria"
+    "note": "C1 scalar pass, durable exact archive/replay activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -550,9 +554,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-R01-reference-review",
+          "task": "T01-K01a-review",
           "status": "awaiting_ci",
-          "base": "63b3d7d0fd97d0003ef181fcfb0b27c8c8b633dd",
+          "base": "e52ff45b6c783535a800664bff27a8ff8c3345d7",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -565,7 +569,10 @@
             "results/T01-K01",
             ".github/workflows/t01-k01*",
             "experiments/T01-K01-R01",
-            ".github/workflows/t01-k01-r01-reference.yml"
+            ".github/workflows/t01-k01-r01-reference.yml",
+            "experiments/T01-K01a",
+            "results/T01-K01-R01",
+            ".github/workflows/t01-k01a.yml"
           ],
           "cpu_job_cap_min": 3
         },
@@ -621,7 +628,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "K01-R01 typed reference retry, no native dispatch"
+        "condition": "K01a archive and unchanged scalar replay only"
       }
     }
   },
@@ -3039,8 +3046,20 @@
     }
   },
   "t01_k01_r01": {
-    "status": "awaiting_ci",
+    "status": "scalar_reference_pass_archive_pending",
     "protocol": "experiments/T01-K01-R01/protocol.md",
+    "job_cap_min": 3,
+    "run": 47686782184,
+    "job": 146199990927,
+    "head": "e52ff45b6c783535a800664bff27a8ff8c3345d7",
+    "summary": "results/T01-K01-R01/reference-summary.json",
+    "manifest_rows": 32,
+    "reference_seconds": 5.74,
+    "reference_peak_kib": 46644
+  },
+  "t01_k01a": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-K01a/protocol.md",
     "job_cap_min": 3
   }
 }

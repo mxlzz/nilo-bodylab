@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. K01 original C1 incomplete at config_for inverse-ID assertion; all three frozen archive verdicts exact. K01-R01 typed input mapping and schema-preserving checks activated with unchanged physics/criteria. No native runtime or observation yet; T.01 open, C waits.
+Stage VI / GT open. K01-R01 C1 scalar pass: 32 input configurations, original verdicts exact, reserved geometry feasible analytically. Manifest/oracle copied; K01a exact archive and scalar replay activated before native extraction. T.01 open; C waits. No native result or user intervention.

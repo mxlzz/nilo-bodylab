@@ -1,0 +1,39 @@
+name: T01-K01a exact reference archive
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-k01a.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Exact stored reference and scalar replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 4 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet e52ff45b6c783535a800664bff27a8ff8c3345d7 "$GITHUB_SHA" -- experiments/T01-K01 experiments/T01-K01-R01 experiments/T01-J01 experiments/T01-J03 experiments/T01-J04 experiments/T01-E01 experiments/D09-A01 results/T01-J02 results/T01-J03 results/T01-J04-R03 results/T01-J05-R02 results/T01-J05-R03
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          timed ARCHIVE 10 python3 experiments/T01-K01a/verify.py "$RUNNER_TEMP/stored"
+          timed REFERENCE 30 python3 experiments/T01-K01-R01/reference_k01.py "$RUNNER_TEMP/replay"
+          cmp "$RUNNER_TEMP/stored/manifest.json" "$RUNNER_TEMP/replay/manifest.json"
+          cmp "$RUNNER_TEMP/stored/oracle.json" "$RUNNER_TEMP/replay/oracle.json"
+          echo EXACT_REFERENCE_REPLAY=true

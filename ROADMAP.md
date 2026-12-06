@@ -379,3 +379,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [K01 original reference review](evidence/T01-K01-reference-original-review.md): all historical archive verdicts exact, new input inverse assertion failed. [K01-R01](experiments/T01-K01-R01/protocol.md) typed ID transformation retry activated, no scientific changes. T.01 open.
+
+
+[K01-R01 review](evidence/T01-K01-R01-review.md): C1 scalar pass, typed mapping and reserved geometry feasible. [K01a](experiments/T01-K01a/protocol.md) exact durable manifest/oracle and unchanged replay activated before native extraction. T.01/GT open.
