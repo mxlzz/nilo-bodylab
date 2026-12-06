@@ -1,0 +1,46 @@
+name: T01-J04-R01 scalar wear feasibility
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j04-r01.yml']
+permissions: {}
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - name: Exact reference and replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          cd checkout
+          test "$(git hash-object experiments/D09-A01/evaluate.py)" = 4bc682b411a49df41d384bb2e36cc3402bdd2aa3
+          test "$(git hash-object experiments/T01-J04-R01/protocol.md)" = 6ff664b58959ebce087421b8ac138bc04b6c8186
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          for label in raw replay; do
+            timeout 20s /usr/bin/time -q -o "$label.time" -f '%e %M' python3 experiments/T01-J04-R01/reference.py > "$label.json"
+            printf '%s_TIME=' "$label"; cat "$label.time"
+            awk 'NF!=2 || $1>20 || $2>131072 {exit 1}' "$label.time"
+          done
+          cmp raw.json replay.json
+          sha256sum raw.json replay.json
+          python3 - <<'PY'
+          import base64,gzip,json,hashlib
+          b=open("raw.json","rb").read();j=json.loads(b)
+          assert j["criteria"]==dict(C1=True,C2=True,C3=True,C4=True) and len(j["cases"])==8
+          print("SUMMARY="+json.dumps([dict(id=r["id"],final=r["final"],terminal_round=r["terminal_round"],deficits=r["deficits"],counts=r["counts"],reach=r["reach"]) for r in j["cases"]],sort_keys=True,separators=(",",":")))
+          s=base64.b64encode(gzip.compress(b,mtime=0)).decode()
+          print("ARCHIVE_META="+json.dumps(dict(sha=hashlib.sha256(b).hexdigest(),bytes=len(b),chars=len(s)),sort_keys=True))
+          for i in range(0,len(s),4096):print(f"ARCHIVE_{i//4096:04d}="+s[i:i+4096])
+          print("C5_EXACT_REPLAY=true")
+          PY

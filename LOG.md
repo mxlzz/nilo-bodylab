@@ -882,3 +882,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J03a CI47662537668/job146123096096 exact 127806312 bytes/22 rows/1188 negatives, original full C1-C7 verdict equal; 2.00s/94116KiB, evaluator6.95s/140304KiB, both caps pass. Restricted remodeling accepted. Joint viability audit next; T.01/GT open, C waits. Parent ba4422ee194b1e845ed608734e26bf67f8eb0704.
 
 - 2026-12-06 joint viability audit complete, T.01 OPEN: inherited wear=False, J03 checkpoint fixed B uptake/A basal; terminal viability and positive sensing unresolved. Reuse prior V01/D09 laws. J04-R01 exact scalar feasibility preregistered, B independent J05 static screen ready, C waits. No execution. Parent c9733c0c20ebe0276a91345175700b0514dee5a2.
+
+- 2026-12-06 J04-R01 direct scalar model, frozen D09 independent delta/DFS comparison and bounded replay CI activated; J05 passive sensing static screen complete, prospective sizing next. No native evidence. Parent 78982c6ff0ee9d7dfab570a47f33fe2c14441a95.

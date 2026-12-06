@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-R01-implementation",
+  "current_task": "T01-J04-R01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -450,7 +450,10 @@
     "T01-J03a-run",
     "T01-J03a-review",
     "T01-joint-viability-audit",
-    "T01-J04-R01-preregistration"
+    "T01-J04-R01-preregistration",
+    "T01-J04-R01-implementation",
+    "T01-J04-R01-ci-trigger",
+    "T01-J05-sensor-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -486,17 +489,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-R01-implementation",
+    "task": "T01-J04-R01-review",
     "plan": "experiments/T01-J04-R01/protocol.md",
-    "deliverable": "Direct ordered scalar model, independent frozen D09 delta/DFS comparison, exact replay under bounded budget",
-    "acceptance": "C1-C5 all true; preserve any negative",
-    "on_acceptance": "J04 native transfer feasibility screen and preregistration; T.01 open"
+    "deliverable": "Review CI logs, exact reference replay and preserve complete raw",
+    "acceptance": "C1–C5 all true with caps; negative preserved otherwise",
+    "on_acceptance": "Native J04 transfer screen; independent J05 prospective sizing"
   },
   "last_change": {
-    "task": "T01-J04-R01-preregistration",
-    "parent_commit": "c9733c0c20ebe0276a91345175700b0514dee5a2",
+    "task": "T01-J04-R01-ci-trigger",
+    "parent_commit": "78982c6ff0ee9d7dfab570a47f33fe2c14441a95",
     "log": "LOG.md",
-    "note": "Joint audit open, wear disabled in composed runtime and checkpoint assumes B-only uptake; scalar feasibility frozen, separate positive sensor screen eligible"
+    "note": "Exact reference and frozen D09 comparator implemented; scalar CI activated. J05 static screen complete; no new native evidence"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -507,26 +510,28 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-R01-implementation",
-          "status": "ready",
+          "task": "T01-J04-R01-review",
+          "status": "awaiting_ci",
           "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
           "depends": [
             "T01-joint-viability-audit"
           ],
           "writes": [
             "experiments/T01-J04-R01",
-            "evidence/T01-J04-R01*"
+            "evidence/T01-J04-R01*",
+            ".github/workflows/t01-j04-r01.yml"
           ],
           "cpu_job_cap_min": 3
         },
         {
           "id": "B",
-          "task": "T01-J05-sensor-screen",
+          "task": "T01-J05-sensor-sizing",
           "status": "ready",
           "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
           "depends": [
             "T01-J03a-review",
-            "T01-joint-viability-audit"
+            "T01-joint-viability-audit",
+            "T01-J05-sensor-screen"
           ],
           "writes": [
             "evidence/T01-J05-screen.md"
@@ -561,7 +566,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
+        "active_jobs": 1,
         "condition": "J04-R01 scalar only after implementation; B static screen independent, C waits"
       }
     }
@@ -2567,5 +2572,12 @@
     "evaluate_seconds": 6.95,
     "evaluate_peak_kib": 140304,
     "exact_original_verdict": true
+  },
+  "t01_j04_r01": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-J04-R01/protocol.md",
+    "base": "78982c6ff0ee9d7dfab570a47f33fe2c14441a95",
+    "job_cap_min": 3,
+    "cases": 8
   }
 }
