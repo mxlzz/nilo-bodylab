@@ -975,3 +975,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 full archives 259/259 chunks copied, 15491520 gzip bytes, 240 raw files. Clean-checkout SHA, unchanged physical verdict and 20 mapped pair comparison activated (one offline <=3min job). No native rerun. Parent a1e611b731bc08b8a20464f2f4d779be5517b7f3.
+
+
+- 2026-12-06 K01 stored verification: CI47708090658/job146267148330 failed checkout exit128; R01 CI47710075733/job146273456425 verified all 240 raw files, original archive hashes and all 32 physical rows/3 exact verdicts; cross comparator timeout exit124 at 60s, incomplete C5, not physical rejection. R02 preregistered unchanged full verification, cross cap180s/job5min/256MiB, old resource failure retained per D004. No native rerun. Parent c91d16f4ff0d96f58f493d3494727f1e9923496d.

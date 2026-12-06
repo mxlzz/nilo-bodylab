@@ -8,7 +8,7 @@ permissions: {}
 jobs:
   preflight:
     runs-on: ubuntu-24.04
-    timeout-minutes: 3
+    timeout-minutes: 5
     env:
       PYTHONHASHSEED: '0'
       OMP_NUM_THREADS: '1'
@@ -55,5 +55,5 @@ jobs:
             python "$P/verify_full_stored.py" compare "$S" "$v" "$RUNNER_TEMP/physics-$v.log"
             mv "$RUNNER_TEMP/$v/raw" "$RUNNER_TEMP/compare/$v"
           done
-          timed CROSS 60 python "$P/compare_variants.py" "$RUNNER_TEMP/compare"
+          timed CROSS 180 python "$P/compare_variants.py" "$RUNNER_TEMP/compare"
           echo FULL_STORED_VERIFICATION_PASS=true

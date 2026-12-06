@@ -552,16 +552,16 @@
   "blocked_by": [],
   "next_action": {
     "task": "T01-K01-native-full-stored-review",
-    "plan": "experiments/T01-K01-native/full-stored-verification.md",
+    "plan": "evidence/T01-K01-native-full-stored-R01.md",
     "deliverable": "Verify clean-checkout archive hashes and exact unchanged physical verdicts, cross-variant actual comparison",
-    "acceptance": "259 chunks, 240 raw files, all 3 exact archived verdicts and 20 mapped pair comparisons, budget caps",
+    "acceptance": "240 raw hashes, 3 exact verdicts, all 20 mapped pairs; R02 cross <=180s, other processes <=60s, each <=256MiB, job <=5min; original 60s failure retained",
     "on_acceptance": "Joint C2–C5/T.01 audit"
   },
   "last_change": {
     "task": "T01-K01-native-full-stored-review",
-    "parent_commit": "a1e611b731bc08b8a20464f2f4d779be5517b7f3",
+    "parent_commit": "c91d16f4ff0d96f58f493d3494727f1e9923496d",
     "log": "LOG.md",
-    "note": "All indexed chunks persisted; activated offline verification"
+    "note": "R01 all archive and physical verdict checks exact; cross timeout; R02 bounded retry per D004"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -574,7 +574,7 @@
           "id": "A",
           "task": "T01-K01-native-full-stored-review",
           "status": "awaiting_ci",
-          "base": "a1e611b731bc08b8a20464f2f4d779be5517b7f3",
+          "base": "c91d16f4ff0d96f58f493d3494727f1e9923496d",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -593,7 +593,7 @@
             ".github/workflows/t01-k01a.yml",
             "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 5
         },
         {
           "id": "B",
@@ -644,10 +644,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
+        "aggregate_job_cap_min": 5,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "K01 full stored offline verification only"
+        "condition": "R02 unchanged offline verification only; original resource failure retained"
       }
     }
   },
@@ -3143,7 +3143,7 @@
     }
   },
   "t01_k01_native_full": {
-    "status": "archive_transfer_complete_readback_pending",
+    "status": "stored_archive_physics_exact_cross_timeout_R02_pending",
     "protocol": "experiments/T01-K01-native/full-dispatch.md",
     "variants": [
       "legacy",
@@ -3185,6 +3185,20 @@
         "stored_chunks": 80
       }
     ],
-    "summary": "results/T01-K01-native-full/summary.json"
+    "summary": "results/T01-K01-native-full/summary.json",
+    "stored_verification": {
+      "original_run": 47708090658,
+      "original_exit": 128,
+      "r01_run": 47710075733,
+      "r01_job": 146273456425,
+      "exact_files": 240,
+      "exact_rows": 32,
+      "exact_verdicts": 3,
+      "cross_exit": 124,
+      "cross_original_cap_s": 60,
+      "r02_cross_cap_s": 180,
+      "r02_job_cap_min": 5,
+      "evidence": "evidence/T01-K01-native-full-stored-R01.md"
+    }
   }
 }

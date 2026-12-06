@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. Full K01 native runner verdicts pass. 259/259 indexed archive chunks copied, all 240 raw files and unchanged physical verdicts awaiting clean-checkout verification and cross-variant comparison. T.01 open, C waits.
+Stage VI / GT open. All 240 K01 raw files, archive hashes, replay correspondence and 3 original physical verdicts verified exactly. Cross comparison incomplete at original 60s cap; R02 unchanged comparator with bounded 180s cap, 5min job pending. T.01 open, C waits.
