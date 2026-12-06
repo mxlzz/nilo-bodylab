@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J03-preflight-review",
+  "current_task": "T01-J03-native-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -440,7 +440,9 @@
     "T01-J03-native-adapter-implementation",
     "T01-J03-checkpoint-driver-implementation",
     "T01-J03-evaluator-implementation",
-    "T01-J03-regression-harness"
+    "T01-J03-regression-harness",
+    "T01-J03-preflight-review",
+    "T01-J03-native-dispatch"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -476,17 +478,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J03-preflight-review",
+    "task": "T01-J03-native-review",
     "plan": "experiments/T01-J03/native-contract.md",
-    "deliverable": "Review compile, exact reference/trace/archive and native frozen no-option/regression CI",
-    "acceptance": "All preflight conditions pass within 8 minute job and original parent caps; no J03 treatment yet",
-    "on_acceptance": "dispatch full native contrast within 15 minute cap"
+    "deliverable": "Review full native treatment, C1-C7, exact same-host replay, cost and preserved raw archive",
+    "acceptance": "All frozen scientific and resource predicates and archive integrity; no joint gate before review",
+    "on_acceptance": "offline archive verification and T.01 joint viability audit"
   },
   "last_change": {
-    "task": "T01-J03-preflight-dispatch",
-    "parent_commit": "c8fdbf363a11f824112500eeb4d55f3bf983cb3c",
+    "task": "T01-J03-native-dispatch",
+    "parent_commit": "e1f48bb3d594cd172c912f7ebdd20260fcee89f5",
     "log": "LOG.md",
-    "note": "Frozen regression and preflight activated; no J03 treatment"
+    "note": "Preflight exact accepted; native treatment activated under original cap"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -512,18 +514,19 @@
         },
         {
           "id": "B",
-          "task": "T01-J03-preflight-review",
+          "task": "T01-J03-native-review",
           "status": "awaiting_ci",
-          "base": "c8fdbf363a11f824112500eeb4d55f3bf983cb3c",
+          "base": "e1f48bb3d594cd172c912f7ebdd20260fcee89f5",
           "depends": [
-            "T01-J03-regression-harness"
+            "T01-J03-preflight-review"
           ],
           "writes": [
             "experiments/T01-J03",
             "evidence/T01-J03*",
-            ".github/workflows/t01-j03-preflight.yml"
+            "results/T01-J03",
+            ".github/workflows/t01-j03-native.yml"
           ],
-          "cpu_job_cap_min": 8
+          "cpu_job_cap_min": 15
         },
         {
           "id": "C",
@@ -551,10 +554,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 8,
+        "aggregate_job_cap_min": 15,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Preflight only; dependent native treatment not activated"
+        "condition": "Accepted preflight used; native treatment only; total two job caps 23 min"
       }
     }
   },
@@ -2373,7 +2376,7 @@
     "evaluate_peak_kib": 45336
   },
   "t01_j03": {
-    "status": "preflight_awaiting_ci",
+    "status": "native_awaiting_ci",
     "protocol": "experiments/T01-J03/protocol.md",
     "cases": 22,
     "reference_cap_seconds": 10,
@@ -2401,7 +2404,7 @@
       "archive": "results/T01-J03/reference.json.gz.b64",
       "chunks": 2,
       "base64_chars": 4140,
-      "stored_archive_decompression_verified": false
+      "stored_archive_decompression_verified": true
     },
     "native_budget": {
       "process_seconds": 300,
@@ -2411,6 +2414,18 @@
       "contrast_job_min": 15,
       "regression_job_min": 8,
       "aggregate_job_cap_min": 23
+    },
+    "preflight": {
+      "run": 47653255082,
+      "job": 146093827736,
+      "head": "e1f48bb3d594cd172c912f7ebdd20260fcee89f5",
+      "status": "accepted",
+      "verdict": {
+        "archive_exact": true,
+        "frozen_regressions": true,
+        "no_option": true
+      },
+      "steps": 6480
     }
   }
 }
