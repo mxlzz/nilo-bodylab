@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-reference-implementation",
+  "current_task": "T01-K01-reference-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -488,7 +488,8 @@
     "T01-J04a-review",
     "T01-joint-compatibility-audit",
     "T01-K01-screen",
-    "T01-K01-preregistration"
+    "T01-K01-preregistration",
+    "T01-K01-reference-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -525,17 +526,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-reference-implementation",
+    "task": "T01-K01-reference-review",
     "plan": "experiments/T01-K01/protocol.md",
-    "deliverable": "Implement independent reference/preflight and exact frozen case manifest, before native code",
-    "acceptance": "C1 original thresholds, reserved geometry feasibility, exact input mapping, archive integrity and budget",
-    "on_acceptance": "Review C1 before native runtime extraction"
+    "deliverable": "Review C1 independent scalar reference, archive verdicts, exact case manifest and resource limits",
+    "acceptance": "C1 pass and durable manifest/oracle evidence verified; no native code before acceptance",
+    "on_acceptance": "Bounded common runtime extraction"
   },
   "last_change": {
-    "task": "T01-K01-preregistration",
-    "parent_commit": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
+    "task": "T01-K01-reference-implementation",
+    "parent_commit": "acf00140bfaba45363043b837d49ffd7ab3dd7d8",
     "log": "LOG.md",
-    "note": "Freeze legacy/renamed/bent competitor, phase contract, scientific and resource gates before code"
+    "note": "Stdlib reference/manifest and guarded CI activated; no native result"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -546,8 +547,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-reference-implementation",
-          "status": "ready",
+          "task": "T01-K01-reference-review",
+          "status": "awaiting_ci",
           "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
           "depends": [
             "T01-J04a-review",
@@ -561,7 +562,7 @@
             "results/T01-K01",
             ".github/workflows/t01-k01*"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         },
         {
           "id": "B",
@@ -612,10 +613,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "K01 C1 reference implementation only; no native dispatch"
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "K01 independent reference and archived evaluator checks; no native dispatch"
       }
     }
   },
@@ -3011,7 +3012,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "preregistered_reference_pending",
+    "status": "awaiting_reference_ci",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",

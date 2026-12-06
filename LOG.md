@@ -915,3 +915,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 preregistered on 29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e: legacy, order-reversing renamed and reserved bent competitor, 18 full+12 prefix+2 sensor-off trajectories, original tolerances, explicit one-scene phase boundary, archive/replay/checkpoint controls, bounded free reference/native batches. No implementation, execution or empirical result. C1 reference implementation next.
+
+
+- 2026-12-06 K01 independent reference/manifest and guarded archive verification workflow written, C1 CI activated, one free <=3min runner. Original scalar/geometry/closure comparisons and 32 input rows planned; no new native observations. Parent acf00140bfaba45363043b837d49ffd7ab3dd7d8.

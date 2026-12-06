@@ -373,3 +373,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [K01 protocol](experiments/T01-K01/protocol.md): frozen data-bound runtime transfer, identity renaming and reserved bent competitor; C1 independent reference/preflight implementation next. No native dispatch or T.01 closure. T.02 waits.
+
+
+[K01 reference implementation](evidence/T01-K01-reference-implementation.md): guarded independent scalar/reference and archive verification CI activated. Review C1 and durable manifest/oracle before native runtime extraction. T.01/GT open.
