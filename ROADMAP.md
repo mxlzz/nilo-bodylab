@@ -327,3 +327,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J03 adapter](evidence/T01-J03-adapter.md): isolated native implementation written, strict checkpoint/driver and separate evaluator pending; no native result.
 
 [J03 checkpoint/driver](evidence/T01-J03-checkpoint-driver.md): strict current partition, phase and ledgers, three fresh cuts and malformed controls implemented; separate evaluator and regression/preflight next. No native result.
+
+[J03 evaluator](evidence/T01-J03-evaluator.md): detailed scalar trace and separate evaluator implemented; regression/preflight next. No native result.

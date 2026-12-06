@@ -870,3 +870,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J03 isolated fixture and native adapter written, T latch and material anchors, separate history/paid work and ledgers; parent code frozen. No compile/native run. Strict checkpoint/driver next. Parent 45710d1b23f8c4173eea6ba062398d30e8d526fd.
 
 - 2026-12-06 J03 strict current-recipe schema3 and three-cut driver written; 18 named malformed controls per cut, actual active force and canonical native vector readback. No compile/native run; evaluator and regression/preflight next. Parent d51952637b991c74ef9a4379ead3ede478f8f36a.
+
+- 2026-12-06 J03 detailed scalar instrumentation and separate evaluator written; exact C1 summary and native per-step/transaction/checkpoint/ledger predicates, no execution. Regression/preflight next. Parent 7462f02faca5a30ab27876d3a2832c91e50e2aa4.

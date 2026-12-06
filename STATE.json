@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J03-evaluator-implementation",
+  "current_task": "T01-J03-regression-preflight",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -438,7 +438,8 @@
     "T01-J03-reference-review",
     "T01-J03-native-contract",
     "T01-J03-native-adapter-implementation",
-    "T01-J03-checkpoint-driver-implementation"
+    "T01-J03-checkpoint-driver-implementation",
+    "T01-J03-evaluator-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -474,17 +475,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J03-evaluator-implementation",
+    "task": "T01-J03-regression-preflight",
     "plan": "experiments/T01-J03/native-contract.md",
-    "deliverable": "Separate scalar detailed trace/evaluator, reproducing exact C1 summary and comparing C2–C7",
-    "acceptance": "Frozen reference equivalence, per-step native mechanics/ledger, all transactions/checkpoint/replay/guard/cap predicates; no native dispatch until preflight",
-    "on_acceptance": "regression harness and bounded preflight/contrast dispatch"
+    "deliverable": "Frozen regression and no-option guard, compile and exact scalar archive/trace preflight",
+    "acceptance": "C1 exact stored SHA, detailed summary identity, parent regressions and syntax/import checks under frozen caps",
+    "on_acceptance": "native contrast under preregistered 15 minute job cap"
   },
   "last_change": {
-    "task": "T01-J03-checkpoint-driver-implementation",
-    "parent_commit": "d51952637b991c74ef9a4379ead3ede478f8f36a",
+    "task": "T01-J03-evaluator-implementation",
+    "parent_commit": "7462f02faca5a30ab27876d3a2832c91e50e2aa4",
     "log": "LOG.md",
-    "note": "Strict current-recipe checkpoint and three-cut driver written; no compile or native run"
+    "note": "Detailed scalar instrumentation and per-step evaluator written; not executed"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -510,15 +511,16 @@
         },
         {
           "id": "B",
-          "task": "T01-J03-evaluator-implementation",
+          "task": "T01-J03-regression-preflight",
           "status": "ready",
-          "base": "d51952637b991c74ef9a4379ead3ede478f8f36a",
+          "base": "7462f02faca5a30ab27876d3a2832c91e50e2aa4",
           "depends": [
-            "T01-J03-checkpoint-driver-implementation"
+            "T01-J03-evaluator-implementation"
           ],
           "writes": [
             "experiments/T01-J03",
-            "evidence/T01-J03*"
+            "evidence/T01-J03*",
+            ".github/workflows/t01-j03*"
           ],
           "cpu_job_cap_min": 0
         },
@@ -2370,7 +2372,7 @@
     "evaluate_peak_kib": 45336
   },
   "t01_j03": {
-    "status": "native_adapter_checkpoint_driver_written_unverified",
+    "status": "native_adapter_checkpoint_driver_evaluator_written_unverified",
     "protocol": "experiments/T01-J03/protocol.md",
     "cases": 22,
     "reference_cap_seconds": 10,
