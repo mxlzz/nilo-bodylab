@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-full-batch-review",
+  "current_task": "T01-K01-native-full-archive-transfer",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -512,7 +512,8 @@
     "T01-K01-native-full-harness-sizing-r01-execution-review",
     "T01-K01-native-sizing-archive-review",
     "T01-K01-native-cross-variant-comparator-source",
-    "T01-K01-native-full-dispatch"
+    "T01-K01-native-full-dispatch",
+    "T01-K01-native-full-batch-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -549,17 +550,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-full-batch-review",
+    "task": "T01-K01-native-full-archive-transfer",
     "plan": "experiments/T01-K01-native/full-dispatch.md",
-    "deliverable": "Review three independent native batch outcomes, actual costs and indexed raw archive completeness; preserve negative results and copy verified chunks",
-    "acceptance": "All 32 frozen rows, C2/C3/C4/replay verdicts, 72 cuts, costs, lossless durable evidence, then stored cross-variant verification",
-    "on_acceptance": "Cross-variant and joint C2–C5 audit; T.01 still open until audit"
+    "deliverable": "Persist all indexed lossless archives from successful jobs, verify per-variant SHA and unchanged evaluator, then cross-variant actual comparison",
+    "acceptance": "259 exact chunks, 244 raw file hashes, same stored verdicts, mapped actual traces; no new native execution needed",
+    "on_acceptance": "Joint C2–C5 audit and T.01 decision"
   },
   "last_change": {
-    "task": "T01-K01-native-full-batch-review",
-    "parent_commit": "2d6b049283112f5f271e7eae8bd99bcf88090bcb",
+    "task": "T01-K01-native-full-archive-transfer",
+    "parent_commit": "4335818dded07b267cb333cdac720060929b089f",
     "log": "LOG.md",
-    "note": "Historical archive accepted; cross comparator written and frozen full matrix activated"
+    "note": "All 3 runner verdicts accepted restrictedly, archive transfer pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -570,9 +571,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-full-batch-review",
-          "status": "awaiting_ci",
-          "base": "2d6b049283112f5f271e7eae8bd99bcf88090bcb",
+          "task": "T01-K01-native-full-archive-transfer",
+          "status": "ready",
+          "base": "4335818dded07b267cb333cdac720060929b089f",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -591,7 +592,7 @@
             ".github/workflows/t01-k01a.yml",
             "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 12
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
@@ -642,10 +643,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 36,
-        "simultaneous_jobs_max": 3,
-        "active_jobs": 3,
-        "condition": "K01 full native campaign three independent variant runners"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Archive transfer only; no native jobs"
       }
     }
   },
@@ -3041,7 +3042,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "full_native_batches_dispatched",
+    "status": "full_native_runner_pass_archiving",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3141,7 +3142,7 @@
     }
   },
   "t01_k01_native_full": {
-    "status": "awaiting_ci",
+    "status": "runner_pass_archive_pending",
     "protocol": "experiments/T01-K01-native/full-dispatch.md",
     "variants": [
       "legacy",
@@ -3150,6 +3151,39 @@
     ],
     "cases": 32,
     "cuts": 72,
-    "aggregate_job_cap_min": 36
+    "aggregate_job_cap_min": 36,
+    "run": 47706460702,
+    "head": "4335818dded07b267cb333cdac720060929b089f",
+    "totals": {
+      "rows": 32,
+      "steps": 34080,
+      "cuts": 72,
+      "negatives": 1592,
+      "raw_bytes": 555030940,
+      "gzip_bytes": 15491520,
+      "chunks": 259,
+      "files": 240
+    },
+    "jobs": [
+      {
+        "variant": "legacy",
+        "job": 146262012823,
+        "chunks": 98,
+        "stored_chunks": 0
+      },
+      {
+        "variant": "renamed",
+        "job": 146262013094,
+        "chunks": 81,
+        "stored_chunks": 0
+      },
+      {
+        "variant": "bent-competitor",
+        "job": 146262013102,
+        "chunks": 80,
+        "stored_chunks": 0
+      }
+    ],
+    "summary": "results/T01-K01-native-full/summary.json"
   }
 }

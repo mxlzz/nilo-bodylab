@@ -960,3 +960,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 stored sizing CI47705556292/job146259168638 exact gzip and nine files, unchanged comparator. Cross-variant comparator source and full frozen 32-row campaign activated, three free <=12min jobs, aggregate36min, no new native observation yet. Parent 2d6b049283112f5f271e7eae8bd99bcf88090bcb.
+
+
+- 2026-12-06 K01 full campaign CI47706460702 all3 jobs success; {"rows":32,"steps":34080,"cuts":72,"negatives":1592,"raw_bytes":555030940,"gzip_bytes":15491520,"chunks":259,"files":240}; C2/C3/C4/replay pass, indexes/verdicts recorded, archive transfer and cross-variant audit pending. Parent 4335818dded07b267cb333cdac720060929b089f.

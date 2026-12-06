@@ -418,3 +418,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [Stored historical sizing verified](evidence/T01-K01-native-sizing-archive-review.md): exact compressed evidence and unchanged comparator. [Full dispatch](experiments/T01-K01-native/full-dispatch.md): 32 frozen rows, three runners, cross-variant comparator and post-run durable verification pending. T.01/GT open.
+
+
+[Full native runner review](evidence/T01-K01-native-full-batch-review.md): all three variant C2/C3/C4/replay verdicts pass. Durable archives and mapped actual joint comparison remain before K01 and T.01 closure.

@@ -1,0 +1,124 @@
+{
+  "head": "4335818dded07b267cb333cdac720060929b089f",
+  "run": 47706460702,
+  "totals": {
+    "rows": 32,
+    "steps": 34080,
+    "cuts": 72,
+    "negatives": 1592,
+    "raw_bytes": 555030940,
+    "gzip_bytes": 15491520,
+    "chunks": 259,
+    "files": 240
+  },
+  "variants": [
+    {
+      "variant": "legacy",
+      "job": 146262012823,
+      "rows": 12,
+      "cuts": 28,
+      "negatives": 620,
+      "gzip_sha256": "ffcad759451579930eec091be9bd53ca9b9e21e4c8697997aa1bfee759662aea",
+      "chunks": 98,
+      "times": {
+        "RAW": {
+          "seconds": 83.76,
+          "peak_kib": 74376
+        },
+        "REPLAY": {
+          "seconds": 83.63,
+          "peak_kib": 74312
+        },
+        "PERSIST": {
+          "seconds": 2.38,
+          "peak_kib": 25540
+        },
+        "PHYSICS": {
+          "seconds": 10.02,
+          "peak_kib": 31904
+        },
+        "PACK": {
+          "seconds": 1.4,
+          "peak_kib": 20384
+        }
+      },
+      "platform": [
+        "2026-12-06T21:51:39.1243708Z Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+        "2026-12-06T21:51:39.1278658Z Model name:                              Intel(R) Xeon(R) 6975P-C"
+      ]
+    },
+    {
+      "variant": "renamed",
+      "job": 146262013094,
+      "rows": 10,
+      "cuts": 22,
+      "negatives": 486,
+      "gzip_sha256": "f11b09fc2585b8c4151b2136fc426cea1ceb9cde8c0dc24a3ed5fb8d9da6bce6",
+      "chunks": 81,
+      "times": {
+        "RAW": {
+          "seconds": 59.7,
+          "peak_kib": 75192
+        },
+        "REPLAY": {
+          "seconds": 59.92,
+          "peak_kib": 75204
+        },
+        "PERSIST": {
+          "seconds": 2.49,
+          "peak_kib": 26052
+        },
+        "PHYSICS": {
+          "seconds": 8.11,
+          "peak_kib": 32016
+        },
+        "PACK": {
+          "seconds": 1.15,
+          "peak_kib": 19932
+        }
+      },
+      "platform": [
+        "2026-12-06T21:51:36.5770645Z Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+        "2026-12-06T21:51:36.5826833Z Model name:                              AMD EPYC 9V45 96-Core Processor"
+      ]
+    },
+    {
+      "variant": "bent-competitor",
+      "job": 146262013102,
+      "rows": 10,
+      "cuts": 22,
+      "negatives": 486,
+      "gzip_sha256": "bf48a63919da0989cf70f7ed15691aebf74550be94f6dde76549adedf6e8f8b5",
+      "chunks": 80,
+      "times": {
+        "RAW": {
+          "seconds": 67.09,
+          "peak_kib": 74544
+        },
+        "REPLAY": {
+          "seconds": 66.96,
+          "peak_kib": 74644
+        },
+        "PERSIST": {
+          "seconds": 2.03,
+          "peak_kib": 25724
+        },
+        "PHYSICS": {
+          "seconds": 8.59,
+          "peak_kib": 31720
+        },
+        "PACK": {
+          "seconds": 1.1,
+          "peak_kib": 20172
+        }
+      },
+      "platform": [
+        "2026-12-06T21:51:38.9607777Z Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+        "2026-12-06T21:51:38.9643671Z Model name:                              Intel(R) Xeon(R) 6975P-C"
+      ]
+    }
+  ],
+  "runner_verdict_pass": true,
+  "archive_stored_verified": false,
+  "cross_variant_pass": null
+}
