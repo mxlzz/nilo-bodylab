@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. K01 C1 and restricted historical technical preflight accepted. Full physical comparator source written, not executed. Streaming harness, C4/C5 and cross-variant trace comparison, legacy comparator regression and archive sizing pending. No reserved dynamic run. T.01 open; C waits.
+Stage VI / GT open. K01 C1 and restricted technical preflight accepted. Streaming full runner and offline C4/replay verifier implemented; historical-only full comparator/archive sizing CI activated. No reserved dynamics or full scientific acceptance. Cross-variant actual comparison and durable archive verification remain. T.01 open, C waits.

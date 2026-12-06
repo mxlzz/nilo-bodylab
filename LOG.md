@@ -948,3 +948,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 full offline physical comparator written for frozen variants/dt/controls, analytic geometry, ledger, D09 closure, sensor pair, signed balances. Source only, no native execution; streaming harness and C4/C5/cross-variant comparison next. Parent 9a3c154db5841c7e174c4c2d25df2189ff536282.
+
+
+- 2026-12-06 K01 streaming runner and independent C4/replay evaluator, deterministic archive packer and legacy-only regression/sizing workflow activated (<=3min free job). Reserved comparator member order aligned with declared input, no physical changes. No new native result. Parent add4ca6c4af5fe7456e95ef3d0611b9eef665a90.

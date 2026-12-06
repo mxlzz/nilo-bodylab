@@ -24,7 +24,7 @@ def names(row):
 def rename_inventory(s,m):
     return {m.get(a,a):dict(E=q["E"],Q=q["Q"],nodes={m.get(n,n):v for n,v in q["nodes"].items()}) for a,q in s.items()}
 def model(q,extra):
-    return ref.positions(q,extra),ref.group_rows(q,extra)
+    return ref.positions(q,extra),[(k,sorted(ns) if extra and k=="B" else ns,v) for k,ns,v in ref.group_rows(q,extra)]
 def mechanics(r,p,g,m,dt,i,connected,rest,U):
     z=r["physical"];co=r["connector"];ident=lambda x:m.get(x,x)
     check(r["step"]==i and near(z["t"],i*dt,1e-10),"clock")

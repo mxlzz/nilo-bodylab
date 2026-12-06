@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-full-streaming-harness",
+  "current_task": "T01-K01-native-full-harness-sizing-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -507,7 +507,8 @@
     "T01-K01-native-preflight-r01-implementation",
     "T01-K01-native-preflight-r01-review",
     "T01-K01-native-full-harness-contract",
-    "T01-K01-native-full-physics-comparator-implementation"
+    "T01-K01-native-full-physics-comparator-implementation",
+    "T01-K01-native-full-streaming-harness-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -544,17 +545,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-full-streaming-harness",
-    "plan": "experiments/T01-K01-native/full-harness-contract.md",
-    "deliverable": "Streaming native batch runner for frozen rows, fresh cut subprocesses, C4/C5 evaluator and cross-variant mapped comparison; legacy regression and archive sizing",
-    "acceptance": "Full required matrix, exact raw/replay, source and checkpoint controls, durable evidence route and cost preflight; no reserved dynamics before review",
-    "on_acceptance": "Reserve bounded native batches"
+    "task": "T01-K01-native-full-harness-sizing-review",
+    "plan": "experiments/T01-K01-native/full-harness-sizing.md",
+    "deliverable": "Verify historical comparator, raw/replay, restoration matrix and actual archive sizing/transport; copy indexed archive if complete",
+    "acceptance": "Same raw SHA, C2/C3 historical comparator, C4/replay and durable exact archive; no reserved dynamics",
+    "on_acceptance": "Cross-variant actual mapped comparator and full C5 guards, verify stored evidence then reserve full batches"
   },
   "last_change": {
-    "task": "T01-K01-native-full-physics-comparator",
-    "parent_commit": "9a3c154db5841c7e174c4c2d25df2189ff536282",
+    "task": "T01-K01-native-full-streaming-harness",
+    "parent_commit": "add4ca6c4af5fe7456e95ef3d0611b9eef665a90",
     "log": "LOG.md",
-    "note": "Full offline C2/C3 comparator source implemented; no execution"
+    "note": "Streaming runner/persistence evaluator/packer written, bounded historical sizing activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -565,9 +566,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-full-streaming-harness",
-          "status": "ready",
-          "base": "9a3c154db5841c7e174c4c2d25df2189ff536282",
+          "task": "T01-K01-native-full-harness-sizing-review",
+          "status": "awaiting_ci",
+          "base": "add4ca6c4af5fe7456e95ef3d0611b9eef665a90",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -586,7 +587,7 @@
             ".github/workflows/t01-k01a.yml",
             "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         },
         {
           "id": "B",
@@ -637,10 +638,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "Full evaluator and harness implementation before dispatch"
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "K01 historical full harness sizing only"
       }
     }
   },
@@ -3036,7 +3037,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "full_physics_comparator_written",
+    "status": "full_harness_historical_sizing_awaiting_ci",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3103,5 +3104,10 @@
     "restores": 3,
     "checkpoint_negatives": 67,
     "raw_sha_exact": true
+  },
+  "t01_k01_native_sizing": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-K01-native/full-harness-sizing.md",
+    "job_cap_min": 3
   }
 }

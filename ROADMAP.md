@@ -406,3 +406,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [Full physics comparator](evidence/T01-K01-native-full-evaluator-implementation.md): offline C2/C3 source implemented, not executed; streaming harness and C4/C5/cross-variant checks plus archive sizing next. T.01/GT open.
+
+
+[Streaming harness](evidence/T01-K01-native-full-streaming-implementation.md): full runner/C4 replay verifier and deterministic archive packer written, [historical sizing](experiments/T01-K01-native/full-harness-sizing.md) activated before reserved dynamics. T.01/GT open.
