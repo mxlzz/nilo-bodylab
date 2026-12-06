@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-sizing-archive-review",
+  "current_task": "T01-K01-native-full-batch-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -509,7 +509,10 @@
     "T01-K01-native-full-harness-contract",
     "T01-K01-native-full-physics-comparator-implementation",
     "T01-K01-native-full-streaming-harness-implementation",
-    "T01-K01-native-full-harness-sizing-r01-execution-review"
+    "T01-K01-native-full-harness-sizing-r01-execution-review",
+    "T01-K01-native-sizing-archive-review",
+    "T01-K01-native-cross-variant-comparator-source",
+    "T01-K01-native-full-dispatch"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -546,17 +549,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-sizing-archive-review",
-    "plan": "experiments/T01-K01-native/full-harness-sizing.md",
-    "deliverable": "Verify exact reconstructed stored evidence and unchanged offline comparator; then cross-variant comparator and full C5 regression guards",
-    "acceptance": "Exact gzip SHA, all nine member hashes, identical comparator verdict, no reserved dynamics",
-    "on_acceptance": "Finalize cross-variant checks and campaign transport sizing"
+    "task": "T01-K01-native-full-batch-review",
+    "plan": "experiments/T01-K01-native/full-dispatch.md",
+    "deliverable": "Review three independent native batch outcomes, actual costs and indexed raw archive completeness; preserve negative results and copy verified chunks",
+    "acceptance": "All 32 frozen rows, C2/C3/C4/replay verdicts, 72 cuts, costs, lossless durable evidence, then stored cross-variant verification",
+    "on_acceptance": "Cross-variant and joint C2–C5 audit; T.01 still open until audit"
   },
   "last_change": {
-    "task": "T01-K01-native-sizing-archive-review",
-    "parent_commit": "d3f33b8e15b1ff510935a2bb74e280d4e758dafd",
+    "task": "T01-K01-native-full-batch-review",
+    "parent_commit": "2d6b049283112f5f271e7eae8bd99bcf88090bcb",
     "log": "LOG.md",
-    "note": "Historical harness/replay pass; seven log chunks copied, archive verification activated"
+    "note": "Historical archive accepted; cross comparator written and frozen full matrix activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -567,9 +570,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-sizing-archive-review",
+          "task": "T01-K01-native-full-batch-review",
           "status": "awaiting_ci",
-          "base": "d3f33b8e15b1ff510935a2bb74e280d4e758dafd",
+          "base": "2d6b049283112f5f271e7eae8bd99bcf88090bcb",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -588,7 +591,7 @@
             ".github/workflows/t01-k01a.yml",
             "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 12
         },
         {
           "id": "B",
@@ -639,10 +642,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Stored historical archive verification only"
+        "aggregate_job_cap_min": 36,
+        "simultaneous_jobs_max": 3,
+        "active_jobs": 3,
+        "condition": "K01 full native campaign three independent variant runners"
       }
     }
   },
@@ -3038,7 +3041,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "historical_full_harness_pass_archive_verify_pending",
+    "status": "full_native_batches_dispatched",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3117,7 +3120,7 @@
     "reason": "guard base not present in shallow checkout"
   },
   "t01_k01_native_sizing_r01": {
-    "status": "execution_pass_archive_readback_pending",
+    "status": "accepted_historical_archive_verified",
     "protocol": "experiments/T01-K01-native/full-harness-sizing-r01.md",
     "job_cap_min": 3,
     "run": 47705291426,
@@ -3129,6 +3132,24 @@
     "chunks": 7,
     "archive": "results/T01-K01-native-sizing/R01",
     "physics_pass": true,
-    "persistence_pass": true
+    "persistence_pass": true,
+    "archive_verification": {
+      "run": 47705556292,
+      "job": 146259168638,
+      "head": "2d6b049283112f5f271e7eae8bd99bcf88090bcb",
+      "exact": true
+    }
+  },
+  "t01_k01_native_full": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-K01-native/full-dispatch.md",
+    "variants": [
+      "legacy",
+      "renamed",
+      "bent-competitor"
+    ],
+    "cases": 32,
+    "cuts": 72,
+    "aggregate_job_cap_min": 36
   }
 }

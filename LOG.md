@@ -957,3 +957,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 sizing R01 CI47705291426/job146258345811 success, exact legacy trace/replay, generalized C2/C3 and C4 restricted pass, terminal8, 3 cuts/67 negatives. 13223626 raw bytes/394535 gzip bytes; seven chunks copied; stored SHA/member/evaluator verification activated. No reserved dynamics. Parent d3f33b8e15b1ff510935a2bb74e280d4e758dafd.
+
+
+- 2026-12-06 K01 stored sizing CI47705556292/job146259168638 exact gzip and nine files, unchanged comparator. Cross-variant comparator source and full frozen 32-row campaign activated, three free <=12min jobs, aggregate36min, no new native observation yet. Parent 2d6b049283112f5f271e7eae8bd99bcf88090bcb.

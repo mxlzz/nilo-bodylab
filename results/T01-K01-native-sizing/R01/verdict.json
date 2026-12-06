@@ -131,5 +131,56 @@
     "gzip_sha256": "6c631b72470f992375c5a6346ecfa29a88c71913d5fd16e2b237ce5652f4f34f",
     "raw_bytes": 13223626
   },
-  "archive_stored_verified": false
+  "archive_stored_verified": true,
+  "archive_verification": {
+    "head": "2d6b049283112f5f271e7eae8bd99bcf88090bcb",
+    "run": 47705556292,
+    "job": 146259168638,
+    "archive": {
+      "exact": true,
+      "files": 9,
+      "gzip_bytes": 394535,
+      "gzip_sha256": "6c631b72470f992375c5a6346ecfa29a88c71913d5fd16e2b237ce5652f4f34f",
+      "raw_bytes": 13223626
+    },
+    "physics": {
+      "C2": true,
+      "C3": true,
+      "continuation": "local-wear",
+      "coverage": [
+        [
+          "post-growth",
+          "absent"
+        ],
+        [
+          "post-growth",
+          "overrange"
+        ],
+        [
+          "pre-growth",
+          "in-range"
+        ]
+      ],
+      "development": "grown-plus",
+      "dt": 0.001,
+      "max_prefix_residual": 0.0015837616558638246,
+      "nonobservation_sha": "2e22f16489f51896fb1eb5d05d4c0f0502893bd38ab4a4ceaec07b09f5af0cc0",
+      "reach": {
+        "bad": 0,
+        "basal": false,
+        "edges": 0,
+        "renewal": false,
+        "states": 1,
+        "violations": 0
+      },
+      "sensor": true,
+      "steps": 800,
+      "terminal_round": 8,
+      "variant": "legacy"
+    },
+    "archive_seconds": 0.07,
+    "archive_peak_kib": 18940,
+    "physics_seconds": 0.87,
+    "physics_peak_kib": 21136
+  }
 }
