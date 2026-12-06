@@ -876,3 +876,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J03 frozen regression/preflight activated within original 8 runner-min cap; exact reference, detailed scalar, original archives and native no-option guard, no J03 treatment. Parent c8fdbf363a11f824112500eeb4d55f3bf983cb3c.
 
 - 2026-12-06 J03 preflight CI47653255082/job146093827736 success: exact C1 detail and archive, 6480 no-option steps, J02 archived verdict exact and frozen C/D/E/F/J regressions. Native contrast activated at original cap 15 runner-min; no J03 treatment result yet. Parent e1f48bb3d594cd172c912f7ebdd20260fcee89f5.
+
+- 2026-12-06 J03 CI47657951329/job146108650626 C1-C7 true, 22+22 exact replay, 265.00/261.89s peak133920KiB, evaluator11.48s/140060KiB; 1188 negative controls rejected. Indexed archive 889 chunks/89 files copied; J03a offline integrity preregistered and activated, <=3 free runner-min. T.01/GT open. Parent 7e312c3715e2c150a42effc6201843f866f23af2.
