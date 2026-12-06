@@ -427,3 +427,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [K01 stored R02 review](evidence/T01-K01-native-full-stored-R02-review.md): exact archive/replay and 20/20 cross-variant comparisons accepted. Restricted K01 transfer complete; joint T.01 audit pending, GT open.
+
+
+[T.01 joint audit](audits/T01.md): restricted consolidation accepted, T.02 full contract preregistration unblocked. GT remains open; unsupported combinations and product gaps explicitly retained.

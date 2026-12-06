@@ -981,3 +981,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 stored R02 CI47717596173/job146297445283 success; 240 raw hashes, 3 exact physics verdicts, 20/20 mapped pairs; cross38.62s/18532KiB, old timeout preserved. C5 accepted within D004 successor, joint T.01 audit next. Parent 27ceea22c92e30659e60bfde997f9fe7db2dd50e.
+
+
+- 2026-12-06 T.01 same-author joint audit accepted restricted common native runtime (K01 C1–C5, all required prior evidence/dispositions). Explicit unsupported operations, PC-domain and product gaps retained; GT open. A/B released; C ready for T.02 full contract preregistration. No new native execution. Parent f90cea7f90ca80bd2539f479b5dc1cd6f4226d12.

@@ -34,3 +34,6 @@ Disposition: static gap analysis complete, C provisional acceptance preserved; w
 
 
 2026-12-06 J04a exact archive accepted; joint compatibility audit retains T.01 open because common runtime operation/state binding remains fixture-specific (J03/J04), positive sensor during terminal continuation not demonstrated. K01 extraction screen complete; full T.02 still waits actual acceptance. No final generator contract.
+
+
+2026-12-06 [T.01 joint audit](../audits/T01.md) accepted restricted common runtime after K01 C1–C5. C released for full T.02 contract screen/preregistration. Must demonstrate dynamic transfer from data-defined descriptions, not merely rename fixture IDs or compile initial graphs. Retain phase, equal-sphere and capability limits; unsupported cases reject explicitly. No final generator acceptance.
