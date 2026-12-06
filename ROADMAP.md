@@ -382,3 +382,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [K01-R01 review](evidence/T01-K01-R01-review.md): C1 scalar pass, typed mapping and reserved geometry feasible. [K01a](experiments/T01-K01a/protocol.md) exact durable manifest/oracle and unchanged replay activated before native extraction. T.01/GT open.
+
+
+[K01a review](evidence/T01-K01a-review.md): exact durable reference accepted, C1 closed. [Native foundation](evidence/T01-K01-native-foundation.md): typed binding and initial common scene/observation/reaction code written, no native execution; transaction layer next. T.01/GT open.

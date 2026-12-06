@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01a-review",
+  "current_task": "T01-K01-native-transactions",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -496,7 +496,9 @@
     "T01-K01-R01-reference-run",
     "T01-K01-R01-reference-review",
     "T01-K01a-preregistration",
-    "T01-K01a-implementation"
+    "T01-K01a-implementation",
+    "T01-K01a-review",
+    "T01-K01-native-foundation-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -533,17 +535,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01a-review",
-    "plan": "experiments/T01-K01a/protocol.md",
-    "deliverable": "Verify exact durable manifest/oracle and unchanged reference replay",
-    "acceptance": "Exact file and canonical hashes, 32-case grid, 18 scalar rows, 18 predictions, exact replay within caps",
-    "on_acceptance": "Start isolated data-bound native runtime extraction"
+    "task": "T01-K01-native-transactions",
+    "plan": "experiments/T01-K01/protocol.md",
+    "deliverable": "Implement bounded native topology transaction layer on common scene: fracture/repair, paid growth and latch projection",
+    "acceptance": "Source review, data-bound references, preserve material anchors, momentum and energy, atomic candidate validation before mutation; no fixture dispatch or native run before full preflight",
+    "on_acceptance": "Implement phase driver, pulse/escrow, carrier exchange and strict persistence"
   },
   "last_change": {
-    "task": "T01-K01-R01-review-K01a",
-    "parent_commit": "e52ff45b6c783535a800664bff27a8ff8c3345d7",
+    "task": "T01-K01a-review-native-foundation",
+    "parent_commit": "776a0ebc11fbf037debc6d0ed6a8238eefe84e9b",
     "log": "LOG.md",
-    "note": "C1 scalar pass, durable exact archive/replay activated"
+    "note": "C1 exact archive accepted; typed binding and native scene foundation written, not executed"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -554,9 +556,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01a-review",
-          "status": "awaiting_ci",
-          "base": "e52ff45b6c783535a800664bff27a8ff8c3345d7",
+          "task": "T01-K01-native-transactions",
+          "status": "ready",
+          "base": "776a0ebc11fbf037debc6d0ed6a8238eefe84e9b",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -572,9 +574,10 @@
             ".github/workflows/t01-k01-r01-reference.yml",
             "experiments/T01-K01a",
             "results/T01-K01-R01",
-            ".github/workflows/t01-k01a.yml"
+            ".github/workflows/t01-k01a.yml",
+            "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
@@ -625,10 +628,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "K01a archive and unchanged scalar replay only"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "K01 isolated implementation, no native dispatch"
       }
     }
   },
@@ -3024,7 +3027,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "original_reference_incomplete",
+    "status": "c1_accepted_native_foundation_written",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3046,7 +3049,7 @@
     }
   },
   "t01_k01_r01": {
-    "status": "scalar_reference_pass_archive_pending",
+    "status": "accepted_reference",
     "protocol": "experiments/T01-K01-R01/protocol.md",
     "job_cap_min": 3,
     "run": 47686782184,
@@ -3058,8 +3061,12 @@
     "reference_peak_kib": 46644
   },
   "t01_k01a": {
-    "status": "awaiting_ci",
+    "status": "accepted_archive_exact",
     "protocol": "experiments/T01-K01a/protocol.md",
-    "job_cap_min": 3
+    "job_cap_min": 3,
+    "run": 47687055153,
+    "job": 146200848843,
+    "head": "776a0ebc11fbf037debc6d0ed6a8238eefe84e9b",
+    "reference_seconds": 5.71
   }
 }

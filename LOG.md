@@ -924,3 +924,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01-R01 CI47686782184/job146199990927 C1_PASS=true, 32 input rows, 18 prefix references, original scalar22 and three historical verdicts exact, 5.74s/46644KiB. Stored 4 chunks, exact archive and scalar replay K01a activated, one free <=3min job. No native observations. Parent e52ff45b6c783535a800664bff27a8ff8c3345d7.
+
+
+- 2026-12-06 K01a CI47687055153/job146200848843 exact stored manifest/oracle and unchanged reference replay, 32/18/18 rows, .05s/18760KiB and5.71s/46612KiB; C1 accepted. Isolated data-bound initial Scene and bindings implemented, no native run. Next transaction layer. Parent 776a0ebc11fbf037debc6d0ed6a8238eefe84e9b.

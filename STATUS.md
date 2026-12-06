@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. K01-R01 C1 scalar pass: 32 input configurations, original verdicts exact, reserved geometry feasible analytically. Manifest/oracle copied; K01a exact archive and scalar replay activated before native extraction. T.01 open; C waits. No native result or user intervention.
+Stage VI / GT open. K01 C1 accepted after exact stored reference and replay. Typed binding and common native scene foundation written; no native run. Next native transaction layer, phase driver/persistence/evaluator then preflight. T.01 open; C waits. No user intervention.

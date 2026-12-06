@@ -33,5 +33,15 @@
       "file_sha256": "1c1355ed18a370d30aeab8085fc400f484452216ea7270e57f3c954d860def55"
     }
   },
-  "archive_verified": false
+  "archive_verified": true,
+  "archive_verification": {
+    "run": 47687055153,
+    "job": 146200848843,
+    "head": "776a0ebc11fbf037debc6d0ed6a8238eefe84e9b",
+    "archive_seconds": 0.05,
+    "archive_peak_kib": 18760,
+    "replay_seconds": 5.71,
+    "replay_peak_kib": 46612,
+    "exact": true
+  }
 }
