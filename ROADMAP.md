@@ -360,3 +360,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [Native dispatch](evidence/T01-J04-J05-R02-dispatch.md): independent guarded J04 and J05-R02 workflows activated; review, archive verification, then joint audit. T.01 open.
 
 [Original failure review](evidence/T01-J04-J05-R02-original-review.md): J04 infrastructure-only retry R02 active, J05-R02 exact replay but C2/RAM fail; [J05-R03](experiments/T01-J05-R03/protocol.md) offline correction and full archive verification next. T.01 open.
+
+[J05-R03](experiments/T01-J05-R03/protocol.md): offline exact archive and phase-correct comparison activated; J04-R02 independent retry active. T.01 remains open.

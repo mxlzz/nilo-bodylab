@@ -902,3 +902,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J04 and J05-R02 separate frozen native workflows activated, individual full source/archive/compile guards precede treatment, 7 free runner-min each, original process caps. No result yet. Parent 898b08cf3d5b5dda0020936efac13354f8f4d4e0.
 
 - 2026-12-06 J04 CI47669066476 exit128 shallow metadata before treatment; J05-R02 CI47669066530 exact 8+8 native replay, C1/C3/C4/C5 true, C2 false and evaluator347964KiB exceeds256MiB. Copied 47540787 bytes compressed in 39 files, hash verification pending. J04-R02 single-fetch retry activated; J05-R03 preregistered offline phase/streaming correction. Parent 2212c80258553b189792813006ba88673cd6953c.
+
+- 2026-12-06 J05-R03 strict archive reconstruction and phase-correct streaming evaluator activated, no new native sensing run, original scientific/operational failures unchanged. J04-R02 parallel retry review pending. Parent a86b36a449f6c23de267fc0b82931df5095bba27.

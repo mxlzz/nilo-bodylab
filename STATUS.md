@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. J04 original setup exit128, no native observations; J04-R02 infrastructure-only retry activated. J05-R02 eight exact replay pairs, C2 and evaluator RAM failed; complete archive copied, verification pending. J05-R03 phase-correct offline reanalysis preregistered, implementation next. C waits T.01.
+Stage VI / GT open. J04-R02 infrastructure-only retry and J05-R03 archive/phase-correct offline evaluator activated. J05-R02 original C2 and RAM failure preserved. Both reviews pending. C waits T.01.

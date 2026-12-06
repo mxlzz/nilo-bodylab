@@ -1,0 +1,54 @@
+name: T01-J05-R03 offline sensor evaluator correction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j05-r03.yml']
+permissions: {}
+jobs:
+  diagnostic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen archives and corrected evaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 4 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --exit-code a86b36a449f6c23de267fc0b82931df5095bba27 "$GITHUB_SHA" -- experiments/T01-J03 experiments/T01-J03a experiments/T01-J05 experiments/T01-J05-R01 experiments/T01-J05-R02 results/T01-J03 results/T01-J05-R01 results/T01-J05-R02
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          python3 -m py_compile experiments/T01-J05-R03/*.py
+          timeout 20s /usr/bin/time -q -o old.time -f '%e %M' python3 experiments/T01-J03a/verify.py "$RUNNER_TEMP/j03"
+          printf 'OLD_ARCHIVE_TIME='; cat old.time
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' old.time
+          timeout 20s /usr/bin/time -q -o new.time -f '%e %M' python3 experiments/T01-J05-R03/verify.py "$RUNNER_TEMP/r02"
+          printf 'NEW_ARCHIVE_TIME='; cat new.time
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' new.time
+          python3 experiments/T01-J05/coverage.py > coverage.json
+          cmp coverage.json results/T01-J05/coverage-preflight.json
+          cd "$RUNNER_TEMP/j03"
+          timeout 60s /usr/bin/time -q -o old-eval.time -f '%e %M' python3 "$GITHUB_WORKSPACE/checkout/experiments/T01-J03/evaluate_j03.py" raw.jsonl raw.jsonl raw.time replay.time regression.json > old-verdict.log
+          awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' old-eval.time
+          python3 - "$GITHUB_WORKSPACE/checkout/results/T01-J03/native-verdict.json" <<'PY'
+          import json,sys
+          assert json.loads(open("old-verdict.log").read().strip().removeprefix("VERDICT="))==json.load(open(sys.argv[1]))
+          print("EXACT_ORIGINAL_VERDICT=true")
+          PY
+          cd "$GITHUB_WORKSPACE/checkout"
+          rc=0
+          timeout 30s /usr/bin/time -q -o eval.time -f '%e %M' python3 experiments/T01-J05-R03/evaluate.py "$RUNNER_TEMP/r02/raw.jsonl" "$RUNNER_TEMP/j03/raw.jsonl" > verdict.log 2> error.log || rc=$?
+          printf 'EVALUATOR_TIME='; cat eval.time
+          cat verdict.log error.log
+          printf 'EVALUATOR_EXIT=%s\n' "$rc"
+          awk 'NF!=2 || $1>30 || $2>262144 {exit 1}' eval.time
+          test "$rc" = 0
+          printf 'C6_COST_PASS=true\n'

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J05-R03-offline-implementation",
+  "current_task": "T01-J04-R02-J05-R03-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -474,7 +474,8 @@
     "T01-J04-original-native-review",
     "T01-J05-R02-original-native-review",
     "T01-J04-R02-preregistration",
-    "T01-J05-R03-preregistration"
+    "T01-J05-R03-preregistration",
+    "T01-J05-R03-offline-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -510,17 +511,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J05-R03-offline-implementation",
-    "plan": "experiments/T01-J05-R03/protocol.md",
-    "deliverable": "Strict copied archive verifier and phase-correct streaming reanalysis, plus J04-R02 retry review",
-    "acceptance": "Original numerical criteria unchanged; exact archived data and original failures preserved",
-    "on_acceptance": "Joint audit after both native dispositions"
+    "task": "T01-J04-R02-J05-R03-review",
+    "plan": "experiments/T01-J04-R02/protocol.md and experiments/T01-J05-R03/protocol.md",
+    "deliverable": "Review bounded retry and offline diagnostic; archive evidence and evaluate acceptance independently",
+    "acceptance": "Original J04 criteria and J05-R03 phase diagnosis/unchanged C2-C5 and C6 caps",
+    "on_acceptance": "Joint compatibility audit"
   },
   "last_change": {
-    "task": "T01-J04-J05-R02-original-review",
-    "parent_commit": "2212c80258553b189792813006ba88673cd6953c",
+    "task": "T01-J05-R03-offline-implementation",
+    "parent_commit": "a86b36a449f6c23de267fc0b82931df5095bba27",
     "log": "LOG.md",
-    "note": "J04 setup failure, J05 complete exact replay but C2/RAM failure; archive copied; distinct successors"
+    "note": "Offline streaming verification and phase-correct comparison activated; no new native sensing treatment"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -551,8 +552,8 @@
         },
         {
           "id": "B",
-          "task": "T01-J05-R03-offline-implementation",
-          "status": "ready",
+          "task": "T01-J05-R03-review",
+          "status": "awaiting_ci",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J05-R01-review",
@@ -600,7 +601,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 10,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 1,
+        "active_jobs": 2,
         "condition": "Successor batch J04-R02 <=7min and J05-R03 offline <=3min; original costs/failures retained"
       }
     }
@@ -2895,7 +2896,7 @@
     "job_cap_min": 7
   },
   "t01_j05_r03": {
-    "status": "preregistered",
+    "status": "awaiting_ci",
     "protocol": "experiments/T01-J05-R03/protocol.md",
     "job_cap_min": 3
   }
