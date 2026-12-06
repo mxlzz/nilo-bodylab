@@ -317,3 +317,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [R02 review](evidence/T01-J02-R02-review.md): compiled material anchor witness passed; full contrast incomplete at parent checkpoint recipe validation. [R03](experiments/T01-J02-R03/protocol.md) canonical JSON boundary witness and unchanged validator/contrast; verify R02 partial archive before native. T.01/GT open, C waits joint validation.
 
 [R03 native review](evidence/T01-J02-R03-review.md): C1-C7 passed, exact replay, canonical scalar normalization confirmed. [J02a](experiments/T01-J02a/protocol.md) offline archive integrity before restricted growth acceptance and remodeling screen. T.01/GT open, C waits joint validation.
+
+[J02a review](evidence/T01-J02a-review.md): exact archive and original 7/7 verdict accepted within caps. [J03 screen](evidence/T01-J03-screen.md): distinct typed remodeling member, material anchor and finite ledger; reference feasibility preregistration next. T.01/GT open; C waits joint audit.

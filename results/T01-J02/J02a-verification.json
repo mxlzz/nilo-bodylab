@@ -1,0 +1,17 @@
+{
+  "status": "accepted_archive_integrity_only",
+  "run": 47640384417,
+  "job": 146053183372,
+  "head": "a83a79b54ee7212d97d0ca75a5a7f1303e651964",
+  "raw_sha256": "db9721b5afe45e582397cc4ba1e635984ce362fca71af766425879aa47c7aa65",
+  "rows": 18,
+  "bytes": 34646149,
+  "negatives": 540,
+  "witnesses": 72,
+  "changed": 4,
+  "verify_seconds": 0.97,
+  "verify_peak_kib": 46464,
+  "evaluate_seconds": 2.51,
+  "evaluate_peak_kib": 46508,
+  "exact_original_verdict": true
+}

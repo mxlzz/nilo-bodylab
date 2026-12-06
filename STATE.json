@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02a-run",
+  "current_task": "T01-J03-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -428,7 +428,10 @@
     "T01-J02-R03-run",
     "T01-J02-R03-native-review",
     "T01-J02a-preregistration",
-    "T01-J02a-implementation"
+    "T01-J02a-implementation",
+    "T01-J02a-run",
+    "T01-J02a-review",
+    "T01-J03-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -464,17 +467,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02a-run",
-    "plan": "experiments/T01-J02a/protocol.md",
-    "deliverable": "Exact stored native archive reconstruction and original evaluator verdict",
-    "acceptance": "SHA, complete rows/cuts/controls, exact verdict and caps",
-    "on_acceptance": "T01-J02a-review then remodeling screen"
+    "task": "T01-J03-preregistration",
+    "plan": "evidence/T01-J03-screen.md",
+    "deliverable": "Frozen composed remodeling protocol and scalar feasibility criteria",
+    "acceptance": "Explicit distinct member/connector, matched-history controls, energy/material/momentum balance, anchor continuity, active checkpoint and fixed budget before execution",
+    "on_acceptance": "scalar feasibility run before native implementation"
   },
   "last_change": {
-    "task": "T01-J02a-dispatch",
-    "parent_commit": "653680a3815723592157f69abe38c6aa1d819a00",
+    "task": "T01-J03-screen",
+    "parent_commit": "a83a79b54ee7212d97d0ca75a5a7f1303e651964",
     "log": "LOG.md",
-    "note": "R03 native C1-C7 pass, exact replay, archive verification dispatched"
+    "note": "J02a archive accepted exactly; J03 static compatibility screen; E08 stale flags reconciled"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -500,18 +503,18 @@
         },
         {
           "id": "B",
-          "task": "T01-J02a-run",
-          "status": "awaiting_ci",
-          "base": "653680a3815723592157f69abe38c6aa1d819a00",
+          "task": "T01-J03-preregistration",
+          "status": "ready",
+          "base": "a83a79b54ee7212d97d0ca75a5a7f1303e651964",
           "depends": [
-            "T01-J02-R03-native-review"
+            "T01-J02a-review",
+            "T01-J03-screen"
           ],
           "writes": [
-            "experiments/T01-J02a",
-            "evidence/T01-J02a*",
-            ".github/workflows/t01-j02a.yml"
+            "experiments/T01-J03",
+            "evidence/T01-J03*"
           ],
-          "cpu_job_cap_min": 2
+          "cpu_job_cap_min": 0
         },
         {
           "id": "C",
@@ -539,10 +542,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 2,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "offline archive exact verdict before remodeling"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "static screen complete; preregister reference feasibility before execution"
       }
     }
   },
@@ -2175,10 +2178,10 @@
       "results/T01-E08/raw-51.gz.b64",
       "results/T01-E08/raw-52.gz.b64"
     ],
-    "archive_verified": false
+    "archive_verified": true
   },
   "t01_e08a": {
-    "status": "awaiting_ci",
+    "status": "incomplete_ram_cap",
     "protocol": "experiments/T01-E08a/protocol.md"
   },
   "t01_j01a": {
@@ -2196,7 +2199,7 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "r03_native_pass_archive_pending",
+    "status": "accepted_restricted_growth",
     "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md",
     "local_reference": {
@@ -2319,7 +2322,7 @@
           ]
         ]
       },
-      "archive_verified": false,
+      "archive_verified": true,
       "criteria": {
         "C1": true,
         "C2": true,
@@ -2331,5 +2334,33 @@
       },
       "pass_all": true
     }
+  },
+  "t01_j02a": {
+    "status": "accepted_archive_integrity_only",
+    "run": 47640384417,
+    "job": 146053183372,
+    "head": "a83a79b54ee7212d97d0ca75a5a7f1303e651964",
+    "raw_sha256": "db9721b5afe45e582397cc4ba1e635984ce362fca71af766425879aa47c7aa65",
+    "rows": 18,
+    "bytes": 34646149,
+    "negatives": 540,
+    "witnesses": 72,
+    "changed": 4,
+    "verify_seconds": 0.97,
+    "verify_peak_kib": 46464,
+    "evaluate_seconds": 2.51,
+    "evaluate_peak_kib": 46508,
+    "exact_original_verdict": true
+  },
+  "t01_e08b": {
+    "status": "accepted_archive_integrity_only",
+    "run": 47451619924,
+    "job": 145454566018,
+    "head": "b6a22da868020176d1de9ec03f359dfd65258d03",
+    "exact_original_verdict": true,
+    "verify_seconds": 1.55,
+    "verify_peak_kib": 130404,
+    "evaluate_seconds": 3.76,
+    "evaluate_peak_kib": 45336
   }
 }
