@@ -1,0 +1,144 @@
+name: T01-J04-R03 native viability continuation
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j04-r03-native.yml']
+permissions: {}
+jobs:
+  contrast:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PIP_DISABLE_PIP_VERSION_CHECK: '1'
+      PIP_NO_INPUT: '1'
+    steps:
+      - name: Fetch exact public revision and prepare verified wheels
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 --version
+          python3 -c 'import sys; assert sys.version_info[:2]==(3,12)'
+          uname -sm
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 16 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout cat-file -e 898b08cf3d5b5dda0020936efac13354f8f4d4e0^{commit}
+          git -C checkout diff --quiet 898b08cf3d5b5dda0020936efac13354f8f4d4e0 "$GITHUB_SHA" -- experiments/T01-J04 experiments/T01-J03 experiments/T01-J03a experiments/T01-J02 experiments/T01-J01 experiments/T01-E01 experiments/T01-D01 experiments/T01-C01 experiments/T01-D03 experiments/T01-F01 experiments/D01-A01 experiments/G07-A01 experiments/V01-A01a experiments/D09-A01 experiments/U3-C01 results/T01-J03 results/T01-J04-R01 results/T01-J05-R01 results/T01-J04/reference-preflight.json
+          git -C checkout cat-file -e bc07e6e963c3400f881bdef0e361fbf1217bc1ff^{commit}
+          git -C checkout diff --quiet bc07e6e963c3400f881bdef0e361fbf1217bc1ff "$GITHUB_SHA" -- experiments/T01-J03 experiments/T01-J03a experiments/T01-J02 experiments/T01-J01 experiments/T01-E01 experiments/T01-D01 experiments/T01-C01 experiments/T01-D03 experiments/T01-F01 experiments/D01-A01 experiments/G07-A01 experiments/V01-A01a experiments/D09-A01 experiments/U3-C01 results/T01-J03 results/T01-J04-R01 results/T01-J05-R01
+          cd checkout/experiments/U3-C01
+          sha256sum run.py controller.py evaluate.py config.json requirements.txt protocol.md
+          python3 -m venv "$RUNNER_TEMP/bodylab-venv"
+          PY="$RUNNER_TEMP/bodylab-venv/bin/python"
+          "$PY" -m pip download --no-deps --require-hashes --only-binary=:all: --retries 1 --timeout 15 --dest wheelhouse -r requirements.txt
+          sha256sum wheelhouse/*.whl
+          "$PY" - <<'PY'
+          import zipfile, pathlib, email, json
+          files=list(pathlib.Path("wheelhouse").glob("*.whl"))
+          assert len(files)==2
+          expected={"mujoco-core":"4.0.1","numpy":"2.3.5"}
+          for f in files:
+              assert "cp312-cp312" in f.name and "x86_64" in f.name
+              with zipfile.ZipFile(f) as z:
+                  paths=z.namelist()
+                  assert all(not pathlib.PurePosixPath(p).is_absolute() and ".." not in pathlib.PurePosixPath(p).parts and "\\" not in p and not p.lower().endswith(".pth") for p in paths)
+                  assert sum(i.file_size for i in z.infolist())<300_000_000
+                  md=[p for p in paths if p.endswith(".dist-info/METADATA")]
+                  assert len(md)==1
+                  msg=email.message_from_bytes(z.read(md[0]))
+                  name=msg["Name"].lower().replace("_","-")
+                  assert expected.pop(name)==msg["Version"]
+                  deps=msg.get_all("Requires-Dist") or []
+                  base=[d for d in deps if "extra ==" not in d and "extra==" not in d]
+                  assert base==(["numpy"] if name=="mujoco-core" else [])
+                  notices=[p for p in paths if not p.endswith("/") and any(k in p.lower() for k in ("license","notice","copying"))]
+                  assert notices
+                  assert any(z.getinfo(p).file_size>0 for p in notices)
+                  print("WHEEL_METADATA="+json.dumps(dict(name=name,version=msg["Version"],requires_python=msg["Requires-Python"],base_dependencies=base,license_expression=msg["License-Expression"],license_files=msg.get_all("License-File"),notices=notices),sort_keys=True))
+          assert not expected
+          PY
+          "$PY" -m pip install --no-index --no-deps --require-hashes --find-links wheelhouse -r requirements.txt
+          "$PY" -m pip check
+      - name: Frozen source, archive, compile and independent reference preflight
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONHASHSEED=0
+          cd checkout
+          PY="$RUNNER_TEMP/bodylab-venv/bin/python"
+          "$PY" -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          "$PY" -m py_compile experiments/T01-J04/*.py
+          test "$(git hash-object experiments/T01-J04/protocol.md)" = a6eabfde7cc2105774e61ba648ab1861821d0c2c
+          test "$(git hash-object experiments/T01-J05/protocol.md)" = 4a6f99c348054b8caf3c1c50f2e88e2d20616bde
+          test "$(git hash-object experiments/T01-J05-R02/protocol.md)" = 8f96bcb7fc38fa871464477e61c8a03302fed076
+          timeout 20s /usr/bin/time -q -o "$RUNNER_TEMP/archive.time" -f '%e %M' "$PY" experiments/T01-J03a/verify.py "$RUNNER_TEMP/j03"
+          printf 'ARCHIVE_TIME='; cat "$RUNNER_TEMP/archive.time"
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' "$RUNNER_TEMP/archive.time"
+          ARCHIVE="$RUNNER_TEMP/j03/raw.jsonl"
+          "$PY" - <<'PY'
+          import base64,gzip,hashlib
+          from pathlib import Path
+          for p,size,h in (("results/T01-J04-R01/raw.json.gz.b64",49801,"0e73884be39a47bdce0c0460150efd498d84211cdbea3bca7890ac46da076fa0"),("results/T01-J05-R01/raw.json.gz.b64",158241,"a29b30018562ae73ed15674adc27787f2caf839b38e73877ac5e6bf88a222d77")):
+              b=gzip.decompress(base64.b64decode(Path(p).read_text().strip(),validate=True))
+              assert len(b)==size and hashlib.sha256(b).hexdigest()==h
+          PY
+          cd "$RUNNER_TEMP/j03"
+          timeout 60s /usr/bin/time -q -o old-eval.time -f '%e %M' "$PY" "$GITHUB_WORKSPACE/checkout/experiments/T01-J03/evaluate_j03.py" raw.jsonl raw.jsonl raw.time replay.time regression.json > old-verdict.log
+          awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' old-eval.time
+          "$PY" - "$GITHUB_WORKSPACE/checkout/results/T01-J03/native-verdict.json" <<'PY'
+          import json,sys
+          assert json.loads(open("old-verdict.log").read().strip().removeprefix("VERDICT="))==json.load(open(sys.argv[1]))
+          print("EXACT_ORIGINAL_VERDICT=true")
+          PY
+          cd "$GITHUB_WORKSPACE/checkout"
+          timeout 30s /usr/bin/time -q -o "$RUNNER_TEMP/reference.time" -f '%e %M' "$PY" experiments/T01-J04/reference_j04.py "$ARCHIVE" > "$RUNNER_TEMP/reference.json"
+          echo "fedecac05fa4c241b4f80625b555e5f415d689d42ca0442a045936632103676e  $RUNNER_TEMP/reference.json" | sha256sum -c -
+          awk 'NF!=2 || $1>30 || $2>262144 {exit 1}' "$RUNNER_TEMP/reference.time"
+          printf 'PREFLIGHT_PASS=true\n'
+      - name: Native contrast and independent evaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PYTHONHASHSEED=0
+          cd checkout/experiments/T01-J04
+          PY="$RUNNER_TEMP/bodylab-venv/bin/python"
+          ARCHIVE="$RUNNER_TEMP/j03/raw.jsonl"
+          sha256sum *.py protocol.md
+          preserve() {
+            local file="$1" label="$2" h
+            h=$(sha256sum "$file" | cut -d' ' -f1)
+            printf '%s_SHA256=%s\n' "$label" "$h"
+            printf '%s_BYTES=%s\n' "$label" "$(wc -c < "$file")"
+            printf '%s_ROWS=%s\n' "$label" "$(wc -l < "$file")"
+            if [[ ! -f "seen-$h" ]]; then
+              touch "seen-$h"
+              gzip -n -c "$file" | base64 -w 8192 | awk -v label="$label" '{printf "%s_CHUNK_%05d=%s\n",label,NR-1,$0}'
+            fi
+          }
+          run_case() {
+            local label="$1" rc=0
+            timeout 120s /usr/bin/time -q -o "$label.time" -f '%e %M' "$PY" driver_j04.py "$ARCHIVE" > "$label.jsonl" 2> "$label.stderr" || rc=$?
+            printf '%s_TIME=' "$label"; cat "$label.time"
+            printf '%s_EXIT=%s\n' "$label" "$rc"
+            cat "$label.stderr"
+            preserve "$label.jsonl" "$label"
+            test "$rc" = 0
+            awk 'NF!=2 || $1>120 || $2>262144 {exit 1}' "$label.time"
+          }
+          run_case raw
+          run_case replay
+          cmp raw.jsonl replay.jsonl
+          rc=0
+          timeout 30s /usr/bin/time -q -o evaluator.time -f '%e %M' "$PY" evaluate_j04.py raw.jsonl replay.jsonl "$ARCHIVE" > evaluator.log || rc=$?
+          printf 'EVALUATOR_TIME='; cat evaluator.time
+          cat evaluator.log
+          printf 'EVALUATOR_EXIT=%s\n' "$rc"
+          awk 'NF!=2 || $1>30 || $2>262144 {exit 1}' evaluator.time
+          test "$rc" = 0
+          printf 'C6_COST_PASS=true\n'

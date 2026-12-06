@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-R02-J05-R03-review",
+  "current_task": "T01-J04-R03-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -475,7 +475,11 @@
     "T01-J05-R02-original-native-review",
     "T01-J04-R02-preregistration",
     "T01-J05-R03-preregistration",
-    "T01-J05-R03-offline-implementation"
+    "T01-J05-R03-offline-implementation",
+    "T01-J04-R02-review",
+    "T01-J04-R03-preregistration",
+    "T01-J05-R03-review",
+    "T01-J05-R02-archive-integrity"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -511,17 +515,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-R02-J05-R03-review",
-    "plan": "experiments/T01-J04-R02/protocol.md and experiments/T01-J05-R03/protocol.md",
-    "deliverable": "Review bounded retry and offline diagnostic; archive evidence and evaluate acceptance independently",
-    "acceptance": "Original J04 criteria and J05-R03 phase diagnosis/unchanged C2-C5 and C6 caps",
+    "task": "T01-J04-R03-review",
+    "plan": "experiments/T01-J04-R03/protocol.md",
+    "deliverable": "Review unchanged native viability contrast, preserve and verify evidence",
+    "acceptance": "Original J04 criteria; J05 corrected restricted sensing accepted, joint gate open",
     "on_acceptance": "Joint compatibility audit"
   },
   "last_change": {
-    "task": "T01-J05-R03-offline-implementation",
-    "parent_commit": "a86b36a449f6c23de267fc0b82931df5095bba27",
+    "task": "T01-J04-R03-preregistration-and-J05-R03-review",
+    "parent_commit": "5324ae31dd0e4ad93e2017990e3e22dd2c6ab0bf",
     "log": "LOG.md",
-    "note": "Offline streaming verification and phase-correct comparison activated; no new native sensing treatment"
+    "note": "J05 phase hypothesis verified all eight, corrected offline C1–C6 pass; J04 broad guard failure fixed only relevant paths"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -532,7 +536,7 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-R02-review",
+          "task": "T01-J04-R03-review",
           "status": "awaiting_ci",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
@@ -546,14 +550,16 @@
             ".github/workflows/t01-j04-native.yml",
             "results/T01-J04",
             "experiments/T01-J04-R02",
-            ".github/workflows/t01-j04-r02-native.yml"
+            ".github/workflows/t01-j04-r02-native.yml",
+            "experiments/T01-J04-R03",
+            ".github/workflows/t01-j04-r03-native.yml"
           ],
           "cpu_job_cap_min": 7
         },
         {
           "id": "B",
           "task": "T01-J05-R03-review",
-          "status": "awaiting_ci",
+          "status": "accepted_waiting_joint",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J05-R01-review",
@@ -571,7 +577,7 @@
             "results/T01-J05-R03",
             ".github/workflows/t01-j05-r03.yml"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         },
         {
           "id": "C",
@@ -599,10 +605,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 10,
-        "simultaneous_jobs_max": 2,
-        "active_jobs": 2,
-        "condition": "Successor batch J04-R02 <=7min and J05-R03 offline <=3min; original costs/failures retained"
+        "aggregate_job_cap_min": 7,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "J04-R03 source guard only retry; J05-R03 complete"
       }
     }
   },
@@ -2731,7 +2737,7 @@
     }
   },
   "t01_j05_r02": {
-    "status": "original_c2_and_ram_failed_archive_pending",
+    "status": "original_c2_and_ram_failed_archive_verified",
     "protocol": "experiments/T01-J05-R02/protocol.md",
     "cases": 8,
     "job_cap_min": 8,
@@ -2888,16 +2894,58 @@
       ]
     },
     "operational_pass": false,
-    "archive_verified": false
+    "archive_verified": true
   },
   "t01_j04_r02": {
-    "status": "awaiting_ci",
+    "status": "setup_guard_failure",
     "protocol": "experiments/T01-J04-R02/protocol.md",
-    "job_cap_min": 7
+    "job_cap_min": 7,
+    "run": 47671051366,
+    "job": 146149999527,
+    "head": "a86b36a449f6c23de267fc0b82931df5095bba27"
   },
   "t01_j05_r03": {
-    "status": "awaiting_ci",
+    "status": "accepted_restricted_passive_sensing",
     "protocol": "experiments/T01-J05-R03/protocol.md",
-    "job_cap_min": 3
+    "job_cap_min": 3,
+    "run": 47671175120,
+    "job": 146150399573,
+    "head": "5324ae31dd0e4ad93e2017990e3e22dd2c6ab0bf",
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true
+    },
+    "evaluator_seconds": 14.92,
+    "evaluator_peak_kib": 190608,
+    "archive_verified": true,
+    "coverage": {
+      "after": {
+        "absent": 6,
+        "ambiguous": 0,
+        "in-range": 46,
+        "overrange": 40
+      },
+      "after_latch": {
+        "absent": 6,
+        "ambiguous": 0,
+        "in-range": 6,
+        "overrange": 0
+      },
+      "before": {
+        "absent": 0,
+        "ambiguous": 0,
+        "in-range": 32,
+        "overrange": 0
+      }
+    }
+  },
+  "t01_j04_r03": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-J04-R03/protocol.md",
+    "job_cap_min": 7
   }
 }

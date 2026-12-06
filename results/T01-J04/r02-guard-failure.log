@@ -1,0 +1,56 @@
+2026-12-06T16:07:11.7783669Z Python 3.12.3
+2026-12-06T16:07:14.7955468Z From https://github.com/mxlzz/nilo-bodylab
+2026-12-06T16:07:14.7956394Z  * branch            a86b36a449f6c23de267fc0b82931df5095bba27 -> FETCH_HEAD
+2026-12-06T16:07:14.9743417Z HEAD is now at a86b36a Preserve native failures and complete sensing archive; activate infrastructure-only viability retry
+2026-12-06T16:07:14.9813319Z diff --git a/experiments/T01-J04-R02/protocol.md b/experiments/T01-J04-R02/protocol.md
+2026-12-06T16:07:14.9953316Z diff --git a/experiments/T01-J05-R03/protocol.md b/experiments/T01-J05-R03/protocol.md
+2026-12-06T16:07:14.9972156Z diff --git a/results/T01-J04/original-job.log b/results/T01-J04/original-job.log
+2026-12-06T16:07:15.0054062Z +2026-12-06T15:47:38.4485163Z Python 3.12.3
+2026-12-06T16:07:15.0064104Z +2026-12-06T15:47:40.2002600Z From https://github.com/mxlzz/nilo-bodylab
+2026-12-06T16:07:15.0064716Z +2026-12-06T15:47:40.4013413Z  * branch            2212c80258553b189792813006ba88673cd6953c -> FETCH_HEAD
+2026-12-06T16:07:15.0065307Z +2026-12-06T15:47:40.4015732Z HEAD is now at 2212c80 Activate parallel guarded native viability and sensing contrasts
+2026-12-06T16:07:15.0066022Z +2026-12-06T15:47:42.1496349Z From https://github.com/mxlzz/nilo-bodylab
+2026-12-06T16:07:15.0066772Z +2026-12-06T15:47:42.1497299Z  * branch            898b08cf3d5b5dda0020936efac13354f8f4d4e0 -> FETCH_HEAD
+2026-12-06T16:07:15.0083078Z ##[error]Process completed with exit code 128.
+2026-12-06T16:07:15.0093126Z diff --git a/results/T01-J05-R02/native-summary.json b/results/T01-J05-R02/native-summary.json
+2026-12-06T16:07:15.0135578Z diff --git a/results/T01-J05-R02/original-verdict.json b/results/T01-J05-R02/original-verdict.json
+2026-12-06T16:07:15.0157881Z diff --git a/results/T01-J05-R02/raw-00.gz.b64 b/results/T01-J05-R02/raw-00.gz.b64
+2026-12-06T16:07:15.0807296Z diff --git a/results/T01-J05-R02/raw-01.gz.b64 b/results/T01-J05-R02/raw-01.gz.b64
+2026-12-06T16:07:15.1463207Z diff --git a/results/T01-J05-R02/raw-02.gz.b64 b/results/T01-J05-R02/raw-02.gz.b64
+2026-12-06T16:07:15.2077115Z diff --git a/results/T01-J05-R02/raw-03.gz.b64 b/results/T01-J05-R02/raw-03.gz.b64
+2026-12-06T16:07:15.2738945Z diff --git a/results/T01-J05-R02/raw-04.gz.b64 b/results/T01-J05-R02/raw-04.gz.b64
+2026-12-06T16:07:15.3449629Z diff --git a/results/T01-J05-R02/raw-05.gz.b64 b/results/T01-J05-R02/raw-05.gz.b64
+2026-12-06T16:07:15.4070399Z diff --git a/results/T01-J05-R02/raw-06.gz.b64 b/results/T01-J05-R02/raw-06.gz.b64
+2026-12-06T16:07:15.4718637Z diff --git a/results/T01-J05-R02/raw-07.gz.b64 b/results/T01-J05-R02/raw-07.gz.b64
+2026-12-06T16:07:15.5368341Z diff --git a/results/T01-J05-R02/raw-08.gz.b64 b/results/T01-J05-R02/raw-08.gz.b64
+2026-12-06T16:07:15.5984193Z diff --git a/results/T01-J05-R02/raw-09.gz.b64 b/results/T01-J05-R02/raw-09.gz.b64
+2026-12-06T16:07:15.6640463Z diff --git a/results/T01-J05-R02/raw-10.gz.b64 b/results/T01-J05-R02/raw-10.gz.b64
+2026-12-06T16:07:15.7298664Z diff --git a/results/T01-J05-R02/raw-11.gz.b64 b/results/T01-J05-R02/raw-11.gz.b64
+2026-12-06T16:07:15.7951765Z diff --git a/results/T01-J05-R02/raw-12.gz.b64 b/results/T01-J05-R02/raw-12.gz.b64
+2026-12-06T16:07:15.8539964Z diff --git a/results/T01-J05-R02/raw-13.gz.b64 b/results/T01-J05-R02/raw-13.gz.b64
+2026-12-06T16:07:15.9211667Z diff --git a/results/T01-J05-R02/raw-14.gz.b64 b/results/T01-J05-R02/raw-14.gz.b64
+2026-12-06T16:07:15.9849161Z diff --git a/results/T01-J05-R02/raw-15.gz.b64 b/results/T01-J05-R02/raw-15.gz.b64
+2026-12-06T16:07:16.0471270Z diff --git a/results/T01-J05-R02/raw-16.gz.b64 b/results/T01-J05-R02/raw-16.gz.b64
+2026-12-06T16:07:16.1094016Z diff --git a/results/T01-J05-R02/raw-17.gz.b64 b/results/T01-J05-R02/raw-17.gz.b64
+2026-12-06T16:07:16.1681708Z diff --git a/results/T01-J05-R02/raw-18.gz.b64 b/results/T01-J05-R02/raw-18.gz.b64
+2026-12-06T16:07:16.2270952Z diff --git a/results/T01-J05-R02/raw-19.gz.b64 b/results/T01-J05-R02/raw-19.gz.b64
+2026-12-06T16:07:16.2891005Z diff --git a/results/T01-J05-R02/raw-20.gz.b64 b/results/T01-J05-R02/raw-20.gz.b64
+2026-12-06T16:07:16.3513551Z diff --git a/results/T01-J05-R02/raw-21.gz.b64 b/results/T01-J05-R02/raw-21.gz.b64
+2026-12-06T16:07:16.4126906Z diff --git a/results/T01-J05-R02/raw-22.gz.b64 b/results/T01-J05-R02/raw-22.gz.b64
+2026-12-06T16:07:16.4744358Z diff --git a/results/T01-J05-R02/raw-23.gz.b64 b/results/T01-J05-R02/raw-23.gz.b64
+2026-12-06T16:07:16.5367645Z diff --git a/results/T01-J05-R02/raw-24.gz.b64 b/results/T01-J05-R02/raw-24.gz.b64
+2026-12-06T16:07:16.5970742Z diff --git a/results/T01-J05-R02/raw-25.gz.b64 b/results/T01-J05-R02/raw-25.gz.b64
+﻿2026-12-06T16:07:16.6634046Z diff --git a/results/T01-J05-R02/raw-26.gz.b64 b/results/T01-J05-R02/raw-26.gz.b64
+2026-12-06T16:07:16.7268569Z diff --git a/results/T01-J05-R02/raw-27.gz.b64 b/results/T01-J05-R02/raw-27.gz.b64
+2026-12-06T16:07:16.7879581Z diff --git a/results/T01-J05-R02/raw-28.gz.b64 b/results/T01-J05-R02/raw-28.gz.b64
+2026-12-06T16:07:16.8499360Z diff --git a/results/T01-J05-R02/raw-29.gz.b64 b/results/T01-J05-R02/raw-29.gz.b64
+2026-12-06T16:07:16.9105909Z diff --git a/results/T01-J05-R02/raw-30.gz.b64 b/results/T01-J05-R02/raw-30.gz.b64
+2026-12-06T16:07:16.9662519Z diff --git a/results/T01-J05-R02/raw-31.gz.b64 b/results/T01-J05-R02/raw-31.gz.b64
+2026-12-06T16:07:17.0305486Z diff --git a/results/T01-J05-R02/raw-32.gz.b64 b/results/T01-J05-R02/raw-32.gz.b64
+2026-12-06T16:07:17.0945643Z diff --git a/results/T01-J05-R02/raw-33.gz.b64 b/results/T01-J05-R02/raw-33.gz.b64
+2026-12-06T16:07:17.1597908Z diff --git a/results/T01-J05-R02/raw-34.gz.b64 b/results/T01-J05-R02/raw-34.gz.b64
+2026-12-06T16:07:17.2245442Z diff --git a/results/T01-J05-R02/raw-35.gz.b64 b/results/T01-J05-R02/raw-35.gz.b64
+2026-12-06T16:07:17.2847798Z diff --git a/results/T01-J05-R02/raw-36.gz.b64 b/results/T01-J05-R02/raw-36.gz.b64
+2026-12-06T16:07:17.3423472Z diff --git a/results/T01-J05-R02/raw-37.gz.b64 b/results/T01-J05-R02/raw-37.gz.b64
+2026-12-06T16:07:17.4019068Z diff --git a/results/T01-J05-R02/raw-38.gz.b64 b/results/T01-J05-R02/raw-38.gz.b64
+2026-12-06T16:07:17.4197759Z ##[error]Process completed with exit code 1.
