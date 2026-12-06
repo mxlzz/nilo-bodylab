@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-driver-evaluator",
+  "current_task": "T01-J04-J05-R02-native-preflight",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -468,7 +468,8 @@
     "T01-J05-coverage-preflight-implementation",
     "T01-J04-J05-preflight-review",
     "T01-J05-R02-preregistration",
-    "T01-J05-R02-driver-evaluator-implementation"
+    "T01-J05-R02-driver-evaluator-implementation",
+    "T01-J04-driver-evaluator-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -504,17 +505,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-driver-evaluator",
-    "plan": "experiments/T01-J04/protocol.md",
-    "deliverable": "Complete J04 continuation driver and separate physical/ledger evaluator; then activate independent CI with preflight and exact archive guards",
-    "acceptance": "J04 C1-C6 and J05-R02 original numerical criteria; no native acceptance before results",
-    "on_acceptance": "Parallel native jobs"
+    "task": "T01-J04-J05-R02-native-preflight",
+    "plan": "experiments/T01-J04/protocol.md and experiments/T01-J05-R02/protocol.md",
+    "deliverable": "Full frozen archive/source/compile preflight and bounded independent native jobs",
+    "acceptance": "Original J04 C1–C6 and J05-R02 C1–C6; preserve all negative evidence",
+    "on_acceptance": "Review independent native results, archive verification, joint gate audit"
   },
   "last_change": {
-    "task": "T01-J05-R02-driver-evaluator-implementation",
-    "parent_commit": "eee9b422883ca85773b8d8ed0785f199feb4417d",
+    "task": "T01-J04-driver-evaluator-implementation",
+    "parent_commit": "e9dd26f0dc1044f2c54976f709ed3b1e4bc11fc3",
     "log": "LOG.md",
-    "note": "Paired sensing driver and separate evaluator written; no native run"
+    "note": "Both native drivers and independent evaluators written; no native execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -525,7 +526,7 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-driver-evaluator",
+          "task": "T01-J04-native-preflight",
           "status": "ready",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
@@ -2652,7 +2653,7 @@
     "archive_verified": true
   },
   "t01_j04": {
-    "status": "reference_pass_adapter_compile_only",
+    "status": "driver_evaluator_written_preflight_pending",
     "protocol": "experiments/T01-J04/protocol.md",
     "job_cap_min": 8,
     "cases": 6,

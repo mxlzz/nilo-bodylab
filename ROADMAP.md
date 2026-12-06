@@ -354,3 +354,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J04/J05 preflight review](evidence/T01-J04-J05-preflight-review.md): J04 reference passed, original J05 coverage failed; [J05-R02](experiments/T01-J05-R02/protocol.md) prospective restricted coverage, original negative retained. Drivers/evaluators next. T.01 open.
 
 [J05-R02 implementation](evidence/T01-J05-R02-implementation.md): paired driver and independent evaluator written; preflight/native dispatch pending. J04 driver/evaluator next.
+
+[J04 implementation](evidence/T01-J04-driver-evaluator.md): continuation driver, exact witnesses and separate evaluator complete; both tracks ready for full preflight and native dispatch.

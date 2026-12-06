@@ -896,3 +896,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 CI47668474067/job146141793676 completed: archive/compile guards pass, J04 six scalar cases exact (terminal round8, 68 donor remain), J05 coverage FALSE (32/32 positive before growth). Preserve original negative; J05-R02 prospective coverage correction frozen, no threshold changes, no native treatment. Reference2.85s/139196KiB, sensor .02s/17176KiB, verify2.46s/94248KiB. Parent ccd84fbeb49729250dbaf43e35c3eacaeeb49852.
 
 - 2026-12-06 J05-R02 paired sensing driver and separate evaluator written, frozen J03, exact non-observation state hashes and fresh cut/negatives; no compile/native run. J04 driver/evaluator next. Parent eee9b422883ca85773b8d8ed0785f199feb4417d.
+
+- 2026-12-06 J04 continuation driver and independent physical/ledger evaluator written, two fresh cuts and 15 malformed controls; both native drivers complete, full preflight/dispatch next. No native execution. Parent e9dd26f0dc1044f2c54976f709ed3b1e4bc11fc3.
