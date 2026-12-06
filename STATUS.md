@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. Joint audit OPEN. A J04 independent reference and isolated continuation/strict checkpoint adapter written; B J05 reserved-phase coverage preflight written. Shared offline compile/archive/reference preflight activated, no native treatment. J04 driver/evaluator and J05 native driver/evaluator pending. C waits T.01.
+Stage VI / GT open. A J04 scalar reference passed six cases; continuation adapter compile only. B J05 original reserved pre-growth negative stratum infeasible (coverage false); J05-R02 prospective scope correction frozen. J05-R01 stored archive verified. Both native drivers/evaluators pending, no native execution. C waits T.01.

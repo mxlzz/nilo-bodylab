@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-J05-preflight-review",
+  "current_task": "T01-J04-J05-R02-driver-evaluator",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -465,7 +465,9 @@
     "T01-J04-preregistration",
     "T01-J05-preregistration",
     "T01-J04-reference-adapter-implementation",
-    "T01-J05-coverage-preflight-implementation"
+    "T01-J05-coverage-preflight-implementation",
+    "T01-J04-J05-preflight-review",
+    "T01-J05-R02-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -501,17 +503,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-J05-preflight-review",
-    "plan": "experiments/T01-J04/protocol.md and experiments/T01-J05/protocol.md",
-    "deliverable": "Review static preflight and separate exact J04 reference/J05 reserved coverage, then finish independent driver/evaluator implementations or correct fixture design before any native dispatch",
-    "acceptance": "J04 scalar predictions and J05 phase strata checked separately; preserve negative",
-    "on_acceptance": "Independent native drivers/evaluators and bounded contrasts"
+    "task": "T01-J04-J05-R02-driver-evaluator",
+    "plan": "experiments/T01-J04/protocol.md and experiments/T01-J05-R02/protocol.md",
+    "deliverable": "Complete isolated native drivers and separate evaluators; static guards before dispatch",
+    "acceptance": "Original J04 criteria and prospective R02 scope; preserve original negative coverage",
+    "on_acceptance": "Bounded independent native jobs"
   },
   "last_change": {
-    "task": "T01-J04-J05-preflight-trigger",
-    "parent_commit": "bc07e6e963c3400f881bdef0e361fbf1217bc1ff",
+    "task": "T01-J04-J05-preflight-review",
+    "parent_commit": "ccd84fbeb49729250dbaf43e35c3eacaeeb49852",
     "log": "LOG.md",
-    "note": "J04 reference and isolated adapter written; J05 archived reserved coverage preflight before native driver. No native execution"
+    "note": "J04 scalar pass, J05 original coverage false; R02 prospectively narrowed redundant coverage without changing sensor law/thresholds"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -522,8 +524,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-reference-preflight-review",
-          "status": "awaiting_ci",
+          "task": "T01-J04-driver-evaluator",
+          "status": "ready",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J04-R01-review",
@@ -540,8 +542,8 @@
         },
         {
           "id": "B",
-          "task": "T01-J05-coverage-preflight-review",
-          "status": "awaiting_ci",
+          "task": "T01-J05-R02-driver-evaluator",
+          "status": "ready",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J05-R01-review",
@@ -551,7 +553,10 @@
             "experiments/T01-J05",
             "evidence/T01-J05*",
             ".github/workflows/t01-j05-native.yml",
-            "results/T01-J05"
+            "results/T01-J05",
+            "experiments/T01-J05-R02",
+            "evidence/T01-J05-R02*",
+            "results/T01-J05-R02"
           ],
           "cpu_job_cap_min": 8
         },
@@ -583,8 +588,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 16,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 1,
-        "condition": "Shared offline preflight <=3min; individual native jobs not activated, remaining aggregate budget to reconcile before dispatch"
+        "active_jobs": 0,
+        "condition": "Offline preflight completed; actual execution spans ~6s plus checkout. Native caps as preregistered; aggregate accounting before dispatch."
       }
     }
   },
@@ -2616,7 +2621,7 @@
     "archive_verified": true
   },
   "t01_j05_r01": {
-    "status": "accepted_offline_sizing_archive_pending",
+    "status": "accepted_offline_sizing",
     "protocol": "experiments/T01-J05-R01/protocol.md",
     "job_cap_min": 3,
     "run": 47666616110,
@@ -2643,18 +2648,76 @@
     "replay_seconds": 3.66,
     "raw_peak_kib": 95504,
     "replay_peak_kib": 95584,
-    "archive_verified": false
+    "archive_verified": true
   },
   "t01_j04": {
-    "status": "reference_adapter_written_preflight_pending",
+    "status": "reference_pass_adapter_compile_only",
     "protocol": "experiments/T01-J04/protocol.md",
     "job_cap_min": 8,
-    "cases": 6
+    "cases": 6,
+    "reference_run": 47668474067,
+    "reference_job": 146141793676,
+    "reference_sha": "fedecac05fa4c241b4f80625b555e5f415d689d42ca0442a045936632103676e"
   },
   "t01_j05": {
-    "status": "coverage_preflight_pending",
+    "status": "original_coverage_rejected",
     "protocol": "experiments/T01-J05/protocol.md",
     "job_cap_min": 8,
-    "cases": 8
+    "cases": 8,
+    "coverage": {
+      "after": {
+        "absent": 6,
+        "ambiguous": 0,
+        "in-range": 46,
+        "overrange": 40
+      },
+      "after_latch": {
+        "absent": 6,
+        "ambiguous": 0,
+        "in-range": 6,
+        "overrange": 0
+      },
+      "archive_sha": "a29b30018562ae73ed15674adc27787f2caf839b38e73877ac5e6bf88a222d77",
+      "before": {
+        "absent": 0,
+        "ambiguous": 0,
+        "in-range": 32,
+        "overrange": 0
+      },
+      "coverage": false,
+      "per_case": {
+        "grown-plus/0.0005": {
+          "absent": 3,
+          "ambiguous": 0,
+          "in-range": 8,
+          "overrange": 20
+        },
+        "grown-plus/0.001": {
+          "absent": 3,
+          "ambiguous": 0,
+          "in-range": 8,
+          "overrange": 20
+        },
+        "ungrown-plus/0.0005": {
+          "absent": 0,
+          "ambiguous": 0,
+          "in-range": 31,
+          "overrange": 0
+        },
+        "ungrown-plus/0.001": {
+          "absent": 0,
+          "ambiguous": 0,
+          "in-range": 31,
+          "overrange": 0
+        }
+      },
+      "selected": 124
+    }
+  },
+  "t01_j05_r02": {
+    "status": "preregistered",
+    "protocol": "experiments/T01-J05-R02/protocol.md",
+    "cases": 8,
+    "job_cap_min": 8
   }
 }

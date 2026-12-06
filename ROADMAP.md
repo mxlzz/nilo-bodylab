@@ -350,3 +350,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J05-R01 review](evidence/T01-J05-R01-review.md): 4/4, both coasting witnesses and 682 ray comparisons pass, J04-R01 stored archive verified. [J04 native protocol](experiments/T01-J04/protocol.md) and [J05 native protocol](experiments/T01-J05/protocol.md) frozen independently; implementation/preflight next. T.01 open.
 
 [J04/J05 initial implementation](evidence/T01-J04-J05-initial-implementation.md): isolated continuation/reference and reserved sensor coverage diagnostic; static preflight review before completing native drivers. T.01 open.
+
+[J04/J05 preflight review](evidence/T01-J04-J05-preflight-review.md): J04 reference passed, original J05 coverage failed; [J05-R02](experiments/T01-J05-R02/protocol.md) prospective restricted coverage, original negative retained. Drivers/evaluators next. T.01 open.
