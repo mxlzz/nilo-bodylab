@@ -558,9 +558,9 @@
   },
   "last_change": {
     "task": "T01-K01-native-full-archive-transfer",
-    "parent_commit": "414eabbbcd6ff29d44a4f0bb9297c34b0b99a581",
+    "parent_commit": "67bb7e9a990096e502797309176ee613791baf71",
     "log": "LOG.md",
-    "note": "Copied 98/98 legacy archive chunks; readback pending"
+    "note": "Copied 81/81 renamed archive chunks; readback pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -3175,7 +3175,7 @@
         "variant": "renamed",
         "job": 146262013094,
         "chunks": 81,
-        "stored_chunks": 0
+        "stored_chunks": 81
       },
       {
         "variant": "bent-competitor",
