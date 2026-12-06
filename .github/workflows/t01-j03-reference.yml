@@ -1,0 +1,48 @@
+name: T01-J03 scalar feasibility
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j03-reference.yml']
+permissions: {}
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - name: Frozen scalar feasibility and replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git d2af237f228cd9a0ee74014b2b2a5ddb8e666277
+          git -C checkout diff --exit-code d2af237f228cd9a0ee74014b2b2a5ddb8e666277 "$GITHUB_SHA" -- experiments/T01-J02 experiments/T01-J01 experiments/T01-E01 experiments/T01-D01 results/T01-J02/local-reference.json.gz.b64
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          set +e
+          timeout 10s /usr/bin/time -q -o raw.time -f '%e %M' python3 experiments/T01-J03/reference.py > raw.json
+          a=$?
+          timeout 10s /usr/bin/time -q -o replay.time -f '%e %M' python3 experiments/T01-J03/reference.py > replay.json
+          b=$?
+          set -e
+          printf 'RAW_EXIT=%s REPLAY_EXIT=%s\n' "$a" "$b"
+          printf 'RAW_TIME='; cat raw.time
+          printf 'REPLAY_TIME='; cat replay.time
+          sha256sum raw.json replay.json
+          python3 - <<'PY'
+          import base64,gzip,pathlib
+          b=base64.b64encode(gzip.compress(pathlib.Path("raw.json").read_bytes(),mtime=0)).decode()
+          for i in range(0,len(b),4096):print(f"RAW_CHUNK_{i//4096:03d}="+b[i:i+4096])
+          PY
+          cmp raw.json replay.json
+          test "$a" = 0 && test "$b" = 0
+          awk 'NF!=2 || $1>10 || $2>131072 {exit 1}' raw.time replay.time
+          echo EXACT_REFERENCE_REPLAY=true

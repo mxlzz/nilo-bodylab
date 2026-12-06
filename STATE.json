@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J03-preregistration",
+  "current_task": "T01-J03-reference-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -431,7 +431,9 @@
     "T01-J02a-implementation",
     "T01-J02a-run",
     "T01-J02a-review",
-    "T01-J03-screen"
+    "T01-J03-screen",
+    "T01-J03-preregistration",
+    "T01-J03-reference-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -467,17 +469,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J03-preregistration",
-    "plan": "evidence/T01-J03-screen.md",
-    "deliverable": "Frozen composed remodeling protocol and scalar feasibility criteria",
-    "acceptance": "Explicit distinct member/connector, matched-history controls, energy/material/momentum balance, anchor continuity, active checkpoint and fixed budget before execution",
-    "on_acceptance": "scalar feasibility run before native implementation"
+    "task": "T01-J03-reference-run",
+    "plan": "experiments/T01-J03/protocol.md",
+    "deliverable": "C1 scalar feasibility, exact replay and measured resource caps",
+    "acceptance": "22 complete cases, paired history and physical/energy/gate controls, exact replay and caps",
+    "on_acceptance": "native adapter design and frozen resource cap"
   },
   "last_change": {
-    "task": "T01-J03-screen",
-    "parent_commit": "a83a79b54ee7212d97d0ca75a5a7f1303e651964",
+    "task": "T01-J03-reference-dispatch",
+    "parent_commit": "d2af237f228cd9a0ee74014b2b2a5ddb8e666277",
     "log": "LOG.md",
-    "note": "J02a archive accepted exactly; J03 static compatibility screen; E08 stale flags reconciled"
+    "note": "Preregistered distinct T ideal latch and history contrast; scalar-only CI"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -503,18 +505,21 @@
         },
         {
           "id": "B",
-          "task": "T01-J03-preregistration",
-          "status": "ready",
-          "base": "a83a79b54ee7212d97d0ca75a5a7f1303e651964",
+          "task": "T01-J03-reference-run",
+          "status": "awaiting_ci",
+          "base": "d2af237f228cd9a0ee74014b2b2a5ddb8e666277",
           "depends": [
             "T01-J02a-review",
-            "T01-J03-screen"
+            "T01-J03-screen",
+            "T01-J03-preregistration",
+            "T01-J03-reference-implementation"
           ],
           "writes": [
             "experiments/T01-J03",
-            "evidence/T01-J03*"
+            "evidence/T01-J03*",
+            ".github/workflows/t01-j03-reference.yml"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 2
         },
         {
           "id": "C",
@@ -542,10 +547,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "static screen complete; preregister reference feasibility before execution"
+        "aggregate_job_cap_min": 2,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "C1 scalar feasibility before native"
       }
     }
   },
@@ -2362,5 +2367,13 @@
     "verify_peak_kib": 130404,
     "evaluate_seconds": 3.76,
     "evaluate_peak_kib": 45336
+  },
+  "t01_j03": {
+    "status": "reference_awaiting_ci",
+    "protocol": "experiments/T01-J03/protocol.md",
+    "cases": 22,
+    "reference_cap_seconds": 10,
+    "reference_cap_kib": 131072,
+    "job_cap_min": 2
   }
 }
