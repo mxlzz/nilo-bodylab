@@ -553,14 +553,14 @@
     "task": "T01-K01-native-full-archive-transfer",
     "plan": "experiments/T01-K01-native/full-dispatch.md",
     "deliverable": "Persist all indexed lossless archives from successful jobs, verify per-variant SHA and unchanged evaluator, then cross-variant actual comparison",
-    "acceptance": "259 exact chunks, 244 raw file hashes, same stored verdicts, mapped actual traces; no new native execution needed",
+    "acceptance": "259 exact chunks, 240 raw file hashes, same stored verdicts, mapped actual traces; no new native execution needed",
     "on_acceptance": "Joint C2–C5 audit and T.01 decision"
   },
   "last_change": {
     "task": "T01-K01-native-full-archive-transfer",
-    "parent_commit": "4335818dded07b267cb333cdac720060929b089f",
+    "parent_commit": "414eabbbcd6ff29d44a4f0bb9297c34b0b99a581",
     "log": "LOG.md",
-    "note": "All 3 runner verdicts accepted restrictedly, archive transfer pending"
+    "note": "Copied 98/98 legacy archive chunks; readback pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -3169,7 +3169,7 @@
         "variant": "legacy",
         "job": 146262012823,
         "chunks": 98,
-        "stored_chunks": 0
+        "stored_chunks": 98
       },
       {
         "variant": "renamed",

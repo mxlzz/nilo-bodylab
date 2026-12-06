@@ -963,3 +963,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 full campaign CI47706460702 all3 jobs success; {"rows":32,"steps":34080,"cuts":72,"negatives":1592,"raw_bytes":555030940,"gzip_bytes":15491520,"chunks":259,"files":240}; C2/C3/C4/replay pass, indexes/verdicts recorded, archive transfer and cross-variant audit pending. Parent 4335818dded07b267cb333cdac720060929b089f.
+
+
+- 2026-12-06 K01 legacy archive copied 98/98 indexed chunks; stored SHA verification pending. Parent 414eabbbcd6ff29d44a4f0bb9297c34b0b99a581.
