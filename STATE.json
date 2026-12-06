@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-J05-independent-implementation",
+  "current_task": "T01-J04-J05-preflight-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -463,7 +463,9 @@
     "T01-J05-R01-review",
     "T01-J04-R01-archive-integrity",
     "T01-J04-preregistration",
-    "T01-J05-preregistration"
+    "T01-J05-preregistration",
+    "T01-J04-reference-adapter-implementation",
+    "T01-J05-coverage-preflight-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -499,17 +501,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-J05-independent-implementation",
+    "task": "T01-J04-J05-preflight-review",
     "plan": "experiments/T01-J04/protocol.md and experiments/T01-J05/protocol.md",
-    "deliverable": "Independent isolated native adapters/driver/evaluators, strict checkpoint and archived source preflight",
-    "acceptance": "No dispatch until individual preflight; no dependent joint acceptance until both results",
-    "on_acceptance": "Native J04 and J05 contrasts on separate runners, then archive verification and joint audit"
+    "deliverable": "Review static preflight and separate exact J04 reference/J05 reserved coverage, then finish independent driver/evaluator implementations or correct fixture design before any native dispatch",
+    "acceptance": "J04 scalar predictions and J05 phase strata checked separately; preserve negative",
+    "on_acceptance": "Independent native drivers/evaluators and bounded contrasts"
   },
   "last_change": {
-    "task": "T01-J04-J05-preregistration",
-    "parent_commit": "eed725255fbdd20d442cd0d2187512c0b6584fab",
+    "task": "T01-J04-J05-preflight-trigger",
+    "parent_commit": "bc07e6e963c3400f881bdef0e361fbf1217bc1ff",
     "log": "LOG.md",
-    "note": "J05-R01 4/4, 682 geometric matches, both continuation witnesses pass, R01 archive verified. Separate native protocols frozen."
+    "note": "J04 reference and isolated adapter written; J05 archived reserved coverage preflight before native driver. No native execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -520,8 +522,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-implementation",
-          "status": "ready",
+          "task": "T01-J04-reference-preflight-review",
+          "status": "awaiting_ci",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J04-R01-review",
@@ -538,8 +540,8 @@
         },
         {
           "id": "B",
-          "task": "T01-J05-implementation",
-          "status": "ready",
+          "task": "T01-J05-coverage-preflight-review",
+          "status": "awaiting_ci",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J05-R01-review",
@@ -581,8 +583,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 16,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 0,
-        "condition": "Two isolated prospective native protocols, only after individual preflight; frozen shared sources/read-only archives"
+        "active_jobs": 1,
+        "condition": "Shared offline preflight <=3min; individual native jobs not activated, remaining aggregate budget to reconcile before dispatch"
       }
     }
   },
@@ -2644,13 +2646,13 @@
     "archive_verified": false
   },
   "t01_j04": {
-    "status": "preregistered",
+    "status": "reference_adapter_written_preflight_pending",
     "protocol": "experiments/T01-J04/protocol.md",
     "job_cap_min": 8,
     "cases": 6
   },
   "t01_j05": {
-    "status": "preregistered",
+    "status": "coverage_preflight_pending",
     "protocol": "experiments/T01-J05/protocol.md",
     "job_cap_min": 8,
     "cases": 8

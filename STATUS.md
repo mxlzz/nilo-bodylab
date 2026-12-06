@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. Joint audit OPEN. J05-R01 offline sizing 4/4, 682 ray observations match; J04-R01 stored archive verified, both coasting witnesses pass. A J04 and B J05 independent native protocols preregistered; implementation and preflight next. C waits T.01. No new native result or active CI.
+Stage VI / GT open. Joint audit OPEN. A J04 independent reference and isolated continuation/strict checkpoint adapter written; B J05 reserved-phase coverage preflight written. Shared offline compile/archive/reference preflight activated, no native treatment. J04 driver/evaluator and J05 native driver/evaluator pending. C waits T.01.

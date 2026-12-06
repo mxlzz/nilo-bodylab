@@ -348,3 +348,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J04 native screen](evidence/T01-J04-native-screen.md): conditional post-remodel continuation, explicit environmental exchange ledger; [J05-R01](experiments/T01-J05-R01/protocol.md) read-only ray and coasting sizing, R01 archive integrity. Native protocols await separate outcomes. T.01 open.
 
 [J05-R01 review](evidence/T01-J05-R01-review.md): 4/4, both coasting witnesses and 682 ray comparisons pass, J04-R01 stored archive verified. [J04 native protocol](experiments/T01-J04/protocol.md) and [J05 native protocol](experiments/T01-J05/protocol.md) frozen independently; implementation/preflight next. T.01 open.
+
+[J04/J05 initial implementation](evidence/T01-J04-J05-initial-implementation.md): isolated continuation/reference and reserved sensor coverage diagnostic; static preflight review before completing native drivers. T.01 open.
