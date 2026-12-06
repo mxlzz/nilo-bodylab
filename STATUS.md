@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. K01 C1 and restricted technical preflight accepted. Streaming full runner and offline C4/replay verifier implemented; historical-only full comparator/archive sizing CI activated. No reserved dynamics or full scientific acceptance. Cross-variant actual comparison and durable archive verification remain. T.01 open, C waits.
+Stage VI / GT open. Streaming harness and offline C4/replay source written. Initial historical sizing failed before execution: shallow checkout omitted guard base. R01 scoped exact base fetch activated. No new native observation, reserved dynamics or full scientific acceptance. T.01 open, C waits.

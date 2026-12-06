@@ -951,3 +951,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 streaming runner and independent C4/replay evaluator, deterministic archive packer and legacy-only regression/sizing workflow activated (<=3min free job). Reserved comparator member order aligned with declared input, no physical changes. No new native result. Parent add4ca6c4af5fe7456e95ef3d0611b9eef665a90.
+
+
+- 2026-12-06 K01 sizing CI47705217980/job146258110179 failed before install/native execution, git bad object guard base. R01 fetch exact base and retain unchanged guard; same budget and criteria. Parent 4ed1f4ff57df8cb151bf5c4c256f153e7a2df856.

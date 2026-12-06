@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-full-harness-sizing-review",
+  "current_task": "T01-K01-native-full-harness-sizing-r01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -545,17 +545,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-full-harness-sizing-review",
-    "plan": "experiments/T01-K01-native/full-harness-sizing.md",
+    "task": "T01-K01-native-full-harness-sizing-r01-review",
+    "plan": "experiments/T01-K01-native/full-harness-sizing-r01.md",
     "deliverable": "Verify historical comparator, raw/replay, restoration matrix and actual archive sizing/transport; copy indexed archive if complete",
     "acceptance": "Same raw SHA, C2/C3 historical comparator, C4/replay and durable exact archive; no reserved dynamics",
     "on_acceptance": "Cross-variant actual mapped comparator and full C5 guards, verify stored evidence then reserve full batches"
   },
   "last_change": {
-    "task": "T01-K01-native-full-streaming-harness",
-    "parent_commit": "add4ca6c4af5fe7456e95ef3d0611b9eef665a90",
+    "task": "T01-K01-native-full-harness-sizing-r01-review",
+    "parent_commit": "4ed1f4ff57df8cb151bf5c4c256f153e7a2df856",
     "log": "LOG.md",
-    "note": "Streaming runner/persistence evaluator/packer written, bounded historical sizing activated"
+    "note": "Sizing infrastructure failure preserved; exact base fetch correction activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -566,9 +566,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-full-harness-sizing-review",
+          "task": "T01-K01-native-full-harness-sizing-r01-review",
           "status": "awaiting_ci",
-          "base": "add4ca6c4af5fe7456e95ef3d0611b9eef665a90",
+          "base": "4ed1f4ff57df8cb151bf5c4c256f153e7a2df856",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -641,7 +641,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "K01 historical full harness sizing only"
+        "condition": "K01 historical sizing R01 only"
       }
     }
   },
@@ -3037,7 +3037,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "full_harness_historical_sizing_awaiting_ci",
+    "status": "full_harness_sizing_retry_awaiting_ci",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3106,8 +3106,18 @@
     "raw_sha_exact": true
   },
   "t01_k01_native_sizing": {
-    "status": "awaiting_ci",
+    "status": "infrastructure_failed",
     "protocol": "experiments/T01-K01-native/full-harness-sizing.md",
+    "job_cap_min": 3,
+    "run": 47705217980,
+    "job": 146258110179,
+    "head": "4ed1f4ff57df8cb151bf5c4c256f153e7a2df856",
+    "native_observations": 0,
+    "reason": "guard base not present in shallow checkout"
+  },
+  "t01_k01_native_sizing_r01": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-K01-native/full-harness-sizing-r01.md",
     "job_cap_min": 3
   }
 }

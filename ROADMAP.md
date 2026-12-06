@@ -409,3 +409,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [Streaming harness](evidence/T01-K01-native-full-streaming-implementation.md): full runner/C4 replay verifier and deterministic archive packer written, [historical sizing](experiments/T01-K01-native/full-harness-sizing.md) activated before reserved dynamics. T.01/GT open.
+
+
+[Initial sizing infrastructure negative](evidence/T01-K01-native-full-sizing-initial-review.md): guard base absent in shallow checkout; [R01](experiments/T01-K01-native/full-harness-sizing-r01.md) explicit base fetch activated, no native observations.

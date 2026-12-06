@@ -1,0 +1,2 @@
+# K01 full sizing initial infrastructure negative
+2026-12-06; CI47705217980/job146258110179 at 4ed1f4ff57df8cb151bf5c4c256f153e7a2df856: failure, fatal bad object 467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45 after successful shallow checkout; exit128 before native dependency install. No new native observations or sizing data. R01 fetches exact guard base and retains diff, budget and all experimental criteria. 
