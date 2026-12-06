@@ -1,0 +1,58 @@
+name: T01-K01-R01 typed reference correction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-k01-r01-reference.yml']
+permissions: {}
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen sources and archive evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 4 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet 63b3d7d0fd97d0003ef181fcfb0b27c8c8b633dd "$GITHUB_SHA" -- experiments/T01-J03 experiments/T01-J03a experiments/T01-J04 experiments/T01-J04a experiments/T01-J05-R01 experiments/T01-J05-R02 experiments/T01-J05-R03 experiments/D09-A01 results/T01-J02 results/T01-J03 results/T01-J04-R03 results/T01-J05-R02 results/T01-J05-R03 experiments/T01-K01/config.json experiments/T01-K01/protocol.md experiments/T01-K01/reference_k01.py
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          sha256sum experiments/T01-K01/{protocol.md,config.json,reference_k01.py} experiments/T01-K01-R01/{protocol.md,reference_k01.py}
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            { printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"; } >&2
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          timed J03_ARCHIVE 20 python3 experiments/T01-J03a/verify.py "$RUNNER_TEMP/j03"
+          timed J04_ARCHIVE 20 python3 experiments/T01-J04a/verify.py "$RUNNER_TEMP/j04"
+          timed J05_ARCHIVE 20 python3 experiments/T01-J05-R03/verify.py "$RUNNER_TEMP/j05"
+          cd "$RUNNER_TEMP/j03"
+          timed J03_EVAL 60 python3 "$GITHUB_WORKSPACE/checkout/experiments/T01-J03/evaluate_j03.py" raw.jsonl raw.jsonl raw.time replay.time regression.json > "$RUNNER_TEMP/j03.log"
+          cd "$GITHUB_WORKSPACE/checkout"
+          timed J04_EVAL 30 python3 experiments/T01-J04/evaluate_j04.py "$RUNNER_TEMP/j04/raw.jsonl" "$RUNNER_TEMP/j04/raw.jsonl" "$RUNNER_TEMP/j03/raw.jsonl" > "$RUNNER_TEMP/j04.log"
+          timed J05_EVAL 30 python3 experiments/T01-J05-R03/evaluate.py "$RUNNER_TEMP/j05/raw.jsonl" "$RUNNER_TEMP/j03/raw.jsonl" > "$RUNNER_TEMP/j05.log"
+          python3 - <<'PY'
+          import json,os,pathlib
+          tmp=pathlib.Path(os.environ["RUNNER_TEMP"])
+          for name,path in (("j03","results/T01-J03/native-verdict.json"),("j04","results/T01-J04-R03/native-verdict.json"),("j05","results/T01-J05-R03/verdict.json")):
+              lines=(tmp/(name+".log")).read_text().splitlines()
+              got=json.loads(next(x.removeprefix("VERDICT=") for x in lines if x.startswith("VERDICT=")))
+              assert got==json.load(open(path))
+              print(name+"_EXACT_ORIGINAL_VERDICT=true")
+          PY
+          timed REFERENCE 30 python3 experiments/T01-K01-R01/reference_k01.py "$RUNNER_TEMP/k01"
+          sha256sum "$RUNNER_TEMP/k01/"*.json
+          for file in manifest oracle; do
+            gzip -n -c "$RUNNER_TEMP/k01/$file.json" | base64 -w 8192 | awk -v f="$file" '{printf "%s_CHUNK_%05d=%s\n",f,NR-1,$0}'
+          done
+          printf 'C1_PASS=true\n'

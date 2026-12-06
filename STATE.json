@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-reference-review",
+  "current_task": "T01-K01-R01-reference-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -489,7 +489,10 @@
     "T01-joint-compatibility-audit",
     "T01-K01-screen",
     "T01-K01-preregistration",
-    "T01-K01-reference-implementation"
+    "T01-K01-reference-implementation",
+    "T01-K01-original-reference-review",
+    "T01-K01-R01-preregistration",
+    "T01-K01-R01-reference-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -526,17 +529,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-reference-review",
-    "plan": "experiments/T01-K01/protocol.md",
-    "deliverable": "Review C1 independent scalar reference, archive verdicts, exact case manifest and resource limits",
-    "acceptance": "C1 pass and durable manifest/oracle evidence verified; no native code before acceptance",
-    "on_acceptance": "Bounded common runtime extraction"
+    "task": "T01-K01-R01-reference-review",
+    "plan": "experiments/T01-K01-R01/protocol.md",
+    "deliverable": "Review typed mapping and unchanged full C1 reference; preserve original failure",
+    "acceptance": "Exact archived verdicts, schema/ID controls, complete manifest and reference within caps; verify durable copy",
+    "on_acceptance": "Begin common runtime extraction only after C1 acceptance"
   },
   "last_change": {
-    "task": "T01-K01-reference-implementation",
-    "parent_commit": "acf00140bfaba45363043b837d49ffd7ab3dd7d8",
+    "task": "T01-K01-original-reference-review-R01-correction",
+    "parent_commit": "63b3d7d0fd97d0003ef181fcfb0b27c8c8b633dd",
     "log": "LOG.md",
-    "note": "Stdlib reference/manifest and guarded CI activated; no native result"
+    "note": "Original C1 mapping assertion; typed rename retry, unchanged criteria"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -547,9 +550,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-reference-review",
+          "task": "T01-K01-R01-reference-review",
           "status": "awaiting_ci",
-          "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
+          "base": "63b3d7d0fd97d0003ef181fcfb0b27c8c8b633dd",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -560,7 +563,9 @@
             "experiments/T01-K01",
             "evidence/T01-K01*",
             "results/T01-K01",
-            ".github/workflows/t01-k01*"
+            ".github/workflows/t01-k01*",
+            "experiments/T01-K01-R01",
+            ".github/workflows/t01-k01-r01-reference.yml"
           ],
           "cpu_job_cap_min": 3
         },
@@ -616,7 +621,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "K01 independent reference and archived evaluator checks; no native dispatch"
+        "condition": "K01-R01 typed reference retry, no native dispatch"
       }
     }
   },
@@ -3012,7 +3017,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "awaiting_reference_ci",
+    "status": "original_reference_incomplete",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3021,6 +3026,21 @@
     "native_aggregate_cap_min": 36,
     "full_cases": 18,
     "prefix_controls": 12,
-    "sensor_off_controls": 2
+    "sensor_off_controls": 2,
+    "original_reference": {
+      "run": 47686576687,
+      "job": 146199345932,
+      "head": "63b3d7d0fd97d0003ef181fcfb0b27c8c8b633dd",
+      "conclusion": "failure",
+      "stage": "config_for inverse ID assertion",
+      "archives_exact": true,
+      "original_verdicts_exact": true,
+      "native_observations": 0
+    }
+  },
+  "t01_k01_r01": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-K01-R01/protocol.md",
+    "job_cap_min": 3
   }
 }

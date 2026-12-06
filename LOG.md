@@ -918,3 +918,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 independent reference/manifest and guarded archive verification workflow written, C1 CI activated, one free <=3min runner. Original scalar/geometry/closure comparisons and 32 input rows planned; no new native observations. Parent acf00140bfaba45363043b837d49ffd7ab3dd7d8.
+
+
+- 2026-12-06 K01 CI47686576687/job146199345932 original reference failed at config_for inverse-ID assertion; J03/J04/J05 archives and original verdicts exact. K01-R01 typed ID-slot rename, schema/donor/priority checks and surfaced timing, original config/criteria frozen. Free <=3min retry activated. No native execution. Parent 63b3d7d0fd97d0003ef181fcfb0b27c8c8b633dd.

@@ -376,3 +376,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [K01 reference implementation](evidence/T01-K01-reference-implementation.md): guarded independent scalar/reference and archive verification CI activated. Review C1 and durable manifest/oracle before native runtime extraction. T.01/GT open.
+
+
+[K01 original reference review](evidence/T01-K01-reference-original-review.md): all historical archive verdicts exact, new input inverse assertion failed. [K01-R01](experiments/T01-K01-R01/protocol.md) typed ID transformation retry activated, no scientific changes. T.01 open.
