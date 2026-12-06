@@ -367,3 +367,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [J04-R03 review](evidence/T01-J04-R03-review.md): native C1–C6 pass, restricted viability contrast. [J04a](experiments/T01-J04a/protocol.md) stored archive verification activated before joint compatibility audit. T.01/GT open.
+
+
+[J04a review](evidence/T01-J04a-review.md): exact stored evidence and original verdict accepted. [Joint compatibility audit](evidence/T01-joint-compatibility-audit.md): T.01 OPEN; joint mechanism evidence accepted restrictedly, generic common state/operation binding still missing. [K01 screen](evidence/T01-K01-screen.md): minimal extraction and discriminating transfer preregistration next. T.02 waits; GT open.

@@ -36,5 +36,5 @@
     "C6": true
   },
   "environment": "Ubuntu24.04, Python3.12.3, AMD EPYC 7763, MuJoCo-core4.0.1, NumPy2.3.5, one thread",
-  "archive_verified": false
+  "archive_verified": true
 }

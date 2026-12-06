@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04a-review",
+  "current_task": "T01-K01-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -483,7 +483,11 @@
     "T01-J04-R03-run",
     "T01-J04-R03-review",
     "T01-J04a-preregistration",
-    "T01-J04a-implementation"
+    "T01-J04a-implementation",
+    "T01-J04a-run",
+    "T01-J04a-review",
+    "T01-joint-compatibility-audit",
+    "T01-K01-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -514,22 +518,23 @@
     "audits/GU5.md",
     "audits/GG.md",
     "audits/GD.md",
-    "audits/GV.md"
+    "audits/GV.md",
+    "evidence/T01-joint-compatibility-audit.md"
   ],
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04a-review",
-    "plan": "experiments/T01-J04a/protocol.md",
-    "deliverable": "Verify archived J04-R03 exact raw and original verdict",
-    "acceptance": "Exact digest, row and negative coverage, evaluator verdict and caps",
-    "on_acceptance": "Joint compatibility audit"
+    "task": "T01-K01-preregistration",
+    "plan": "evidence/T01-K01-screen.md",
+    "deliverable": "Preregister minimal common native runtime extraction and transfer contrast",
+    "acceptance": "Explicit supported combinations, frozen baseline and renamed/reserved controls, independent reference, strict checkpoint/rejection, justified finite free budget before implementation",
+    "on_acceptance": "Implement bounded isolated K01 contrast"
   },
   "last_change": {
-    "task": "T01-J04-R03-review-and-J04a-preregistration",
-    "parent_commit": "e82d17f748015bd171842fed7098ff6c925c493c",
+    "task": "T01-J04a-review-joint-audit-K01-screen",
+    "parent_commit": "90ff8da75db116c3707e11ec01292e701a19260f",
     "log": "LOG.md",
-    "note": "Native C1–C6 pass; archive copied, offline integrity pending"
+    "note": "J04 exact archive accepted; joint audit identifies fixture-bound common runtime gap; K01 screen complete, T.01 open"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -540,28 +545,21 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04a-review",
-          "status": "awaiting_ci",
-          "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
+          "task": "T01-K01-preregistration",
+          "status": "ready",
+          "base": "90ff8da75db116c3707e11ec01292e701a19260f",
           "depends": [
-            "T01-J04-R01-review",
-            "T01-J05-R01-review",
-            "T01-J04-preregistration"
+            "T01-J04a-review",
+            "T01-J05-R03-review",
+            "T01-joint-compatibility-audit",
+            "T01-K01-screen"
           ],
           "writes": [
-            "experiments/T01-J04",
-            "evidence/T01-J04*",
-            ".github/workflows/t01-j04-native.yml",
-            "results/T01-J04",
-            "experiments/T01-J04-R02",
-            ".github/workflows/t01-j04-r02-native.yml",
-            "experiments/T01-J04-R03",
-            ".github/workflows/t01-j04-r03-native.yml",
-            "experiments/T01-J04a",
-            "results/T01-J04-R03",
-            ".github/workflows/t01-j04a.yml"
+            "experiments/T01-K01",
+            "evidence/T01-K01*",
+            "results/T01-K01"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
@@ -612,10 +610,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "J04a offline archive verification; B accepted, C waits"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "K01 documentary preregistration next; no CPU dispatch"
       }
     }
   },
@@ -2951,7 +2949,7 @@
     }
   },
   "t01_j04_r03": {
-    "status": "native_pass_archive_pending",
+    "status": "accepted_restricted_terminal_viability",
     "protocol": "experiments/T01-J04-R03/protocol.md",
     "job_cap_min": 7,
     "run": 47671391147,
@@ -2991,11 +2989,23 @@
       "C6": true
     },
     "environment": "Ubuntu24.04, Python3.12.3, AMD EPYC 7763, MuJoCo-core4.0.1, NumPy2.3.5, one thread",
-    "archive_verified": false
+    "archive_verified": true
   },
   "t01_j04a": {
-    "status": "awaiting_ci",
+    "status": "accepted_archive_integrity_only",
     "protocol": "experiments/T01-J04a/protocol.md",
-    "job_cap_min": 3
+    "job_cap_min": 3,
+    "run": 47681296347,
+    "job": 146182715552,
+    "head": "90ff8da75db116c3707e11ec01292e701a19260f",
+    "raw_sha256": "e5b2b9635ab58e939ea29618567fcc460ae8301ff292cd4d1104956f3e2cfbd3",
+    "bytes": 22771475,
+    "rows": 6,
+    "negatives": 180,
+    "verify_seconds": 0.54,
+    "verify_peak_kib": 56000,
+    "evaluator_seconds": 6.03,
+    "evaluator_peak_kib": 143700,
+    "exact_original_verdict": true
   }
 }

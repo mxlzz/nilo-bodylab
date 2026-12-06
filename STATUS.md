@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. J04-R03 native viability C1–C6 passed, six exact replay rows, restricted terminal closure under declared operations. J04a exact stored archive/evaluator verification activated. J05 restricted sensing accepted; C waits T.01 joint audit.
+Stage VI / GT open. J04a exact stored archive and unchanged verdict accepted; J05 restricted passive sensing accepted. Joint compatibility audit: T.01 remains open because combined adapters are fixture-specific; K01 common runtime extraction screen complete, preregistration next. C waits T.01. No active runner or user intervention.

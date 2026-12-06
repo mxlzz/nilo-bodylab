@@ -909,3 +909,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 J04-R03 CI47671391147/job146151096838 C1–C6 pass, six exact replay rows 22771475 bytes SHA e5b2b9635ab58e939ea29618567fcc460ae8301ff292cd4d1104956f3e2cfbd3, raw84.41s/182348KiB replay84.81s/182364KiB evaluator5.98s/141432KiB. Terminal round8 both dt, no-wear and remote renewal controls pass. Copied 109 log chunks in 11 files; J04a strict offline verifier activated. Parent e82d17f748015bd171842fed7098ff6c925c493c.
+
+
+- 2026-12-06 J04a CI47681296347/job146182715552 exact 22771475 bytes/6 rows/180 negatives; .54s/56000KiB, unchanged evaluator6.03s/143700KiB, exact original verdict and caps pass. Joint compatibility audit OPEN: J03/J04 fixture-specific bindings, J05 not active during wear continuation; common runtime gap. K01 static extraction screen complete, preregistration next. No native job or scope change. Parent 90ff8da75db116c3707e11ec01292e701a19260f.

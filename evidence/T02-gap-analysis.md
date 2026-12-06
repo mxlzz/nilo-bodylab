@@ -31,3 +31,6 @@ Disposition: static gap analysis complete, C provisional acceptance preserved; w
 2026-12-06 original J04 infrastructure failure, J05-R02 C2 and RAM failure; no native acceptance. R02/R03 successor checks pending. T.01 remains open.
 
 2026-12-06 J05-R03 accepted restricted passive sensing after exact phase correction/archive verification; J04 native treatment not yet reached, R03 setup retry. Joint gate open.
+
+
+2026-12-06 J04a exact archive accepted; joint compatibility audit retains T.01 open because common runtime operation/state binding remains fixture-specific (J03/J04), positive sensor during terminal continuation not demonstrated. K01 extraction screen complete; full T.02 still waits actual acceptance. No final generator contract.
