@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J05-R01-review",
+  "current_task": "T01-J04-J05-independent-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -458,7 +458,12 @@
     "T01-J04-R01-review",
     "T01-J04-native-screen",
     "T01-J05-R01-preregistration",
-    "T01-J05-R01-implementation"
+    "T01-J05-R01-implementation",
+    "T01-J05-R01-run",
+    "T01-J05-R01-review",
+    "T01-J04-R01-archive-integrity",
+    "T01-J04-preregistration",
+    "T01-J05-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -494,17 +499,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J05-R01-review",
-    "plan": "experiments/T01-J05-R01/protocol.md",
-    "deliverable": "Exact archive check and ray/continuation sizing results, separate C2/C3 dispositions",
-    "acceptance": "No native contrast until requisite scalar sizing and prospective contract",
-    "on_acceptance": "Independent J04/J05 native protocols where sizing supports them"
+    "task": "T01-J04-J05-independent-implementation",
+    "plan": "experiments/T01-J04/protocol.md and experiments/T01-J05/protocol.md",
+    "deliverable": "Independent isolated native adapters/driver/evaluators, strict checkpoint and archived source preflight",
+    "acceptance": "No dispatch until individual preflight; no dependent joint acceptance until both results",
+    "on_acceptance": "Native J04 and J05 contrasts on separate runners, then archive verification and joint audit"
   },
   "last_change": {
-    "task": "T01-J05-R01-implementation",
-    "parent_commit": "945c36565fcfc654cafc4b31048a225c1d9d36c6",
+    "task": "T01-J04-J05-preregistration",
+    "parent_commit": "eed725255fbdd20d442cd0d2187512c0b6584fab",
     "log": "LOG.md",
-    "note": "J04 transfer screen prefers post-remodel open-boundary donor exchange subject to actual archived coasting geometry. J05 offline sizing and R01 archive check activated"
+    "note": "J05-R01 4/4, 682 geometric matches, both continuation witnesses pass, R01 archive verified. Separate native protocols frozen."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -515,37 +520,38 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J05-R01-review-J04-sizing",
-          "status": "awaiting_ci",
-          "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
+          "task": "T01-J04-implementation",
+          "status": "ready",
+          "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
-            "T01-joint-viability-audit",
-            "T01-J04-native-screen"
+            "T01-J04-R01-review",
+            "T01-J05-R01-review",
+            "T01-J04-preregistration"
           ],
           "writes": [
-            "experiments/T01-J04-R01",
-            "evidence/T01-J04-R01*",
-            ".github/workflows/t01-j04-r01.yml",
-            "evidence/T01-J04-native-screen.md"
+            "experiments/T01-J04",
+            "evidence/T01-J04*",
+            ".github/workflows/t01-j04-native.yml",
+            "results/T01-J04"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 8
         },
         {
           "id": "B",
-          "task": "T01-J05-R01-review",
-          "status": "awaiting_ci",
-          "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
+          "task": "T01-J05-implementation",
+          "status": "ready",
+          "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
-            "T01-J03a-review",
-            "T01-joint-viability-audit",
-            "T01-J05-sensor-screen"
+            "T01-J05-R01-review",
+            "T01-J05-preregistration"
           ],
           "writes": [
-            "evidence/T01-J05-screen.md",
-            "experiments/T01-J05-R01",
-            ".github/workflows/t01-j05-r01.yml"
+            "experiments/T01-J05",
+            "evidence/T01-J05*",
+            ".github/workflows/t01-j05-native.yml",
+            "results/T01-J05"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 8
         },
         {
           "id": "C",
@@ -573,10 +579,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "One shared frozen archive reconstruction and independent read-only J04/J05 diagnostics"
+        "aggregate_job_cap_min": 16,
+        "simultaneous_jobs_max": 2,
+        "active_jobs": 0,
+        "condition": "Two isolated prospective native protocols, only after individual preflight; frozen shared sources/read-only archives"
       }
     }
   },
@@ -2583,7 +2589,7 @@
     "exact_original_verdict": true
   },
   "t01_j04_r01": {
-    "status": "accepted_scalar_ci_archive_pending",
+    "status": "accepted_scalar_reference",
     "protocol": "experiments/T01-J04-R01/protocol.md",
     "base": "78982c6ff0ee9d7dfab570a47f33fe2c14441a95",
     "job_cap_min": 3,
@@ -2605,11 +2611,48 @@
       "C4": true,
       "C5": true
     },
-    "archive_verified": false
+    "archive_verified": true
   },
   "t01_j05_r01": {
-    "status": "awaiting_ci",
+    "status": "accepted_offline_sizing_archive_pending",
     "protocol": "experiments/T01-J05-R01/protocol.md",
-    "job_cap_min": 3
+    "job_cap_min": 3,
+    "run": 47666616110,
+    "job": 146135930649,
+    "head": "eed725255fbdd20d442cd0d2187512c0b6584fab",
+    "raw_sha256": "a29b30018562ae73ed15674adc27787f2caf839b38e73877ac5e6bf88a222d77",
+    "bytes": 158241,
+    "base64_chars": 8616,
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true
+    },
+    "counts": {
+      "absent": 92,
+      "ambiguous": 0,
+      "in-range": 360,
+      "overrange": 230
+    },
+    "verify_seconds": 3.75,
+    "verify_peak_kib": 94184,
+    "raw_seconds": 3.7,
+    "replay_seconds": 3.66,
+    "raw_peak_kib": 95504,
+    "replay_peak_kib": 95584,
+    "archive_verified": false
+  },
+  "t01_j04": {
+    "status": "preregistered",
+    "protocol": "experiments/T01-J04/protocol.md",
+    "job_cap_min": 8,
+    "cases": 6
+  },
+  "t01_j05": {
+    "status": "preregistered",
+    "protocol": "experiments/T01-J05/protocol.md",
+    "job_cap_min": 8,
+    "cases": 8
   }
 }

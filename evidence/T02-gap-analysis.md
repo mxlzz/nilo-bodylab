@@ -23,3 +23,5 @@ Disposition: static gap analysis complete, C provisional acceptance preserved; w
 2026-12-06 joint audit OPEN: composed wear disabled, fixed node/stock recurrence in checkpoint, no terminal closure or concurrent positive sensing; J04-R01 and J05 screen before joint acceptance. No generator contract.
 
 2026-12-06 J04-R01 scalar wear/closure feasibility 5/5, no native transfer yet; J05 sizing independent. T.01 still open.
+
+2026-12-06 J05-R01 offline ray/continuation sizing accepted, J04-R01 stored archive verified. Separate J04 terminal viability and J05 positive passive sensing native protocols preregistered; no native treatment yet. T.01 remains open.
