@@ -866,3 +866,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J03 protocol and stdlib feasibility reference frozen; distinct owned T, matched-history external perturbation, paid internal remodeling with live elastic/physiology and actual growth controls. 22 cases at two dt, exact replay, 2 free runner-min. No native implementation or evidence yet. Parent d2af237f228cd9a0ee74014b2b2a5ddb8e666277.
 
 - 2026-12-06 J03 CI47641408228/job146056429978 scalar C1 accepted, 22 cases and exact replay, .37/.36s peak16936KiB, both original caps passed; full compressed stdout stored, copy SHA preflight pending. Native contract and bounded budget frozen, no native implementation/run. Parent 34dda458b112b35d96f037e4c2564ed53539c00c.
+
+- 2026-12-06 J03 isolated fixture and native adapter written, T latch and material anchors, separate history/paid work and ledgers; parent code frozen. No compile/native run. Strict checkpoint/driver next. Parent 45710d1b23f8c4173eea6ba062398d30e8d526fd.

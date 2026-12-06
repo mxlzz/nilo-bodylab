@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J03-native-adapter-implementation",
+  "current_task": "T01-J03-checkpoint-driver-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -436,7 +436,8 @@
     "T01-J03-reference-implementation",
     "T01-J03-reference-run",
     "T01-J03-reference-review",
-    "T01-J03-native-contract"
+    "T01-J03-native-contract",
+    "T01-J03-native-adapter-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -472,17 +473,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J03-native-adapter-implementation",
+    "task": "T01-J03-checkpoint-driver-implementation",
     "plan": "experiments/T01-J03/native-contract.md",
-    "deliverable": "Isolated native group-specific T latch/release, material anchor and paid history adapter",
-    "acceptance": "No shared source changes; explicit prospective physical/ledger validation, frozen protocol and parent guard; checkpoint/evaluator before native dispatch",
-    "on_acceptance": "strict checkpoint and driver implementation"
+    "deliverable": "Strict composed persistence and three-cut deterministic driver",
+    "acceptance": "Current partition, native vector, gate history/escrows, exact active force and malformed controls; no native dispatch before evaluator/guard",
+    "on_acceptance": "independent scalar evaluator and regression preflight"
   },
   "last_change": {
-    "task": "T01-J03-native-contract",
-    "parent_commit": "34dda458b112b35d96f037e4c2564ed53539c00c",
+    "task": "T01-J03-native-adapter-implementation",
+    "parent_commit": "45710d1b23f8c4173eea6ba062398d30e8d526fd",
     "log": "LOG.md",
-    "note": "C1 pass and exact reference replay, stored compressed stdout; native budget frozen"
+    "note": "Isolated fixture and explicit physical/ledger adapter written; no compile/native run"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -508,12 +509,11 @@
         },
         {
           "id": "B",
-          "task": "T01-J03-native-adapter-implementation",
+          "task": "T01-J03-checkpoint-driver-implementation",
           "status": "ready",
-          "base": "34dda458b112b35d96f037e4c2564ed53539c00c",
+          "base": "45710d1b23f8c4173eea6ba062398d30e8d526fd",
           "depends": [
-            "T01-J03-reference-review",
-            "T01-J03-native-contract"
+            "T01-J03-native-adapter-implementation"
           ],
           "writes": [
             "experiments/T01-J03",
@@ -2369,7 +2369,7 @@
     "evaluate_peak_kib": 45336
   },
   "t01_j03": {
-    "status": "accepted_scalar_feasibility_native_pending",
+    "status": "native_adapter_written_unverified",
     "protocol": "experiments/T01-J03/protocol.md",
     "cases": 22,
     "reference_cap_seconds": 10,

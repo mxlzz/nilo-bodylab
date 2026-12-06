@@ -323,3 +323,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J03 protocol](experiments/T01-J03/protocol.md): frozen distinct T ideal latch and scalar feasibility, 22 scenarios and replay; native implementation waits C1. T.01/GT open.
 
 [J03 reference review](evidence/T01-J03-reference-review.md): C1 scalar feasibility accepted, exact replay within caps. [Native contract](experiments/T01-J03/native-contract.md): isolated adapter and budget frozen; archive preflight, checkpoint/driver/evaluator before dispatch. T.01/GT remain open.
+
+[J03 adapter](evidence/T01-J03-adapter.md): isolated native implementation written, strict checkpoint/driver and separate evaluator pending; no native result.
