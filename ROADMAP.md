@@ -421,3 +421,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [Full native runner review](evidence/T01-K01-native-full-batch-review.md): all three variant C2/C3/C4/replay verdicts pass. Durable archives and mapped actual joint comparison remain before K01 and T.01 closure.
+
+
+[Full archive transfer](evidence/T01-K01-native-full-archive-transfer.md): 259 chunks stored; [offline verification](experiments/T01-K01-native/full-stored-verification.md) activated. Joint audit remains pending.

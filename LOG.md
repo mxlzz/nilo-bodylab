@@ -972,3 +972,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 bent-competitor archive copied 80/80 indexed chunks; stored SHA verification pending. Parent f2157191af80c2f5d1c8656289439b63bde79461.
+
+
+- 2026-12-06 K01 full archives 259/259 chunks copied, 15491520 gzip bytes, 240 raw files. Clean-checkout SHA, unchanged physical verdict and 20 mapped pair comparison activated (one offline <=3min job). No native rerun. Parent a1e611b731bc08b8a20464f2f4d779be5517b7f3.

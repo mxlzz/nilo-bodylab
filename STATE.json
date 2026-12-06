@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-full-archive-transfer",
+  "current_task": "T01-K01-native-full-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -513,7 +513,8 @@
     "T01-K01-native-sizing-archive-review",
     "T01-K01-native-cross-variant-comparator-source",
     "T01-K01-native-full-dispatch",
-    "T01-K01-native-full-batch-runner-review"
+    "T01-K01-native-full-batch-runner-review",
+    "T01-K01-native-full-archive-transfer"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -550,17 +551,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-full-archive-transfer",
-    "plan": "experiments/T01-K01-native/full-dispatch.md",
-    "deliverable": "Persist all indexed lossless archives from successful jobs, verify per-variant SHA and unchanged evaluator, then cross-variant actual comparison",
-    "acceptance": "259 exact chunks, 240 raw file hashes, same stored verdicts, mapped actual traces; no new native execution needed",
-    "on_acceptance": "Joint C2–C5 audit and T.01 decision"
+    "task": "T01-K01-native-full-stored-review",
+    "plan": "experiments/T01-K01-native/full-stored-verification.md",
+    "deliverable": "Verify clean-checkout archive hashes and exact unchanged physical verdicts, cross-variant actual comparison",
+    "acceptance": "259 chunks, 240 raw files, all 3 exact archived verdicts and 20 mapped pair comparisons, budget caps",
+    "on_acceptance": "Joint C2–C5/T.01 audit"
   },
   "last_change": {
-    "task": "T01-K01-native-full-archive-transfer",
-    "parent_commit": "f2157191af80c2f5d1c8656289439b63bde79461",
+    "task": "T01-K01-native-full-stored-review",
+    "parent_commit": "a1e611b731bc08b8a20464f2f4d779be5517b7f3",
     "log": "LOG.md",
-    "note": "Copied 80/80 bent archive chunks; readback pending"
+    "note": "All indexed chunks persisted; activated offline verification"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -571,9 +572,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-full-archive-transfer",
-          "status": "ready",
-          "base": "4335818dded07b267cb333cdac720060929b089f",
+          "task": "T01-K01-native-full-stored-review",
+          "status": "awaiting_ci",
+          "base": "a1e611b731bc08b8a20464f2f4d779be5517b7f3",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -592,7 +593,7 @@
             ".github/workflows/t01-k01a.yml",
             "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         },
         {
           "id": "B",
@@ -643,10 +644,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "Archive transfer only; no native jobs"
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "K01 full stored offline verification only"
       }
     }
   },
@@ -3042,7 +3043,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "full_native_runner_pass_archiving",
+    "status": "full_native_archives_transferred_verification_pending",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3142,7 +3143,7 @@
     }
   },
   "t01_k01_native_full": {
-    "status": "runner_pass_archive_pending",
+    "status": "archive_transfer_complete_readback_pending",
     "protocol": "experiments/T01-K01-native/full-dispatch.md",
     "variants": [
       "legacy",
