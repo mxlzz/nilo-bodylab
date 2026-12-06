@@ -19,13 +19,13 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 4 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
-          git -C checkout checkout --detach FETCH_HEAD
+          # R01: CI 47708090658/job 146267148330 exited 128 before evaluation: shallow file changed.
+          # Fetch all three frozen commits in one shallow transaction; preserve both diff guards.
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/verification-input" "467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45:refs/heads/frozen-reference" "4335818dded07b267cb333cdac720060929b089f:refs/heads/frozen-native"
+          git -C checkout checkout --detach refs/heads/verification-input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git 467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45
           git -C checkout cat-file -e '467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45^{commit}'
           git -C checkout diff --quiet 467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45 "$GITHUB_SHA" -- experiments/T01-K01 experiments/T01-K01-R01 experiments/T01-J03 experiments/T01-J04 experiments/T01-E01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/T01-F01 experiments/U3-C01 results/T01-J02 results/T01-J03 results/T01-K01-R01
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git 4335818dded07b267cb333cdac720060929b089f
           git -C checkout diff --quiet 4335818dded07b267cb333cdac720060929b089f "$GITHUB_SHA" -- experiments/T01-K01-native/bindings.py experiments/T01-K01-native/scene.py experiments/T01-K01-native/transactions.py experiments/T01-K01-native/driver.py experiments/T01-K01-native/checkpoint.py experiments/T01-K01-native/experiment_inputs.py experiments/T01-K01-native/run_full.py experiments/T01-K01-native/evaluate_full.py experiments/T01-K01-native/evaluate_persistence.py experiments/T01-K01-native/compare_variants.py experiments/T01-K01-native/pack_evidence.py experiments/T01-K01-native/verify_archive.py
           cd checkout
           python3 -VV
