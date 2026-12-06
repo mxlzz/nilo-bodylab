@@ -430,3 +430,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [T.01 joint audit](audits/T01.md): restricted consolidation accepted, T.02 full contract preregistration unblocked. GT remains open; unsupported combinations and product gaps explicitly retained.
+
+
+[T.02 full contract screen](evidence/T02-full-contract-screen.md) and [B01 protocol](experiments/T02-B01/protocol.md): 14 frozen rows, explicit capability adapter, reserved line morphology and reserve contrast; independent C1 reference before implementation. T.02/GT open.

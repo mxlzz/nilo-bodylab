@@ -984,3 +984,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 T.01 same-author joint audit accepted restricted common native runtime (K01 C1–C5, all required prior evidence/dispositions). Explicit unsupported operations, PC-domain and product gaps retained; GT open. A/B released; C ready for T.02 full contract preregistration. No new native execution. Parent f90cea7f90ca80bd2539f479b5dc1cd6f4226d12.
+
+
+- 2026-12-06 T.02 full contract screen and B01 preregistration: strict explicit graph/capability adapter to unchanged K01, 14 frozen rows incl new 4-member line competitor and matched E3 reserve, baseline/direct, fixed/ungrown/wear controls. Independent C1 feasibility before adapter, no native run. Parent 73e674a2c94c8a142cb27ce6c8803f2acd84ab21.

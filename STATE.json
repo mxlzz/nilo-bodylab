@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-full-contract-preregistration",
+  "current_task": "T02-B01-reference-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -517,7 +517,9 @@
     "T01-K01-native-full-archive-transfer",
     "T01-K01-native-full-stored-review",
     "T01-joint-validation",
-    "T.01"
+    "T.01",
+    "T02-full-contract-screen",
+    "T02-B01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -555,17 +557,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-full-contract-preregistration",
-    "plan": "evidence/T02-gap-analysis.md",
-    "deliverable": "Screen and preregister a restricted initial-description/capability contract with actual native dynamic transfer, independent controls and held-out forms",
-    "acceptance": "Explicit admissible/rejected descriptions and operations, lossless mapping to accepted K01 state/roles, frozen test factors/references/thresholds/resources; no implementation before protocol",
-    "on_acceptance": "T02 full contract implementation and validation"
+    "task": "T02-B01-reference-implementation",
+    "plan": "experiments/T02-B01/protocol.md",
+    "deliverable": "Independent scalar feasibility, literal description manifest and exact reference replay; freeze before constructor implementation",
+    "acceptance": "C1 reference gate: all 14 frozen rows feasible and predictions exact/reproducible, <=30s/256MiB, one <=3min free job",
+    "on_acceptance": "T02-B01 adapter implementation and native preflight"
   },
   "last_change": {
-    "task": "T01-joint-validation",
-    "parent_commit": "f90cea7f90ca80bd2539f479b5dc1cd6f4226d12",
+    "task": "T02-B01-preregistration",
+    "parent_commit": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
     "log": "LOG.md",
-    "note": "Restricted T.01 joint audit accepted; C released for T.02 preregistration"
+    "note": "T02 screen and B01 data contract/dynamic transfer preregistered; independent C1 gate next"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -576,18 +578,20 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-full-contract-preregistration",
+          "task": "T02-B01-reference-implementation",
           "status": "ready",
-          "base": "f90cea7f90ca80bd2539f479b5dc1cd6f4226d12",
+          "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
-            "T01-joint-validation"
+            "T01-joint-validation",
+            "T02-B01-preregistration"
           ],
           "writes": [
+            "experiments/T02-B01",
             "evidence/T02*",
-            "experiments/T02*",
-            "results/T02*"
+            "results/T02-B01",
+            ".github/workflows/t02-b01*"
           ],
           "cpu_job_cap_min": 0
         }
@@ -604,7 +608,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "T.02 screen/preregistration only"
+        "condition": "Reference source next; no dispatch yet"
       }
     }
   },
@@ -3171,5 +3175,17 @@
     "base": "f90cea7f90ca80bd2539f479b5dc1cd6f4226d12",
     "independent": false,
     "gt_open": true
+  },
+  "t02_b01": {
+    "status": "preregistered_reference_pending",
+    "protocol": "experiments/T02-B01/protocol.md",
+    "screen": "evidence/T02-full-contract-screen.md",
+    "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
+    "rows": 14,
+    "full": 10,
+    "prefix": 4,
+    "reference_cap_s": 30,
+    "reference_job_cap_min": 3,
+    "native_aggregate_cap_min": 24
   }
 }
