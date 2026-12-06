@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-transactions",
+  "current_task": "T01-K01-native-phase-driver",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -498,7 +498,8 @@
     "T01-K01a-preregistration",
     "T01-K01a-implementation",
     "T01-K01a-review",
-    "T01-K01-native-foundation-implementation"
+    "T01-K01-native-foundation-implementation",
+    "T01-K01-native-transactions"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -535,17 +536,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-transactions",
+    "task": "T01-K01-native-phase-driver",
     "plan": "experiments/T01-K01/protocol.md",
-    "deliverable": "Implement bounded native topology transaction layer on common scene: fracture/repair, paid growth and latch projection",
-    "acceptance": "Source review, data-bound references, preserve material anchors, momentum and energy, atomic candidate validation before mutation; no fixture dispatch or native run before full preflight",
-    "on_acceptance": "Implement phase driver, pulse/escrow, carrier exchange and strict persistence"
+    "deliverable": "Implement continuous prescribed phase driver, pulse/escrow and history/latch, carrier-only exchange and phase-specific wear; then strict persistence",
+    "acceptance": "Data-bound native scene, actual signed work and exchange ledgers, pre-reaction observation, unchanged phase schedule and admission rejection; source review before dispatch",
+    "on_acceptance": "Strict checkpoint and independent evaluator/preflight"
   },
   "last_change": {
-    "task": "T01-K01a-review-native-foundation",
-    "parent_commit": "776a0ebc11fbf037debc6d0ed6a8238eefe84e9b",
+    "task": "T01-K01-native-transactions",
+    "parent_commit": "42ebeab74668847c8f9e0cf58434d16dabbd9de6",
     "log": "LOG.md",
-    "note": "C1 exact archive accepted; typed binding and native scene foundation written, not executed"
+    "note": "Topology transaction source written; not executed"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -556,9 +557,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-transactions",
+          "task": "T01-K01-native-phase-driver",
           "status": "ready",
-          "base": "776a0ebc11fbf037debc6d0ed6a8238eefe84e9b",
+          "base": "42ebeab74668847c8f9e0cf58434d16dabbd9de6",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -3027,7 +3028,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "c1_accepted_native_foundation_written",
+    "status": "native_topology_transactions_written",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",

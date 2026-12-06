@@ -385,3 +385,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [K01a review](evidence/T01-K01a-review.md): exact durable reference accepted, C1 closed. [Native foundation](evidence/T01-K01-native-foundation.md): typed binding and initial common scene/observation/reaction code written, no native execution; transaction layer next. T.01/GT open.
+
+
+[K01 topology transactions](evidence/T01-K01-native-transactions.md): source implemented on common scene; native validation pending. Continuous phase driver and boundary/escrow next. T.01/GT open.

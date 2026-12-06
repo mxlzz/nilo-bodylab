@@ -927,3 +927,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01a CI47687055153/job146200848843 exact stored manifest/oracle and unchanged reference replay, 32/18/18 rows, .05s/18760KiB and5.71s/46612KiB; C1 accepted. Isolated data-bound initial Scene and bindings implemented, no native run. Next transaction layer. Parent 776a0ebc11fbf037debc6d0ed6a8238eefe84e9b.
+
+
+- 2026-12-06 K01 data-bound fracture/repair, growth and latch candidate transactions written with conservative native/ledger guards. Static code only, no native observation. Next continuous driver and strict persistence. Parent 42ebeab74668847c8f9e0cf58434d16dabbd9de6.
