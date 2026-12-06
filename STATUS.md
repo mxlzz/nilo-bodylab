@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. A J04 and B J05-R02 independent native workflows activated with separate source/archive/compile preflight before treatment; review pending. Original J05 coverage negative preserved. C waits T.01. No new native result yet.
+Stage VI / GT open. J04 original setup exit128, no native observations; J04-R02 infrastructure-only retry activated. J05-R02 eight exact replay pairs, C2 and evaluator RAM failed; complete archive copied, verification pending. J05-R03 phase-correct offline reanalysis preregistered, implementation next. C waits T.01.

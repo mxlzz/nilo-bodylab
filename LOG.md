@@ -900,3 +900,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J04 continuation driver and independent physical/ledger evaluator written, two fresh cuts and 15 malformed controls; both native drivers complete, full preflight/dispatch next. No native execution. Parent e9dd26f0dc1044f2c54976f709ed3b1e4bc11fc3.
 
 - 2026-12-06 J04 and J05-R02 separate frozen native workflows activated, individual full source/archive/compile guards precede treatment, 7 free runner-min each, original process caps. No result yet. Parent 898b08cf3d5b5dda0020936efac13354f8f4d4e0.
+
+- 2026-12-06 J04 CI47669066476 exit128 shallow metadata before treatment; J05-R02 CI47669066530 exact 8+8 native replay, C1/C3/C4/C5 true, C2 false and evaluator347964KiB exceeds256MiB. Copied 47540787 bytes compressed in 39 files, hash verification pending. J04-R02 single-fetch retry activated; J05-R03 preregistered offline phase/streaming correction. Parent 2212c80258553b189792813006ba88673cd6953c.

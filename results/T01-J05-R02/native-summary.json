@@ -1,0 +1,155 @@
+{
+  "run": 47669066530,
+  "job": 146143690142,
+  "head": "2212c80258553b189792813006ba88673cd6953c",
+  "raw_sha256": "2c6d37a996707eebfd8be0759d4936c9c3d2e05d4300fc7b8869aeb03c7f6949",
+  "replay_sha256": "2c6d37a996707eebfd8be0759d4936c9c3d2e05d4300fc7b8869aeb03c7f6949",
+  "bytes": 47540787,
+  "rows": 8,
+  "chunks": 383,
+  "chars": 3131936,
+  "files": [
+    "results/T01-J05-R02/raw-00.gz.b64",
+    "results/T01-J05-R02/raw-01.gz.b64",
+    "results/T01-J05-R02/raw-02.gz.b64",
+    "results/T01-J05-R02/raw-03.gz.b64",
+    "results/T01-J05-R02/raw-04.gz.b64",
+    "results/T01-J05-R02/raw-05.gz.b64",
+    "results/T01-J05-R02/raw-06.gz.b64",
+    "results/T01-J05-R02/raw-07.gz.b64",
+    "results/T01-J05-R02/raw-08.gz.b64",
+    "results/T01-J05-R02/raw-09.gz.b64",
+    "results/T01-J05-R02/raw-10.gz.b64",
+    "results/T01-J05-R02/raw-11.gz.b64",
+    "results/T01-J05-R02/raw-12.gz.b64",
+    "results/T01-J05-R02/raw-13.gz.b64",
+    "results/T01-J05-R02/raw-14.gz.b64",
+    "results/T01-J05-R02/raw-15.gz.b64",
+    "results/T01-J05-R02/raw-16.gz.b64",
+    "results/T01-J05-R02/raw-17.gz.b64",
+    "results/T01-J05-R02/raw-18.gz.b64",
+    "results/T01-J05-R02/raw-19.gz.b64",
+    "results/T01-J05-R02/raw-20.gz.b64",
+    "results/T01-J05-R02/raw-21.gz.b64",
+    "results/T01-J05-R02/raw-22.gz.b64",
+    "results/T01-J05-R02/raw-23.gz.b64",
+    "results/T01-J05-R02/raw-24.gz.b64",
+    "results/T01-J05-R02/raw-25.gz.b64",
+    "results/T01-J05-R02/raw-26.gz.b64",
+    "results/T01-J05-R02/raw-27.gz.b64",
+    "results/T01-J05-R02/raw-28.gz.b64",
+    "results/T01-J05-R02/raw-29.gz.b64",
+    "results/T01-J05-R02/raw-30.gz.b64",
+    "results/T01-J05-R02/raw-31.gz.b64",
+    "results/T01-J05-R02/raw-32.gz.b64",
+    "results/T01-J05-R02/raw-33.gz.b64",
+    "results/T01-J05-R02/raw-34.gz.b64",
+    "results/T01-J05-R02/raw-35.gz.b64",
+    "results/T01-J05-R02/raw-36.gz.b64",
+    "results/T01-J05-R02/raw-37.gz.b64",
+    "results/T01-J05-R02/raw-38.gz.b64"
+  ],
+  "raw_seconds": 31.43,
+  "replay_seconds": 31.36,
+  "raw_peak_kib": 134940,
+  "replay_peak_kib": 144688,
+  "evaluator_seconds": 11.13,
+  "evaluator_peak_kib": 347964,
+  "verdict": {
+    "coverage": {
+      "after": {
+        "absent": 6,
+        "ambiguous": 0,
+        "in-range": 46,
+        "overrange": 40
+      },
+      "after_latch": {
+        "absent": 6,
+        "ambiguous": 0,
+        "in-range": 6,
+        "overrange": 0
+      },
+      "before": {
+        "absent": 0,
+        "ambiguous": 0,
+        "in-range": 32,
+        "overrange": 0
+      }
+    },
+    "criteria": {
+      "C1": true,
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "C5": true
+    },
+    "pass_all": false,
+    "rows": [
+      {
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "dt": 0.001,
+        "enabled": false,
+        "id": "grown-plus"
+      },
+      {
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "dt": 0.001,
+        "enabled": true,
+        "id": "grown-plus"
+      },
+      {
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "dt": 0.001,
+        "enabled": false,
+        "id": "ungrown-plus"
+      },
+      {
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "dt": 0.001,
+        "enabled": true,
+        "id": "ungrown-plus"
+      },
+      {
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "dt": 0.0005,
+        "enabled": false,
+        "id": "grown-plus"
+      },
+      {
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "dt": 0.0005,
+        "enabled": true,
+        "id": "grown-plus"
+      },
+      {
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "dt": 0.0005,
+        "enabled": false,
+        "id": "ungrown-plus"
+      },
+      {
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "dt": 0.0005,
+        "enabled": true,
+        "id": "ungrown-plus"
+      }
+    ]
+  },
+  "operational_pass": false
+}

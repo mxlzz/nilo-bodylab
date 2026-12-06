@@ -1,0 +1,107 @@
+﻿2026-12-06T15:47:38.1354798Z Current runner version: '2.338.2'
+2026-12-06T15:47:38.1423611Z ##[group]Runner Image Provisioner
+2026-12-06T15:47:38.1425205Z Hosted Compute Agent
+2026-12-06T15:47:38.1426337Z Version: 20261111.635
+2026-12-06T15:47:38.1427378Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-06T15:47:38.1428674Z Build Date: 2026-11-11T01:49:01Z
+2026-12-06T15:47:38.1429861Z Worker ID: {00943191-d11f-4ff8-96f2-c51ef482e4d3}
+2026-12-06T15:47:38.1431049Z Region: eastus2
+2026-12-06T15:47:38.1432084Z Cloud: Azure
+2026-12-06T15:47:38.1432986Z ##[endgroup]
+2026-12-06T15:47:38.1436093Z ##[group]Operating System
+2026-12-06T15:47:38.1437176Z Ubuntu
+2026-12-06T15:47:38.1438133Z 24.04.5
+2026-12-06T15:47:38.1439107Z LTS
+2026-12-06T15:47:38.1440089Z ##[endgroup]
+2026-12-06T15:47:38.1441069Z ##[group]Runner Image
+2026-12-06T15:47:38.1442035Z Image: ubuntu-24.04
+2026-12-06T15:47:38.1443031Z Version: 20261129.29.1
+2026-12-06T15:47:38.1445422Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-06T15:47:38.1448669Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-06T15:47:38.1450435Z ##[endgroup]
+2026-12-06T15:47:38.1452206Z ##[group]GITHUB_TOKEN Permissions
+2026-12-06T15:47:38.1455244Z Metadata: read
+2026-12-06T15:47:38.1456309Z ##[endgroup]
+2026-12-06T15:47:38.1459348Z Secret source: Actions
+2026-12-06T15:47:38.1460946Z Cache mode: write
+2026-12-06T15:47:38.1462616Z Prepare workflow directory
+2026-12-06T15:47:38.2025507Z Prepare all required actions
+2026-12-06T15:47:38.2141149Z Complete job name: contrast
+2026-12-06T15:47:38.3552007Z ##[group]Run set -euo pipefail
+2026-12-06T15:47:38.3553030Z [36;1mset -euo pipefail[0m
+2026-12-06T15:47:38.3553690Z [36;1mpython3 --version[0m
+2026-12-06T15:47:38.3554834Z [36;1mpython3 -c 'import sys; assert sys.version_info[:2]==(3,12)'[0m
+2026-12-06T15:47:38.3555764Z [36;1muname -sm[0m
+2026-12-06T15:47:38.3556495Z [36;1mgit init checkout[0m
+2026-12-06T15:47:38.3557925Z [36;1mgit -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"[0m
+2026-12-06T15:47:38.3559474Z [36;1mgit -C checkout checkout --detach FETCH_HEAD[0m
+2026-12-06T15:47:38.3560676Z [36;1mtest "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"[0m
+2026-12-06T15:47:38.3563610Z [36;1mgit -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git 898b08cf3d5b5dda0020936efac13354f8f4d4e0[0m
+2026-12-06T15:47:38.3567448Z [36;1mgit -C checkout diff --exit-code 898b08cf3d5b5dda0020936efac13354f8f4d4e0 "$GITHUB_SHA" -- experiments results[0m
+2026-12-06T15:47:38.3569520Z [36;1mgit -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git bc07e6e963c3400f881bdef0e361fbf1217bc1ff[0m
+2026-12-06T15:47:38.3573135Z [36;1mgit -C checkout diff --exit-code bc07e6e963c3400f881bdef0e361fbf1217bc1ff "$GITHUB_SHA" -- experiments/T01-J03 experiments/T01-J03a experiments/T01-J02 experiments/T01-J01 experiments/T01-E01 experiments/T01-D01 experiments/T01-C01 experiments/T01-D03 experiments/T01-F01 experiments/D01-A01 experiments/G07-A01 experiments/V01-A01a experiments/D09-A01 experiments/U3-C01 results/T01-J03 results/T01-J04-R01 results/T01-J05-R01[0m
+2026-12-06T15:47:38.3576632Z [36;1mcd checkout/experiments/U3-C01[0m
+2026-12-06T15:47:38.3577648Z [36;1msha256sum run.py controller.py evaluate.py config.json requirements.txt protocol.md[0m
+2026-12-06T15:47:38.3578810Z [36;1mpython3 -m venv "$RUNNER_TEMP/bodylab-venv"[0m
+2026-12-06T15:47:38.3579629Z [36;1mPY="$RUNNER_TEMP/bodylab-venv/bin/python"[0m
+2026-12-06T15:47:38.3580914Z [36;1m"$PY" -m pip download --no-deps --require-hashes --only-binary=:all: --retries 1 --timeout 15 --dest wheelhouse -r requirements.txt[0m
+2026-12-06T15:47:38.3582176Z [36;1msha256sum wheelhouse/*.whl[0m
+2026-12-06T15:47:38.3582824Z [36;1m"$PY" - <<'PY'[0m
+2026-12-06T15:47:38.3583480Z [36;1mimport zipfile, pathlib, email, json[0m
+2026-12-06T15:47:38.3584596Z [36;1mfiles=list(pathlib.Path("wheelhouse").glob("*.whl"))[0m
+2026-12-06T15:47:38.3585761Z [36;1massert len(files)==2[0m
+2026-12-06T15:47:38.3586557Z [36;1mexpected={"mujoco-core":"4.0.1","numpy":"2.3.5"}[0m
+2026-12-06T15:47:38.3587316Z [36;1mfor f in files:[0m
+2026-12-06T15:47:38.3588049Z [36;1m    assert "cp312-cp312" in f.name and "x86_64" in f.name[0m
+2026-12-06T15:47:38.3588911Z [36;1m    with zipfile.ZipFile(f) as z:[0m
+2026-12-06T15:47:38.3589604Z [36;1m        paths=z.namelist()[0m
+2026-12-06T15:47:38.3591024Z [36;1m        assert all(not pathlib.PurePosixPath(p).is_absolute() and ".." not in pathlib.PurePosixPath(p).parts and "\\" not in p and not p.lower().endswith(".pth") for p in paths)[0m
+2026-12-06T15:47:38.3592608Z [36;1m        assert sum(i.file_size for i in z.infolist())<300_000_000[0m
+2026-12-06T15:47:38.3593628Z [36;1m        md=[p for p in paths if p.endswith(".dist-info/METADATA")][0m
+2026-12-06T15:47:38.3594816Z [36;1m        assert len(md)==1[0m
+2026-12-06T15:47:38.3595572Z [36;1m        msg=email.message_from_bytes(z.read(md[0]))[0m
+2026-12-06T15:47:38.3596600Z [36;1m        name=msg["Name"].lower().replace("_","-")[0m
+2026-12-06T15:47:38.3597498Z [36;1m        assert expected.pop(name)==msg["Version"][0m
+2026-12-06T15:47:38.3675482Z [36;1m        deps=msg.get_all("Requires-Dist") or [][0m
+2026-12-06T15:47:38.3676993Z [36;1m        base=[d for d in deps if "extra ==" not in d and "extra==" not in d][0m
+2026-12-06T15:47:38.3678555Z [36;1m        assert base==(["numpy"] if name=="mujoco-core" else [])[0m
+2026-12-06T15:47:38.3681101Z [36;1m        notices=[p for p in paths if not p.endswith("/") and any(k in p.lower() for k in ("license","notice","copying"))][0m
+2026-12-06T15:47:38.3682572Z [36;1m        assert notices[0m
+2026-12-06T15:47:38.3683254Z [36;1m        assert any(z.getinfo(p).file_size>0 for p in notices)[0m
+2026-12-06T15:47:38.3685589Z [36;1m        print("WHEEL_METADATA="+json.dumps(dict(name=name,version=msg["Version"],requires_python=msg["Requires-Python"],base_dependencies=base,license_expression=msg["License-Expression"],license_files=msg.get_all("License-File"),notices=notices),sort_keys=True))[0m
+2026-12-06T15:47:38.3687473Z [36;1massert not expected[0m
+2026-12-06T15:47:38.3687966Z [36;1mPY[0m
+2026-12-06T15:47:38.3688784Z [36;1m"$PY" -m pip install --no-index --no-deps --require-hashes --find-links wheelhouse -r requirements.txt[0m
+2026-12-06T15:47:38.3689717Z [36;1m"$PY" -m pip check[0m
+2026-12-06T15:47:38.4275624Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-06T15:47:38.4276692Z env:
+2026-12-06T15:47:38.4277161Z   OPENBLAS_NUM_THREADS: 1
+2026-12-06T15:47:38.4277675Z   OMP_NUM_THREADS: 1
+2026-12-06T15:47:38.4278130Z   MKL_NUM_THREADS: 1
+2026-12-06T15:47:38.4278611Z   PIP_DISABLE_PIP_VERSION_CHECK: 1
+2026-12-06T15:47:38.4279137Z   PIP_NO_INPUT: 1
+2026-12-06T15:47:38.4279573Z ##[endgroup]
+2026-12-06T15:47:38.4485163Z Python 3.12.3
+2026-12-06T15:47:38.4650035Z Linux x86_64
+2026-12-06T15:47:38.4915494Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-06T15:47:38.4916817Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-06T15:47:38.4917988Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-06T15:47:38.4918913Z hint: call:
+2026-12-06T15:47:38.4919337Z hint:
+2026-12-06T15:47:38.4919868Z hint: 	git config --global init.defaultBranch <name>
+2026-12-06T15:47:38.4920529Z hint:
+2026-12-06T15:47:38.4921138Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-06T15:47:38.4922148Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-06T15:47:38.4922947Z hint:
+2026-12-06T15:47:38.4923384Z hint: 	git branch -m <name>
+2026-12-06T15:47:38.4923895Z hint:
+2026-12-06T15:47:38.4924828Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-06T15:47:38.4936793Z Initialized empty Git repository in /home/runner/work/nilo-bodylab/nilo-bodylab/checkout/.git/
+2026-12-06T15:47:40.2002600Z From https://github.com/mxlzz/nilo-bodylab
+2026-12-06T15:47:40.4013413Z  * branch            2212c80258553b189792813006ba88673cd6953c -> FETCH_HEAD
+2026-12-06T15:47:40.4015732Z HEAD is now at 2212c80 Activate parallel guarded native viability and sensing contrasts
+2026-12-06T15:47:42.1496349Z From https://github.com/mxlzz/nilo-bodylab
+2026-12-06T15:47:42.1497299Z  * branch            898b08cf3d5b5dda0020936efac13354f8f4d4e0 -> FETCH_HEAD
+2026-12-06T15:47:42.5026395Z fatal: shallow file has changed since we read it
+2026-12-06T15:47:43.4758215Z ##[error]Process completed with exit code 128.
+2026-12-06T15:47:43.4928422Z Cleaning up orphan processes

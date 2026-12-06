@@ -27,3 +27,5 @@ Disposition: static gap analysis complete, C provisional acceptance preserved; w
 2026-12-06 J05-R01 offline ray/continuation sizing accepted, J04-R01 stored archive verified. Separate J04 terminal viability and J05 positive passive sensing native protocols preregistered; no native treatment yet. T.01 remains open.
 
 2026-12-06 J04 scalar continuation reference pass; J05 original pre-growth negative coverage infeasible, revised J05-R02 scope frozen. Native evidence pending; T.01 open.
+
+2026-12-06 original J04 infrastructure failure, J05-R02 C2 and RAM failure; no native acceptance. R02/R03 successor checks pending. T.01 remains open.

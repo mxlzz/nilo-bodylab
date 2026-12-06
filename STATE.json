@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-J05-R02-native-review",
+  "current_task": "T01-J05-R03-offline-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -470,7 +470,11 @@
     "T01-J05-R02-preregistration",
     "T01-J05-R02-driver-evaluator-implementation",
     "T01-J04-driver-evaluator-implementation",
-    "T01-J04-J05-R02-native-ci-trigger"
+    "T01-J04-J05-R02-native-ci-trigger",
+    "T01-J04-original-native-review",
+    "T01-J05-R02-original-native-review",
+    "T01-J04-R02-preregistration",
+    "T01-J05-R03-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -506,17 +510,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-J05-R02-native-review",
-    "plan": "experiments/T01-J04/protocol.md and experiments/T01-J05-R02/protocol.md",
-    "deliverable": "Review both independent CI logs and scientific/operational verdicts, preserve complete or partial evidence, verify archive integrity before joint audit",
-    "acceptance": "C1–C6 both or explicit disposition; no joint acceptance from incomplete runs",
-    "on_acceptance": "Joint T.01 audit and capability contract"
+    "task": "T01-J05-R03-offline-implementation",
+    "plan": "experiments/T01-J05-R03/protocol.md",
+    "deliverable": "Strict copied archive verifier and phase-correct streaming reanalysis, plus J04-R02 retry review",
+    "acceptance": "Original numerical criteria unchanged; exact archived data and original failures preserved",
+    "on_acceptance": "Joint audit after both native dispositions"
   },
   "last_change": {
-    "task": "T01-J04-J05-R02-native-ci-trigger",
-    "parent_commit": "898b08cf3d5b5dda0020936efac13354f8f4d4e0",
+    "task": "T01-J04-J05-R02-original-review",
+    "parent_commit": "2212c80258553b189792813006ba88673cd6953c",
     "log": "LOG.md",
-    "note": "Independent jobs with guarded preflight activated; no result yet"
+    "note": "J04 setup failure, J05 complete exact replay but C2/RAM failure; archive copied; distinct successors"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -527,7 +531,7 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-native-review",
+          "task": "T01-J04-R02-review",
           "status": "awaiting_ci",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
@@ -539,14 +543,16 @@
             "experiments/T01-J04",
             "evidence/T01-J04*",
             ".github/workflows/t01-j04-native.yml",
-            "results/T01-J04"
+            "results/T01-J04",
+            "experiments/T01-J04-R02",
+            ".github/workflows/t01-j04-r02-native.yml"
           ],
           "cpu_job_cap_min": 7
         },
         {
           "id": "B",
-          "task": "T01-J05-R02-native-review",
-          "status": "awaiting_ci",
+          "task": "T01-J05-R03-offline-implementation",
+          "status": "ready",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
             "T01-J05-R01-review",
@@ -559,9 +565,12 @@
             "results/T01-J05",
             "experiments/T01-J05-R02",
             "evidence/T01-J05-R02*",
-            "results/T01-J05-R02"
+            "results/T01-J05-R02",
+            "experiments/T01-J05-R03",
+            "results/T01-J05-R03",
+            ".github/workflows/t01-j05-r03.yml"
           ],
-          "cpu_job_cap_min": 7
+          "cpu_job_cap_min": 3
         },
         {
           "id": "C",
@@ -589,10 +598,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 16,
+        "aggregate_job_cap_min": 10,
         "simultaneous_jobs_max": 2,
-        "active_jobs": 2,
-        "condition": "Two 7min isolated native jobs, prior shared offline job completed ~6s compute; original per-process caps unchanged, no paid resources"
+        "active_jobs": 1,
+        "condition": "Successor batch J04-R02 <=7min and J05-R03 offline <=3min; original costs/failures retained"
       }
     }
   },
@@ -2654,13 +2663,16 @@
     "archive_verified": true
   },
   "t01_j04": {
-    "status": "awaiting_native_ci",
+    "status": "original_infrastructure_failure",
     "protocol": "experiments/T01-J04/protocol.md",
     "job_cap_min": 8,
     "cases": 6,
     "reference_run": 47668474067,
     "reference_job": 146141793676,
-    "reference_sha": "fedecac05fa4c241b4f80625b555e5f415d689d42ca0442a045936632103676e"
+    "reference_sha": "fedecac05fa4c241b4f80625b555e5f415d689d42ca0442a045936632103676e",
+    "run": 47669066476,
+    "job": 146143689983,
+    "head": "2212c80258553b189792813006ba88673cd6953c"
   },
   "t01_j05": {
     "status": "original_coverage_rejected",
@@ -2718,9 +2730,173 @@
     }
   },
   "t01_j05_r02": {
-    "status": "awaiting_native_ci",
+    "status": "original_c2_and_ram_failed_archive_pending",
     "protocol": "experiments/T01-J05-R02/protocol.md",
     "cases": 8,
-    "job_cap_min": 8
+    "job_cap_min": 8,
+    "run": 47669066530,
+    "job": 146143690142,
+    "head": "2212c80258553b189792813006ba88673cd6953c",
+    "raw_sha256": "2c6d37a996707eebfd8be0759d4936c9c3d2e05d4300fc7b8869aeb03c7f6949",
+    "replay_sha256": "2c6d37a996707eebfd8be0759d4936c9c3d2e05d4300fc7b8869aeb03c7f6949",
+    "bytes": 47540787,
+    "rows": 8,
+    "chunks": 383,
+    "chars": 3131936,
+    "files": [
+      "results/T01-J05-R02/raw-00.gz.b64",
+      "results/T01-J05-R02/raw-01.gz.b64",
+      "results/T01-J05-R02/raw-02.gz.b64",
+      "results/T01-J05-R02/raw-03.gz.b64",
+      "results/T01-J05-R02/raw-04.gz.b64",
+      "results/T01-J05-R02/raw-05.gz.b64",
+      "results/T01-J05-R02/raw-06.gz.b64",
+      "results/T01-J05-R02/raw-07.gz.b64",
+      "results/T01-J05-R02/raw-08.gz.b64",
+      "results/T01-J05-R02/raw-09.gz.b64",
+      "results/T01-J05-R02/raw-10.gz.b64",
+      "results/T01-J05-R02/raw-11.gz.b64",
+      "results/T01-J05-R02/raw-12.gz.b64",
+      "results/T01-J05-R02/raw-13.gz.b64",
+      "results/T01-J05-R02/raw-14.gz.b64",
+      "results/T01-J05-R02/raw-15.gz.b64",
+      "results/T01-J05-R02/raw-16.gz.b64",
+      "results/T01-J05-R02/raw-17.gz.b64",
+      "results/T01-J05-R02/raw-18.gz.b64",
+      "results/T01-J05-R02/raw-19.gz.b64",
+      "results/T01-J05-R02/raw-20.gz.b64",
+      "results/T01-J05-R02/raw-21.gz.b64",
+      "results/T01-J05-R02/raw-22.gz.b64",
+      "results/T01-J05-R02/raw-23.gz.b64",
+      "results/T01-J05-R02/raw-24.gz.b64",
+      "results/T01-J05-R02/raw-25.gz.b64",
+      "results/T01-J05-R02/raw-26.gz.b64",
+      "results/T01-J05-R02/raw-27.gz.b64",
+      "results/T01-J05-R02/raw-28.gz.b64",
+      "results/T01-J05-R02/raw-29.gz.b64",
+      "results/T01-J05-R02/raw-30.gz.b64",
+      "results/T01-J05-R02/raw-31.gz.b64",
+      "results/T01-J05-R02/raw-32.gz.b64",
+      "results/T01-J05-R02/raw-33.gz.b64",
+      "results/T01-J05-R02/raw-34.gz.b64",
+      "results/T01-J05-R02/raw-35.gz.b64",
+      "results/T01-J05-R02/raw-36.gz.b64",
+      "results/T01-J05-R02/raw-37.gz.b64",
+      "results/T01-J05-R02/raw-38.gz.b64"
+    ],
+    "raw_seconds": 31.43,
+    "replay_seconds": 31.36,
+    "raw_peak_kib": 134940,
+    "replay_peak_kib": 144688,
+    "evaluator_seconds": 11.13,
+    "evaluator_peak_kib": 347964,
+    "verdict": {
+      "coverage": {
+        "after": {
+          "absent": 6,
+          "ambiguous": 0,
+          "in-range": 46,
+          "overrange": 40
+        },
+        "after_latch": {
+          "absent": 6,
+          "ambiguous": 0,
+          "in-range": 6,
+          "overrange": 0
+        },
+        "before": {
+          "absent": 0,
+          "ambiguous": 0,
+          "in-range": 32,
+          "overrange": 0
+        }
+      },
+      "criteria": {
+        "C1": true,
+        "C2": false,
+        "C3": true,
+        "C4": true,
+        "C5": true
+      },
+      "pass_all": false,
+      "rows": [
+        {
+          "C2": false,
+          "C3": true,
+          "C4": true,
+          "dt": 0.001,
+          "enabled": false,
+          "id": "grown-plus"
+        },
+        {
+          "C2": false,
+          "C3": true,
+          "C4": true,
+          "dt": 0.001,
+          "enabled": true,
+          "id": "grown-plus"
+        },
+        {
+          "C2": false,
+          "C3": true,
+          "C4": true,
+          "dt": 0.001,
+          "enabled": false,
+          "id": "ungrown-plus"
+        },
+        {
+          "C2": false,
+          "C3": true,
+          "C4": true,
+          "dt": 0.001,
+          "enabled": true,
+          "id": "ungrown-plus"
+        },
+        {
+          "C2": false,
+          "C3": true,
+          "C4": true,
+          "dt": 0.0005,
+          "enabled": false,
+          "id": "grown-plus"
+        },
+        {
+          "C2": false,
+          "C3": true,
+          "C4": true,
+          "dt": 0.0005,
+          "enabled": true,
+          "id": "grown-plus"
+        },
+        {
+          "C2": false,
+          "C3": true,
+          "C4": true,
+          "dt": 0.0005,
+          "enabled": false,
+          "id": "ungrown-plus"
+        },
+        {
+          "C2": false,
+          "C3": true,
+          "C4": true,
+          "dt": 0.0005,
+          "enabled": true,
+          "id": "ungrown-plus"
+        }
+      ]
+    },
+    "operational_pass": false,
+    "archive_verified": false
+  },
+  "t01_j04_r02": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-J04-R02/protocol.md",
+    "job_cap_min": 7
+  },
+  "t01_j05_r03": {
+    "status": "preregistered",
+    "protocol": "experiments/T01-J05-R03/protocol.md",
+    "job_cap_min": 3
   }
 }

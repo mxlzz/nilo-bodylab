@@ -1,0 +1,96 @@
+{
+  "coverage": {
+    "after": {
+      "absent": 6,
+      "ambiguous": 0,
+      "in-range": 46,
+      "overrange": 40
+    },
+    "after_latch": {
+      "absent": 6,
+      "ambiguous": 0,
+      "in-range": 6,
+      "overrange": 0
+    },
+    "before": {
+      "absent": 0,
+      "ambiguous": 0,
+      "in-range": 32,
+      "overrange": 0
+    }
+  },
+  "criteria": {
+    "C1": true,
+    "C2": false,
+    "C3": true,
+    "C4": true,
+    "C5": true
+  },
+  "pass_all": false,
+  "rows": [
+    {
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "dt": 0.001,
+      "enabled": false,
+      "id": "grown-plus"
+    },
+    {
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "dt": 0.001,
+      "enabled": true,
+      "id": "grown-plus"
+    },
+    {
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "dt": 0.001,
+      "enabled": false,
+      "id": "ungrown-plus"
+    },
+    {
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "dt": 0.001,
+      "enabled": true,
+      "id": "ungrown-plus"
+    },
+    {
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "dt": 0.0005,
+      "enabled": false,
+      "id": "grown-plus"
+    },
+    {
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "dt": 0.0005,
+      "enabled": true,
+      "id": "grown-plus"
+    },
+    {
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "dt": 0.0005,
+      "enabled": false,
+      "id": "ungrown-plus"
+    },
+    {
+      "C2": false,
+      "C3": true,
+      "C4": true,
+      "dt": 0.0005,
+      "enabled": true,
+      "id": "ungrown-plus"
+    }
+  ]
+}
