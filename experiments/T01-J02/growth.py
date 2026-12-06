@@ -29,27 +29,32 @@ def near(a,b,tol=1e-12):
 
 class Scene(Elastic):
     def _build(self,recipe,t):
-        # Frozen parent constructs the native scene and explicit spring rest length.
-        m,d=super()._build(recipe,t)
-        if self.fracture is not None:
-            part=partition(recipe)
-            if part.get("AP")!="A" or part.get("AC")!="A" or part.get("S")!=self.skey:
-                raise ValueError("invalid anchor partition")
-            g=next(g for g in recipe if g["key"]=="A")
-            ps={n:np.asarray(p,dtype=float) for n,p in g["members"]}
-            C=np.mean(list(ps.values()),axis=0)
-            material=(ps["AP"]+ps["AC"])/2
-            k=mj.mj_name2id(m,mj.mjtObj.mjOBJ_SITE,"core_site")
-            if k<0:raise ValueError("core site missing")
-            off=material-C
-            # Body axes are world-aligned at each reviewed axial rebuild.
-            if abs(off[0])>1e-12:raise ValueError("nonaxial anchor")
-            m.site_pos[k]=[*off,0.]
-            mj.mj_forward(m,d)
-            a,b=anchor_sites(m,d)
-            if not near(a,[*material,0.]):raise ValueError("anchor placement")
-            if m.ntendon and not near(float(d.ten_length[0]),math.dist(a,b)):
-                raise ValueError("native tendon length")
+        if self.fracture is None or partition(recipe).get("R")!="A":return super()._build(recipe,t)
+        # Frozen E01 planar builder; material site declared at compilation.
+        bs=[]
+        for i,g in enumerate(recipe):
+            C=np.mean([p for _,p in g["members"]],axis=0)
+            geoms=''.join(f'<geom name="{a}" type="sphere" size=".25" mass="1" pos="{p[0]-C[0]} {p[1]-C[1]} 0" margin="1e-8"/>' for a,p in g["members"])
+            site=''
+            if g["key"]=="A":
+                ps={n:np.asarray(p,dtype=float) for n,p in g["members"]}
+                material=(ps["AP"]+ps["AC"])/2;off=material-C
+                if abs(off[0])>1e-12:raise ValueError("nonaxial anchor")
+                site=f'<site name="core_site" pos="{off[0]} {off[1]} 0" size=".01"/>'
+            elif g["key"]==self.skey:site='<site name="sat_site" size=".01"/>'
+            bs.append(f'<body name="group{i}" pos="{C[0]} {C[1]} 0"><joint type="slide" axis="1 0 0"/><joint type="slide" axis="0 1 0"/><joint type="hinge" axis="0 0 1"/>{geoms}{site}</body>')
+        tendon=f'<tendon><spatial name="link" stiffness="4" springlength="{self.f["rest"]}" damping="0"><site site="core_site"/><site site="sat_site"/></spatial></tendon>' if self.f["connected"] else ''
+        xml='<mujoco><compiler inertiafromgeom="true"/><option gravity="0 0 0" timestep=".001" integrator="Euler"/><worldbody>'+''.join(bs)+'</worldbody>'+tendon+'</mujoco>'
+        m=mj.MjModel.from_xml_string(xml);d=mj.MjData(m)
+        d.qvel[:]=np.array([g["velocity"] for g in recipe]).ravel();d.time=t
+        m.opt.timestep=self.dt;m.geom_margin[:]=0.;m.geom_gap[:]=1e-8;m.geom_condim[:]=1;m.geom_friction[:]=0.;m.geom_solref[:]=[.02,1];m.geom_solimp[:]=[.9,.95,.001,.5,2]
+        mj.mj_forward(m,d)
+        a,b=anchor_sites(m,d)
+        core=next(g for g in recipe if g["key"]=="A")
+        ps={n:np.asarray(p,dtype=float) for n,p in core["members"]}
+        material=(ps["AP"]+ps["AC"])/2
+        if not near(a,[*material,0.]):raise ValueError("anchor placement")
+        if m.ntendon and not near(float(d.ten_length[0]),math.dist(a,b)):raise ValueError("native tendon length")
         return m,d
 
     def mechanics(self):

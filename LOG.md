@@ -854,3 +854,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J02 independent scalar evaluator implemented, full round vectors retained; original thresholds and checkpoint/contrast predicates, no execution. Frozen regression/CI harness next. Parent 4737b22eea15eb3cf2a6f2bb61c76be162d95dba.
 
 - 2026-12-06 J02 regression and dependent native contrast CI dispatched: frozen C/D/E/F/J, exact scalar archive preflight, two native invocations and separate evaluator under original 16 runner-min total. Review required, no native result. Parent 7e9a2ece495d1414718e6a58cd79b57416d0e760.
+
+- 2026-12-06 J02 CI47637544941 regression146044094542 passed frozen C/D/E/F/J, J01 8/8 exact archived SHA; contrast146045445002 exit1 at first candidate anchor placement, .55s/66588KiB, zero rows. R02 explicit compiled site and unchanged contrast dispatched with frozen regression reuse; no native acceptance. Parent b99682fee39235994589d285ac06a43a65ab589f.

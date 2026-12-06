@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-native-run",
+  "current_task": "T01-J02-R02-run",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -416,7 +416,11 @@
     "T01-J02-growth-transaction-implementation",
     "T01-J02-checkpoint-driver-implementation",
     "T01-J02-evaluator-implementation",
-    "T01-J02-regression-harness-implementation"
+    "T01-J02-regression-harness-implementation",
+    "T01-J02-native-run",
+    "T01-J02-original-failure-review",
+    "T01-J02-R02-preregistration",
+    "T01-J02-R02-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -452,17 +456,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-native-run",
-    "plan": "experiments/T01-J02/protocol.md",
-    "deliverable": "Review frozen regression and dependent native contrast jobs, actual raw/evaluator/caps, retain all failures and verify archive",
-    "acceptance": "Original C1-C7 all true, exact same-host replay and frozen archives, all resource caps, raw preserved and verified",
+    "task": "T01-J02-R02-run",
+    "plan": "experiments/T01-J02-R02/protocol.md",
+    "deliverable": "Review native compiled-site diagnostic and full contrast/replay/evaluator",
+    "acceptance": "Explicit XML diagnostic, original C1-C7, frozen guard and exact archive verification",
     "on_acceptance": "T01-J02-native-review"
   },
   "last_change": {
-    "task": "T01-J02-regression-harness-implementation",
-    "parent_commit": "7e9a2ece495d1414718e6a58cd79b57416d0e760",
+    "task": "T01-J02-R02-dispatch",
+    "parent_commit": "b99682fee39235994589d285ac06a43a65ab589f",
     "log": "LOG.md",
-    "note": "Bounded regression and dependent contrast dispatched; no native result"
+    "note": "Original regression pass; contrast anchor placement failure preserved; explicit compiled site successor dispatched"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -488,19 +492,22 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-native-run",
+          "task": "T01-J02-R02-run",
           "status": "awaiting_ci",
-          "base": "7e9a2ece495d1414718e6a58cd79b57416d0e760",
+          "base": "b99682fee39235994589d285ac06a43a65ab589f",
           "depends": [
-            "T01-J02-regression-harness-implementation"
+            "T01-J02-original-failure-review",
+            "T01-J02-R02-preregistration",
+            "T01-J02-R02-implementation"
           ],
           "writes": [
             "experiments/T01-J02",
+            "experiments/T01-J02-R02",
             "evidence/T01-J02*",
             "results/T01-J02",
-            ".github/workflows/t01-j02.yml"
+            ".github/workflows/t01-j02-r02.yml"
           ],
-          "cpu_job_cap_min": 16
+          "cpu_job_cap_min": 8
         },
         {
           "id": "C",
@@ -528,10 +535,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 16,
+        "aggregate_job_cap_min": 8,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "regression then dependent native J02 contrast, 8min each, original caps"
+        "condition": "compiled anchor diagnostic then original contrast; exact frozen regression reused"
       }
     }
   },
@@ -2185,7 +2192,7 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "native_dispatch_pending_review",
+    "status": "original_native_failed_anchor_successor_dispatched",
     "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md",
     "local_reference": {
@@ -2206,6 +2213,18 @@
       "exact_local_reference": true,
       "rows": 18,
       "accepted_C1": true
+    },
+    "original_run": {
+      "run": 47637544941,
+      "regression_job": 146044094542,
+      "contrast_job": 146045445002,
+      "regression_pass": true,
+      "complete_rows": 0,
+      "exit": 1,
+      "seconds": 0.55,
+      "peak_kib": 66588,
+      "reason": "anchor placement",
+      "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   }
 }

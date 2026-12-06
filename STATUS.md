@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. A J01a accepted. B J02 C1 accepted; growth/checkpoint/evaluator and regression harness written; bounded native CI dispatched, review pending. C waits T.01 joint validation/audit. No native J02 result yet.
+Stage VI / GT open. A J01a accepted, frozen J02 regression passed. B J02 first native contrast failed anchor placement before complete row; R02 compiled-site successor dispatched, no native acceptance. C waits T.01 joint validation/audit.

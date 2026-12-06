@@ -311,3 +311,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J02 evaluator](evidence/T01-J02-evaluator.md): scalar comparison, ledger/transaction and checkpoint predicates implemented; regression/CI harness next, no native result.
 
 [J02 native dispatch](evidence/T01-J02-ci.md): frozen regression/compile/scalar preflight and dependent contrast activated, original caps; T.01/GT open.
+
+[J02 original failure](evidence/T01-J02-original-review.md): regression passed, anchor placement failed. [R02](experiments/T01-J02-R02/protocol.md): compile-time site and diagnostic, unchanged contrast.

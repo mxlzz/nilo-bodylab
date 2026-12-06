@@ -1,0 +1,22 @@
+{
+  "archive": "209782fdaeac190b0b2d6c96b0e620b420873ab360e7267c591feac29b1943d2",
+  "criteria": {
+    "c": true,
+    "d": true,
+    "e": true,
+    "j": true
+  },
+  "j_criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true,
+    "C7": true,
+    "C8": true
+  },
+  "pass_all": true,
+  "raw": "209782fdaeac190b0b2d6c96b0e620b420873ab360e7267c591feac29b1943d2",
+  "replay": "209782fdaeac190b0b2d6c96b0e620b420873ab360e7267c591feac29b1943d2"
+}
