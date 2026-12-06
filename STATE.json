@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-full-harness-sizing-r01-review",
+  "current_task": "T01-K01-native-sizing-archive-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -508,7 +508,8 @@
     "T01-K01-native-preflight-r01-review",
     "T01-K01-native-full-harness-contract",
     "T01-K01-native-full-physics-comparator-implementation",
-    "T01-K01-native-full-streaming-harness-implementation"
+    "T01-K01-native-full-streaming-harness-implementation",
+    "T01-K01-native-full-harness-sizing-r01-execution-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -545,17 +546,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-full-harness-sizing-r01-review",
-    "plan": "experiments/T01-K01-native/full-harness-sizing-r01.md",
-    "deliverable": "Verify historical comparator, raw/replay, restoration matrix and actual archive sizing/transport; copy indexed archive if complete",
-    "acceptance": "Same raw SHA, C2/C3 historical comparator, C4/replay and durable exact archive; no reserved dynamics",
-    "on_acceptance": "Cross-variant actual mapped comparator and full C5 guards, verify stored evidence then reserve full batches"
+    "task": "T01-K01-native-sizing-archive-review",
+    "plan": "experiments/T01-K01-native/full-harness-sizing.md",
+    "deliverable": "Verify exact reconstructed stored evidence and unchanged offline comparator; then cross-variant comparator and full C5 regression guards",
+    "acceptance": "Exact gzip SHA, all nine member hashes, identical comparator verdict, no reserved dynamics",
+    "on_acceptance": "Finalize cross-variant checks and campaign transport sizing"
   },
   "last_change": {
-    "task": "T01-K01-native-full-harness-sizing-r01-review",
-    "parent_commit": "4ed1f4ff57df8cb151bf5c4c256f153e7a2df856",
+    "task": "T01-K01-native-sizing-archive-review",
+    "parent_commit": "d3f33b8e15b1ff510935a2bb74e280d4e758dafd",
     "log": "LOG.md",
-    "note": "Sizing infrastructure failure preserved; exact base fetch correction activated"
+    "note": "Historical harness/replay pass; seven log chunks copied, archive verification activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -566,9 +567,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-full-harness-sizing-r01-review",
+          "task": "T01-K01-native-sizing-archive-review",
           "status": "awaiting_ci",
-          "base": "4ed1f4ff57df8cb151bf5c4c256f153e7a2df856",
+          "base": "d3f33b8e15b1ff510935a2bb74e280d4e758dafd",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -641,7 +642,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "K01 historical sizing R01 only"
+        "condition": "Stored historical archive verification only"
       }
     }
   },
@@ -3037,7 +3038,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "full_harness_sizing_retry_awaiting_ci",
+    "status": "historical_full_harness_pass_archive_verify_pending",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3116,8 +3117,18 @@
     "reason": "guard base not present in shallow checkout"
   },
   "t01_k01_native_sizing_r01": {
-    "status": "awaiting_ci",
+    "status": "execution_pass_archive_readback_pending",
     "protocol": "experiments/T01-K01-native/full-harness-sizing-r01.md",
-    "job_cap_min": 3
+    "job_cap_min": 3,
+    "run": 47705291426,
+    "job": 146258345811,
+    "head": "d3f33b8e15b1ff510935a2bb74e280d4e758dafd",
+    "raw_bytes": 13223626,
+    "gzip_bytes": 394535,
+    "gzip_sha256": "6c631b72470f992375c5a6346ecfa29a88c71913d5fd16e2b237ce5652f4f34f",
+    "chunks": 7,
+    "archive": "results/T01-K01-native-sizing/R01",
+    "physics_pass": true,
+    "persistence_pass": true
   }
 }

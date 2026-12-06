@@ -412,3 +412,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [Initial sizing infrastructure negative](evidence/T01-K01-native-full-sizing-initial-review.md): guard base absent in shallow checkout; [R01](experiments/T01-K01-native/full-harness-sizing-r01.md) explicit base fetch activated, no native observations.
+
+
+[Historical sizing R01](evidence/T01-K01-native-full-sizing-r01-review.md): complete legacy harness and compression pass; stored indexed archive verification activated before full dispatch.

@@ -954,3 +954,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 sizing CI47705217980/job146258110179 failed before install/native execution, git bad object guard base. R01 fetch exact base and retain unchanged guard; same budget and criteria. Parent 4ed1f4ff57df8cb151bf5c4c256f153e7a2df856.
+
+
+- 2026-12-06 K01 sizing R01 CI47705291426/job146258345811 success, exact legacy trace/replay, generalized C2/C3 and C4 restricted pass, terminal8, 3 cuts/67 negatives. 13223626 raw bytes/394535 gzip bytes; seven chunks copied; stored SHA/member/evaluator verification activated. No reserved dynamics. Parent d3f33b8e15b1ff510935a2bb74e280d4e758dafd.

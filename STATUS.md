@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. Streaming harness and offline C4/replay source written. Initial historical sizing failed before execution: shallow checkout omitted guard base. R01 scoped exact base fetch activated. No new native observation, reserved dynamics or full scientific acceptance. T.01 open, C waits.
+Stage VI / GT open. Historical full harness sizing passed: exact trace/replay, C2/C3/C4 for legacy row0, 3 cuts/67 negatives. 13.22MB raw /394535 bytes gzip, seven indexed chunks copied; independent stored verification pending. Full campaign and C2–C5 acceptance not yet complete. T.01 open, C waits.
