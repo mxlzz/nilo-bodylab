@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. K01 C1 accepted; native foundation and topology transaction source written. No native execution. Next continuous phase driver and explicit boundary/escrow, strict persistence/evaluator then preflight. T.01 open; C waits. No user intervention.
+Stage VI / GT open. K01 C1 accepted. Common scene, topology transactions and continuous phase driver written; no native execution. Next strict checkpoint/restore and independent evaluator, then preflight. T.01 open, C waits. No user intervention.

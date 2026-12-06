@@ -930,3 +930,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 data-bound fracture/repair, growth and latch candidate transactions written with conservative native/ledger guards. Static code only, no native observation. Next continuous driver and strict persistence. Parent 42ebeab74668847c8f9e0cf58434d16dabbd9de6.
+
+
+- 2026-12-06 K01 continuous driver and explicit operation contract written, pre-debit/pre-reaction observations, signed work, carrier-only staged exchange, phase wear and balance. No native execution. Strict persistence next. Parent cdfc93874f9508c6a584d0b9aac8b84b6ac53362.
