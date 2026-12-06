@@ -936,3 +936,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 schema5 checkpoint source written, current-model native vector restore and ordered motion/round/topology/boundary witness validation without mechanical replay. No execution. Evaluator, negative matrix and fresh-process harness next. Parent 71598d52104d226c4e396a4ec69f4510aa6c071f.
+
+
+- 2026-12-06 K01 bounded historical native technical preflight source and workflow activated, 32 input contracts, one legacy .001s full trajectory, scalar comparator and fresh 3-cut restore with negatives; <=3min free job, no native observations yet. Parent 467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45.

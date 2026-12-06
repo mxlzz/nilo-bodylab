@@ -394,3 +394,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [K01 checkpoint](evidence/T01-K01-native-persistence.md): schema5 current-model restore and ordered ledger witnesses implemented; native execution pending. Independent evaluator/fresh-process corruption harness next. T.01/GT open.
+
+
+[K01 technical preflight](experiments/T01-K01-native/preflight-protocol.md): one historical trajectory and corruption/restore harness activated before full evaluator and reserved native batches. T.01/GT open.

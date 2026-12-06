@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-evaluator-harness",
+  "current_task": "T01-K01-native-technical-preflight-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -501,7 +501,8 @@
     "T01-K01-native-foundation-implementation",
     "T01-K01-native-transactions",
     "T01-K01-native-phase-driver",
-    "T01-K01-native-persistence-implementation"
+    "T01-K01-native-persistence-implementation",
+    "T01-K01-native-technical-preflight-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -538,17 +539,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-evaluator-harness",
-    "plan": "experiments/T01-K01/protocol.md",
-    "deliverable": "Independent per-step evaluator, fresh-process cut/replay and corruption matrix, complete source review and bounded preflight",
-    "acceptance": "C2–C5 criteria unchanged; test exact native readback and suffix, all negative controls, actual cost sizing; no full native dispatch until preflight",
-    "on_acceptance": "Run frozen 32 trajectories in bounded native batches"
+    "task": "T01-K01-native-technical-preflight-review",
+    "plan": "experiments/T01-K01-native/preflight-protocol.md",
+    "deliverable": "Review first actual native execution, technical comparator, restore/corruption and cost evidence",
+    "acceptance": "All technical checks pass within fixed caps; preserve failures; no full scientific acceptance",
+    "on_acceptance": "Complete full independent evaluator and full-run archive sizing, then dispatch frozen 32 rows"
   },
   "last_change": {
-    "task": "T01-K01-native-persistence",
-    "parent_commit": "71598d52104d226c4e396a4ec69f4510aa6c071f",
+    "task": "T01-K01-native-technical-preflight",
+    "parent_commit": "467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45",
     "log": "LOG.md",
-    "note": "Schema5 checkpoint source written, not executed"
+    "note": "One legacy technical preflight activated, reserved dynamic treatments untouched"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -559,9 +560,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-evaluator-harness",
-          "status": "ready",
-          "base": "71598d52104d226c4e396a4ec69f4510aa6c071f",
+          "task": "T01-K01-native-technical-preflight-review",
+          "status": "awaiting_ci",
+          "base": "467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -580,7 +581,7 @@
             ".github/workflows/t01-k01a.yml",
             "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         },
         {
           "id": "B",
@@ -631,10 +632,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "K01 isolated implementation, no native dispatch"
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "K01 bounded technical preflight only"
       }
     }
   },
@@ -3030,7 +3031,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "native_checkpoint_source_written",
+    "status": "technical_preflight_awaiting_ci",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3071,5 +3072,10 @@
     "job": 146200848843,
     "head": "776a0ebc11fbf037debc6d0ed6a8238eefe84e9b",
     "reference_seconds": 5.71
+  },
+  "t01_k01_native_preflight": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-K01-native/preflight-protocol.md",
+    "job_cap_min": 3
   }
 }
