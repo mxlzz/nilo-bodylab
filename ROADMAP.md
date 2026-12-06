@@ -325,3 +325,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J03 reference review](evidence/T01-J03-reference-review.md): C1 scalar feasibility accepted, exact replay within caps. [Native contract](experiments/T01-J03/native-contract.md): isolated adapter and budget frozen; archive preflight, checkpoint/driver/evaluator before dispatch. T.01/GT remain open.
 
 [J03 adapter](evidence/T01-J03-adapter.md): isolated native implementation written, strict checkpoint/driver and separate evaluator pending; no native result.
+
+[J03 checkpoint/driver](evidence/T01-J03-checkpoint-driver.md): strict current partition, phase and ledgers, three fresh cuts and malformed controls implemented; separate evaluator and regression/preflight next. No native result.
