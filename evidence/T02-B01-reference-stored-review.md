@@ -1,0 +1,2 @@
+# B01 durable scalar C1 acceptance
+2026-12-06. CI47718696382/job146300965167 at b31878d0f06a8aeb3e06748e931388410c22b822, AMD EPYC 9V45, CPython3.12.3. Clean checkout: original manifest and oracle compressed sizes and raw SHA exact; all 14 rows; unchanged scalar replay byte exact. Archive .02s/17620KiB, replay1.44s/30656KiB, all original caps passed. Original CI47718479881 14/14 and exact replay preserved. C1 accepted; constructor source may now be written. No native observations, no cross-host native determinism claim. Same-author scalar reference and archive verification.

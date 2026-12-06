@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-reference-stored-review",
+  "current_task": "T02-B01-adapter-preflight",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -521,7 +521,9 @@
     "T02-full-contract-screen",
     "T02-B01-preregistration",
     "T02-B01-reference-implementation",
-    "T02-B01-reference-review"
+    "T02-B01-reference-review",
+    "T02-B01-reference-stored-review",
+    "T02-B01-adapter-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -559,17 +561,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-reference-stored-review",
+    "task": "T02-B01-adapter-preflight",
     "plan": "experiments/T02-B01/protocol.md",
-    "deliverable": "Verify stored manifest/oracle SHA and unchanged independent reference exact replay from clean checkout",
-    "acceptance": "Both archives exact, 14 rows, unchanged reference, <=30s/256MiB per process, one <=3min job",
-    "on_acceptance": "T02-B01-adapter-implementation"
+    "deliverable": "Implement and run bounded C2 mapping/negative/initial native construction preflight against frozen descriptions",
+    "acceptance": "14 valid mappings exact SHA, 23+ invalid before compile with no mutation, initial native geometry/role checks and exact replay; no reserved dynamic execution",
+    "on_acceptance": "B01 dynamic evaluator/harness and sizing"
   },
   "last_change": {
-    "task": "T02-B01-reference-review",
-    "parent_commit": "0fcbc120d660a4f7e71dc6ae2b6a5c91169192b8",
+    "task": "T02-B01-adapter-implementation",
+    "parent_commit": "b31878d0f06a8aeb3e06748e931388410c22b822",
     "log": "LOG.md",
-    "note": "C1 runner passes; complete reference archives copied, stored verification activated"
+    "note": "C1 durable exact accepted; constructor source written, C2 preflight next"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -580,9 +582,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-reference-stored-review",
-          "status": "awaiting_ci",
-          "base": "0fcbc120d660a4f7e71dc6ae2b6a5c91169192b8",
+          "task": "T02-B01-adapter-preflight",
+          "status": "ready",
+          "base": "b31878d0f06a8aeb3e06748e931388410c22b822",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -595,7 +597,7 @@
             "results/T02-B01",
             ".github/workflows/t02-b01*"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
@@ -607,10 +609,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "B01 stored scalar reference verification only"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "C2 preflight source next; no active job"
       }
     }
   },
@@ -3179,7 +3181,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "reference_runner_pass_stored_verification_pending",
+    "status": "C1_accepted_adapter_source_pending_preflight",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
@@ -3287,7 +3289,12 @@
         "oracle": "708311e004ac4ee882a1795c92a99d35819dbb37c949e5a8b5225b77922ec7f2"
       },
       "exact_replay": true,
-      "stored_readback_pending": true
+      "stored_readback_pending": false,
+      "stored_run": 47718696382,
+      "stored_job": 146300965167,
+      "stored_archive_seconds": 0.02,
+      "stored_replay_seconds": 1.44,
+      "stored_peak_kib": 30656
     }
   }
 }

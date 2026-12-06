@@ -439,3 +439,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 reference review](evidence/T02-B01-reference-review.md): scalar 14/14, exact replay; stored reference verification activated before constructor. No native result.
+
+
+[B01 stored reference review](evidence/T02-B01-reference-stored-review.md): C1 accepted. [Description adapter source](experiments/T02-B01/constructor.py) written; C2 preflight next, no native result.
