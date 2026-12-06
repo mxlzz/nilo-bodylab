@@ -1,0 +1,245 @@
+{
+  "run": 47717596173,
+  "job": 146297445283,
+  "head": "27ceea22c92e30659e60bfde997f9fe7db2dd50e",
+  "archives": [
+    {
+      "exact": true,
+      "files": 92,
+      "gzip_bytes": 5848687,
+      "gzip_sha256": "ffcad759451579930eec091be9bd53ca9b9e21e4c8697997aa1bfee759662aea",
+      "raw_bytes": 204365271
+    },
+    {
+      "exact": true,
+      "files": 74,
+      "gzip_bytes": 4853745,
+      "gzip_sha256": "f11b09fc2585b8c4151b2136fc426cea1ceb9cde8c0dc24a3ed5fb8d9da6bce6",
+      "raw_bytes": 179594690
+    },
+    {
+      "exact": true,
+      "files": 74,
+      "gzip_bytes": 4789088,
+      "gzip_sha256": "bf48a63919da0989cf70f7ed15691aebf74550be94f6dde76549adedf6e8f8b5",
+      "raw_bytes": 171070979
+    }
+  ],
+  "persistence": [
+    {
+      "cuts": 28,
+      "exact": true,
+      "files": 92,
+      "negative_count": 620,
+      "variant": "legacy"
+    },
+    {
+      "cuts": 22,
+      "exact": true,
+      "files": 74,
+      "negative_count": 486,
+      "variant": "renamed"
+    },
+    {
+      "cuts": 22,
+      "exact": true,
+      "files": 74,
+      "negative_count": 486,
+      "variant": "bent-competitor"
+    }
+  ],
+  "physics": [
+    {
+      "exact": true,
+      "rows": 12,
+      "variant": "legacy"
+    },
+    {
+      "exact": true,
+      "rows": 10,
+      "variant": "renamed"
+    },
+    {
+      "exact": true,
+      "rows": 10,
+      "variant": "bent-competitor"
+    }
+  ],
+  "cross": {
+    "pass_all": true,
+    "rows": [
+      {
+        "index": 12,
+        "legacy": 0,
+        "pass_all": true,
+        "steps": 800,
+        "variant": "renamed"
+      },
+      {
+        "index": 13,
+        "legacy": 2,
+        "pass_all": true,
+        "steps": 800,
+        "variant": "renamed"
+      },
+      {
+        "index": 14,
+        "legacy": 3,
+        "pass_all": true,
+        "steps": 800,
+        "variant": "renamed"
+      },
+      {
+        "index": 15,
+        "legacy": 4,
+        "pass_all": true,
+        "steps": 560,
+        "variant": "renamed"
+      },
+      {
+        "index": 16,
+        "legacy": 5,
+        "pass_all": true,
+        "steps": 560,
+        "variant": "renamed"
+      },
+      {
+        "index": 17,
+        "legacy": 6,
+        "pass_all": true,
+        "steps": 1600,
+        "variant": "renamed"
+      },
+      {
+        "index": 18,
+        "legacy": 8,
+        "pass_all": true,
+        "steps": 1600,
+        "variant": "renamed"
+      },
+      {
+        "index": 19,
+        "legacy": 9,
+        "pass_all": true,
+        "steps": 1600,
+        "variant": "renamed"
+      },
+      {
+        "index": 20,
+        "legacy": 10,
+        "pass_all": true,
+        "steps": 1120,
+        "variant": "renamed"
+      },
+      {
+        "index": 21,
+        "legacy": 11,
+        "pass_all": true,
+        "steps": 1120,
+        "variant": "renamed"
+      },
+      {
+        "index": 22,
+        "legacy": 0,
+        "pass_all": true,
+        "steps": 800,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 23,
+        "legacy": 2,
+        "pass_all": true,
+        "steps": 800,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 24,
+        "legacy": 3,
+        "pass_all": true,
+        "steps": 800,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 25,
+        "legacy": 4,
+        "pass_all": true,
+        "steps": 560,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 26,
+        "legacy": 5,
+        "pass_all": true,
+        "steps": 560,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 27,
+        "legacy": 6,
+        "pass_all": true,
+        "steps": 1600,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 28,
+        "legacy": 8,
+        "pass_all": true,
+        "steps": 1600,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 29,
+        "legacy": 9,
+        "pass_all": true,
+        "steps": 1600,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 30,
+        "legacy": 10,
+        "pass_all": true,
+        "steps": 1120,
+        "variant": "bent-competitor"
+      },
+      {
+        "index": 31,
+        "legacy": 11,
+        "pass_all": true,
+        "steps": 1120,
+        "variant": "bent-competitor"
+      }
+    ]
+  },
+  "times": {
+    "ARCHIVE_legacy": {
+      "seconds": 0.37,
+      "peak_kib": 21688
+    },
+    "PHYSICS_legacy": {
+      "seconds": 10.02,
+      "peak_kib": 31712
+    },
+    "ARCHIVE_renamed": {
+      "seconds": 0.3,
+      "peak_kib": 20092
+    },
+    "PHYSICS_renamed": {
+      "seconds": 8.28,
+      "peak_kib": 31772
+    },
+    "ARCHIVE_bent-competitor": {
+      "seconds": 0.32,
+      "peak_kib": 19820
+    },
+    "PHYSICS_bent-competitor": {
+      "seconds": 8.6,
+      "peak_kib": 31940
+    },
+    "CROSS": {
+      "seconds": 38.62,
+      "peak_kib": 18532
+    }
+  },
+  "complete": true,
+  "original_timeout_retained": true
+}

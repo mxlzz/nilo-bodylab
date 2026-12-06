@@ -424,3 +424,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [Full archive transfer](evidence/T01-K01-native-full-archive-transfer.md): 259 chunks stored; [offline verification](experiments/T01-K01-native/full-stored-verification.md) activated. Joint audit remains pending.
+
+
+[K01 stored R02 review](evidence/T01-K01-native-full-stored-R02-review.md): exact archive/replay and 20/20 cross-variant comparisons accepted. Restricted K01 transfer complete; joint T.01 audit pending, GT open.

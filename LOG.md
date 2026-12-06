@@ -978,3 +978,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 stored verification: CI47708090658/job146267148330 failed checkout exit128; R01 CI47710075733/job146273456425 verified all 240 raw files, original archive hashes and all 32 physical rows/3 exact verdicts; cross comparator timeout exit124 at 60s, incomplete C5, not physical rejection. R02 preregistered unchanged full verification, cross cap180s/job5min/256MiB, old resource failure retained per D004. No native rerun. Parent c91d16f4ff0d96f58f493d3494727f1e9923496d.
+
+
+- 2026-12-06 K01 stored R02 CI47717596173/job146297445283 success; 240 raw hashes, 3 exact physics verdicts, 20/20 mapped pairs; cross38.62s/18532KiB, old timeout preserved. C5 accepted within D004 successor, joint T.01 audit next. Parent 27ceea22c92e30659e60bfde997f9fe7db2dd50e.

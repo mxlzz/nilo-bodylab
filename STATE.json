@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-full-stored-review",
+  "current_task": "T01-joint-validation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -514,7 +514,8 @@
     "T01-K01-native-cross-variant-comparator-source",
     "T01-K01-native-full-dispatch",
     "T01-K01-native-full-batch-runner-review",
-    "T01-K01-native-full-archive-transfer"
+    "T01-K01-native-full-archive-transfer",
+    "T01-K01-native-full-stored-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -548,20 +549,20 @@
     "audits/GV.md",
     "evidence/T01-joint-compatibility-audit.md"
   ],
-  "pending_audit": null,
+  "pending_audit": "T01-joint-validation",
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-full-stored-review",
-    "plan": "evidence/T01-K01-native-full-stored-R01.md",
-    "deliverable": "Verify clean-checkout archive hashes and exact unchanged physical verdicts, cross-variant actual comparison",
-    "acceptance": "240 raw hashes, 3 exact verdicts, all 20 mapped pairs; R02 cross <=180s, other processes <=60s, each <=256MiB, job <=5min; original 60s failure retained",
-    "on_acceptance": "Joint C2–C5/T.01 audit"
+    "task": "T01-joint-validation",
+    "plan": "evidence/T01-joint-compatibility-audit.md",
+    "deliverable": "Joint T.01 audit against GV, K01 C1–C5 and D003 R/O requirements, explicit disposition and T.02 dependency",
+    "acceptance": "Restricted common native runtime and all prior constituent evidence accepted or explicitly dispositioned; document limits and unresolved GT requirements",
+    "on_acceptance": "T02-full-contract-preregistration"
   },
   "last_change": {
     "task": "T01-K01-native-full-stored-review",
-    "parent_commit": "c91d16f4ff0d96f58f493d3494727f1e9923496d",
+    "parent_commit": "27ceea22c92e30659e60bfde997f9fe7db2dd50e",
     "log": "LOG.md",
-    "note": "R01 all archive and physical verdict checks exact; cross timeout; R02 bounded retry per D004"
+    "note": "R02 exact durable verification accepted, 20/20 cross comparisons; joint audit next"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -573,7 +574,7 @@
         {
           "id": "A",
           "task": "T01-K01-native-full-stored-review",
-          "status": "awaiting_ci",
+          "status": "accepted_waiting_joint",
           "base": "c91d16f4ff0d96f58f493d3494727f1e9923496d",
           "depends": [
             "T01-J04a-review",
@@ -593,7 +594,7 @@
             ".github/workflows/t01-k01a.yml",
             "experiments/T01-K01-native"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
@@ -644,10 +645,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 5,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "R02 unchanged offline verification only; original resource failure retained"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Joint documentary audit only"
       }
     }
   },
@@ -3043,7 +3044,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "full_native_archives_transferred_verification_pending",
+    "status": "restricted_common_native_transfer_accepted_pending_joint_audit",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3143,7 +3144,7 @@
     }
   },
   "t01_k01_native_full": {
-    "status": "stored_archive_physics_exact_cross_timeout_R02_pending",
+    "status": "stored_verification_R02_accepted",
     "protocol": "experiments/T01-K01-native/full-dispatch.md",
     "variants": [
       "legacy",
@@ -3198,7 +3199,14 @@
       "cross_original_cap_s": 60,
       "r02_cross_cap_s": 180,
       "r02_job_cap_min": 5,
-      "evidence": "evidence/T01-K01-native-full-stored-R01.md"
+      "evidence": "evidence/T01-K01-native-full-stored-R01.md",
+      "r02_run": 47717596173,
+      "r02_job": 146297445283,
+      "cross_pairs": 20,
+      "cross_seconds": 38.62,
+      "cross_peak_kib": 18532,
+      "r02_evidence": "evidence/T01-K01-native-full-stored-R02-review.md",
+      "r02_result": "results/T01-K01-native-full/stored-verification-r02.json"
     }
   }
 }

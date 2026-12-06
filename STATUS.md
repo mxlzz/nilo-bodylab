@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. All 240 K01 raw files, archive hashes, replay correspondence and 3 original physical verdicts verified exactly. Cross comparison incomplete at original 60s cap; R02 unchanged comparator with bounded 180s cap, 5min job pending. T.01 open, C waits.
+Stage VI / GT open. K01 restricted native transfer accepted: C1–C5, 240 raw files, 3 exact physical verdicts and 20/20 mapped comparisons; original timeout retained. Joint T.01 audit next, T.02 waits.
