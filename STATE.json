@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-persistence",
+  "current_task": "T01-K01-native-evaluator-harness",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -500,7 +500,8 @@
     "T01-K01a-review",
     "T01-K01-native-foundation-implementation",
     "T01-K01-native-transactions",
-    "T01-K01-native-phase-driver"
+    "T01-K01-native-phase-driver",
+    "T01-K01-native-persistence-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -537,17 +538,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-persistence",
+    "task": "T01-K01-native-evaluator-harness",
     "plan": "experiments/T01-K01/protocol.md",
-    "deliverable": "Strict new checkpoint contract and fresh-process native restore at .49/.68/.76; validate transition witnesses without t0 replay",
-    "acceptance": "Reject malformed rehashed state and source/config/phase/ledger/force mismatches; preserve full native integration vector and readback; source only before preflight",
-    "on_acceptance": "Independent evaluator and bounded full preflight"
+    "deliverable": "Independent per-step evaluator, fresh-process cut/replay and corruption matrix, complete source review and bounded preflight",
+    "acceptance": "C2–C5 criteria unchanged; test exact native readback and suffix, all negative controls, actual cost sizing; no full native dispatch until preflight",
+    "on_acceptance": "Run frozen 32 trajectories in bounded native batches"
   },
   "last_change": {
-    "task": "T01-K01-native-phase-driver",
-    "parent_commit": "cdfc93874f9508c6a584d0b9aac8b84b6ac53362",
+    "task": "T01-K01-native-persistence",
+    "parent_commit": "71598d52104d226c4e396a4ec69f4510aa6c071f",
     "log": "LOG.md",
-    "note": "Continuous driver and operation adapter written, not executed"
+    "note": "Schema5 checkpoint source written, not executed"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -558,9 +559,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-persistence",
+          "task": "T01-K01-native-evaluator-harness",
           "status": "ready",
-          "base": "cdfc93874f9508c6a584d0b9aac8b84b6ac53362",
+          "base": "71598d52104d226c4e396a4ec69f4510aa6c071f",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -3029,7 +3030,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "native_phase_driver_written",
+    "status": "native_checkpoint_source_written",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",

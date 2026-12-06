@@ -933,3 +933,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 continuous driver and explicit operation contract written, pre-debit/pre-reaction observations, signed work, carrier-only staged exchange, phase wear and balance. No native execution. Strict persistence next. Parent cdfc93874f9508c6a584d0b9aac8b84b6ac53362.
+
+
+- 2026-12-06 K01 schema5 checkpoint source written, current-model native vector restore and ordered motion/round/topology/boundary witness validation without mechanical replay. No execution. Evaluator, negative matrix and fresh-process harness next. Parent 71598d52104d226c4e396a4ec69f4510aa6c071f.

@@ -391,3 +391,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [K01 continuous phase driver](evidence/T01-K01-native-phase-driver.md): operation adapter, pulse/history escrow, pre-reaction sensor, carrier boundary and phase wear source written; strict persistence next. T.01/GT open.
+
+
+[K01 checkpoint](evidence/T01-K01-native-persistence.md): schema5 current-model restore and ordered ledger witnesses implemented; native execution pending. Independent evaluator/fresh-process corruption harness next. T.01/GT open.
