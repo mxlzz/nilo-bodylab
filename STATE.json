@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-R03-review",
+  "current_task": "T01-J04a-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -479,7 +479,11 @@
     "T01-J04-R02-review",
     "T01-J04-R03-preregistration",
     "T01-J05-R03-review",
-    "T01-J05-R02-archive-integrity"
+    "T01-J05-R02-archive-integrity",
+    "T01-J04-R03-run",
+    "T01-J04-R03-review",
+    "T01-J04a-preregistration",
+    "T01-J04a-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -515,17 +519,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-R03-review",
-    "plan": "experiments/T01-J04-R03/protocol.md",
-    "deliverable": "Review unchanged native viability contrast, preserve and verify evidence",
-    "acceptance": "Original J04 criteria; J05 corrected restricted sensing accepted, joint gate open",
+    "task": "T01-J04a-review",
+    "plan": "experiments/T01-J04a/protocol.md",
+    "deliverable": "Verify archived J04-R03 exact raw and original verdict",
+    "acceptance": "Exact digest, row and negative coverage, evaluator verdict and caps",
     "on_acceptance": "Joint compatibility audit"
   },
   "last_change": {
-    "task": "T01-J04-R03-preregistration-and-J05-R03-review",
-    "parent_commit": "5324ae31dd0e4ad93e2017990e3e22dd2c6ab0bf",
+    "task": "T01-J04-R03-review-and-J04a-preregistration",
+    "parent_commit": "e82d17f748015bd171842fed7098ff6c925c493c",
     "log": "LOG.md",
-    "note": "J05 phase hypothesis verified all eight, corrected offline C1–C6 pass; J04 broad guard failure fixed only relevant paths"
+    "note": "Native C1–C6 pass; archive copied, offline integrity pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -536,7 +540,7 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-R03-review",
+          "task": "T01-J04a-review",
           "status": "awaiting_ci",
           "base": "eed725255fbdd20d442cd0d2187512c0b6584fab",
           "depends": [
@@ -552,9 +556,12 @@
             "experiments/T01-J04-R02",
             ".github/workflows/t01-j04-r02-native.yml",
             "experiments/T01-J04-R03",
-            ".github/workflows/t01-j04-r03-native.yml"
+            ".github/workflows/t01-j04-r03-native.yml",
+            "experiments/T01-J04a",
+            "results/T01-J04-R03",
+            ".github/workflows/t01-j04a.yml"
           ],
-          "cpu_job_cap_min": 7
+          "cpu_job_cap_min": 3
         },
         {
           "id": "B",
@@ -605,10 +612,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 7,
+        "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "J04-R03 source guard only retry; J05-R03 complete"
+        "condition": "J04a offline archive verification; B accepted, C waits"
       }
     }
   },
@@ -2944,8 +2951,51 @@
     }
   },
   "t01_j04_r03": {
-    "status": "awaiting_ci",
+    "status": "native_pass_archive_pending",
     "protocol": "experiments/T01-J04-R03/protocol.md",
-    "job_cap_min": 7
+    "job_cap_min": 7,
+    "run": 47671391147,
+    "job": 146151096838,
+    "head": "e82d17f748015bd171842fed7098ff6c925c493c",
+    "raw_sha256": "e5b2b9635ab58e939ea29618567fcc460ae8301ff292cd4d1104956f3e2cfbd3",
+    "replay_sha256": "e5b2b9635ab58e939ea29618567fcc460ae8301ff292cd4d1104956f3e2cfbd3",
+    "bytes": 22771475,
+    "rows": 6,
+    "chunks": 109,
+    "chars": 888816,
+    "files": [
+      "results/T01-J04-R03/raw-00.gz.b64",
+      "results/T01-J04-R03/raw-01.gz.b64",
+      "results/T01-J04-R03/raw-02.gz.b64",
+      "results/T01-J04-R03/raw-03.gz.b64",
+      "results/T01-J04-R03/raw-04.gz.b64",
+      "results/T01-J04-R03/raw-05.gz.b64",
+      "results/T01-J04-R03/raw-06.gz.b64",
+      "results/T01-J04-R03/raw-07.gz.b64",
+      "results/T01-J04-R03/raw-08.gz.b64",
+      "results/T01-J04-R03/raw-09.gz.b64",
+      "results/T01-J04-R03/raw-10.gz.b64"
+    ],
+    "raw_seconds": 84.41,
+    "raw_peak_kib": 182348,
+    "replay_seconds": 84.81,
+    "replay_peak_kib": 182364,
+    "evaluator_seconds": 5.98,
+    "evaluator_peak_kib": 141432,
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true
+    },
+    "environment": "Ubuntu24.04, Python3.12.3, AMD EPYC 7763, MuJoCo-core4.0.1, NumPy2.3.5, one thread",
+    "archive_verified": false
+  },
+  "t01_j04a": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-J04a/protocol.md",
+    "job_cap_min": 3
   }
 }

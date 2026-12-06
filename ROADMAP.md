@@ -364,3 +364,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J05-R03](experiments/T01-J05-R03/protocol.md): offline exact archive and phase-correct comparison activated; J04-R02 independent retry active. T.01 remains open.
 
 [J05-R03 review](evidence/T01-J05-R03-review.md): corrected offline 6/6, exact native archive, restricted sensing accepted. [J04-R03](experiments/T01-J04-R03/protocol.md): fix overbroad source guard only; original/R02 setup failures retained. T.01 open.
+
+
+[J04-R03 review](evidence/T01-J04-R03-review.md): native C1–C6 pass, restricted viability contrast. [J04a](experiments/T01-J04a/protocol.md) stored archive verification activated before joint compatibility audit. T.01/GT open.

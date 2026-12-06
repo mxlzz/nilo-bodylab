@@ -1,0 +1,44 @@
+name: T01-J04a archive integrity
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j04a.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Reconstruct frozen evidence and repeat evaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 4 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet e82d17f748015bd171842fed7098ff6c925c493c "$GITHUB_SHA" -- experiments/T01-J04 experiments/T01-J03 experiments/T01-J03a results/T01-J03 results/T01-J04-R01 results/T01-J05-R01
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          timeout 20s /usr/bin/time -q -o old.time -f '%e %M' python3 experiments/T01-J03a/verify.py "$RUNNER_TEMP/j03"
+          printf 'OLD_ARCHIVE_TIME='; cat old.time
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' old.time
+          timeout 20s /usr/bin/time -q -o new.time -f '%e %M' python3 experiments/T01-J04a/verify.py "$RUNNER_TEMP/j04"
+          printf 'NEW_ARCHIVE_TIME='; cat new.time
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' new.time
+          timeout 30s /usr/bin/time -q -o eval.time -f '%e %M' python3 experiments/T01-J04/evaluate_j04.py "$RUNNER_TEMP/j04/raw.jsonl" "$RUNNER_TEMP/j04/raw.jsonl" "$RUNNER_TEMP/j03/raw.jsonl" > verdict.log
+          printf 'EVALUATOR_TIME='; cat eval.time
+          awk 'NF!=2 || $1>30 || $2>262144 {exit 1}' eval.time
+          python3 - <<'PY'
+          import json
+          assert json.loads(open("verdict.log").read().strip().removeprefix("VERDICT="))==json.load(open("results/T01-J04-R03/native-verdict.json"))
+          print("EXACT_ORIGINAL_VERDICT=true")
+          PY
+          cat verdict.log
+          printf 'COST_PASS=true\n'

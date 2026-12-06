@@ -1,0 +1,40 @@
+{
+  "run": 47671391147,
+  "job": 146151096838,
+  "head": "e82d17f748015bd171842fed7098ff6c925c493c",
+  "raw_sha256": "e5b2b9635ab58e939ea29618567fcc460ae8301ff292cd4d1104956f3e2cfbd3",
+  "replay_sha256": "e5b2b9635ab58e939ea29618567fcc460ae8301ff292cd4d1104956f3e2cfbd3",
+  "bytes": 22771475,
+  "rows": 6,
+  "chunks": 109,
+  "chars": 888816,
+  "files": [
+    "results/T01-J04-R03/raw-00.gz.b64",
+    "results/T01-J04-R03/raw-01.gz.b64",
+    "results/T01-J04-R03/raw-02.gz.b64",
+    "results/T01-J04-R03/raw-03.gz.b64",
+    "results/T01-J04-R03/raw-04.gz.b64",
+    "results/T01-J04-R03/raw-05.gz.b64",
+    "results/T01-J04-R03/raw-06.gz.b64",
+    "results/T01-J04-R03/raw-07.gz.b64",
+    "results/T01-J04-R03/raw-08.gz.b64",
+    "results/T01-J04-R03/raw-09.gz.b64",
+    "results/T01-J04-R03/raw-10.gz.b64"
+  ],
+  "raw_seconds": 84.41,
+  "raw_peak_kib": 182348,
+  "replay_seconds": 84.81,
+  "replay_peak_kib": 182364,
+  "evaluator_seconds": 5.98,
+  "evaluator_peak_kib": 141432,
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true,
+    "C6": true
+  },
+  "environment": "Ubuntu24.04, Python3.12.3, AMD EPYC 7763, MuJoCo-core4.0.1, NumPy2.3.5, one thread",
+  "archive_verified": false
+}

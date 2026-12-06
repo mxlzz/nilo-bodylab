@@ -906,3 +906,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J05-R03 strict archive reconstruction and phase-correct streaming evaluator activated, no new native sensing run, original scientific/operational failures unchanged. J04-R02 parallel retry review pending. Parent a86b36a449f6c23de267fc0b82931df5095bba27.
 
 - 2026-12-06 J05-R03 CI47671175120/job146150399573 C1–C6 pass, original initial sensor phase mismatch confirmed in 8/8, no further mismatches, evaluator14.92s/190608KiB, exact 47540787-byte R02 archive verified. Restricted sensing accepted, original R02 failures retained. J04-R02 CI47671051366/job146149999527 exit1 broad diff on 44 new protocols/evidence files, no native observation. R03 exact relevant input guards activated, treatment unchanged. Parent 5324ae31dd0e4ad93e2017990e3e22dd2c6ab0bf.
+
+
+- 2026-12-06 J04-R03 CI47671391147/job146151096838 C1–C6 pass, six exact replay rows 22771475 bytes SHA e5b2b9635ab58e939ea29618567fcc460ae8301ff292cd4d1104956f3e2cfbd3, raw84.41s/182348KiB replay84.81s/182364KiB evaluator5.98s/141432KiB. Terminal round8 both dt, no-wear and remote renewal controls pass. Copied 109 log chunks in 11 files; J04a strict offline verifier activated. Parent e82d17f748015bd171842fed7098ff6c925c493c.

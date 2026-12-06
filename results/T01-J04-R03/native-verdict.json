@@ -1,0 +1,156 @@
+{
+  "criteria": {
+    "C1": true,
+    "C2": true,
+    "C3": true,
+    "C4": true,
+    "C5": true
+  },
+  "pass_all": true,
+  "rows": [
+    {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "E": 0,
+      "deficits": 4,
+      "dt": 0.001,
+      "kind": "local-wear",
+      "reach": {
+        "bad": 0,
+        "basal": false,
+        "edges": 0,
+        "renewal": false,
+        "states": 1,
+        "violations": 0
+      },
+      "stock": {
+        "d": 68,
+        "x": 68,
+        "z": 32
+      },
+      "terminal_round": 8
+    },
+    {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "E": 24,
+      "deficits": 0,
+      "dt": 0.001,
+      "kind": "local-no-wear",
+      "reach": {
+        "bad": 0,
+        "basal": true,
+        "edges": 60649,
+        "renewal": true,
+        "states": 27243,
+        "violations": 0
+      },
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 40
+      },
+      "terminal_round": null
+    },
+    {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "E": 0,
+      "deficits": 12,
+      "dt": 0.001,
+      "kind": "remote-wear",
+      "reach": {
+        "bad": 0,
+        "basal": true,
+        "edges": 554,
+        "renewal": true,
+        "states": 228,
+        "violations": 0
+      },
+      "stock": {
+        "d": 72,
+        "x": 72,
+        "z": 28
+      },
+      "terminal_round": null
+    },
+    {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "E": 0,
+      "deficits": 4,
+      "dt": 0.0005,
+      "kind": "local-wear",
+      "reach": {
+        "bad": 0,
+        "basal": false,
+        "edges": 0,
+        "renewal": false,
+        "states": 1,
+        "violations": 0
+      },
+      "stock": {
+        "d": 68,
+        "x": 68,
+        "z": 32
+      },
+      "terminal_round": 8
+    },
+    {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "E": 24,
+      "deficits": 0,
+      "dt": 0.0005,
+      "kind": "local-no-wear",
+      "reach": {
+        "bad": 0,
+        "basal": true,
+        "edges": 60649,
+        "renewal": true,
+        "states": 27243,
+        "violations": 0
+      },
+      "stock": {
+        "d": 60,
+        "x": 60,
+        "z": 40
+      },
+      "terminal_round": null
+    },
+    {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "E": 0,
+      "deficits": 12,
+      "dt": 0.0005,
+      "kind": "remote-wear",
+      "reach": {
+        "bad": 0,
+        "basal": true,
+        "edges": 554,
+        "renewal": true,
+        "states": 228,
+        "violations": 0
+      },
+      "stock": {
+        "d": 72,
+        "x": 72,
+        "z": 28
+      },
+      "terminal_round": null
+    }
+  ]
+}
