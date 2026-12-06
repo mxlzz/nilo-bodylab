@@ -945,3 +945,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 preflight R01 CI47704359971/job146255376776 success; original raw SHA exact, 800 steps, 32 valid/14 invalid inputs, 4 dynamic rejections, 3 fresh exact restore suffixes and67 malformed checkpoints rejected. Raw1.56s/69676KiB, max RAM73036KiB; restricted technical acceptance. Full harness contract recorded, evaluator and archive sizing pending; no full dispatch. Parent 5bc8cee6da4c0f0efe992798192e8dc28fb7f230.
+
+
+- 2026-12-06 K01 full offline physical comparator written for frozen variants/dt/controls, analytic geometry, ledger, D09 closure, sensor pair, signed balances. Source only, no native execution; streaming harness and C4/C5/cross-variant comparison next. Parent 9a3c154db5841c7e174c4c2d25df2189ff536282.

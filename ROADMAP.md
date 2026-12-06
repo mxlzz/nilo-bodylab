@@ -403,3 +403,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [R01 technical preflight review](evidence/T01-K01-native-preflight-r01-review.md): exact historical native trace and all restores/corruptions pass. [Full harness contract](experiments/T01-K01-native/full-harness-contract.md) next evaluator/streaming implementation and archive sizing before full native batches. T.01/GT open.
+
+
+[Full physics comparator](evidence/T01-K01-native-full-evaluator-implementation.md): offline C2/C3 source implemented, not executed; streaming harness and C4/C5/cross-variant checks plus archive sizing next. T.01/GT open.

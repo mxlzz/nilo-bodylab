@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. K01 C1 and restricted historical technical preflight accepted. Native800/800 exact prior SHA; 3 exact fresh restores,67 malformed checkpoints rejected. Full 32-row evaluator/harness and durable archive sizing pending. T.01 open; C waits. No full native dispatch or user intervention.
+Stage VI / GT open. K01 C1 and restricted historical technical preflight accepted. Full physical comparator source written, not executed. Streaming harness, C4/C5 and cross-variant trace comparison, legacy comparator regression and archive sizing pending. No reserved dynamic run. T.01 open; C waits.
