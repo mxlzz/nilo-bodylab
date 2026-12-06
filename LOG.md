@@ -850,3 +850,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-05 J02-R01 CI47576752649/job145851713913 exact script/archive/stdout, 18/18, .03s/11792KiB, original cap passes; C1 accepted. J02 isolated group-specific native transaction and archived fixture adapter implemented, no native execution; strict checkpoint, driver/evaluator/guard pending. Parent 3e8ac79fd659324f0443fdce0ce71641489f205d.
 
 - 2026-12-05 J02 strict composed checkpoint schema2 and two-cut driver implemented; explicit current partition/anchor/history/ledger/native readback and 15 malformed controls per cut. No execution. Separate scalar evaluator and frozen regression harness next. Parent 4c346d3e032c14603d1d013499f29a3b4a72cedb.
+
+- 2026-12-06 J02 independent scalar evaluator implemented, full round vectors retained; original thresholds and checkpoint/contrast predicates, no execution. Frozen regression/CI harness next. Parent 4737b22eea15eb3cf2a6f2bb61c76be162d95dba.

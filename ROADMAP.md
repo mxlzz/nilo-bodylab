@@ -307,3 +307,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J02-R01 review](evidence/T01-J02-R01-review.md): scalar C1 accepted exactly within original caps. [J02 transaction implementation](evidence/T01-J02-implementation.md): isolated growth and fixture written, strict checkpoint/driver/evaluator/regression pending; T.01/GT open.
 
 [J02 checkpoint/driver](evidence/T01-J02-checkpoint-driver.md): strict composed state and two fresh cuts implemented; separate evaluator, regression and compile/preflight next. No native result, T.01/GT open.
+
+[J02 evaluator](evidence/T01-J02-evaluator.md): scalar comparison, ledger/transaction and checkpoint predicates implemented; regression/CI harness next, no native result.

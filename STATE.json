@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J02-evaluator-implementation",
+  "current_task": "T01-J02-regression-harness-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -414,7 +414,8 @@
     "T01-J02-R01-run",
     "T01-J02-R01-review",
     "T01-J02-growth-transaction-implementation",
-    "T01-J02-checkpoint-driver-implementation"
+    "T01-J02-checkpoint-driver-implementation",
+    "T01-J02-evaluator-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -450,17 +451,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J02-evaluator-implementation",
+    "task": "T01-J02-regression-harness-implementation",
     "plan": "experiments/T01-J02/protocol.md",
-    "deliverable": "Separate stdlib evaluator checking native trajectory, transactions, exact ledger, paired controls and both checkpoint cuts; then frozen regression guard and compile/preflight",
-    "acceptance": "Independent scalar references and all C1-C7 predicates before activation; original thresholds and caps, no native imports in evaluator",
-    "on_acceptance": "T01-J02-regression-harness-implementation"
+    "deliverable": "Reuse frozen J01 regression harness, add J01 exact native/archive replay, static compile/reference preflight and bounded native J02 contrast workflow",
+    "acceptance": "Frozen sources and criteria, original caps, full J02 evaluator and durable raw; regression dependency before contrast",
+    "on_acceptance": "T01-J02-native-run"
   },
   "last_change": {
-    "task": "T01-J02-checkpoint-driver-implementation",
-    "parent_commit": "4c346d3e032c14603d1d013499f29a3b4a72cedb",
+    "task": "T01-J02-evaluator-implementation",
+    "parent_commit": "4737b22eea15eb3cf2a6f2bb61c76be162d95dba",
     "log": "LOG.md",
-    "note": "Strict composed checkpoint and two-cut driver implemented, not run; separate evaluator/guard pending"
+    "note": "Separate scalar evaluator and full physiology round traces implemented; compile/regression pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -486,15 +487,16 @@
         },
         {
           "id": "B",
-          "task": "T01-J02-evaluator-implementation",
+          "task": "T01-J02-regression-harness-implementation",
           "status": "ready",
-          "base": "4c346d3e032c14603d1d013499f29a3b4a72cedb",
+          "base": "4737b22eea15eb3cf2a6f2bb61c76be162d95dba",
           "depends": [
-            "T01-J02-checkpoint-driver-implementation"
+            "T01-J02-evaluator-implementation"
           ],
           "writes": [
             "experiments/T01-J02",
-            "evidence/T01-J02*"
+            "evidence/T01-J02*",
+            ".github/workflows/t01-j02.yml"
           ],
           "cpu_job_cap_min": 0
         },
@@ -2181,7 +2183,7 @@
     "exact_original_verdict": true
   },
   "t01_j02": {
-    "status": "checkpoint_driver_implemented_unexecuted",
+    "status": "evaluator_implemented_unexecuted",
     "protocol": "experiments/T01-J02/protocol.md",
     "screen": "evidence/T01-J02-screen.md",
     "local_reference": {

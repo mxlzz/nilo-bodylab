@@ -20,7 +20,7 @@ def evolve(j,stop,detail):
             a=event["actuation"];r=event["record"]["native"]
             trace.append(dict(pre=compact(event["pre"]),post=compact(r),actuation=a))
             if event["physiology"] is not None:
-                rounds.append(dict(step=j.s.step,pre=compact(event["pre"]),after_react=compact(event["after_react"]),events=event["physiology"],observation=event["observation"]))
+                rounds.append(dict(step=j.s.step,pre=event["pre"],after_react=event["after_react"],events=event["physiology"],observation=event["observation"]))
             fracture.extend(event["fracture"]);growth.extend(event["growth"])
     return dict(records=records,trace=trace,rounds=rounds,fracture=fracture,growth=growth,final=j.record())
 
