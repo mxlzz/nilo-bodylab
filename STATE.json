@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-native-screen",
+  "current_task": "T01-J05-R01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -455,7 +455,10 @@
     "T01-J04-R01-ci-trigger",
     "T01-J05-sensor-screen",
     "T01-J04-R01-run",
-    "T01-J04-R01-review"
+    "T01-J04-R01-review",
+    "T01-J04-native-screen",
+    "T01-J05-R01-preregistration",
+    "T01-J05-R01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -491,17 +494,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-native-screen",
-    "plan": "evidence/T01-joint-viability-audit.md",
-    "deliverable": "Compare physical uptake fixture options and strict ledger/checkpoint transfer; verify R01 stored archive before native implementation",
-    "acceptance": "Feasible frozen prospective fixture and explicit causal/reference/closure conditions; no native dispatch before protocol",
-    "on_acceptance": "J04 native preregistration"
+    "task": "T01-J05-R01-review",
+    "plan": "experiments/T01-J05-R01/protocol.md",
+    "deliverable": "Exact archive check and ray/continuation sizing results, separate C2/C3 dispositions",
+    "acceptance": "No native contrast until requisite scalar sizing and prospective contract",
+    "on_acceptance": "Independent J04/J05 native protocols where sizing supports them"
   },
   "last_change": {
-    "task": "T01-J04-R01-review",
-    "parent_commit": "e5fb124eb25cb1f6a6bc18cc7577d17b9172e90d",
+    "task": "T01-J05-R01-implementation",
+    "parent_commit": "945c36565fcfc654cafc4b31048a225c1d9d36c6",
     "log": "LOG.md",
-    "note": "Scalar CI 5/5 exact replay, eight cases; raw archive copied, independent stored hash check pending"
+    "note": "J04 transfer screen prefers post-remodel open-boundary donor exchange subject to actual archived coasting geometry. J05 offline sizing and R01 archive check activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -512,11 +515,12 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-native-screen",
-          "status": "ready",
+          "task": "T01-J05-R01-review-J04-sizing",
+          "status": "awaiting_ci",
           "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
           "depends": [
-            "T01-joint-viability-audit"
+            "T01-joint-viability-audit",
+            "T01-J04-native-screen"
           ],
           "writes": [
             "experiments/T01-J04-R01",
@@ -528,8 +532,8 @@
         },
         {
           "id": "B",
-          "task": "T01-J05-sensor-sizing",
-          "status": "ready",
+          "task": "T01-J05-R01-review",
+          "status": "awaiting_ci",
           "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
           "depends": [
             "T01-J03a-review",
@@ -537,9 +541,11 @@
             "T01-J05-sensor-screen"
           ],
           "writes": [
-            "evidence/T01-J05-screen.md"
+            "evidence/T01-J05-screen.md",
+            "experiments/T01-J05-R01",
+            ".github/workflows/t01-j05-r01.yml"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         },
         {
           "id": "C",
@@ -567,10 +573,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "R01 run complete; native and sensor sizing screens first"
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "One shared frozen archive reconstruction and independent read-only J04/J05 diagnostics"
       }
     }
   },
@@ -2600,5 +2606,10 @@
       "C5": true
     },
     "archive_verified": false
+  },
+  "t01_j05_r01": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-J05-R01/protocol.md",
+    "job_cap_min": 3
   }
 }

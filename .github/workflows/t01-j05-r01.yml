@@ -1,0 +1,47 @@
+name: T01-J05-R01 archived ray and continuation sizing
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t01-j05-r01.yml']
+permissions: {}
+jobs:
+  sizing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONHASHSEED: '0'
+    steps:
+      - name: Frozen archive and scalar geometry
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA"
+          git -C checkout checkout --detach FETCH_HEAD
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          cd checkout
+          test "$(git hash-object experiments/T01-J03a/verify.py)" = a77930dc84b2a1c6bdaedf0cbe255fd98e4d01ee
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          timeout 20s /usr/bin/time -q -o verify.time -f '%e %M' python3 experiments/T01-J03a/verify.py "$RUNNER_TEMP/j03"
+          printf 'VERIFY_TIME='; cat verify.time
+          awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' verify.time
+          for label in raw replay; do
+            timeout 20s /usr/bin/time -q -o "$label.time" -f '%e %M' python3 experiments/T01-J05-R01/sizing.py "$RUNNER_TEMP/j03/raw.jsonl" > "$label.json"
+            printf '%s_TIME=' "$label"; cat "$label.time"
+            awk 'NF!=2 || $1>20 || $2>262144 {exit 1}' "$label.time"
+          done
+          cmp raw.json replay.json
+          sha256sum raw.json replay.json
+          python3 - <<'PY'
+          import base64,gzip,json,hashlib
+          b=open("raw.json","rb").read();j=json.loads(b)
+          print("SUMMARY="+json.dumps({k:v for k,v in j.items() if k!="rows"},sort_keys=True,separators=(",",":")))
+          s=base64.b64encode(gzip.compress(b,mtime=0)).decode()
+          print("ARCHIVE_META="+json.dumps(dict(sha=hashlib.sha256(b).hexdigest(),bytes=len(b),chars=len(s)),sort_keys=True))
+          for i in range(0,len(s),4096):print(f"ARCHIVE_{i//4096:04d}="+s[i:i+4096])
+          print("C4_EXACT_REPLAY=true")
+          PY

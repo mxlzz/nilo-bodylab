@@ -886,3 +886,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 J04-R01 direct scalar model, frozen D09 independent delta/DFS comparison and bounded replay CI activated; J05 passive sensing static screen complete, prospective sizing next. No native evidence. Parent 78982c6ff0ee9d7dfab570a47f33fe2c14441a95.
 
 - 2026-12-06 J04-R01 CI47666116815/job146134349492 C1–C5 pass, 8+8 exact replay, .07/.07s peak15256KiB; wear terminal round9 vs paid round7, five donor units remain; reversible depletion/remote and finite competition controls pass. 49801 bytes compressed copy retained, stored verification pending. Native transfer screen next; J05 sizing independent. Parent e5fb124eb25cb1f6a6bc18cc7577d17b9172e90d.
+
+- 2026-12-06 J04 native transfer screen selects conditional settled .56 post-remodel donor exchange with explicit environmental ledger, no body reset. J05-R01 frozen archived ray and J04 coasting sizing plus R01 exact archive verification preregistered/activated, <=3 free runner-min. No new native execution. Parent 945c36565fcfc654cafc4b31048a225c1d9d36c6.

@@ -344,3 +344,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J04-R01](experiments/T01-J04-R01/protocol.md): exact scalar reference CI activated, review before native transfer. [J05 screen](evidence/T01-J05-screen.md): native ray reuse and current-group exclusion semantics; independent sizing next. C waits T.01.
 
 [J04-R01 review](evidence/T01-J04-R01-review.md): scalar 5/5 exact replay, archive verification pending, native transfer screen next; J05 independent sizing ready. T.01 open.
+
+[J04 native screen](evidence/T01-J04-native-screen.md): conditional post-remodel continuation, explicit environmental exchange ledger; [J05-R01](experiments/T01-J05-R01/protocol.md) read-only ray and coasting sizing, R01 archive integrity. Native protocols await separate outcomes. T.01 open.
