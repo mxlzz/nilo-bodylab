@@ -321,3 +321,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [J02a review](evidence/T01-J02a-review.md): exact archive and original 7/7 verdict accepted within caps. [J03 screen](evidence/T01-J03-screen.md): distinct typed remodeling member, material anchor and finite ledger; reference feasibility preregistration next. T.01/GT open; C waits joint audit.
 
 [J03 protocol](experiments/T01-J03/protocol.md): frozen distinct T ideal latch and scalar feasibility, 22 scenarios and replay; native implementation waits C1. T.01/GT open.
+
+[J03 reference review](evidence/T01-J03-reference-review.md): C1 scalar feasibility accepted, exact replay within caps. [Native contract](experiments/T01-J03/native-contract.md): isolated adapter and budget frozen; archive preflight, checkpoint/driver/evaluator before dispatch. T.01/GT remain open.

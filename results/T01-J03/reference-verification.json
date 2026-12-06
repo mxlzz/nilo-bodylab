@@ -1,0 +1,24 @@
+{
+  "status": "accepted_scalar_feasibility",
+  "run": 47641408228,
+  "job": 146056429978,
+  "head": "34dda458b112b35d96f037e4c2564ed53539c00c",
+  "rows": 22,
+  "paired_history_conditions": 4,
+  "reference_sha256": "7ba1c7b738e700359e83a220c98f4987b97991e12658d5b0b37996daf5264877",
+  "replay_sha256": "7ba1c7b738e700359e83a220c98f4987b97991e12658d5b0b37996daf5264877",
+  "seconds": [
+    0.37,
+    0.36
+  ],
+  "peak_kib": [
+    16868,
+    16936
+  ],
+  "raw_exit": 0,
+  "replay_exit": 0,
+  "archive": "results/T01-J03/reference.json.gz.b64",
+  "chunks": 2,
+  "base64_chars": 4140,
+  "stored_archive_decompression_verified": false
+}

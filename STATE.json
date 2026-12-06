@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J03-reference-run",
+  "current_task": "T01-J03-native-adapter-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -433,7 +433,10 @@
     "T01-J02a-review",
     "T01-J03-screen",
     "T01-J03-preregistration",
-    "T01-J03-reference-implementation"
+    "T01-J03-reference-implementation",
+    "T01-J03-reference-run",
+    "T01-J03-reference-review",
+    "T01-J03-native-contract"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -469,17 +472,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J03-reference-run",
-    "plan": "experiments/T01-J03/protocol.md",
-    "deliverable": "C1 scalar feasibility, exact replay and measured resource caps",
-    "acceptance": "22 complete cases, paired history and physical/energy/gate controls, exact replay and caps",
-    "on_acceptance": "native adapter design and frozen resource cap"
+    "task": "T01-J03-native-adapter-implementation",
+    "plan": "experiments/T01-J03/native-contract.md",
+    "deliverable": "Isolated native group-specific T latch/release, material anchor and paid history adapter",
+    "acceptance": "No shared source changes; explicit prospective physical/ledger validation, frozen protocol and parent guard; checkpoint/evaluator before native dispatch",
+    "on_acceptance": "strict checkpoint and driver implementation"
   },
   "last_change": {
-    "task": "T01-J03-reference-dispatch",
-    "parent_commit": "d2af237f228cd9a0ee74014b2b2a5ddb8e666277",
+    "task": "T01-J03-native-contract",
+    "parent_commit": "34dda458b112b35d96f037e4c2564ed53539c00c",
     "log": "LOG.md",
-    "note": "Preregistered distinct T ideal latch and history contrast; scalar-only CI"
+    "note": "C1 pass and exact reference replay, stored compressed stdout; native budget frozen"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -505,21 +508,18 @@
         },
         {
           "id": "B",
-          "task": "T01-J03-reference-run",
-          "status": "awaiting_ci",
-          "base": "d2af237f228cd9a0ee74014b2b2a5ddb8e666277",
+          "task": "T01-J03-native-adapter-implementation",
+          "status": "ready",
+          "base": "34dda458b112b35d96f037e4c2564ed53539c00c",
           "depends": [
-            "T01-J02a-review",
-            "T01-J03-screen",
-            "T01-J03-preregistration",
-            "T01-J03-reference-implementation"
+            "T01-J03-reference-review",
+            "T01-J03-native-contract"
           ],
           "writes": [
             "experiments/T01-J03",
-            "evidence/T01-J03*",
-            ".github/workflows/t01-j03-reference.yml"
+            "evidence/T01-J03*"
           ],
-          "cpu_job_cap_min": 2
+          "cpu_job_cap_min": 0
         },
         {
           "id": "C",
@@ -547,10 +547,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 2,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "C1 scalar feasibility before native"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "C1 accepted; native isolated implementation before dispatch"
       }
     }
   },
@@ -2369,11 +2369,44 @@
     "evaluate_peak_kib": 45336
   },
   "t01_j03": {
-    "status": "reference_awaiting_ci",
+    "status": "accepted_scalar_feasibility_native_pending",
     "protocol": "experiments/T01-J03/protocol.md",
     "cases": 22,
     "reference_cap_seconds": 10,
     "reference_cap_kib": 131072,
-    "job_cap_min": 2
+    "job_cap_min": 2,
+    "reference": {
+      "status": "accepted_scalar_feasibility",
+      "run": 47641408228,
+      "job": 146056429978,
+      "head": "34dda458b112b35d96f037e4c2564ed53539c00c",
+      "rows": 22,
+      "paired_history_conditions": 4,
+      "reference_sha256": "7ba1c7b738e700359e83a220c98f4987b97991e12658d5b0b37996daf5264877",
+      "replay_sha256": "7ba1c7b738e700359e83a220c98f4987b97991e12658d5b0b37996daf5264877",
+      "seconds": [
+        0.37,
+        0.36
+      ],
+      "peak_kib": [
+        16868,
+        16936
+      ],
+      "raw_exit": 0,
+      "replay_exit": 0,
+      "archive": "results/T01-J03/reference.json.gz.b64",
+      "chunks": 2,
+      "base64_chars": 4140,
+      "stored_archive_decompression_verified": false
+    },
+    "native_budget": {
+      "process_seconds": 300,
+      "process_kib": 262144,
+      "evaluator_seconds": 60,
+      "evaluator_kib": 262144,
+      "contrast_job_min": 15,
+      "regression_job_min": 8,
+      "aggregate_job_cap_min": 23
+    }
   }
 }
