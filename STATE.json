@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-J04-R01-review",
+  "current_task": "T01-J04-native-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -453,7 +453,9 @@
     "T01-J04-R01-preregistration",
     "T01-J04-R01-implementation",
     "T01-J04-R01-ci-trigger",
-    "T01-J05-sensor-screen"
+    "T01-J05-sensor-screen",
+    "T01-J04-R01-run",
+    "T01-J04-R01-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -489,17 +491,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-J04-R01-review",
-    "plan": "experiments/T01-J04-R01/protocol.md",
-    "deliverable": "Review CI logs, exact reference replay and preserve complete raw",
-    "acceptance": "C1–C5 all true with caps; negative preserved otherwise",
-    "on_acceptance": "Native J04 transfer screen; independent J05 prospective sizing"
+    "task": "T01-J04-native-screen",
+    "plan": "evidence/T01-joint-viability-audit.md",
+    "deliverable": "Compare physical uptake fixture options and strict ledger/checkpoint transfer; verify R01 stored archive before native implementation",
+    "acceptance": "Feasible frozen prospective fixture and explicit causal/reference/closure conditions; no native dispatch before protocol",
+    "on_acceptance": "J04 native preregistration"
   },
   "last_change": {
-    "task": "T01-J04-R01-ci-trigger",
-    "parent_commit": "78982c6ff0ee9d7dfab570a47f33fe2c14441a95",
+    "task": "T01-J04-R01-review",
+    "parent_commit": "e5fb124eb25cb1f6a6bc18cc7577d17b9172e90d",
     "log": "LOG.md",
-    "note": "Exact reference and frozen D09 comparator implemented; scalar CI activated. J05 static screen complete; no new native evidence"
+    "note": "Scalar CI 5/5 exact replay, eight cases; raw archive copied, independent stored hash check pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -510,8 +512,8 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-J04-R01-review",
-          "status": "awaiting_ci",
+          "task": "T01-J04-native-screen",
+          "status": "ready",
           "base": "c9733c0c20ebe0276a91345175700b0514dee5a2",
           "depends": [
             "T01-joint-viability-audit"
@@ -519,9 +521,10 @@
           "writes": [
             "experiments/T01-J04-R01",
             "evidence/T01-J04-R01*",
-            ".github/workflows/t01-j04-r01.yml"
+            ".github/workflows/t01-j04-r01.yml",
+            "evidence/T01-J04-native-screen.md"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         },
         {
           "id": "B",
@@ -564,10 +567,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "J04-R01 scalar only after implementation; B static screen independent, C waits"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "R01 run complete; native and sensor sizing screens first"
       }
     }
   },
@@ -2574,10 +2577,28 @@
     "exact_original_verdict": true
   },
   "t01_j04_r01": {
-    "status": "awaiting_ci",
+    "status": "accepted_scalar_ci_archive_pending",
     "protocol": "experiments/T01-J04-R01/protocol.md",
     "base": "78982c6ff0ee9d7dfab570a47f33fe2c14441a95",
     "job_cap_min": 3,
-    "cases": 8
+    "cases": 8,
+    "run": 47666116815,
+    "job": 146134349492,
+    "head": "e5fb124eb25cb1f6a6bc18cc7577d17b9172e90d",
+    "raw_sha256": "0e73884be39a47bdce0c0460150efd498d84211cdbea3bca7890ac46da076fa0",
+    "bytes": 49801,
+    "base64_chars": 3480,
+    "raw_seconds": 0.07,
+    "replay_seconds": 0.07,
+    "raw_peak_kib": 15256,
+    "replay_peak_kib": 13624,
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true
+    },
+    "archive_verified": false
   }
 }

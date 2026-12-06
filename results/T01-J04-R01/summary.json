@@ -1,0 +1,828 @@
+{
+  "meta": {
+    "bytes": 49801,
+    "chars": 3480,
+    "sha": "0e73884be39a47bdce0c0460150efd498d84211cdbea3bca7890ac46da076fa0"
+  },
+  "summary": [
+    {
+      "counts": {
+        "A": {
+          "basal": 9,
+          "convert": 3,
+          "intake": 3,
+          "repair-c": 1,
+          "repair-p": 1,
+          "transfer": 3
+        },
+        "B": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        }
+      },
+      "deficits": {
+        "A": [
+          10,
+          11,
+          12
+        ],
+        "B": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "final": {
+        "A": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          5,
+          3,
+          5,
+          17
+        ],
+        "B": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          5,
+          3,
+          5,
+          0
+        ],
+        "stock": {
+          "d": 5,
+          "x": 5,
+          "z": 3
+        }
+      },
+      "id": "wear",
+      "reach": {
+        "A": {
+          "finite": {
+            "bad": 0,
+            "basal": false,
+            "edges": 0,
+            "renewal": false,
+            "states": 1,
+            "violations": 0
+          }
+        },
+        "B": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 214,
+            "renewal": true,
+            "states": 99,
+            "violations": 0
+          }
+        }
+      },
+      "terminal_round": 9
+    },
+    {
+      "counts": {
+        "A": {
+          "basal": 12,
+          "convert": 8,
+          "intake": 8,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 8
+        },
+        "B": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        }
+      },
+      "deficits": {
+        "A": [],
+        "B": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "final": {
+        "A": [
+          0,
+          0,
+          14,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          8,
+          0,
+          28
+        ],
+        "B": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        "stock": {
+          "d": 0,
+          "x": 0,
+          "z": 8
+        }
+      },
+      "id": "no-wear",
+      "reach": {
+        "A": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 14,
+            "renewal": false,
+            "states": 15,
+            "violations": 0
+          },
+          "resupply": {
+            "bad": 0,
+            "basal": true,
+            "edges": 1735,
+            "renewal": true,
+            "states": 819,
+            "violations": 0
+          }
+        },
+        "B": {
+          "finite": {
+            "bad": 0,
+            "basal": false,
+            "edges": 0,
+            "renewal": false,
+            "states": 1,
+            "violations": 0
+          },
+          "resupply": {
+            "bad": 0,
+            "basal": true,
+            "edges": 755,
+            "renewal": true,
+            "states": 371,
+            "violations": 0
+          }
+        }
+      },
+      "terminal_round": null
+    },
+    {
+      "counts": {
+        "A": {
+          "basal": 7,
+          "convert": 3,
+          "intake": 3,
+          "repair-c": 1,
+          "repair-p": 1,
+          "transfer": 3
+        },
+        "B": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        }
+      },
+      "deficits": {
+        "A": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "B": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "final": {
+        "A": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          5,
+          3,
+          5,
+          17
+        ],
+        "B": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          5,
+          3,
+          5,
+          0
+        ],
+        "stock": {
+          "d": 5,
+          "x": 5,
+          "z": 3
+        }
+      },
+      "id": "wear-paid",
+      "reach": {
+        "A": {
+          "finite": {
+            "bad": 0,
+            "basal": false,
+            "edges": 0,
+            "renewal": false,
+            "states": 1,
+            "violations": 0
+          }
+        },
+        "B": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 214,
+            "renewal": true,
+            "states": 99,
+            "violations": 0
+          }
+        }
+      },
+      "terminal_round": 7
+    },
+    {
+      "counts": {
+        "A": {
+          "basal": 1,
+          "convert": 1,
+          "intake": 1,
+          "repair-c": 1,
+          "repair-p": 1,
+          "transfer": 1
+        },
+        "B": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        }
+      },
+      "deficits": {
+        "A": [],
+        "B": [
+          1
+        ]
+      },
+      "final": {
+        "A": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          1,
+          1,
+          7,
+          1,
+          7,
+          5
+        ],
+        "B": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          7,
+          1,
+          7,
+          0
+        ],
+        "stock": {
+          "d": 7,
+          "x": 7,
+          "z": 1
+        }
+      },
+      "id": "depleted",
+      "reach": {
+        "A": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 32,
+            "renewal": false,
+            "states": 23,
+            "violations": 0
+          }
+        },
+        "B": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 214,
+            "renewal": true,
+            "states": 99,
+            "violations": 0
+          }
+        }
+      },
+      "terminal_round": null
+    },
+    {
+      "counts": {
+        "A": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        },
+        "B": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        }
+      },
+      "deficits": {
+        "A": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "B": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "final": {
+        "A": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "stock": {
+          "d": 8,
+          "x": 8,
+          "z": 0
+        }
+      },
+      "id": "remote",
+      "reach": {
+        "A": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 214,
+            "renewal": true,
+            "states": 99,
+            "violations": 0
+          }
+        },
+        "B": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 214,
+            "renewal": true,
+            "states": 99,
+            "violations": 0
+          }
+        }
+      },
+      "terminal_round": null
+    },
+    {
+      "counts": {
+        "A": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        },
+        "B": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        }
+      },
+      "deficits": {
+        "A": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "B": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "final": {
+        "A": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "stock": {
+          "d": 8,
+          "x": 8,
+          "z": 0
+        }
+      },
+      "id": "failed",
+      "reach": {
+        "A": {
+          "finite": {
+            "bad": 0,
+            "basal": false,
+            "edges": 0,
+            "renewal": false,
+            "states": 1,
+            "violations": 0
+          }
+        },
+        "B": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 214,
+            "renewal": true,
+            "states": 99,
+            "violations": 0
+          }
+        }
+      },
+      "terminal_round": 1
+    },
+    {
+      "counts": {
+        "A": {
+          "basal": 1,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 1,
+          "repair-p": 1,
+          "transfer": 0
+        },
+        "B": {
+          "basal": 0,
+          "convert": 0,
+          "intake": 0,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 0
+        }
+      },
+      "deficits": {
+        "A": [],
+        "B": [
+          1
+        ]
+      },
+      "final": {
+        "A": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          8,
+          3
+        ],
+        "B": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "stock": {
+          "d": 8,
+          "x": 8,
+          "z": 0
+        }
+      },
+      "id": "repairable",
+      "reach": {
+        "A": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 6,
+            "renewal": false,
+            "states": 7,
+            "violations": 0
+          }
+        },
+        "B": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 214,
+            "renewal": true,
+            "states": 99,
+            "violations": 0
+          }
+        }
+      },
+      "terminal_round": null
+    },
+    {
+      "counts": {
+        "A": {
+          "basal": 2,
+          "convert": 2,
+          "intake": 2,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 2
+        },
+        "B": {
+          "basal": 2,
+          "convert": 1,
+          "intake": 1,
+          "repair-c": 0,
+          "repair-p": 0,
+          "transfer": 1
+        }
+      },
+      "deficits": {
+        "A": [],
+        "B": []
+      },
+      "final": {
+        "A": [
+          0,
+          0,
+          6,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          6
+        ],
+        "B": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          4
+        ],
+        "stock": {
+          "d": 0,
+          "x": 0,
+          "z": 3
+        }
+      },
+      "id": "competition",
+      "reach": {
+        "A": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 6,
+            "renewal": false,
+            "states": 7,
+            "violations": 0
+          },
+          "resupply": {
+            "bad": 0,
+            "basal": true,
+            "edges": 1175,
+            "renewal": true,
+            "states": 563,
+            "violations": 0
+          }
+        },
+        "B": {
+          "finite": {
+            "bad": 0,
+            "basal": true,
+            "edges": 1,
+            "renewal": false,
+            "states": 2,
+            "violations": 0
+          },
+          "resupply": {
+            "bad": 0,
+            "basal": true,
+            "edges": 825,
+            "renewal": true,
+            "states": 403,
+            "violations": 0
+          }
+        }
+      },
+      "terminal_round": null
+    }
+  ],
+  "run": 47666116815,
+  "job": 146134349492
+}

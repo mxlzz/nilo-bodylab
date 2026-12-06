@@ -342,3 +342,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [Joint viability audit](evidence/T01-joint-viability-audit.md): T.01 remains open; [J04-R01](experiments/T01-J04-R01/protocol.md) exact scalar transfer reference first, J05 positive sensing screen independent; C waits joint acceptance.
 
 [J04-R01](experiments/T01-J04-R01/protocol.md): exact scalar reference CI activated, review before native transfer. [J05 screen](evidence/T01-J05-screen.md): native ray reuse and current-group exclusion semantics; independent sizing next. C waits T.01.
+
+[J04-R01 review](evidence/T01-J04-R01-review.md): scalar 5/5 exact replay, archive verification pending, native transfer screen next; J05 independent sizing ready. T.01 open.
