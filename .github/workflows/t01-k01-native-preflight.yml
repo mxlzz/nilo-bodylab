@@ -1,4 +1,4 @@
-name: T01-K01 native technical preflight
+name: T01-K01 native technical preflight R01
 on:
   workflow_dispatch:
   push:
@@ -32,7 +32,7 @@ jobs:
           python - <<'PY'
           import importlib.metadata as m
           for k in ("mujoco-core","numpy"):
-              d=m.distribution(k);print(k,d.version,d.metadata.get("License-Expression"),d.metadata.get("License"))
+              d=m.distribution(k);print(k,d.version,d.metadata.get("License-Expression"),(d.metadata.get("License") or "").splitlines()[:1])
           assert m.version("mujoco-core")=="4.0.1" and m.version("numpy")=="2.3.5"
           PY
           python -m compileall -q experiments/T01-K01-native
@@ -44,6 +44,7 @@ jobs:
           }
           P=experiments/T01-K01-native
           timed RAW 30 python "$P/preflight_run.py" raw "$RUNNER_TEMP/preflight"
+          test "$(sha256sum "$RUNNER_TEMP/preflight/trace.jsonl" | cut -d\  -f1)" = c34eb46fb937eb58f157c96a71810ea1ea6065b01f3f5637fe57f7c347362593
           timed EVAL 30 python "$P/preflight_evaluate.py" "$RUNNER_TEMP/preflight"
           for cut in 490 680 760; do
             timed RESTORE_$cut 30 python "$P/preflight_run.py" restore "$RUNNER_TEMP/preflight" "$cut"

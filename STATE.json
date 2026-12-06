@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T01-K01-native-technical-preflight-review",
+  "current_task": "T01-K01-native-preflight-r01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -502,7 +502,9 @@
     "T01-K01-native-transactions",
     "T01-K01-native-phase-driver",
     "T01-K01-native-persistence-implementation",
-    "T01-K01-native-technical-preflight-implementation"
+    "T01-K01-native-technical-preflight-implementation",
+    "T01-K01-native-technical-preflight-review",
+    "T01-K01-native-preflight-r01-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -539,17 +541,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T01-K01-native-technical-preflight-review",
-    "plan": "experiments/T01-K01-native/preflight-protocol.md",
-    "deliverable": "Review first actual native execution, technical comparator, restore/corruption and cost evidence",
-    "acceptance": "All technical checks pass within fixed caps; preserve failures; no full scientific acceptance",
-    "on_acceptance": "Complete full independent evaluator and full-run archive sizing, then dispatch frozen 32 rows"
+    "task": "T01-K01-native-preflight-r01-review",
+    "plan": "experiments/T01-K01-native/preflight-r01.md",
+    "deliverable": "Verify unchanged historical native trajectory and all fresh-process restore/corruption controls",
+    "acceptance": "Exact original raw SHA, comparator pass, all3 restores and negatives, same caps; no reserved dispatch",
+    "on_acceptance": "Full independent evaluator and archive sizing"
   },
   "last_change": {
-    "task": "T01-K01-native-technical-preflight",
-    "parent_commit": "467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45",
+    "task": "T01-K01-native-preflight-r01",
+    "parent_commit": "8c395c50a9678a68548d19ea6e9dc0edfb82cda3",
     "log": "LOG.md",
-    "note": "One legacy technical preflight activated, reserved dynamic treatments untouched"
+    "note": "Preserved partial native success and restore failure; scoped correction dispatched"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -560,9 +562,9 @@
       "active": [
         {
           "id": "A",
-          "task": "T01-K01-native-technical-preflight-review",
+          "task": "T01-K01-native-preflight-r01-review",
           "status": "awaiting_ci",
-          "base": "467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45",
+          "base": "8c395c50a9678a68548d19ea6e9dc0edfb82cda3",
           "depends": [
             "T01-J04a-review",
             "T01-J05-R03-review",
@@ -635,7 +637,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "K01 bounded technical preflight only"
+        "condition": "K01 R01 one bounded restore bug correction"
       }
     }
   },
@@ -3031,7 +3033,7 @@
     "exact_original_verdict": true
   },
   "t01_k01": {
-    "status": "technical_preflight_awaiting_ci",
+    "status": "technical_preflight_restore_failed_retry",
     "protocol": "experiments/T01-K01/protocol.md",
     "config": "experiments/T01-K01/config.json",
     "base": "29d5c57bcf0c3938032ebf6f6259bfd6a5d72d8e",
@@ -3074,8 +3076,22 @@
     "reference_seconds": 5.71
   },
   "t01_k01_native_preflight": {
-    "status": "awaiting_ci",
+    "status": "restore_failed",
     "protocol": "experiments/T01-K01-native/preflight-protocol.md",
+    "job_cap_min": 3,
+    "run": 47697708783,
+    "job": 146234402413,
+    "head": "8c395c50a9678a68548d19ea6e9dc0edfb82cda3",
+    "raw_rows": 800,
+    "raw_seconds": 3.04,
+    "raw_peak_kib": 69900,
+    "raw_sha256": "c34eb46fb937eb58f157c96a71810ea1ea6065b01f3f5637fe57f7c347362593",
+    "comparator_pass": true,
+    "restore_pass": false
+  },
+  "t01_k01_native_preflight_r01": {
+    "status": "awaiting_ci",
+    "protocol": "experiments/T01-K01-native/preflight-r01.md",
     "job_cap_min": 3
   }
 }

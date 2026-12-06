@@ -939,3 +939,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 K01 bounded historical native technical preflight source and workflow activated, 32 input contracts, one legacy .001s full trajectory, scalar comparator and fresh 3-cut restore with negatives; <=3min free job, no native observations yet. Parent 467f1bd2f71d4c4ce7ff7b1f008bfbfeddca1c45.
+
+
+- 2026-12-06 K01 preflight CI47697708783/job146234402413: raw800/800, 3.04s/69900KiB, comparator .71s/21428KiB, pass; first restore failed with port loop shadowing native record. R01 exact raw SHA and unchanged fresh restore controls activated; AGENTS closing rule updated. Parent 8c395c50a9678a68548d19ea6e9dc0edfb82cda3.

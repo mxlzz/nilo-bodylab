@@ -128,12 +128,12 @@ class Joint(Base):
                     owner=e["owner"];rr=roles[owner];ll=links[owner];geo=e["geometry"];obs=e["obs"]
                     require(set(geo["ports"])=={n for n,r in rr.items() if r=="port"} and [x["edge"] for x in geo["links"]]==ll,"round geometry binding")
                     touch={}
-                    for n,gap in geo["ports"].items():
-                        gap0=math.dist(z["pos"][n],z["pos"][carrier])-.5
-                        speed=float(np.linalg.norm(point(z,idx[part[n]],n)-point(z,di,carrier)))
-                        require(near(gap0,gap["geometric"],1e-8) and near(speed,geo["relative_speed"][n],1e-8) and finite(gap["native"]),"round contact geometry")
+                    for port_id,gap in geo["ports"].items():
+                        gap0=math.dist(z["pos"][port_id],z["pos"][carrier])-.5
+                        speed=float(np.linalg.norm(point(z,idx[part[port_id]],port_id)-point(z,di,carrier)))
+                        require(near(gap0,gap["geometric"],1e-8) and near(speed,geo["relative_speed"][port_id],1e-8) and finite(gap["native"]),"round contact geometry")
                         if abs(gap0)<=1e-8:require(abs(gap["native"])<=1e-8,"round native contact")
-                        touch[n]=abs(gap["native"])<=1e-8 and abs(gap["geometric"])<=1e-8 and speed<=1e-8
+                        touch[port_id]=abs(gap["native"])<=1e-8 and abs(gap["geometric"])<=1e-8 and speed<=1e-8
                     for edge in geo["links"]:
                         x,y=edge["edge"];require(near(edge["geometric"],math.dist(z["pos"][x],z["pos"][y])-.5,1e-8) and abs(edge["native"])<=1e-8,"round link geometry")
                     require(exact(obs,dict(touch=touch,reserve_J=.025*states[owner]["E"])),"round observation")

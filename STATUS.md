@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C1 accepted; one legacy native technical preflight activated (32 data contracts, one 800-step trajectory, scalar comparator and fresh-process cuts). No new native result yet; reserved dynamics and full evaluator/batches remain pending. T.01 open; C waits. No user intervention.
+Stage VI / GT open. C1 accepted. First historical native trajectory 800/800 and comparator pass, 32 inputs/14 invalids/4 dynamic controls; first restore failed due to shadowed native record variable. R01 scoped retry activated. No complete preflight or C2–C5 acceptance. T.01 open, C waits.
