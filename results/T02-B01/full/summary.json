@@ -1,0 +1,144 @@
+{
+  "run": 47721239356,
+  "head": "6d98c11fc601d2419f5500f1eadc3b33b4a63a13",
+  "rows": 14,
+  "steps_per_pass": 15360,
+  "cuts": 34,
+  "negative_count": 754,
+  "dynamic_negatives": 52,
+  "files": 110,
+  "chunks": 118,
+  "raw_bytes": 250885317,
+  "gzip_bytes": 7000834,
+  "refinement": [
+    {
+      "name": "direct",
+      "coarse": 0.0015837616558638246,
+      "fine": 0.0007918398221615774,
+      "ratio": 0.4999741086228581,
+      "terminal": 8,
+      "final_B_E": 44
+    },
+    {
+      "name": "adapter",
+      "coarse": 0.0015837616558638246,
+      "fine": 0.0007918398221615774,
+      "ratio": 0.4999741086228581,
+      "terminal": 8,
+      "final_B_E": 44
+    },
+    {
+      "name": "line-wear",
+      "coarse": 0.0015837616558638246,
+      "fine": 0.0007918398221615774,
+      "ratio": 0.4999741086228581,
+      "terminal": 8,
+      "final_B_E": 44
+    },
+    {
+      "name": "line-no-wear",
+      "coarse": 0.0015837616558638246,
+      "fine": 0.0007918398221615774,
+      "ratio": 0.4999741086228581,
+      "terminal": null,
+      "final_B_E": 44
+    },
+    {
+      "name": "line-fixed",
+      "coarse": 0.0015170949891984975,
+      "fine": 0.0007585064888289139,
+      "ratio": 0.4999729708616621,
+      "terminal": null,
+      "final_B_E": 56
+    },
+    {
+      "name": "line-ungrown",
+      "coarse": 0.0015926375477040011,
+      "fine": 0.0007963581361423167,
+      "ratio": 0.5000247151590598,
+      "terminal": null,
+      "final_B_E": 56
+    },
+    {
+      "name": "line-E3",
+      "coarse": 0.001583761655865601,
+      "fine": 0.0007918398221633538,
+      "ratio": 0.49997410862341896,
+      "terminal": 8,
+      "final_B_E": 47
+    }
+  ],
+  "batches": [
+    {
+      "name": "coarse",
+      "job": 146309143984,
+      "dt": 0.001,
+      "times": {
+        "RAW": {
+          "seconds": 48.73,
+          "peak_kib": 73596
+        },
+        "REPLAY": {
+          "seconds": 48.39,
+          "peak_kib": 73684
+        },
+        "PHYSICS": {
+          "seconds": 5.07,
+          "peak_kib": 29696
+        },
+        "PERSISTENCE": {
+          "seconds": 1.21,
+          "peak_kib": 23860
+        },
+        "PACK": {
+          "seconds": 0.67,
+          "peak_kib": 20448
+        }
+      },
+      "platform": [
+        "2026-12-07T00:16:11.3793263Z Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+        "2026-12-07T00:16:11.3822518Z Model name:                              INTEL(R) XEON(R) PLATINUM 8573C"
+      ],
+      "chunks": 42,
+      "sha": "6f9a83de1725a934f8852a12c51676e065abb158b190e626df49eefe99025d1f"
+    },
+    {
+      "name": "fine",
+      "job": 146309143652,
+      "dt": 0.0005,
+      "times": {
+        "RAW": {
+          "seconds": 70.48,
+          "peak_kib": 74516
+        },
+        "REPLAY": {
+          "seconds": 70.53,
+          "peak_kib": 74636
+        },
+        "PHYSICS": {
+          "seconds": 9.43,
+          "peak_kib": 31740
+        },
+        "PERSISTENCE": {
+          "seconds": 2.68,
+          "peak_kib": 24348
+        },
+        "PACK": {
+          "seconds": 1.2,
+          "peak_kib": 20432
+        }
+      },
+      "platform": [
+        "2026-12-07T00:16:10.5072286Z Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+        "2026-12-07T00:16:10.5112503Z Model name:                              AMD EPYC 9V74 80-Core Processor"
+      ],
+      "chunks": 76,
+      "sha": "11da898dbd2890983178fbfeebf881b58d794cdcf5ffc926d861f2de6d0aa4fb"
+    }
+  ],
+  "stored_chunks": {
+    "coarse": 42,
+    "fine": 0
+  },
+  "stored_verification_pending": true
+}

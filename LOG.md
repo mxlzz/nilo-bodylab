@@ -1014,3 +1014,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 B01 historical stored CI47720953541/job146308248695 archive/18 members/physics exact; full 14-row matrix activated on two independent dt runners with unchanged 24min aggregate cap. Parent 7175834caaaaf96099a25dfc90d295f8b5a4e520.
+
+
+- 2026-12-06 B01 full CI47721239356 both jobs pass, 14 rows/15360 steps/34 cuts/754 checkpoint negatives per pass, exact replay/direct pairs, all refinement ratios ~.5, cost pass. Both indexes/verdicts and 42 coarse chunks copied, 76 fine pending. Parent 6d98c11fc601d2419f5500f1eadc3b33b4a63a13.

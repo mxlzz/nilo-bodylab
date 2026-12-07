@@ -460,3 +460,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 historical stored review](evidence/T02-B01-historical-stored-review.md): accepted. [Full matrix](.github/workflows/t02-b01-full.yml) activated; both dt results, evidence and refinement pending.
+
+
+[B01 full runner review](evidence/T02-B01-full-runner-review.md): 14/14 native, archive transfer pending before stored readback and T.02 audit.

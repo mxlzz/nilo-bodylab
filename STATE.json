@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-full-matrix-review",
+  "current_task": "T02-B01-full-evidence-transfer",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -532,7 +532,8 @@
     "T02-B01-historical-sizing-dispatch",
     "T02-B01-historical-sizing-runner-review",
     "T02-B01-historical-stored-review",
-    "T02-B01-full-matrix-dispatch"
+    "T02-B01-full-matrix-dispatch",
+    "T02-B01-full-matrix-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -570,17 +571,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-full-matrix-review",
+    "task": "T02-B01-full-evidence-transfer",
     "plan": "experiments/T02-B01/protocol.md",
-    "deliverable": "Review both frozen dt batches, physical and persistence verdicts, costs and complete raw archive indexes; preserve failures and evidence",
-    "acceptance": "14 rows, 15360 steps per pass, 34 cuts, exact replay/direct pair, unchanged per-step criteria, all original caps; cross-dt refinement and stored readback required subsequently",
-    "on_acceptance": "T02-B01 full evidence persistence and stored verification"
+    "deliverable": "Persist fine 76 chunks from completed CI146309143652, verify all 118 stored lengths then activate clean checkout archive/physics/refinement verifier",
+    "acceptance": "Full 110 indexed files, all 118 chunks, exact stored SHA/member/runner verdict and refinement; no native rerun",
+    "on_acceptance": "T02-B01 full stored verification review and B01/T.02 audit"
   },
   "last_change": {
-    "task": "T02-B01-full-matrix-dispatch",
-    "parent_commit": "7175834caaaaf96099a25dfc90d295f8b5a4e520",
+    "task": "T02-B01-full-matrix-runner-review",
+    "parent_commit": "6d98c11fc601d2419f5500f1eadc3b33b4a63a13",
     "log": "LOG.md",
-    "note": "Historical stored verification accepted; full matrix activated with original caps"
+    "note": "Both runners pass; indexes/verdicts and coarse chunks stored; fine transfer pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -591,9 +592,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-full-matrix-review",
-          "status": "awaiting_ci",
-          "base": "7175834caaaaf96099a25dfc90d295f8b5a4e520",
+          "task": "T02-B01-full-evidence-transfer",
+          "status": "ready",
+          "base": "6d98c11fc601d2419f5500f1eadc3b33b4a63a13",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -606,7 +607,7 @@
             "results/T02-B01",
             ".github/workflows/t02-b01*"
           ],
-          "cpu_job_cap_min": 12
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
@@ -618,10 +619,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 24,
-        "simultaneous_jobs_max": 2,
-        "active_jobs": 2,
-        "condition": "B01 frozen full matrix, independent one-thread dt batches"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Evidence transfer from completed runner logs"
       }
     }
   },
@@ -3190,7 +3191,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "full_matrix_ci_pending",
+    "status": "full_runner_pass_archive_transfer_pending",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
@@ -3362,7 +3363,7 @@
       "stored_physics_seconds": 1.22
     },
     "full_matrix": {
-      "status": "dispatched",
+      "status": "runner_pass",
       "workflow": ".github/workflows/t02-b01-full.yml",
       "rows": 14,
       "steps_per_pass": 15360,
@@ -3398,7 +3399,152 @@
         }
       ],
       "job_cap_min": 12,
-      "aggregate_job_cap_min": 24
+      "aggregate_job_cap_min": 24,
+      "run": 47721239356,
+      "results": {
+        "run": 47721239356,
+        "head": "6d98c11fc601d2419f5500f1eadc3b33b4a63a13",
+        "rows": 14,
+        "steps_per_pass": 15360,
+        "cuts": 34,
+        "negative_count": 754,
+        "dynamic_negatives": 52,
+        "files": 110,
+        "chunks": 118,
+        "raw_bytes": 250885317,
+        "gzip_bytes": 7000834,
+        "refinement": [
+          {
+            "name": "direct",
+            "coarse": 0.0015837616558638246,
+            "fine": 0.0007918398221615774,
+            "ratio": 0.4999741086228581,
+            "terminal": 8,
+            "final_B_E": 44
+          },
+          {
+            "name": "adapter",
+            "coarse": 0.0015837616558638246,
+            "fine": 0.0007918398221615774,
+            "ratio": 0.4999741086228581,
+            "terminal": 8,
+            "final_B_E": 44
+          },
+          {
+            "name": "line-wear",
+            "coarse": 0.0015837616558638246,
+            "fine": 0.0007918398221615774,
+            "ratio": 0.4999741086228581,
+            "terminal": 8,
+            "final_B_E": 44
+          },
+          {
+            "name": "line-no-wear",
+            "coarse": 0.0015837616558638246,
+            "fine": 0.0007918398221615774,
+            "ratio": 0.4999741086228581,
+            "terminal": null,
+            "final_B_E": 44
+          },
+          {
+            "name": "line-fixed",
+            "coarse": 0.0015170949891984975,
+            "fine": 0.0007585064888289139,
+            "ratio": 0.4999729708616621,
+            "terminal": null,
+            "final_B_E": 56
+          },
+          {
+            "name": "line-ungrown",
+            "coarse": 0.0015926375477040011,
+            "fine": 0.0007963581361423167,
+            "ratio": 0.5000247151590598,
+            "terminal": null,
+            "final_B_E": 56
+          },
+          {
+            "name": "line-E3",
+            "coarse": 0.001583761655865601,
+            "fine": 0.0007918398221633538,
+            "ratio": 0.49997410862341896,
+            "terminal": 8,
+            "final_B_E": 47
+          }
+        ],
+        "batches": [
+          {
+            "name": "coarse",
+            "job": 146309143984,
+            "dt": 0.001,
+            "times": {
+              "RAW": {
+                "seconds": 48.73,
+                "peak_kib": 73596
+              },
+              "REPLAY": {
+                "seconds": 48.39,
+                "peak_kib": 73684
+              },
+              "PHYSICS": {
+                "seconds": 5.07,
+                "peak_kib": 29696
+              },
+              "PERSISTENCE": {
+                "seconds": 1.21,
+                "peak_kib": 23860
+              },
+              "PACK": {
+                "seconds": 0.67,
+                "peak_kib": 20448
+              }
+            },
+            "platform": [
+              "2026-12-07T00:16:11.3793263Z Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+              "2026-12-07T00:16:11.3822518Z Model name:                              INTEL(R) XEON(R) PLATINUM 8573C"
+            ],
+            "chunks": 42,
+            "sha": "6f9a83de1725a934f8852a12c51676e065abb158b190e626df49eefe99025d1f"
+          },
+          {
+            "name": "fine",
+            "job": 146309143652,
+            "dt": 0.0005,
+            "times": {
+              "RAW": {
+                "seconds": 70.48,
+                "peak_kib": 74516
+              },
+              "REPLAY": {
+                "seconds": 70.53,
+                "peak_kib": 74636
+              },
+              "PHYSICS": {
+                "seconds": 9.43,
+                "peak_kib": 31740
+              },
+              "PERSISTENCE": {
+                "seconds": 2.68,
+                "peak_kib": 24348
+              },
+              "PACK": {
+                "seconds": 1.2,
+                "peak_kib": 20432
+              }
+            },
+            "platform": [
+              "2026-12-07T00:16:10.5072286Z Python 3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+              "2026-12-07T00:16:10.5112503Z Model name:                              AMD EPYC 9V74 80-Core Processor"
+            ],
+            "chunks": 76,
+            "sha": "11da898dbd2890983178fbfeebf881b58d794cdcf5ffc926d861f2de6d0aa4fb"
+          }
+        ],
+        "stored_chunks": {
+          "coarse": 42,
+          "fine": 0
+        },
+        "stored_verification_pending": true
+      }
     }
   }
 }
