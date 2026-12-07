@@ -508,3 +508,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [T.02 final audit](audits/T02-final.md): accepted restricted experimental construction profiles A01 (initial-only), B01 (structural dynamic), C01 (functional dynamic); no single public generator or arbitrary mobile-core support. T.03 library screen unblocked; T.04 waits, GT open. Preserve profile envelopes, controls and evidence; no untested combination claim.
+
+
+[T.03 library screen](evidence/T03-library-screen.md): select minimal literal catalog with explicit isolated B01/C01 profiles and exact validated admission, not merged runtime. A01 and historical controls remain reference-only; T03-A01 preregistration next, T.04 waits, GT open.

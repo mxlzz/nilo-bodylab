@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-library-screen",
+  "current_task": "T03-A01-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -556,7 +556,8 @@
     "T02-C01-full-fine-transfer",
     "T02-C01-full-stored-review",
     "T02-scope-final-audit",
-    "T.02"
+    "T.02",
+    "T03-library-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -596,16 +597,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-library-screen",
-    "deliverable": "Screen reusable organism library alternatives and frozen validated profiles, controls, source pins, capability boundaries and provenance; select minimal library scope and discriminating acceptance plan.",
-    "acceptance": "Distinguish initial-only from dynamic evidence and separate profile envelopes; no union of untested combinations, oracle/runtime coupling or arbitrary anatomy. Compare existing reuse versus merged runtime and fixture collection; justify next protocol and retained gaps.",
-    "on_acceptance": "T.03 preregistration; T.04 remains dependent"
+    "task": "T03-A01-preregistration",
+    "deliverable": "Preregister exact declarative catalog extraction, profile-isolated admission/mapping and native entrypoint validation protocol with baseline, controls and cost.",
+    "acceptance": "Freeze row provenance and identity/dedup rules, positive and negative cases, exact comparators, original physical tolerances where applicable, replay, resource caps and explicit rejection before implementation.",
+    "on_acceptance": "T03-A01 implementation; T.04 waits"
   },
   "last_change": {
-    "task": "T02-scope-final-audit",
-    "parent_commit": "38ed4081a362956528d5974522208c43590c9a87",
+    "task": "T03-library-screen",
+    "parent_commit": "7b23e40270eed839c892b58610ae0b7c1bcefb15",
     "log": "LOG.md",
-    "note": "T.02 restricted experimental profile acceptance; T.03 library screen unblocked; GT unchanged."
+    "note": "Minimal declarative catalog and isolated validated profile dispatch selected; no implementation or native run."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -616,13 +617,14 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-library-screen",
+          "task": "T03-A01-preregistration",
           "status": "ready",
-          "base": "38ed4081a362956528d5974522208c43590c9a87",
+          "base": "7b23e40270eed839c892b58610ae0b7c1bcefb15",
           "depends": [
-            "T.02"
+            "T03-library-screen"
           ],
           "writes": [
+            "experiments/T03-A01",
             "evidence/T03*",
             "canonical records"
           ],
@@ -641,7 +643,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "Documentary library screen only"
+        "condition": "Preregistration only"
       }
     }
   },
@@ -3794,5 +3796,15 @@
     "single_public_constructor": false,
     "mobile_core_diversity": "unvalidated",
     "gt": "open"
+  },
+  "t03_screen": {
+    "status": "complete_static",
+    "evidence": "evidence/T03-library-screen.md",
+    "selected": "literal_catalog_isolated_profile_adapters",
+    "expected_source_rows": 30,
+    "expected_unique_entries": 28,
+    "counts_provisional": true,
+    "initial_only_reference": "T02-A01",
+    "native_observations": 0
   }
 }
