@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C1-evaluator-implementation",
+  "current_task": "T04-A01-C1-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -573,7 +573,8 @@
     "T03-A01-final-audit",
     "T04-candidate-screen",
     "T04-A01-protocol",
-    "T04-A01-C1-contract-source"
+    "T04-A01-C1-contract-source",
+    "T04-A01-C1-evaluator-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -614,16 +615,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C1-evaluator-implementation",
-    "deliverable": "Implement independent frozen-manifest splitter, four exact projections, identity remap, alias and 20 rejection controls; guarded isolated preflight workflow and archive.",
-    "acceptance": "All C1 protocol controls and exact comparisons, zero native allocations and steps; clean stored verification before C2.",
-    "on_acceptance": "C1 runner review"
+    "task": "T04-A01-C1-runner-review",
+    "deliverable": "Review C1 runner verdict, preserve archive and perform clean exact stored verification; correct failures before C2.",
+    "acceptance": "Four exact original mappings, four inverse mapped identity projections, alias isolation, all 20 explicit rejections, zero native allocations/steps and caps; replay byte exact.",
+    "on_acceptance": "C1 stored verification then C2 source"
   },
   "last_change": {
-    "task": "T04-A01-C1-contract-source",
-    "parent_commit": "8c0843a24c7949fd962e93713d59bd1ae58db76b",
+    "task": "T04-A01-C1-evaluator-implementation",
+    "parent_commit": "5d0294b576faabb8612590acea329345a1c4b126",
     "log": "LOG.md",
-    "note": "Immutable template/instance/scene mapping source only; evaluator and execution pending."
+    "note": "Independent evaluator and isolated preflight workflow activated; results not yet verified."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -634,17 +635,18 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C1-evaluator-implementation",
-          "status": "ready",
-          "base": "8c0843a24c7949fd962e93713d59bd1ae58db76b",
+          "task": "T04-A01-C1-runner-review",
+          "status": "pending_runner",
+          "base": "5d0294b576faabb8612590acea329345a1c4b126",
           "depends": [
-            "T04-A01-C1-contract-source"
+            "T04-A01-C1-evaluator-implementation"
           ],
           "writes": [
-            "experiments/T04-A01",
+            "results/T04-A01",
+            "evidence/T04*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         }
       ],
       "join": {
@@ -656,10 +658,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C1 evaluator source only"
+        "condition": "C1 preflight only; verify run registration"
       }
     }
   },
@@ -4046,7 +4048,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c1_contract_source",
+    "status": "c1_workflow_activated",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [

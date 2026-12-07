@@ -1125,3 +1125,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T04-A01 C1 contract source implemented, no native steps or acceptance. Independent exact mapping/rename/alias and 20 negative controls next. Parent 8c0843a24c7949fd962e93713d59bd1ae58db76b.
+
+
+- 2026-12-07 T04-A01 C1 evaluator and isolated preflight workflow activated; four original and four renamed mappings, 20 negative requests per pass, exact replay and archive, zero native steps planned. Results pending. Parent 5d0294b576faabb8612590acea329345a1c4b126.

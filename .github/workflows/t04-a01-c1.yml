@@ -1,0 +1,54 @@
+name: T04-A01 C1 body contract preflight
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t04-a01-c1.yml']
+permissions: {}
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen contract and independent preflight
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "5d0294b576faabb8612590acea329345a1c4b126:refs/heads/frozen" "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1:refs/heads/profiles"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/profiles "$GITHUB_SHA" -- experiments ':(exclude)experiments/T04-A01' results/T02-B01
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T04-A01/body_contract.py experiments/T04-A01/protocol.md
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          P=experiments/T04-A01
+          stage="$RUNNER_TEMP/stage"
+          mkdir -p "$stage"
+          cp --parents "$P/body_contract.py" "$P/c1_worker.py" experiments/T02-B01/constructor.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py experiments/T01-F01/probe_controller.py experiments/U3-C01/requirements.txt "$stage"
+          for f in bindings.py driver.py checkpoint.py scene.py transactions.py; do cp --parents "experiments/T01-K01-native/$f" "$stage"; done
+          test ! -e "$stage/results"
+          python -m compileall -q "$P" "$stage"
+          for mode in first replay; do
+            timeout 60s /usr/bin/time -q -o "$RUNNER_TEMP/$mode.time" -f '%e %M' python "$P/evaluate_c1.py" "$stage" "$RUNNER_TEMP/$mode.json"
+            printf '%s_TIME=' "$mode"; cat "$RUNNER_TEMP/$mode.time"
+            awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' "$RUNNER_TEMP/$mode.time"
+          done
+          cmp "$RUNNER_TEMP/first.json" "$RUNNER_TEMP/replay.json"
+          python - "$RUNNER_TEMP/first.json" <<'PY'
+          import base64,gzip,hashlib,json,sys
+          from pathlib import Path
+          raw=Path(sys.argv[1]).read_bytes();packed=gzip.compress(raw,mtime=0)
+          chunks=[packed[i:i+1200] for i in range(0,len(packed),1200)]
+          print("C1_ARCHIVE="+json.dumps(dict(raw_bytes=len(raw),raw_sha=hashlib.sha256(raw).hexdigest(),gzip_bytes=len(packed),gzip_sha=hashlib.sha256(packed).hexdigest(),chunks=len(chunks),chunk_bytes=1200),sort_keys=True))
+          for i,z in enumerate(chunks):print("C1_CHUNK_%05d="%i+base64.b64encode(z).decode())
+          PY
+          echo T04_C1_RUNNER_PASS=true

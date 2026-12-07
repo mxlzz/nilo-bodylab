@@ -571,3 +571,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C1 contract source](evidence/T04-A01-C1-contract-source.md): immutable template, explicit identity and scene composition, legacy projection; independent evaluator and guarded preflight next.
+
+
+[C1 evaluator source](evidence/T04-A01-C1-evaluator-source.md): isolated worker, exact original mappings, mapped identity and alias controls, twenty negatives, replay and lossless archive; preflight activated.
