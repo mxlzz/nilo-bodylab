@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T03-A01 C2 accepted; C3 fixed-case source checked statically and dynamic entrypoint, baseline and trace instrumentation implemented. Exact manifest check, evaluator and guarded workflows next. No C3 execution. T04 waits.
+Stage VI / GT open. T03-A01 C3 evaluator and sequential guarded workflow activated; native trajectory, restore and negative verdicts pending. C1/C2 accepted. C4/T04 wait.

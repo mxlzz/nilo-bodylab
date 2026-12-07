@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C3-evaluator-implementation",
+  "current_task": "T03-A01-C3-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -566,7 +566,8 @@
     "T03-A01-C2-evaluator-implementation",
     "T03-A01-C2-runner-review",
     "T03-A01-C2-stored-review",
-    "T03-A01-C3-entrypoint-source"
+    "T03-A01-C3-entrypoint-source",
+    "T03-A01-C3-evaluator-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -606,16 +607,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C3-evaluator-implementation",
-    "deliverable": "Implement exact trace/restart evaluator, all preregistered checkpoint negatives and sequential guarded profile workflows with lossless archive transport.",
-    "acceptance": "Frozen manifest identities checked before native steps; four cases/4080 steps per pass, 1140 suffix steps, same-host exact baseline/catalog/replay, four fresh restores; cross-profile and corrupted checkpoint controls, caps and durable evidence.",
-    "on_acceptance": "C3 workflow review before stored verification"
+    "task": "T03-A01-C3-runner-review",
+    "deliverable": "Review both sequential profile jobs, exact trajectory/restart verdicts and indexed archives; preserve raw evidence with clean readback before C3 acceptance.",
+    "acceptance": "Four fixed cases, 4080 steps per pass, 1140 restored suffix steps, exact full baseline/catalog/replay and restores, 22 negatives including both cross-profile directions, caps and lossless archives.",
+    "on_acceptance": "C3 stored verification, C4 and T03 scope audit"
   },
   "last_change": {
-    "task": "T03-A01-C3-entrypoint-source",
-    "parent_commit": "73a9dd651dd0d711910491cdde47eef186aece89",
+    "task": "T03-A01-C3-evaluator-implementation",
+    "parent_commit": "b7329c8db4305026283474dcbc670ba2a4138e52",
     "log": "LOG.md",
-    "note": "Verified static case order/durations; dynamic run/restore and baseline source implemented. Evaluator/workflows pending; no C3 run."
+    "note": "C3 evaluator and sequential profile workflow activated. No native result yet."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -626,17 +627,18 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C3-evaluator-implementation",
-          "status": "ready",
-          "base": "73a9dd651dd0d711910491cdde47eef186aece89",
+          "task": "T03-A01-C3-runner-review",
+          "status": "pending_runner",
+          "base": "b7329c8db4305026283474dcbc670ba2a4138e52",
           "depends": [
-            "T03-A01-C3-entrypoint-source"
+            "T03-A01-C3-evaluator-implementation"
           ],
           "writes": [
-            "experiments/T03-A01",
+            "results/T03-A01",
+            "evidence/T03*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 24
         }
       ],
       "join": {
@@ -648,10 +650,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
+        "aggregate_job_cap_min": 24,
+        "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C3 evaluator preparation, no dispatch"
+        "condition": "Two sequential C3 profile jobs, each capped at 12 min; run status unverified"
       }
     }
   },
@@ -3816,7 +3818,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c3_entrypoint_source",
+    "status": "c3_workflow_activated",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3912,7 +3914,9 @@
       "steps_per_pass": 4080,
       "suffix_steps": 1140,
       "restores": 4,
-      "native_steps": 0
+      "native_steps": 0,
+      "workflow": "t03-a01-c3.yml",
+      "expected_negatives": 22
     }
   }
 }

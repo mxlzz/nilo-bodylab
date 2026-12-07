@@ -10,7 +10,7 @@ class DynamicCatalog(Catalog):
         payload.update(mode=mode,cut=cut)
         if mode=="restore":payload["checkpoint"]=checkpoint
         self.dispatches+=1
-        p=subprocess.run([sys.executable,str(HERE/"dynamic_worker.py"),str(out)],input=canon(payload),stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=60)
+        p=subprocess.run([sys.executable,str(HERE/"dynamic_worker.py"),str(out)],input=canon(payload),stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=60 if mode=="restore" else 300)
         if p.returncode:raise RuntimeError(p.stderr.decode(errors="replace"))
         return decode(p.stdout)
     def run(self,request,cut,out):

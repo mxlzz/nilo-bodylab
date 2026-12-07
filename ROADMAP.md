@@ -538,3 +538,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [C3 entrypoint source](evidence/T03-A01-C3-entrypoint-source.md): original four cases statically confirmed, 4080 steps/pass, 1140 suffix steps; native run/restore entrypoint and direct baseline source, evaluator and workflows next.
+
+
+[C3 evaluator source](evidence/T03-A01-C3-evaluator-source.md): exact full trajectory and suffix comparisons, 22 checkpoint negatives, two sequential profile jobs and lossless archive with explicit exact aliases; workflow activated.

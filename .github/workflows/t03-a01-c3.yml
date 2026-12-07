@@ -1,0 +1,80 @@
+name: T03-A01 C3 dynamic native transfer
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t03-a01-c3.yml']
+permissions: {}
+jobs:
+  trajectory:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        profile: [B01, C01]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen profiles and isolated dynamic catalog validation
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "b7329c8db4305026283474dcbc670ba2a4138e52:refs/heads/frozen" "5f2c954a4eb8825f849c6169d35c381e2bc1f21a:refs/heads/profiles"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/profiles "$GITHUB_SHA" -- experiments ':(exclude)experiments/T03-A01' results/T02-B01 results/T02-C01
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T03-A01/catalog.py experiments/T03-A01/c3_cases.py experiments/T03-A01/dynamic_worker.py experiments/T03-A01/dynamic_baseline.py experiments/T03-A01/trajectory_io.py experiments/T03-A01/protocol.md results/T03-A01/C1 results/T03-A01/C2
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          python - <<'PY'
+          import importlib.metadata as m
+          assert m.version("mujoco-core")=="4.0.1" and m.version("numpy")=="2.3.5"
+          for k in ("mujoco-core","numpy"):
+              d=m.distribution(k);print(k,d.version,d.metadata.get("License-Expression"))
+          PY
+          P=experiments/T03-A01
+          stage="$RUNNER_TEMP/stage"
+          data="$RUNNER_TEMP/catalog"
+          out="$RUNNER_TEMP/c3"
+          profile='${{ matrix.profile }}'
+          mkdir -p "$stage" "$out"
+          python "$P/verify_stored.py" "$data"
+          python "$P/verify_catalog.py" "$data"
+          cp --parents "$P/catalog.py" "$P/dynamic_entry.py" "$P/dynamic_worker.py" "$P/trajectory_io.py" experiments/T02-B01/constructor.py experiments/T02-C01/constructor.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py experiments/T01-F01/probe_controller.py experiments/U3-C01/requirements.txt "$stage"
+          for native in T01-K01-native T02-C01; do
+            for file in bindings.py driver.py checkpoint.py scene.py transactions.py; do
+              cp --parents "experiments/$native/$file" "$stage"
+            done
+          done
+          cp "$data/catalog.json" "$stage/catalog.json"
+          test ! -e "$stage/results"
+          python -m compileall -q "$P" "$stage"
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          python "$P/c3_cases.py"
+          evaluator="$(pwd)/$P/evaluate_c3.py"
+          packer="$(pwd)/experiments/T01-K01-native/pack_evidence.py"
+          cd "$stage"
+          for mode in baseline catalog replay; do
+            timed "$mode" 300 python "$evaluator" "$mode" "$profile" "$stage" "$data" "$out"
+          done
+          if [ "$profile" = B01 ]; then rows="6 11"; else rows="9 6"; fi
+          for row in $rows; do
+            timed "RESTORE_$row" 60 python "$evaluator" restore "$profile" "$stage" "$data" "$out" "$row"
+          done
+          timed COMPARE 60 python "$evaluator" compare "$profile" "$out" "$RUNNER_TEMP/archive"
+          timed PACK 60 python "$packer" "$RUNNER_TEMP/archive" "$RUNNER_TEMP/$profile.tar.gz"
+          echo T03_C3_RUNNER_PASS=true

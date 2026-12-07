@@ -1092,3 +1092,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 C3 source: static fixed-case check, unchanged native trajectory/restore adapters and lossless trace instrumentation. 4080 steps/pass and 1140 suffix steps; manifest guard/evaluator/runner pending. No C3 native steps. Parent 73a9dd651dd0d711910491cdde47eef186aece89.
+
+
+- 2026-12-07 T03-A01 C3 evaluator and sequential profile workflow activated: 4080 steps/pass, 1140 suffix, 22 checkpoint negatives, full exact comparisons and deduplicated lossless evidence. Run timeout aligned prospectively to 300s, restore 60s, no new physical laws. Results pending. Parent b7329c8db4305026283474dcbc670ba2a4138e52.
