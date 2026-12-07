@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-protocol",
+  "current_task": "T04-A01-C1-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -571,7 +571,8 @@
     "T03-A01-C3-runner-review",
     "T03-A01-C3-stored-review",
     "T03-A01-final-audit",
-    "T04-candidate-screen"
+    "T04-candidate-screen",
+    "T04-A01-protocol"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -612,16 +613,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-protocol",
-    "deliverable": "Preregister T04-A01 staged body/scene mapping and explicit command boundary, exact legacy replay, no-command and rejection controls, physical ledgers, versioned persistence limitations and resources.",
-    "acceptance": "Fixed prospective cases and source hashes, independent evaluator, baseline and controls, measurable nonmutation and causal criteria, staged gates; no native changes before protocol.",
-    "on_acceptance": "Implement minimal body/scene contract preflight"
+    "task": "T04-A01-C1-implementation",
+    "deliverable": "Implement isolated immutable body/template-instance-scene contract and independent evaluator, exact four B01 mappings, mapped rename and 20 pre-allocation controls, without native steps.",
+    "acceptance": "C1 exact round-trip and independent material/identity/geometry readback, no alias or hidden command in template, 20 rejects before allocation, stored verification; no C2 dispatch before C1 accepted.",
+    "on_acceptance": "C2 explicit command admission and public observation boundary implementation"
   },
   "last_change": {
-    "task": "T04-candidate-screen",
-    "parent_commit": "e1b70f1a5b258c8096b89addca09ed4532141b3f",
+    "task": "T04-A01-protocol",
+    "parent_commit": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "log": "LOG.md",
-    "note": "Targeted internal/external reuse screen; selected staged separation and explicit command boundary, no execution."
+    "note": "Frozen staged prospective protocol, four historical cases, command/no-command and exact physical gates, no new native implementation."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -632,14 +633,14 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-protocol",
+          "task": "T04-A01-C1-implementation",
           "status": "ready",
-          "base": "e1b70f1a5b258c8096b89addca09ed4532141b3f",
+          "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
           "depends": [
-            "T04-candidate-screen"
+            "T04-A01-protocol"
           ],
           "writes": [
-            "experiments/T04-A01/protocol.md",
+            "experiments/T04-A01",
             "canonical records"
           ],
           "cpu_job_cap_min": 0
@@ -657,7 +658,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "T04-A01 preregistration only"
+        "condition": "C1 source implementation only; preflight dispatch separately"
       }
     }
   },
@@ -4042,5 +4043,25 @@
     "selected": "Separate immutable body and scene/instance contract, then explicit bounded external command versus no command; isolated successor of B01/K01; frozen baseline.",
     "native_steps": 0,
     "external_dependencies_added": 0
+  },
+  "t04_a01": {
+    "status": "protocol_frozen",
+    "protocol": "experiments/T04-A01/protocol.md",
+    "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
+    "rows": [
+      2,
+      4,
+      9,
+      11
+    ],
+    "legacy_steps_per_pass": 4080,
+    "no_command_rows": [
+      2,
+      9
+    ],
+    "no_command_steps_per_pass": 180,
+    "total_trajectory_steps": 12960,
+    "c1_negatives": 20,
+    "native_steps": 0
   }
 }

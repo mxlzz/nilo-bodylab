@@ -1119,3 +1119,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T04 candidate screen completed: F/P, G07/G08, D09, V01/V02, F01, K01/B01/T03 and upstream MuJoCo/Composer references compared. Construction currently debits four quanta and forces initial cmd1. Select explicit body/scene separation and command/no-command successor before active-core generalization. No execution/dependency changes, protocol next. Parent e1b70f1a5b258c8096b89addca09ed4532141b3f.
+
+
+- 2026-12-07 T04-A01 prospective protocol frozen: four B01 rows2/4/9/11, 4080 steps/pass, no-command .06s prefixes, 20 C1 negatives, exact baseline/replay, independent ledger and observation controls, versioned persistence boundary. 12960 trajectory steps planned, no execution. C1 source next; arbitrary placement/restore not claimed. Parent 9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1.

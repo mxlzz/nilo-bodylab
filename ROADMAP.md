@@ -565,3 +565,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [T04 candidate screen](evidence/T04-candidate-screen.md): separate body/scene/instance identity and explicit command from construction, preserve native baseline; staged T04-A01 protocol next. No final anatomy or integration.
+
+
+[T04-A01 preregistration](experiments/T04-A01/protocol.md): four frozen B01 cases, exact body/scene separation, explicit initial command and neutral construction, no-command physical prefix, staged gates and resource caps. C1 implementation next; arbitrary placement and fresh successor restart remain follow-on gaps.
