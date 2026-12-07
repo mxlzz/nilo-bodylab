@@ -1,0 +1,969 @@
+{
+  "run": 47719643805,
+  "job": 146304040335,
+  "head": "d3200dab915a6d9d6bdc6e135dbb7168f17bf4c3",
+  "raw": {
+    "seconds": 0.31,
+    "peak_kib": 63952
+  },
+  "replay": {
+    "seconds": 0.3,
+    "peak_kib": 64060
+  },
+  "exact_replay": true,
+  "verdict": {
+    "native_steps": 0,
+    "negative": {
+      "altered-time": "description rejected: unsupported operation schedule",
+      "capability": "description rejected: pulse/sensor capability",
+      "checkpoint-as-initial": "description rejected: fields: schema labels organisms raw connector plastic_member donor priority group_order bindings dt profile",
+      "dangling-edge": "description rejected: edge",
+      "disconnected": "description rejected: disconnected",
+      "duplicate-edge": "description rejected: duplicate edge",
+      "duplicate-id": "description rejected: node ID/position",
+      "duplicate-link": "description rejected: supported directed nutrient link",
+      "exchange-disabled-growth": "description rejected: unsupported exchange development",
+      "extra": "description rejected: fields: schema labels organisms raw connector plastic_member donor priority group_order bindings dt profile",
+      "mass": "description rejected: unsupported material",
+      "missing-binding": "description rejected: fields: core_owner core_group competitor port converter connector_member connector_group core_anchor_members growth_raw raw_group plastic_member plastic_group donor axis sensor_anchor sensor_range_m",
+      "negative-reserve": "description rejected: owner/velocity/reserve",
+      "non-tangent": "description rejected: edge tangency",
+      "nonfinite": "description rejected: node ID/position",
+      "overlap": "description rejected: edge tangency",
+      "radius": "description rejected: unsupported material",
+      "relay": "description rejected: unsupported role",
+      "remote-no-wear": "description rejected: unsupported remote no wear",
+      "schema": "description rejected: schema",
+      "unsafe-id": "description rejected: node ID/position",
+      "wrong-link-direction": "description rejected: link",
+      "wrong-owner": "description rejected: growth phase/binding"
+    },
+    "pass_all": true,
+    "valid": [
+      {
+        "description_sha": "a61508b397bce1ce9b4931f3071cf4c67aed766c52fd07adb414990bee97c4cc",
+        "dt": 0.001,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.25,
+              0
+            ],
+            "I": 0.17500000000000093,
+            "M": 2,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000356345315338
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 0,
+        "input_sha": "7491ebc89c14505f65214774c6dac261dbd9a3120e7f940013ced8c27e55a565",
+        "name": "direct",
+        "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+        "scene_mass": 8,
+        "state_sha": "6056d86938bb7bfadfcbc5161c440b6ef42abea045566ab57835ac000f0b79d7"
+      },
+      {
+        "description_sha": "a61508b397bce1ce9b4931f3071cf4c67aed766c52fd07adb414990bee97c4cc",
+        "dt": 0.001,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.25,
+              0
+            ],
+            "I": 0.17500000000000093,
+            "M": 2,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000356345315338
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 1,
+        "input_sha": "7491ebc89c14505f65214774c6dac261dbd9a3120e7f940013ced8c27e55a565",
+        "name": "adapter",
+        "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+        "scene_mass": 8,
+        "state_sha": "6056d86938bb7bfadfcbc5161c440b6ef42abea045566ab57835ac000f0b79d7"
+      },
+      {
+        "description_sha": "0aa55fc9d63943aab501920c4a4a18908808864e47f770fe677a1cbb2c1ad8f8",
+        "dt": 0.001,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000356345315338
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 2,
+        "input_sha": "6e35d2f2646404609054229a385077af628cfd3cf63e6a8558e7f1e854903911",
+        "name": "line-wear",
+        "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+        "scene_mass": 10,
+        "state_sha": "7a7f583136e658c183c17107186231a8e32bf2ec685174001207676d5bc752c8"
+      },
+      {
+        "description_sha": "94a2eb94f7bdf9d9abd2ae33fdd2505bbefb30ffbf0a5bb9fdbab06f71b6015d",
+        "dt": 0.001,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000356345315338
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 3,
+        "input_sha": "6e35d2f2646404609054229a385077af628cfd3cf63e6a8558e7f1e854903911",
+        "name": "line-no-wear",
+        "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+        "scene_mass": 10,
+        "state_sha": "7a7f583136e658c183c17107186231a8e32bf2ec685174001207676d5bc752c8"
+      },
+      {
+        "description_sha": "4534d00d41c6390d44f927873ea1675b8ca5f41bc17392d794c3f4b9d9add633",
+        "dt": 0.001,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000356345315338
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 4,
+        "input_sha": "48f67e350e42f7dd519668c0cb05499c5132e19ee5a136c00e16eab20f90ee05",
+        "name": "line-fixed",
+        "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+        "scene_mass": 10,
+        "state_sha": "7a7f583136e658c183c17107186231a8e32bf2ec685174001207676d5bc752c8"
+      },
+      {
+        "description_sha": "5be435b09d54942d281bef6f67604a61f69f0542abd05cf5cc1f42c10705129f",
+        "dt": 0.001,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000356345315338
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 5,
+        "input_sha": "6d5fc82b68098caf464b3535771f7bc415e38325884334803ef77458c7da6552",
+        "name": "line-ungrown",
+        "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+        "scene_mass": 10,
+        "state_sha": "7a7f583136e658c183c17107186231a8e32bf2ec685174001207676d5bc752c8"
+      },
+      {
+        "description_sha": "e8ce866941855bd6a9afaf92b54346ef88a9fe386a2e9b53ec7703e78fbd4801",
+        "dt": 0.001,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000356345315338
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 6,
+        "input_sha": "5c48af9749033189e670f05c8d99fdbb6f6d6340918b8799e27010e88a20fdbc",
+        "name": "line-E3",
+        "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+        "scene_mass": 10,
+        "state_sha": "d47ab44eba36f70950adf13fc790f580e327f554fe34b6173438eee6f0a60366"
+      },
+      {
+        "description_sha": "043c5958d287cf01d697a9f8172bfa1a491e3bfe07305669cda22daffda109be",
+        "dt": 0.0005,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.25,
+              0
+            ],
+            "I": 0.17500000000000093,
+            "M": 2,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000325410685806
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 7,
+        "input_sha": "5385afb1d0bf8fdf1b42cdccfb8c3e0010ec14cebdca1f0eec22562f6b12c61d",
+        "name": "direct",
+        "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+        "scene_mass": 8,
+        "state_sha": "f06f00b8b2c030e7e10b84ac1641ce878c18fc4bca9afad50f1047ea0209a680"
+      },
+      {
+        "description_sha": "043c5958d287cf01d697a9f8172bfa1a491e3bfe07305669cda22daffda109be",
+        "dt": 0.0005,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.25,
+              0
+            ],
+            "I": 0.17500000000000093,
+            "M": 2,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000325410685806
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 8,
+        "input_sha": "5385afb1d0bf8fdf1b42cdccfb8c3e0010ec14cebdca1f0eec22562f6b12c61d",
+        "name": "adapter",
+        "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+        "scene_mass": 8,
+        "state_sha": "f06f00b8b2c030e7e10b84ac1641ce878c18fc4bca9afad50f1047ea0209a680"
+      },
+      {
+        "description_sha": "7b4b2df174f8ef03c177f0c1bef850282d023efd06bf3acde6f8be6466b9b2fb",
+        "dt": 0.0005,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000325410685806
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 9,
+        "input_sha": "fdfedb2e41ac0bda27daceda413e71875a50e9be26010a0b3536cf1ecf747748",
+        "name": "line-wear",
+        "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+        "scene_mass": 10,
+        "state_sha": "99e8f77608664262e067963418190e918ad6fddb9dd27836a03248d7452ee649"
+      },
+      {
+        "description_sha": "30a591d65822d7652f06bb48b3875ff6c84dc7b2ad0a54ccd293de1c79dd536f",
+        "dt": 0.0005,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000325410685806
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 10,
+        "input_sha": "fdfedb2e41ac0bda27daceda413e71875a50e9be26010a0b3536cf1ecf747748",
+        "name": "line-no-wear",
+        "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+        "scene_mass": 10,
+        "state_sha": "99e8f77608664262e067963418190e918ad6fddb9dd27836a03248d7452ee649"
+      },
+      {
+        "description_sha": "83518a5d87bff896256b04ecf6cdbf94937c27ed4ed92a7ecbc489c1613d9e50",
+        "dt": 0.0005,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000325410685806
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 11,
+        "input_sha": "744f7476d54c809a7dff5cbc6fa7da42901ecac6776132de5bc6bc3d3751f850",
+        "name": "line-fixed",
+        "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+        "scene_mass": 10,
+        "state_sha": "99e8f77608664262e067963418190e918ad6fddb9dd27836a03248d7452ee649"
+      },
+      {
+        "description_sha": "678353b85c7f091a2eaa479adf0416dca9cba8f25847f0c8280822bce3eb169d",
+        "dt": 0.0005,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000325410685806
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 12,
+        "input_sha": "5dbf47e1bf4fb505e486de5cc240e743a1b18d5472a6cc28072b689a151f9750",
+        "name": "line-ungrown",
+        "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+        "scene_mass": 10,
+        "state_sha": "99e8f77608664262e067963418190e918ad6fddb9dd27836a03248d7452ee649"
+      },
+      {
+        "description_sha": "27428681c17e425d66b7e89935962e6867b32bc61f0d42bff5fec271273696af",
+        "dt": 0.0005,
+        "groups": [
+          {
+            "C": [
+              0,
+              -0.25
+            ],
+            "I": 0.17500000000000046,
+            "M": 2,
+            "id": "A"
+          },
+          {
+            "C": [
+              1.75,
+              0
+            ],
+            "I": 1.3500000000000072,
+            "M": 4,
+            "id": "B"
+          },
+          {
+            "C": [
+              0,
+              0.5000325410685806
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "raw:R"
+          },
+          {
+            "C": [
+              0.5,
+              0
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "donor"
+          },
+          {
+            "C": [
+              0,
+              -1.1
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:satellite"
+          },
+          {
+            "C": [
+              0,
+              2.5
+            ],
+            "I": 0.025,
+            "M": 1,
+            "id": "A:remodel"
+          }
+        ],
+        "index": 13,
+        "input_sha": "629343b3ad922944f328adbc68cecac2ee8fd80114ff9093ba1df28291a191ee",
+        "name": "line-E3",
+        "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+        "scene_mass": 10,
+        "state_sha": "16ef55dc4e5f50e1ed9e934c965e2442a7d4b7747523b9cd8955203b6ba53eb1"
+      }
+    ]
+  }
+}

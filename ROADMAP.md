@@ -445,3 +445,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 C2 preflight](experiments/T02-B01/preflight-protocol.md): 14 mappings/23 negatives, actual native initial readback and replay activated; no dynamic treatment.
+
+
+[B01 C2 review](evidence/T02-B01-preflight-review.md): accepted. [Dynamic runner source](evidence/T02-B01-dynamic-runner-source.md) written; independent evaluator and historical sizing next.

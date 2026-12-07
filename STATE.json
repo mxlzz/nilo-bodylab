@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-adapter-preflight-review",
+  "current_task": "T02-B01-dynamic-evaluator-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -524,7 +524,9 @@
     "T02-B01-reference-review",
     "T02-B01-reference-stored-review",
     "T02-B01-adapter-implementation",
-    "T02-B01-adapter-preflight-implementation"
+    "T02-B01-adapter-preflight-implementation",
+    "T02-B01-adapter-preflight-review",
+    "T02-B01-dynamic-runner-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -562,17 +564,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-adapter-preflight-review",
-    "plan": "experiments/T02-B01/preflight-protocol.md",
-    "deliverable": "Review 14 valid mappings and actual initial native readback, 23 invalid rejection and exact replay",
-    "acceptance": "all checks exact or inherited initial tolerances, no native steps, 30s/256MiB per process and <=3min job",
-    "on_acceptance": "B01 dynamic evaluator/harness and sizing"
+    "task": "T02-B01-dynamic-evaluator-implementation",
+    "plan": "experiments/T02-B01/protocol.md",
+    "deliverable": "Independent physical evaluator adapted to B01 morphology/reserve, exact persistence and direct/adapter/refinement comparators; historical-only sizing contract",
+    "acceptance": "C3/C4 unchanged tolerances, actual line geometry and integer recurrence, no oracle in runtime, no reserved execution before sizing",
+    "on_acceptance": "T02-B01 historical sizing"
   },
   "last_change": {
-    "task": "T02-B01-adapter-preflight-implementation",
-    "parent_commit": "9615b0eb32186c3a542151244c1824241905697d",
+    "task": "T02-B01-dynamic-runner-source",
+    "parent_commit": "d3200dab915a6d9d6bdc6e135dbb7168f17bf4c3",
     "log": "LOG.md",
-    "note": "C2 preflight source and bounded CI activated"
+    "note": "C2 accepted, streaming dynamic runner source written, evaluator next"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -583,9 +585,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-adapter-preflight-review",
-          "status": "awaiting_ci",
-          "base": "9615b0eb32186c3a542151244c1824241905697d",
+          "task": "T02-B01-dynamic-evaluator-implementation",
+          "status": "ready",
+          "base": "d3200dab915a6d9d6bdc6e135dbb7168f17bf4c3",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -598,7 +600,7 @@
             "results/T02-B01",
             ".github/workflows/t02-b01*"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
@@ -610,10 +612,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "B01 initial constructor preflight only"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Dynamic evaluator source only; no treatment dispatch"
       }
     }
   },
@@ -3182,7 +3184,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "C2_initial_preflight_pending",
+    "status": "C2_accepted_dynamic_runner_source",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
@@ -3296,6 +3298,24 @@
       "stored_archive_seconds": 0.02,
       "stored_replay_seconds": 1.44,
       "stored_peak_kib": 30656
+    },
+    "preflight": {
+      "run": 47719643805,
+      "job": 146304040335,
+      "valid": 14,
+      "negative": 23,
+      "exact_replay": true,
+      "native_steps": 0,
+      "raw": {
+        "seconds": 0.31,
+        "peak_kib": 63952
+      },
+      "replay": {
+        "seconds": 0.3,
+        "peak_kib": 64060
+      },
+      "evidence": "evidence/T02-B01-preflight-review.md",
+      "result": "results/T02-B01/preflight-verdict.json"
     }
   }
 }
