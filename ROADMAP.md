@@ -488,3 +488,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 independent evaluator source](evidence/T02-C01-dynamic-evaluator-source.md): exact C01 path ledger and original physical checks, historical direct comparison, persistence and refinement; historical sizing next, no native execution.
 
 [C01 historical sizing](experiments/T02-C01/historical-sizing.md): one historical direct row only, independent physical/replay and archived comparison, guarded free workflow activated; review pending before treatment.
+
+[C01 sizing initial negative/R01](evidence/T02-C01-historical-sizing-initial-negative.md): source guard rejected newly added protocol, no native steps; corrected guard base and repeat activated.

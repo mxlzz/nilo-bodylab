@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-historical-sizing-review",
+  "current_task": "T02-C01-historical-sizing-R01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -586,17 +586,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-historical-sizing-review",
+    "task": "T02-C01-historical-sizing-R01-review",
     "plan": "experiments/T02-C01/historical-sizing.md",
-    "deliverable": "Review historical direct-only CI, original physics, archive comparison, exact replay and 76 checkpoint/4 dynamic negatives; record costs and persist indexed raw evidence.",
+    "deliverable": "Review corrected historical sizing R01; unchanged original criteria, store full indexed evidence or preserve any new failure.",
     "acceptance": "One row only, all original criteria, 3 cuts, 76 negatives, 4 dynamic negatives and exact replay, all caps; preserve failure if any.",
     "on_acceptance": "Historical stored verification then full reserved dispatch"
   },
   "last_change": {
-    "task": "T02-C01-historical-sizing-activation",
-    "parent_commit": "8a37056d02515ce402aafa2cfc7d2eb8ad6cdece",
+    "task": "T02-C01-historical-sizing-R01",
+    "parent_commit": "4143834c097d0eadf5224c7233606e2d64c77b5a",
     "log": "LOG.md",
-    "note": "Historical row0-only guarded free sizing workflow activated; no result yet."
+    "note": "Infrastructure source guard failure before native steps; activation base correction only, R01 activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -607,9 +607,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-historical-sizing-review",
+          "task": "T02-C01-historical-sizing-R01-review",
           "status": "running",
-          "base": "8a37056d02515ce402aafa2cfc7d2eb8ad6cdece",
+          "base": "4143834c097d0eadf5224c7233606e2d64c77b5a",
           "depends": [
             "T02-C01-preregistration"
           ],
@@ -636,7 +636,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Historical direct-only sizing; no reserved treatment"
+        "condition": "R01 historical direct-only repeat after infrastructure failure; no reserved treatment"
       }
     }
   },
@@ -3608,7 +3608,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "historical_sizing_activated",
+    "status": "historical_sizing_R01_activated",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3644,6 +3644,13 @@
     },
     "preflight_run": 47726763164,
     "preflight_job": 146326728032,
-    "initial_native_readbacks": 16
+    "initial_native_readbacks": 16,
+    "historical_initial_negative": {
+      "run": 47727998433,
+      "job": 146330612474,
+      "head": "4143834c097d0eadf5224c7233606e2d64c77b5a",
+      "reason": "source guard included newly added historical-sizing.md",
+      "native_steps": 0
+    }
   }
 }
