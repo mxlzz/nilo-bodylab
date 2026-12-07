@@ -480,3 +480,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 stored reference review and isolated contract source](evidence/T02-C01-reference-stored-review.md): C1 accepted, B direct/relay admission implemented; C2 initial mapping/preflight next. No native result.
 
 [C01 C2 preflight](experiments/T02-C01/preflight-protocol.md): frozen initial readback, direct historical pairs, 29 invalids and exact replay activated; no dynamic steps. Review pending.
+
+[C01 C2 initial negative/R01](evidence/T02-C01-preflight-initial-negative.md): preserve failure; correct legacy material order without changing geometry or manifest; zero-step repeat activated.

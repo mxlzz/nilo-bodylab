@@ -66,8 +66,8 @@ def _convert(description):
     an={n["id"]:n for n in a["nodes"]};require(set(an)=={b["port"],b["converter"]},"core role binding")
     require(an[b["port"]]["p"]==[0,0] and an[b["converter"]]["p"]==[0,-.5] and a["velocity"]==[0,.4/3,0] and a["E"]==40,"active core profile")
     ns=other["nodes"]
-    require([n["p"] for n in ns]==[[1,0],[1.5,0],[2,0],[2.5,0]] and other["velocity"]==[0,0,0] and other["E"]==0,"stationary line profile")
-    require([n["role"] for n in ns] in (["port","converter","inert","inert"],["port","relay","converter","inert"]),"stationary functional path")
+    require([n["p"] for n in ns]==[[1.5,0],[1,0],[2,0],[2.5,0]] and other["velocity"]==[0,0,0] and other["E"]==0,"stationary line profile")
+    require([n["role"] for n in ns] in (["converter","port","inert","inert"],["relay","port","converter","inert"]),"stationary functional path")
     require(raw["p_m"][0]==0 and pl["p_m"]==[0,2.5] and pl["velocity"]==[0,-.1,0] and carrier["p_m"]==[.5,0] and carrier["velocity"]==[0,0,0],"boundary/history geometry")
     body=dict(id=labels["body"],organisms=organisms,raw=[dict(id=raw["id"],p=raw["p_m"],velocity=raw["velocity"])],donor=dict(p=carrier["p_m"],velocity=carrier["velocity"],x=carrier["stock"]),requests=p["requests"],rounds=p["rounds"],fracture={k:c[k] for k in ("u","mode","precursor","threshold")},plastic=dict(member=pl["id"],position=pl["p_m"],velocity=pl["velocity"]))
     inp=dict(fixture=dict(id=labels["fixture"],body=body,command=p["command"],motor=p["motor"],sensor=p["sensor"],growth=growth,plastic=plastic),priority=d["priority"],bindings=b,initial_group_order=d["group_order"])

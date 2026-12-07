@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-preflight-review",
+  "current_task": "T02-C01-preflight-R01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -582,17 +582,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-preflight-review",
+    "task": "T02-C01-preflight-R01-review",
     "plan": "experiments/T02-C01/preflight-protocol.md",
-    "deliverable": "Review C2 CI 16 exact mappings/readbacks, 8 same-host historical direct comparisons, 29 invalids, exact replay and resource caps; persist full verdict before dynamic harness.",
-    "acceptance": "C2 pass all, zero native steps and exact replay; no source changes outside isolated successor; preserve failures.",
+    "deliverable": "Review R01 corrected legacy order, unchanged 16 mappings/8 historical pairs/29 negatives and exact replay; preserve initial failure.",
+    "acceptance": "Original C2 criteria unchanged; zero steps; exact replay and resource caps.",
     "on_acceptance": "C01 dynamic runner and independent evaluator implementation"
   },
   "last_change": {
-    "task": "T02-C01-preflight-implementation",
-    "parent_commit": "fa73b383fd91d7d38eb9588ce161525b36fa08c2",
+    "task": "T02-C01-preflight-R01",
+    "parent_commit": "24c4e659c06757f0f4184a2d5c2709c80fcea491",
     "log": "LOG.md",
-    "note": "C2 zero-step preflight source and guarded free workflow activated."
+    "note": "Original C2 failed before new compile; legacy-order correction and role-based mutations, R01 activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -603,9 +603,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-preflight-review",
+          "task": "T02-C01-preflight-R01-review",
           "status": "running",
-          "base": "fa73b383fd91d7d38eb9588ce161525b36fa08c2",
+          "base": "24c4e659c06757f0f4184a2d5c2709c80fcea491",
           "depends": [
             "T02-C01-preregistration"
           ],
@@ -632,7 +632,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "C2 zero-step initial preflight; no dynamics"
+        "condition": "R01 C2 zero-step repeat, original failure retained"
       }
     }
   },
@@ -3604,7 +3604,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "C2_preflight_activated",
+    "status": "C2_R01_activated",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3631,6 +3631,12 @@
       }
     },
     "stored_run": 47725601093,
-    "stored_job": 146323036166
+    "stored_job": 146323036166,
+    "preflight_initial_negative": {
+      "run": 47726486141,
+      "job": 146325842027,
+      "reason": "stationary line profile: legacy ordered nodes BC,BP vs spatial BP,BC",
+      "native_steps": 0
+    }
   }
 }

@@ -1034,3 +1034,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 C01 stored CI47725601093/job146323036166 success, both hashes and exact replay; archive .02s/19596KiB, replay4.27s/37200KiB. C1 accepted; isolated constructor/bindings adapted and four K01 source files copied unchanged, C2 preflight next, no native execution. Parent 8bd7202a76fa840cbd15d55ac65d55c0b410d61d.
 
 - 2026-12-06 C01 C2 zero-step preflight implemented and activated: 16 native initial cases, 8 historical direct initial pairs separate process, 29 invalid controls before compile, frozen source diff/byte guard, <=3min free job. No execution result yet. Parent fa73b383fd91d7d38eb9588ce161525b36fa08c2.
+
+- 2026-12-06 C01 C2 initial CI47726486141/job146325842027 failed before successor compile on stationary line profile; legacy compiler order BC,BP differs from spatial order. R01 isolated constructor/bindings correction, role-based bypass/cycle mutations; original criteria and free job cap unchanged; no native dynamics. Parent 24c4e659c06757f0f4184a2d5c2709c80fcea491.

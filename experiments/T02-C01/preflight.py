@@ -91,8 +91,8 @@ def negatives(d):
     bad("link-to-inert",lambda x:b(x)["transport_links"][-1].__setitem__(1,node(x)["id"]))
     bad("second-relay",lambda x:node(x).update(role="relay"))
     bad("extra-converter",lambda x:node(x).update(role="converter"))
-    bad("relay-bypass",lambda x:b(x)["transport_links"].append([b(x)["nodes"][0]["id"],b(x)["nodes"][2]["id"]]))
-    bad("relay-cycle",lambda x:b(x)["transport_links"].append([b(x)["nodes"][2]["id"],b(x)["nodes"][1]["id"]]))
+    bad("relay-bypass",lambda x:b(x)["transport_links"].append([next(n["id"] for n in b(x)["nodes"] if n["role"]=="port"),next(n["id"] for n in b(x)["nodes"] if n["role"]=="converter")]))
+    bad("relay-cycle",lambda x:b(x)["transport_links"].append([next(n["id"] for n in b(x)["nodes"] if n["role"]=="converter"),next(n["id"] for n in b(x)["nodes"] if n["role"]=="relay")]))
     ck(len(tests)==29 and all(tests.values()),"negative coverage")
     return tests
 def historical_initial():

@@ -58,10 +58,11 @@ def initial_spec(inp,dt):
         require(q["links"]==[[p,c] for p,c in zip(path,path[1:])],"ordered nutrient path")
         require(all(frozenset(e) in es for e in q["links"]),"link adjacency")
         if a==b["competitor"]:
-            require(len(ns)==4 and [positions[n] for n in ns]==[[1,0],[1.5,0],[2,0],[2.5,0]],"stationary line geometry/order")
+            require(len(ns)==4 and [positions[n] for n in ns]==[[1.5,0],[1,0],[2,0],[2.5,0]],"stationary line geometry/order")
+            spatial=[ns[1],ns[0],ns[2],ns[3]] # frozen legacy compiler order is BC,BP,N1,N2
             require(q["velocity"]==[0,0,0] and q["E"]==0,"stationary line reserve/velocity")
-            require(es==[frozenset((p,c)) for p,c in zip(ns,ns[1:])],"stationary line rigid edges")
-            require(path==ns[:len(path)],"stationary line role order")
+            require(es==[frozenset((p,c)) for p,c in zip(spatial,spatial[1:])],"stationary line rigid edges")
+            require(path==spatial[:len(path)],"stationary line role order")
         edges[a]=copy.deepcopy(q["edges"]);links[a]=copy.deepcopy(q["links"])
         vels[a]=q["velocity"];states[a]=q["E"];member_order[a]=ns
     a=b["core_owner"];other=b["competitor"];p=b["port"];conv=b["converter"]

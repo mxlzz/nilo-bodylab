@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C1 accepted, C01 C2 zero-step preflight activated: 16 native initial mappings, 8 historical direct pairs, 29 invalid controls and exact replay. Review before dynamic work; no observed C2 result yet. T.02 open.
+Stage VI / GT open. C1 accepted. C2 initial negative: legacy material order mistakenly validated as spatial order. R01 correction and repeat activated, unchanged C2 criteria; no dynamics. T.02 open.
