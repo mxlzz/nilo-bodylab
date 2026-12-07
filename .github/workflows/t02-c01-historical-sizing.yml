@@ -1,0 +1,55 @@
+name: T02-C01 historical native sizing
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t02-c01-historical-sizing.yml']
+permissions: {}
+jobs:
+  sizing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen sources, historical direct row 0 only
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "8a37056d02515ce402aafa2cfc7d2eb8ad6cdece:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet 8a37056d02515ce402aafa2cfc7d2eb8ad6cdece "$GITHUB_SHA" -- experiments results/T02-C01 results/T02-B01 results/T01-K01-R01 results/T01-J03 results/T01-J02
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          python - <<'PY'
+          import importlib.metadata as m
+          assert m.version("mujoco-core")=="4.0.1" and m.version("numpy")=="2.3.5"
+          for k in ("mujoco-core","numpy"):
+              d=m.distribution(k);print(k,d.version,d.metadata.get("License-Expression"),(d.metadata.get("License") or "").splitlines()[:1])
+          PY
+          python -m compileall -q experiments/T02-C01 experiments/T01-K01-native
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          P=experiments/T02-C01
+          K=experiments/T01-K01-native
+          sha256sum "$P"/*.py
+          for n in raw replay; do
+            timed "$n" 300 python "$P/run_dynamic.py" batch "$RUNNER_TEMP/$n" .001 0
+          done
+          timed PHYSICS 60 python "$P/evaluate_dynamic.py" "$RUNNER_TEMP/raw" .001 0
+          timed PERSISTENCE 60 python "$P/evaluate_restart.py" "$RUNNER_TEMP/raw" "$RUNNER_TEMP/replay" .001 0
+          timed HISTORICAL 60 python "$P/compare_historical.py" "$RUNNER_TEMP/raw" .001 "$RUNNER_TEMP/b01" 0
+          timed PACK 60 python "$K/pack_evidence.py" "$RUNNER_TEMP/raw" "$RUNNER_TEMP/historical.tar.gz"
+          echo C01_HISTORICAL_PASS=true

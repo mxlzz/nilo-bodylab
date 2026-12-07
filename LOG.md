@@ -1040,3 +1040,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 C01 C2 R01 CI47726763164/job146326728032 success; 16/16 initial, 8 historical pairs, 29 negative before compile, exact replay .39s/.39s, zero steps. Dynamic runner source with original +3 rehashed B checkpoint mutations, no dynamic dispatch; independent evaluator next. Parent 40aac9291db8b106ce42d1d5c91984220dafb186.
 
 - 2026-12-06 C01 independent C3/C4 evaluator source adapted, archived historical comparison, exact per-round role/stock/ops and eight refinement pairs; no native dispatch. Historical-only sizing workflow next. Parent c678d976a7c0f48d7d12eebf7d0db513908f5b6e.
+
+- 2026-12-06 C01 historical direct-only sizing workflow activated; row0 .001, 800 steps/pass, 3 cuts/76 checkpoint negatives/4 dynamic negatives, historical archive comparison, original physics/caps, no reserved relay dynamics. Parent 8a37056d02515ce402aafa2cfc7d2eb8ad6cdece.

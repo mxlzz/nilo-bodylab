@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-historical-sizing-activation",
+  "current_task": "T02-C01-historical-sizing-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -546,7 +546,8 @@
     "T02-C01-preflight-implementation",
     "T02-C01-preflight-R01-review",
     "T02-C01-dynamic-runner-source",
-    "T02-C01-dynamic-evaluator"
+    "T02-C01-dynamic-evaluator",
+    "T02-C01-historical-sizing-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -585,17 +586,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-historical-sizing-activation",
-    "plan": "experiments/T02-C01/protocol.md",
-    "deliverable": "Review evaluator/harness source, freeze historical direct-only sizing workflow and exact command/cost guard, run row0 dt .001 only.",
-    "acceptance": "C3/C4 historical-only exact replay, historical archived direct comparison, 3 cuts/76 checkpoint negatives/4 dynamic negatives, <=12min free; no reserved relay run.",
-    "on_acceptance": "Historical sizing result and durable archive verification"
+    "task": "T02-C01-historical-sizing-review",
+    "plan": "experiments/T02-C01/historical-sizing.md",
+    "deliverable": "Review historical direct-only CI, original physics, archive comparison, exact replay and 76 checkpoint/4 dynamic negatives; record costs and persist indexed raw evidence.",
+    "acceptance": "One row only, all original criteria, 3 cuts, 76 negatives, 4 dynamic negatives and exact replay, all caps; preserve failure if any.",
+    "on_acceptance": "Historical stored verification then full reserved dispatch"
   },
   "last_change": {
-    "task": "T02-C01-dynamic-evaluator",
-    "parent_commit": "c678d976a7c0f48d7d12eebf7d0db513908f5b6e",
+    "task": "T02-C01-historical-sizing-activation",
+    "parent_commit": "8a37056d02515ce402aafa2cfc7d2eb8ad6cdece",
     "log": "LOG.md",
-    "note": "Independent dynamic, replay and cross-dt evaluators written; historical archive comparison; no native dispatch."
+    "note": "Historical row0-only guarded free sizing workflow activated; no result yet."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -606,9 +607,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-historical-sizing-activation",
-          "status": "ready",
-          "base": "c678d976a7c0f48d7d12eebf7d0db513908f5b6e",
+          "task": "T02-C01-historical-sizing-review",
+          "status": "running",
+          "base": "8a37056d02515ce402aafa2cfc7d2eb8ad6cdece",
           "depends": [
             "T02-C01-preregistration"
           ],
@@ -634,8 +635,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "Historical direct sizing prospective after evaluator; no job activated"
+        "active_jobs": 1,
+        "condition": "Historical direct-only sizing; no reserved treatment"
       }
     }
   },
@@ -3607,7 +3608,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "C3_C4_evaluator_source",
+    "status": "historical_sizing_activated",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
