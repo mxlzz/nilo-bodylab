@@ -1,0 +1,46 @@
+name: T02-B01 constructor initial preflight
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t02-b01-preflight.yml']
+permissions: {}
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen source and description preflight
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "9615b0eb32186c3a542151244c1824241905697d:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet 9615b0eb32186c3a542151244c1824241905697d "$GITHUB_SHA" -- experiments/T01-K01-native experiments/T01-K01-R01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/T01-F01 experiments/U3-C01 experiments/T02-B01/constructor.py experiments/T02-B01/reference.py experiments/T02-B01/protocol.md results/T02-B01
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          python - <<'PY'
+          import importlib.metadata as m
+          assert m.version("mujoco-core")=="4.0.1" and m.version("numpy")=="2.3.5"
+          for k in ("mujoco-core","numpy"):
+              d=m.distribution(k);print(k,d.version,d.metadata.get("License-Expression"),(d.metadata.get("License") or "").splitlines()[:1])
+          PY
+          python -m compileall -q experiments/T02-B01 experiments/T01-K01-native
+          for n in raw replay; do
+            timeout 30s /usr/bin/time -q -o "$RUNNER_TEMP/$n.time" -f '%e %M' python experiments/T02-B01/preflight.py > "$RUNNER_TEMP/$n.jsonl"
+            printf '%s_TIME=' "$n"; cat "$RUNNER_TEMP/$n.time"
+            awk 'NF!=2 || $1>30 || $2>262144 {exit 1}' "$RUNNER_TEMP/$n.time"
+          done
+          cmp "$RUNNER_TEMP/raw.jsonl" "$RUNNER_TEMP/replay.jsonl"
+          cat "$RUNNER_TEMP/raw.jsonl"
+          echo C2_PREFLIGHT_REPLAY_EXACT=true

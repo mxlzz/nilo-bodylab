@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-adapter-preflight",
+  "current_task": "T02-B01-adapter-preflight-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -523,7 +523,8 @@
     "T02-B01-reference-implementation",
     "T02-B01-reference-review",
     "T02-B01-reference-stored-review",
-    "T02-B01-adapter-implementation"
+    "T02-B01-adapter-implementation",
+    "T02-B01-adapter-preflight-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -561,17 +562,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-adapter-preflight",
-    "plan": "experiments/T02-B01/protocol.md",
-    "deliverable": "Implement and run bounded C2 mapping/negative/initial native construction preflight against frozen descriptions",
-    "acceptance": "14 valid mappings exact SHA, 23+ invalid before compile with no mutation, initial native geometry/role checks and exact replay; no reserved dynamic execution",
+    "task": "T02-B01-adapter-preflight-review",
+    "plan": "experiments/T02-B01/preflight-protocol.md",
+    "deliverable": "Review 14 valid mappings and actual initial native readback, 23 invalid rejection and exact replay",
+    "acceptance": "all checks exact or inherited initial tolerances, no native steps, 30s/256MiB per process and <=3min job",
     "on_acceptance": "B01 dynamic evaluator/harness and sizing"
   },
   "last_change": {
-    "task": "T02-B01-adapter-implementation",
-    "parent_commit": "b31878d0f06a8aeb3e06748e931388410c22b822",
+    "task": "T02-B01-adapter-preflight-implementation",
+    "parent_commit": "9615b0eb32186c3a542151244c1824241905697d",
     "log": "LOG.md",
-    "note": "C1 durable exact accepted; constructor source written, C2 preflight next"
+    "note": "C2 preflight source and bounded CI activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -582,9 +583,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-adapter-preflight",
-          "status": "ready",
-          "base": "b31878d0f06a8aeb3e06748e931388410c22b822",
+          "task": "T02-B01-adapter-preflight-review",
+          "status": "awaiting_ci",
+          "base": "9615b0eb32186c3a542151244c1824241905697d",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -597,7 +598,7 @@
             "results/T02-B01",
             ".github/workflows/t02-b01*"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         }
       ],
       "join": {
@@ -609,10 +610,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "C2 preflight source next; no active job"
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "B01 initial constructor preflight only"
       }
     }
   },
@@ -3181,7 +3182,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "C1_accepted_adapter_source_pending_preflight",
+    "status": "C2_initial_preflight_pending",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",

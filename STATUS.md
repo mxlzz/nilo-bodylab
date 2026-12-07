@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T02-B01 C1 accepted (14/14, exact stored reference/replay). Explicit description adapter source written; C2 mapping/admission/native initial preflight pending. No new native dynamics or generator acceptance.
+Stage VI / GT open. B01 C1 accepted; C2 bounded initial constructor preflight activated (14 mappings/23 negatives, no dynamic steps). Review pending; T.02 remains open.

@@ -442,3 +442,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 stored reference review](evidence/T02-B01-reference-stored-review.md): C1 accepted. [Description adapter source](experiments/T02-B01/constructor.py) written; C2 preflight next, no native result.
+
+
+[B01 C2 preflight](experiments/T02-B01/preflight-protocol.md): 14 mappings/23 negatives, actual native initial readback and replay activated; no dynamic treatment.

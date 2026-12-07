@@ -996,3 +996,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 B01 stored reference CI47718696382/job146300965167 exact manifest/oracle and replay, C1 accepted; source-only explicit constructor written, K01 unchanged. C2 preflight next; no native observation. Parent b31878d0f06a8aeb3e06748e931388410c22b822.
+
+
+- 2026-12-06 B01 C2 bounded initial preflight source activated: 14 exact mappings and actual native initial readback, 23 reject before compile, exact replay, zero steps, <=3min free job. Parent 9615b0eb32186c3a542151244c1824241905697d.
