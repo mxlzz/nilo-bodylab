@@ -1056,3 +1056,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 C01 full R01 CI47730207772 both jobs success; diagnostic isolates nonphysical link-list shape, 16/16 physical,8 matched/8 historical,32 cuts/800 negatives,56 dynamic controls, exact replay, refinement ratios <=.75. Coarse44 chunks stored, fine80 pending. No final C3–C5 acceptance. Parent 3d41e91637b1870d20b9bdf2b19cf71d80e82629.
 
 - 2026-12-06 C01 full fine80 chunks validated against CI index and stored in 15ce03ae35414a22c60408d37800f05f93b2e407; initial single-request transport failure left HEAD unchanged, eight tree batches composed into one commit. Full 124-chunk/112-member offline readback activated. No final acceptance.
+
+
+- 2026-12-06 C01 full stored CI47732721090/job146345561308 success; 124 exact chunks/112 members, both physical verdicts exact, original C4 coverage and eight refinement pairs pass. Max13.35s/35824KiB; C1–C5 accepted restrictedly. T.02 scope audit next. No native rerun. Parent b7d1d8ede31ebd15544e5628a5ffd2e77e747183.

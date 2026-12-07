@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-full-stored-review",
+  "current_task": "T02-scope-final-audit",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -553,7 +553,8 @@
     "T02-C01-full-activation",
     "T02-C01-full-stored-verifier-source",
     "T02-C01-full-R01-runner-review",
-    "T02-C01-full-fine-transfer"
+    "T02-C01-full-fine-transfer",
+    "T02-C01-full-stored-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -589,20 +590,19 @@
     "audits/T01.md",
     "audits/T02-scope.md"
   ],
-  "pending_audit": null,
+  "pending_audit": "T02-scope-final-audit",
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-full-stored-review",
-    "plan": "experiments/T02-C01/full-stored-verification.md",
-    "deliverable": "Review clean-checkout offline archive integrity, C4 coverage, recomputed unchanged C3 verdicts, historical evidence and eight refinement pairs with cost.",
-    "acceptance": "All 124 chunks and 112 members SHA/size exact; original C3/C4/C5 criteria and offline cap pass, both exact physical verdicts and eight refinement pairs; no native rerun.",
-    "on_acceptance": "T.02 scope audit; GT remains open"
+    "task": "T02-scope-final-audit",
+    "deliverable": "Joint T.02 scope audit of A01, B01 and C01 against D003 O2/O4/O5/O9/O10, prior T02 scope audit and T01 restricted acceptance; explicit support and remaining gaps.",
+    "acceptance": "Evidence and limits reconciled; decide restricted acceptance or justified corrective unit; no claim of unrestricted generator or GT acceptance.",
+    "on_acceptance": "T.03 library screen conditional on audit disposition"
   },
   "last_change": {
-    "task": "T02-C01-full-fine-transfer",
-    "parent_commit": "15ce03ae35414a22c60408d37800f05f93b2e407",
+    "task": "T02-C01-full-stored-review",
+    "parent_commit": "b7d1d8ede31ebd15544e5628a5ffd2e77e747183",
     "log": "LOG.md",
-    "note": "Fine 80 chunks stored atomically; full indexed evidence transfer complete, clean readback activated."
+    "note": "C1–C5 restricted acceptance; full exact stored readback and refinement pass; T.02 audit pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -613,17 +613,17 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-full-stored-review",
-          "status": "running",
-          "base": "15ce03ae35414a22c60408d37800f05f93b2e407",
+          "task": "T02-scope-final-audit",
+          "status": "ready",
+          "base": "b7d1d8ede31ebd15544e5628a5ffd2e77e747183",
           "depends": [
-            "T02-C01-full-fine-transfer"
+            "T02-C01-full-stored-review"
           ],
           "writes": [
-            "evidence/T02*",
+            "audits/T02*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
@@ -636,10 +636,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 5,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Clean checkout offline evidence verification only; no native jobs"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Documentary scope audit only"
       }
     }
   },
@@ -3611,7 +3611,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "full_R01_stored_verification_activated",
+    "status": "accepted_restricted",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3746,6 +3746,41 @@
         "ratio": 0.5000247151590598
       }
     ],
-    "full_archive_transfer_commit": "15ce03ae35414a22c60408d37800f05f93b2e407"
+    "full_archive_transfer_commit": "15ce03ae35414a22c60408d37800f05f93b2e407",
+    "full_stored_run": 47732721090,
+    "full_stored_job": 146345561308,
+    "full_stored_verified": true,
+    "criteria": {
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true
+    },
+    "full_stored_members": 112,
+    "full_stored_chunks": 124,
+    "full_stored_timings": {
+      "archive_coarse": [
+        0.33,
+        24476
+      ],
+      "archive_fine": [
+        0.49,
+        24452
+      ],
+      "physics_coarse": [
+        7.2,
+        33884
+      ],
+      "physics_fine": [
+        13.35,
+        35824
+      ],
+      "refinement": [
+        0.02,
+        12104
+      ]
+    },
+    "review": "evidence/T02-C01-full-stored-review.md"
   }
 }

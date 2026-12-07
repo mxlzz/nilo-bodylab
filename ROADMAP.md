@@ -502,3 +502,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 full R01 runner review](evidence/T02-C01-full-runner-review.md): both pass, all eight refinement pairs, coarse archive stored, fine transfer pending before final readback.
 
 [C01 full stored verification](experiments/T02-C01/full-stored-verification.md): fine80 transferred, 124 total; clean checkout offline verification activated before T.02 scope audit.
+
+
+[C01 full stored review](evidence/T02-C01-full-stored-review.md): C1–C5 accepted restrictedly, 124 chunks/112 members, both exact verdicts and all eight refinement pairs. Final T.02 scope audit next; T.03 waits, GT open.

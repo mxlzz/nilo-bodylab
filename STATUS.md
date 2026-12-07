@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C01 R01 full runner passes; 44 coarse +80 fine chunks transferred, 112 indexed members. Clean checkout offline readback activated; final C3/C4/C5 acceptance and T.02 scope audit pending.
+Stage VI / GT open. C01 C1–C5 accepted restrictedly after successful clean-checkout full archive, physics and refinement verification (CI47732721090). T.02 final scope audit pending; T.03 waits. No active compute or human decision required at this point.
