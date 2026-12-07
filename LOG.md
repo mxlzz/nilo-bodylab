@@ -1101,3 +1101,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 C3 activation retry also absent from commit push runs. Replaced matrix orchestration with one explicit B01 job using the previously successful C2 single-job structure, same frozen evaluator, native commands, thresholds and per-profile 12-minute cap. C01 not triggered until B01 reviewed. Root cause unconfirmed; no scientific result or permissions changes. Parent 2b3843b5bb7f1a2eaac97793f20a8c9dea46b69b.
+
+
+- 2026-12-07 C3 activation diagnosis: both matrix pushes had zero runs; explicit B01 push registered CI47900843049 after 8s, observed queued. Historical matrix successful, official status no incident Dec 7; exact provider cause unconfirmed. No new dispatch, no criteria changes. See evidence/T03-A01-C3-activation-diagnostic.md. Parent 90230542eb832270779bc5a745a6f59431e90d5c.

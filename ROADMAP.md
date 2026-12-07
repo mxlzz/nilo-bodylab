@@ -547,3 +547,6 @@ C3 activation diagnostic: first workflow not recorded, one normal retry with com
 
 
 C3 activation fallback: explicit single B01 job, then separate C01 after review; unchanged scientific and aggregate resource criteria. Both prior matrix activations unrecorded.
+
+
+[C3 activation diagnosis](evidence/T03-A01-C3-activation-diagnostic.md): explicit B01 run registered; review before C01, no duplicate dispatch; underlying trigger issue not attributed conclusively.

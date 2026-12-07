@@ -614,9 +614,9 @@
   },
   "last_change": {
     "task": "T03-A01-C3-runner-review",
-    "parent_commit": "2b3843b5bb7f1a2eaac97793f20a8c9dea46b69b",
+    "parent_commit": "90230542eb832270779bc5a745a6f59431e90d5c",
     "log": "LOG.md",
-    "note": "Both matrix activations absent; explicit single job B01 now, C01 deferred until B01 reviewed. No native result."
+    "note": "C3 B01 registered, activation diagnostic recorded; no new dispatch or physics changes."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -652,8 +652,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "B01 only; remaining 12 min C01 not yet dispatched. Same aggregate 24 min protocol. Verify no late matrix runs."
+        "active_jobs": 1,
+        "condition": "B01 run 47900843049 registered; no C01 dispatch until reviewed; no duplicate activation"
       }
     }
   },
@@ -3818,7 +3818,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c3_single_profile_activation_pending",
+    "status": "c3_b01_run_registered",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3925,7 +3925,12 @@
         "retry_count": 2,
         "second_commit": "2b3843b5bb7f1a2eaac97793f20a8c9dea46b69b",
         "second_observed_runs": 0,
-        "mode": "explicit single B01 job; C01 triggered only after B01 conclusion and evidence review"
+        "mode": "explicit single B01 job; C01 triggered only after B01 conclusion and evidence review",
+        "b01_run": 47900843049,
+        "b01_sha": "90230542eb832270779bc5a745a6f59431e90d5c",
+        "b01_created_at": "2026-12-07T19:30:14Z",
+        "b01_observed_status": "queued",
+        "diagnosis": "Both matrix commits had no push run; single B01 job registered 8 seconds after commit. Historical matrix succeeded, documented syntax valid. Root cause unconfirmed, likely event/registration layer rather than native physics; no global outage reported Dec 7. No duplicate activation while registered run exists."
       }
     }
   }
