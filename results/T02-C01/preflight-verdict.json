@@ -1,0 +1,1109 @@
+{
+  "run": 47726763164,
+  "job": 146326728032,
+  "head": "40aac9291db8b106ce42d1d5c91984220dafb186",
+  "timings": {
+    "raw": [
+      0.39,
+      63864
+    ],
+    "replay": [
+      0.39,
+      63228
+    ]
+  },
+  "replay_exact": true,
+  "historical_pairs": 8,
+  "native_steps": 0,
+  "negative": {
+    "altered-time": "description rejected: unsupported operation schedule",
+    "capability": "description rejected: pulse/sensor capability",
+    "checkpoint-as-initial": "description rejected: fields: schema labels organisms raw connector plastic_member donor priority group_order bindings dt profile",
+    "dangling-edge": "description rejected: edge",
+    "disconnected": "description rejected: disconnected",
+    "duplicate-edge": "description rejected: duplicate edge",
+    "duplicate-id": "description rejected: node ID/position",
+    "duplicate-link": "description rejected: ordered nutrient path",
+    "exchange-disabled-growth": "description rejected: unsupported exchange development",
+    "extra": "description rejected: fields: schema labels organisms raw connector plastic_member donor priority group_order bindings dt profile",
+    "extra-converter": "description rejected: stationary functional path",
+    "link-to-inert": "description rejected: ordered nutrient path",
+    "mass": "description rejected: unsupported material",
+    "missing-binding": "description rejected: fields: core_owner core_group competitor port converter connector_member connector_group core_anchor_members growth_raw raw_group plastic_member plastic_group donor axis sensor_anchor sensor_range_m",
+    "negative-reserve": "description rejected: owner/velocity/reserve",
+    "non-tangent": "description rejected: stationary line profile",
+    "nonfinite": "description rejected: node ID/position",
+    "overlap": "description rejected: stationary line profile",
+    "radius": "description rejected: unsupported material",
+    "relay-bypass": "description rejected: ordered nutrient path",
+    "relay-cycle": "description rejected: ordered nutrient path",
+    "relay-in-A": "description rejected: unsupported role",
+    "relay-no-outbound": "description rejected: ordered nutrient path",
+    "remote-no-wear": "description rejected: unsupported remote no wear",
+    "schema": "description rejected: schema",
+    "second-relay": "description rejected: stationary functional path",
+    "unsafe-id": "description rejected: node ID/position",
+    "wrong-link-direction": "description rejected: ordered nutrient path",
+    "wrong-owner": "description rejected: growth phase/binding"
+  },
+  "pass_all": true,
+  "successor_compiles": 16,
+  "valid": [
+    {
+      "description_sha": "0aa55fc9d63943aab501920c4a4a18908808864e47f770fe677a1cbb2c1ad8f8",
+      "dt": 0.001,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000356345315338
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 0,
+      "input_sha": "6e35d2f2646404609054229a385077af628cfd3cf63e6a8558e7f1e854903911",
+      "name": "direct-wear",
+      "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+      "scene_mass": 10,
+      "state_sha": "7a7f583136e658c183c17107186231a8e32bf2ec685174001207676d5bc752c8"
+    },
+    {
+      "description_sha": "3b81138af6cadda679690026f2bd90475675af8db2212f14e6b6f938d6bf3a69",
+      "dt": 0.001,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000356345315338
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 1,
+      "input_sha": "8dfc7c10b8ba344e32b0ed376dacd0634192742cafd094df7a2d699b19e498cd",
+      "name": "relay-wear",
+      "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+      "scene_mass": 10,
+      "state_sha": "40047fe927d46eed71b1f1b6ad4972b309d1358f60ff452ccac81aee3ed847fe"
+    },
+    {
+      "description_sha": "94a2eb94f7bdf9d9abd2ae33fdd2505bbefb30ffbf0a5bb9fdbab06f71b6015d",
+      "dt": 0.001,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000356345315338
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 2,
+      "input_sha": "6e35d2f2646404609054229a385077af628cfd3cf63e6a8558e7f1e854903911",
+      "name": "direct-no-wear",
+      "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+      "scene_mass": 10,
+      "state_sha": "7a7f583136e658c183c17107186231a8e32bf2ec685174001207676d5bc752c8"
+    },
+    {
+      "description_sha": "ab7f9e207a85f24d472812fd58daecfeffe7b3d5d87902a41cd8b7ac1ab243c4",
+      "dt": 0.001,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000356345315338
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 3,
+      "input_sha": "8dfc7c10b8ba344e32b0ed376dacd0634192742cafd094df7a2d699b19e498cd",
+      "name": "relay-no-wear",
+      "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+      "scene_mass": 10,
+      "state_sha": "40047fe927d46eed71b1f1b6ad4972b309d1358f60ff452ccac81aee3ed847fe"
+    },
+    {
+      "description_sha": "4534d00d41c6390d44f927873ea1675b8ca5f41bc17392d794c3f4b9d9add633",
+      "dt": 0.001,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000356345315338
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 4,
+      "input_sha": "48f67e350e42f7dd519668c0cb05499c5132e19ee5a136c00e16eab20f90ee05",
+      "name": "direct-fixed",
+      "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+      "scene_mass": 10,
+      "state_sha": "7a7f583136e658c183c17107186231a8e32bf2ec685174001207676d5bc752c8"
+    },
+    {
+      "description_sha": "4d4aecd3855e75f92fe1a722fd1b4e8f5847ad988d814976947c4c89c16f08c0",
+      "dt": 0.001,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000356345315338
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 5,
+      "input_sha": "afb713302fe2aa4579c47e7596aa1b1fb9011c6f8da29748f55c7097c4659ed1",
+      "name": "relay-fixed",
+      "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+      "scene_mass": 10,
+      "state_sha": "40047fe927d46eed71b1f1b6ad4972b309d1358f60ff452ccac81aee3ed847fe"
+    },
+    {
+      "description_sha": "5be435b09d54942d281bef6f67604a61f69f0542abd05cf5cc1f42c10705129f",
+      "dt": 0.001,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000356345315338
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 6,
+      "input_sha": "6d5fc82b68098caf464b3535771f7bc415e38325884334803ef77458c7da6552",
+      "name": "direct-ungrown",
+      "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+      "scene_mass": 10,
+      "state_sha": "7a7f583136e658c183c17107186231a8e32bf2ec685174001207676d5bc752c8"
+    },
+    {
+      "description_sha": "adc658e248c8eeb6687ec994340b6897ead6ba4ef12a46cd2af96bc72afdf007",
+      "dt": 0.001,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000356345315338
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 7,
+      "input_sha": "15101bb6bdfeec338ae5f1902e82a1bfb97e980533f9797c4018068410fe94fa",
+      "name": "relay-ungrown",
+      "observation_sha": "47114d5ad2bdb857a45bedd0cc9e94b4c852d18e3ebc74e6403c361b8f076131",
+      "scene_mass": 10,
+      "state_sha": "40047fe927d46eed71b1f1b6ad4972b309d1358f60ff452ccac81aee3ed847fe"
+    },
+    {
+      "description_sha": "7b4b2df174f8ef03c177f0c1bef850282d023efd06bf3acde6f8be6466b9b2fb",
+      "dt": 0.0005,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000325410685806
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 8,
+      "input_sha": "fdfedb2e41ac0bda27daceda413e71875a50e9be26010a0b3536cf1ecf747748",
+      "name": "direct-wear",
+      "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+      "scene_mass": 10,
+      "state_sha": "99e8f77608664262e067963418190e918ad6fddb9dd27836a03248d7452ee649"
+    },
+    {
+      "description_sha": "028d42eb91dbb456dca034a3440edd970f49c21af7ba52b35d01065ba1648d2a",
+      "dt": 0.0005,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000325410685806
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 9,
+      "input_sha": "401e5e98cb886a9074facb43c6aeb30260dd73a6cb53e7eac5d3994f64304459",
+      "name": "relay-wear",
+      "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+      "scene_mass": 10,
+      "state_sha": "bd57fd3fdcaf6e4415587ad8287e43d88274b1c46d731b362fb189ae6640cbe5"
+    },
+    {
+      "description_sha": "30a591d65822d7652f06bb48b3875ff6c84dc7b2ad0a54ccd293de1c79dd536f",
+      "dt": 0.0005,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000325410685806
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 10,
+      "input_sha": "fdfedb2e41ac0bda27daceda413e71875a50e9be26010a0b3536cf1ecf747748",
+      "name": "direct-no-wear",
+      "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+      "scene_mass": 10,
+      "state_sha": "99e8f77608664262e067963418190e918ad6fddb9dd27836a03248d7452ee649"
+    },
+    {
+      "description_sha": "042cb456480156fb1c8c2d9b50a89cb3cf781326f22427c4118bba45a39949d5",
+      "dt": 0.0005,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000325410685806
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 11,
+      "input_sha": "401e5e98cb886a9074facb43c6aeb30260dd73a6cb53e7eac5d3994f64304459",
+      "name": "relay-no-wear",
+      "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+      "scene_mass": 10,
+      "state_sha": "bd57fd3fdcaf6e4415587ad8287e43d88274b1c46d731b362fb189ae6640cbe5"
+    },
+    {
+      "description_sha": "83518a5d87bff896256b04ecf6cdbf94937c27ed4ed92a7ecbc489c1613d9e50",
+      "dt": 0.0005,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000325410685806
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 12,
+      "input_sha": "744f7476d54c809a7dff5cbc6fa7da42901ecac6776132de5bc6bc3d3751f850",
+      "name": "direct-fixed",
+      "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+      "scene_mass": 10,
+      "state_sha": "99e8f77608664262e067963418190e918ad6fddb9dd27836a03248d7452ee649"
+    },
+    {
+      "description_sha": "f7c04f316699e638a287a6e55812aa64d5248a7ce3646635e933e6eb8383ed28",
+      "dt": 0.0005,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000325410685806
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 13,
+      "input_sha": "553283e030d108b78c7dc2ef4b288066625352dc868c00ccdc570126586ea896",
+      "name": "relay-fixed",
+      "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+      "scene_mass": 10,
+      "state_sha": "bd57fd3fdcaf6e4415587ad8287e43d88274b1c46d731b362fb189ae6640cbe5"
+    },
+    {
+      "description_sha": "678353b85c7f091a2eaa479adf0416dca9cba8f25847f0c8280822bce3eb169d",
+      "dt": 0.0005,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000325410685806
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 14,
+      "input_sha": "5dbf47e1bf4fb505e486de5cc240e743a1b18d5472a6cc28072b689a151f9750",
+      "name": "direct-ungrown",
+      "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+      "scene_mass": 10,
+      "state_sha": "99e8f77608664262e067963418190e918ad6fddb9dd27836a03248d7452ee649"
+    },
+    {
+      "description_sha": "ab36ddd8b5d619603f0258151df45e978522200f8e46bfacbde11565baa1b262",
+      "dt": 0.0005,
+      "groups": [
+        {
+          "C": [
+            0,
+            -0.25
+          ],
+          "I": 0.17500000000000046,
+          "M": 2,
+          "id": "A"
+        },
+        {
+          "C": [
+            1.75,
+            0
+          ],
+          "I": 1.3500000000000072,
+          "M": 4,
+          "id": "B"
+        },
+        {
+          "C": [
+            0,
+            0.5000325410685806
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "raw:R"
+        },
+        {
+          "C": [
+            0.5,
+            0
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "donor"
+        },
+        {
+          "C": [
+            0,
+            -1.1
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:satellite"
+        },
+        {
+          "C": [
+            0,
+            2.5
+          ],
+          "I": 0.025,
+          "M": 1,
+          "id": "A:remodel"
+        }
+      ],
+      "index": 15,
+      "input_sha": "afd674121cdf72b49502a7030e2972d5664f9e5d0f72e39ee0dd7c7b93172999",
+      "name": "relay-ungrown",
+      "observation_sha": "c2dbf3128c56b65f0e8cf8fe615ca5911bd0fd5a2cb3117ac44068b352af8ebc",
+      "scene_mass": 10,
+      "state_sha": "bd57fd3fdcaf6e4415587ad8287e43d88274b1c46d731b362fb189ae6640cbe5"
+    }
+  ]
+}

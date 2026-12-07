@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-preflight-R01-review",
+  "current_task": "T02-C01-dynamic-evaluator",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -543,7 +543,9 @@
     "T02-C01-reference-review",
     "T02-C01-reference-stored-review",
     "T02-C01-contract-source",
-    "T02-C01-preflight-implementation"
+    "T02-C01-preflight-implementation",
+    "T02-C01-preflight-R01-review",
+    "T02-C01-dynamic-runner-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -582,17 +584,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-preflight-R01-review",
-    "plan": "experiments/T02-C01/preflight-protocol.md",
-    "deliverable": "Review R01 corrected legacy order, unchanged 16 mappings/8 historical pairs/29 negatives and exact replay; preserve initial failure.",
-    "acceptance": "Original C2 criteria unchanged; zero steps; exact replay and resource caps.",
-    "on_acceptance": "C01 dynamic runner and independent evaluator implementation"
+    "task": "T02-C01-dynamic-evaluator",
+    "plan": "experiments/T02-C01/protocol.md",
+    "deliverable": "Adapt independent B01 scalar geometry and exact per-round direct/relay ledger checks; historical direct archived comparison, persistence and refinement evaluator; freeze historical sizing workflow before native dynamics.",
+    "acceptance": "Independent reference, original physical tolerances, actual role/stock/operations and checkpoint coverage; no native reserved treatment before direct sizing passes.",
+    "on_acceptance": "C01 historical direct-only sizing activation"
   },
   "last_change": {
-    "task": "T02-C01-preflight-R01",
-    "parent_commit": "24c4e659c06757f0f4184a2d5c2709c80fcea491",
+    "task": "T02-C01-dynamic-runner-source",
+    "parent_commit": "40aac9291db8b106ce42d1d5c91984220dafb186",
     "log": "LOG.md",
-    "note": "Original C2 failed before new compile; legacy-order correction and role-based mutations, R01 activated."
+    "note": "C2 accepted R01; isolated dynamic harness source complete, no dynamic execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -603,9 +605,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-preflight-R01-review",
-          "status": "running",
-          "base": "24c4e659c06757f0f4184a2d5c2709c80fcea491",
+          "task": "T02-C01-dynamic-evaluator",
+          "status": "ready",
+          "base": "40aac9291db8b106ce42d1d5c91984220dafb186",
           "depends": [
             "T02-C01-preregistration"
           ],
@@ -616,7 +618,7 @@
             ".github/workflows/t02-c01*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 12
         }
       ],
       "join": {
@@ -629,10 +631,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
+        "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "R01 C2 zero-step repeat, original failure retained"
+        "active_jobs": 0,
+        "condition": "Historical direct sizing prospective after evaluator; no job activated"
       }
     }
   },
@@ -3604,7 +3606,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "C2_R01_activated",
+    "status": "C2_accepted_dynamic_runner_source",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3637,6 +3639,9 @@
       "job": 146325842027,
       "reason": "stationary line profile: legacy ordered nodes BC,BP vs spatial BP,BC",
       "native_steps": 0
-    }
+    },
+    "preflight_run": 47726763164,
+    "preflight_job": 146326728032,
+    "initial_native_readbacks": 16
   }
 }
