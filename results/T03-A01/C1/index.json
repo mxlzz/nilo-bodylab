@@ -1,0 +1,34 @@
+{
+  "run": 47894801762,
+  "job": 146894353032,
+  "source": "3046acc95fab99d6e2c8dde7f682af2595c51df9",
+  "archives": [
+    {
+      "chunks": 4,
+      "compressed_sha": "4f15a6da9e38ccae8561025def046353b626133a8ac86b9a71ff0e210a3b80d5",
+      "compressed_size": 2718,
+      "name": "catalog.json",
+      "raw_sha": "82e2f8e0a278bdafa17458505c612ac75f6393990049e4302321bdae7d88da3e",
+      "raw_size": 63510
+    },
+    {
+      "chunks": 4,
+      "compressed_sha": "f61a9bca256a6c456049c471ffd63b3c89a3271f53f92ee242f1d1398e8fa93f",
+      "compressed_size": 2705,
+      "name": "provenance.json",
+      "raw_sha": "b45b2f91ee4402daa853d625c66f240797f1d6f54c651d2d179357b397e6fd88",
+      "raw_size": 9920
+    }
+  ],
+  "verdict": {
+    "catalog_sha": "82e2f8e0a278bdafa17458505c612ac75f6393990049e4302321bdae7d88da3e",
+    "entries": 28,
+    "pass_all": true,
+    "profiles": {
+      "B01": 12,
+      "C01": 16
+    },
+    "provenance_sha": "b45b2f91ee4402daa853d625c66f240797f1d6f54c651d2d179357b397e6fd88",
+    "source_rows": 30
+  }
+}

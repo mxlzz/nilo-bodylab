@@ -517,3 +517,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [T03-A01 C1 extraction](experiments/T03-A01/extract.py), [independent verifier](experiments/T03-A01/verify_catalog.py) and [workflow](.github/workflows/t03-a01-catalog.yml) activated. Runner review and stored verification before C2.
+
+
+[C1 runner review](evidence/T03-A01-C1-runner-review.md): 30 rows/28 entries exact replay and independent verifier pass, eight chunks transferred, clean stored check activated before C1 acceptance.

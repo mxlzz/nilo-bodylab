@@ -1,0 +1,46 @@
+name: T03-A01 C1 stored readback
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t03-a01-c1-stored.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Exact archived catalog and independent verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "3046acc95fab99d6e2c8dde7f682af2595c51df9:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T03-A01/extract.py experiments/T03-A01/verify_catalog.py experiments/T03-A01/protocol.md results/T02-B01/manifest.json.gz.b64 results/T02-C01/manifest.json.gz.b64 evidence/T02-B01-full-stored-review.md evidence/T02-C01-full-stored-review.md
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          timed() {
+            local label="$1"; shift
+            timeout 60s /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          P=experiments/T03-A01
+          timed ARCHIVE python3 "$P/verify_stored.py" "$RUNNER_TEMP/stored"
+          timed VERIFY python3 "$P/verify_catalog.py" "$RUNNER_TEMP/stored" | tee "$RUNNER_TEMP/verdict.log"
+          python3 - "$RUNNER_TEMP/verdict.log" <<'PY'
+          import json,sys
+          from pathlib import Path
+          original=json.loads(Path("results/T03-A01/C1/index.json").read_text())["verdict"]
+          actual=[json.loads(x.split("C1_VERDICT=",1)[1]) for x in Path(sys.argv[1]).read_text().splitlines() if x.startswith("C1_VERDICT=")]
+          assert actual==[original]
+          print("C1_STORED_VERDICT_EXACT=true")
+          PY
+          echo T03_C1_STORED_PASS=true

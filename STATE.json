@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C1-runner-review",
+  "current_task": "T03-A01-C1-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -559,7 +559,8 @@
     "T.02",
     "T03-library-screen",
     "T03-A01-preregistration",
-    "T03-A01-catalog-implementation"
+    "T03-A01-catalog-implementation",
+    "T03-A01-C1-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -599,16 +600,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C1-runner-review",
-    "deliverable": "Review C1 workflow verdict and transfer exact indexed catalog/provenance, then clean readback before acceptance.",
-    "acceptance": "All 30 source rows/28 identities, exact replay and verifier, resource caps, durable archive.",
-    "on_acceptance": "C1 stored verification then C2 implementation"
+    "task": "T03-A01-C1-stored-review",
+    "deliverable": "Review clean stored archive and exact independent C1 verdict; accept C1 only if all checks pass.",
+    "acceptance": "Both compressed/raw hashes and sizes exact, original verifier verdict exact, resource caps met.",
+    "on_acceptance": "T03-A01 C2 implementation"
   },
   "last_change": {
-    "task": "T03-A01-catalog-implementation",
-    "parent_commit": "0117dcb0bd501cccde8f4cc52fd500cfaf5ab6c4",
+    "task": "T03-A01-C1-runner-review",
+    "parent_commit": "3046acc95fab99d6e2c8dde7f682af2595c51df9",
     "log": "LOG.md",
-    "note": "C1 stdlib extraction and independent verification implemented; workflow activated, results pending."
+    "note": "C1 runner pass, exact indexed transfer, clean readback activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -619,18 +620,17 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C1-runner-review",
+          "task": "T03-A01-C1-stored-review",
           "status": "pending_runner",
-          "base": "0117dcb0bd501cccde8f4cc52fd500cfaf5ab6c4",
+          "base": "3046acc95fab99d6e2c8dde7f682af2595c51df9",
           "depends": [
-            "T03-A01-catalog-implementation"
+            "T03-A01-C1-runner-review"
           ],
           "writes": [
-            "results/T03-A01",
             "evidence/T03*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 5
         }
       ],
       "join": {
@@ -642,10 +642,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
+        "aggregate_job_cap_min": 5,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C1 workflow enabled; actual run status unverified"
+        "condition": "Clean archive readback only, run pending verification"
       }
     }
   },
@@ -3810,7 +3810,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c1_workflow_activated",
+    "status": "c1_runner_pass_stored_pending",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3837,6 +3837,23 @@
     ],
     "steps_per_pass": 4080,
     "restore_cuts": 4,
-    "native_observations": 0
+    "native_observations": 0,
+    "c1": {
+      "run": 47894801762,
+      "job": 146894353032,
+      "verdict": {
+        "catalog_sha": "82e2f8e0a278bdafa17458505c612ac75f6393990049e4302321bdae7d88da3e",
+        "entries": 28,
+        "pass_all": true,
+        "profiles": {
+          "B01": 12,
+          "C01": 16
+        },
+        "provenance_sha": "b45b2f91ee4402daa853d625c66f240797f1d6f54c651d2d179357b397e6fd88",
+        "source_rows": 30
+      },
+      "archive_chunks": 8,
+      "stored_verified": false
+    }
   }
 }

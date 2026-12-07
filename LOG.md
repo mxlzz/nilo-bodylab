@@ -1071,3 +1071,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 C1 implementation: literal catalog extraction, separate provenance, independent row verifier and deterministic replay workflow activated; exact archive transport specified in workflow. No result or native run yet. Parent 0117dcb0bd501cccde8f4cc52fd500cfaf5ab6c4.
+
+
+- 2026-12-07 T03-A01 C1 CI47894801762/job146894353032 success; 30 source rows/28 entries, two exact extraction passes, independent verifier .07s/17956KiB; eight archive chunks transferred, clean stored verification activated. No native work. Parent 3046acc95fab99d6e2c8dde7f682af2595c51df9.
