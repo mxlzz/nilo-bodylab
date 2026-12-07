@@ -541,3 +541,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [C3 evaluator source](evidence/T03-A01-C3-evaluator-source.md): exact full trajectory and suffix comparisons, 22 checkpoint negatives, two sequential profile jobs and lossless archive with explicit exact aliases; workflow activated.
+
+
+C3 activation diagnostic: first workflow not recorded, one normal retry with complete frozen source guard; no change to acceptance or resource caps.

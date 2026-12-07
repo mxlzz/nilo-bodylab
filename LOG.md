@@ -1095,3 +1095,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 C3 evaluator and sequential profile workflow activated: 4080 steps/pass, 1140 suffix, 22 checkpoint negatives, full exact comparisons and deduplicated lossless evidence. Run timeout aligned prospectively to 300s, restore 60s, no new physical laws. Results pending. Parent b7329c8db4305026283474dcbc670ba2a4138e52.
+
+
+- 2026-12-07 C3 activation diagnostic: exact commit 229f3315fddd77a7bfd9684d8a8adb2af35cfe8b contains workflow, but repository runs, commit push runs and combined status show no execution. Cause not established; workflow listing endpoint unavailable. One normal retry with full evaluator/entrypoint source guard and previously used explicit matrix include syntax, identical cases/commands/budgets, no permissions change. No C3 results. Check run and duplicates before acceptance.

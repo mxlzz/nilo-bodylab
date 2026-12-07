@@ -613,10 +613,10 @@
     "on_acceptance": "C3 stored verification, C4 and T03 scope audit"
   },
   "last_change": {
-    "task": "T03-A01-C3-evaluator-implementation",
-    "parent_commit": "b7329c8db4305026283474dcbc670ba2a4138e52",
+    "task": "T03-A01-C3-runner-review",
+    "parent_commit": "229f3315fddd77a7bfd9684d8a8adb2af35cfe8b",
     "log": "LOG.md",
-    "note": "C3 evaluator and sequential profile workflow activated. No native result yet."
+    "note": "Initial C3 workflow not recorded; one activation retry with stricter full source guard."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -629,7 +629,7 @@
           "id": "C",
           "task": "T03-A01-C3-runner-review",
           "status": "pending_runner",
-          "base": "b7329c8db4305026283474dcbc670ba2a4138e52",
+          "base": "229f3315fddd77a7bfd9684d8a8adb2af35cfe8b",
           "depends": [
             "T03-A01-C3-evaluator-implementation"
           ],
@@ -653,7 +653,7 @@
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "Two sequential C3 profile jobs, each capped at 12 min; run status unverified"
+        "condition": "One activation retry after zero recorded runs; same two sequential profile jobs, same caps; verify no duplicate execution."
       }
     }
   },
@@ -3818,7 +3818,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c3_workflow_activated",
+    "status": "c3_activation_retry_pending",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3916,7 +3916,14 @@
       "restores": 4,
       "native_steps": 0,
       "workflow": "t03-a01-c3.yml",
-      "expected_negatives": 22
+      "expected_negatives": 22,
+      "activation": {
+        "first_commit": "229f3315fddd77a7bfd9684d8a8adb2af35cfe8b",
+        "first_observed_runs": 0,
+        "first_combined_status_checks": 0,
+        "retry_reason": "No recorded push workflow run; freeze complete C3 evaluator/entrypoint and use established explicit matrix syntax; one normal non-force commit, no physics changes.",
+        "retry_count": 1
+      }
     }
   }
 }

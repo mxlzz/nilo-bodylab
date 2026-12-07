@@ -11,7 +11,9 @@ jobs:
       fail-fast: false
       max-parallel: 1
       matrix:
-        profile: [B01, C01]
+        include:
+          - profile: B01
+          - profile: C01
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
@@ -24,11 +26,11 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "b7329c8db4305026283474dcbc670ba2a4138e52:refs/heads/frozen" "5f2c954a4eb8825f849c6169d35c381e2bc1f21a:refs/heads/profiles"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "229f3315fddd77a7bfd9684d8a8adb2af35cfe8b:refs/heads/frozen" "5f2c954a4eb8825f849c6169d35c381e2bc1f21a:refs/heads/profiles"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
           git -C checkout diff --quiet refs/heads/profiles "$GITHUB_SHA" -- experiments ':(exclude)experiments/T03-A01' results/T02-B01 results/T02-C01
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T03-A01/catalog.py experiments/T03-A01/c3_cases.py experiments/T03-A01/dynamic_worker.py experiments/T03-A01/dynamic_baseline.py experiments/T03-A01/trajectory_io.py experiments/T03-A01/protocol.md results/T03-A01/C1 results/T03-A01/C2
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T03-A01/catalog.py experiments/T03-A01/evaluate_c3.py experiments/T03-A01/dynamic_entry.py experiments/T03-A01/c3_cases.py experiments/T03-A01/dynamic_worker.py experiments/T03-A01/dynamic_baseline.py experiments/T03-A01/trajectory_io.py experiments/T03-A01/protocol.md results/T03-A01/C1 results/T03-A01/C2
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
