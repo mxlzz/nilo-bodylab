@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-dynamic-evaluator-implementation",
+  "current_task": "T02-B01-historical-sizing-dispatch",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -526,7 +526,9 @@
     "T02-B01-adapter-implementation",
     "T02-B01-adapter-preflight-implementation",
     "T02-B01-adapter-preflight-review",
-    "T02-B01-dynamic-runner-source"
+    "T02-B01-dynamic-runner-source",
+    "T02-B01-dynamic-evaluator-implementation",
+    "T02-B01-historical-sizing-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -564,17 +566,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-dynamic-evaluator-implementation",
-    "plan": "experiments/T02-B01/protocol.md",
-    "deliverable": "Independent physical evaluator adapted to B01 morphology/reserve, exact persistence and direct/adapter/refinement comparators; historical-only sizing contract",
-    "acceptance": "C3/C4 unchanged tolerances, actual line geometry and integer recurrence, no oracle in runtime, no reserved execution before sizing",
-    "on_acceptance": "T02-B01 historical sizing"
+    "task": "T02-B01-historical-sizing-dispatch",
+    "plan": "experiments/T02-B01/historical-sizing.md",
+    "deliverable": "Guarded historical-only native sizing rows0/1, exact replay, physical/persistence verdict and lossless archive",
+    "acceptance": "Both historical rows pass, exact direct/adapter trace, 6 cuts, all applicable negatives, original limits",
+    "on_acceptance": "Review sizing evidence and dispatch frozen reserved matrix"
   },
   "last_change": {
-    "task": "T02-B01-dynamic-runner-source",
-    "parent_commit": "d3200dab915a6d9d6bdc6e135dbb7168f17bf4c3",
+    "task": "T02-B01-dynamic-evaluator-implementation",
+    "parent_commit": "f912f802900d7d35dba20a70afef9f88c2e1020d",
     "log": "LOG.md",
-    "note": "C2 accepted, streaming dynamic runner source written, evaluator next"
+    "note": "Independent dynamic evaluator, persistence and refinement sources, historical sizing preregistered; no dispatch"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -585,9 +587,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-dynamic-evaluator-implementation",
+          "task": "T02-B01-historical-sizing-dispatch",
           "status": "ready",
-          "base": "d3200dab915a6d9d6bdc6e135dbb7168f17bf4c3",
+          "base": "f912f802900d7d35dba20a70afef9f88c2e1020d",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -615,7 +617,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "Dynamic evaluator source only; no treatment dispatch"
+        "condition": "Sizing workflow dispatch next"
       }
     }
   },
@@ -3184,7 +3186,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "C2_accepted_dynamic_runner_source",
+    "status": "dynamic_evaluator_source_sizing_ready",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",

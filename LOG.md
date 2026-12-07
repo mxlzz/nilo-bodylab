@@ -1002,3 +1002,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 B01 C2 CI47719643805/job146304040335 14/14 initial mapping/native readback, 23/23 before-compile negatives, exact replay, .31s/.30s; dynamic runner source written, no steps. Parent d3200dab915a6d9d6bdc6e135dbb7168f17bf4c3.
+
+
+- 2026-12-06 B01 dynamic evaluator source adapted from K01 with actual line geometry and E3 integer ledger, persistence/refinement checks and historical-only sizing preregistration. No dispatch. Parent f912f802900d7d35dba20a70afef9f88c2e1020d.

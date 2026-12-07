@@ -448,3 +448,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 C2 review](evidence/T02-B01-preflight-review.md): accepted. [Dynamic runner source](evidence/T02-B01-dynamic-runner-source.md) written; independent evaluator and historical sizing next.
+
+
+[B01 dynamic evaluator](evidence/T02-B01-dynamic-evaluator-source.md) and [historical sizing](experiments/T02-B01/historical-sizing.md): source/preregistration complete; historical direct/adapter test next.
