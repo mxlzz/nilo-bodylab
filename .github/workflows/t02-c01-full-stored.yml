@@ -1,0 +1,53 @@
+name: T02-C01 full evidence readback
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t02-c01-full-stored.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Exact indexed evidence and frozen physics/refinement
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "3d41e91637b1870d20b9bdf2b19cf71d80e82629:refs/heads/frozen" "15ce03ae35414a22c60408d37800f05f93b2e407:refs/heads/archive"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet 3d41e91637b1870d20b9bdf2b19cf71d80e82629 "$GITHUB_SHA" -- experiments ':(exclude)experiments/T02-C01/full-stored-verification.md' results/T02-B01 results/T01-K01-R01 results/T01-J03 results/T01-J02 results/T02-C01/manifest.json.gz.b64 results/T02-C01/oracle.json.gz.b64
+          git -C checkout diff --quiet 15ce03ae35414a22c60408d37800f05f93b2e407 "$GITHUB_SHA" -- results/T02-C01/full/coarse results/T02-C01/full/fine
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          P=experiments/T02-C01
+          for batch in coarse fine; do
+            dt=.001
+            if [ "$batch" = fine ]; then dt=.0005; fi
+            timed "ARCHIVE_$batch" 60 python3 "$P/verify_full_stored.py" "results/T02-C01/full/$batch" "$RUNNER_TEMP/$batch"
+            timed "PHYSICS_$batch" 60 python3 "$P/evaluate_dynamic.py" "$RUNNER_TEMP/$batch/raw" "$dt" | tee "$RUNNER_TEMP/$batch.log"
+            python3 - "$batch" "$RUNNER_TEMP/$batch.log" <<'PY'
+          import json,sys
+          from pathlib import Path
+          batch=sys.argv[1]
+          v=json.loads(Path("results/T02-C01/full",batch,"verdict.json").read_text())
+          lines=[json.loads(s.split("PHYSICAL_VERDICT=",1)[1]) for s in Path(sys.argv[2]).read_text().splitlines() if s.startswith("PHYSICAL_VERDICT=")]
+          assert lines==[v["physics"]]
+          print("FULL_STORED_PHYSICS_EXACT="+batch)
+          PY
+          done
+          timed REFINEMENT 180 python3 "$P/compare_refinement.py" "$RUNNER_TEMP/coarse.log" "$RUNNER_TEMP/fine.log"
+          echo C01_FULL_STORED_PASS=true

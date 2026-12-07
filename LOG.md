@@ -1054,3 +1054,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 C01 full CI47729714882 both jobs completed all raw/replay rows and per-row checks, failed matched projection at first reaction (coarse20/fine40). Original logs retained; no full verdict or archive. R01 prospective empty-dict projection correction plus diagnostic gate and raw archive before physics; original runtime/criteria unchanged. Parent fe598427caec9f1d8f4b3b2455b75809341cc942.
 
 - 2026-12-06 C01 full R01 CI47730207772 both jobs success; diagnostic isolates nonphysical link-list shape, 16/16 physical,8 matched/8 historical,32 cuts/800 negatives,56 dynamic controls, exact replay, refinement ratios <=.75. Coarse44 chunks stored, fine80 pending. No final C3–C5 acceptance. Parent 3d41e91637b1870d20b9bdf2b19cf71d80e82629.
+
+- 2026-12-06 C01 full fine80 chunks validated against CI index and stored in 15ce03ae35414a22c60408d37800f05f93b2e407; initial single-request transport failure left HEAD unchanged, eight tree batches composed into one commit. Full 124-chunk/112-member offline readback activated. No final acceptance.

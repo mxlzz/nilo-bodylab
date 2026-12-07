@@ -500,3 +500,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 full initial negative/R01](evidence/T02-C01-full-initial-negative.md): both pair projection assertions at first reaction; diagnose empty subtree artifact, prospective minimal correction and bounded repeat. No acceptance.
 
 [C01 full R01 runner review](evidence/T02-C01-full-runner-review.md): both pass, all eight refinement pairs, coarse archive stored, fine transfer pending before final readback.
+
+[C01 full stored verification](experiments/T02-C01/full-stored-verification.md): fine80 transferred, 124 total; clean checkout offline verification activated before T.02 scope audit.

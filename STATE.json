@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-full-fine-transfer",
+  "current_task": "T02-C01-full-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -552,7 +552,8 @@
     "T02-C01-historical-stored-review",
     "T02-C01-full-activation",
     "T02-C01-full-stored-verifier-source",
-    "T02-C01-full-R01-runner-review"
+    "T02-C01-full-R01-runner-review",
+    "T02-C01-full-fine-transfer"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -591,17 +592,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-full-fine-transfer",
-    "plan": "experiments/T02-C01/protocol.md",
-    "deliverable": "Transfer remaining 80 fine chunks from CI47730207772 job146337595046, validate lengths/index and all 124 stored members; activate offline verification only after complete transfer.",
-    "acceptance": "44 coarse +80 fine chunk coverage, 112 files in indexes, exact stored SHA and unchanged physical/refinement checks pending offline CI.",
-    "on_acceptance": "Full clean-checkout stored verification"
+    "task": "T02-C01-full-stored-review",
+    "plan": "experiments/T02-C01/full-stored-verification.md",
+    "deliverable": "Review clean-checkout offline archive integrity, C4 coverage, recomputed unchanged C3 verdicts, historical evidence and eight refinement pairs with cost.",
+    "acceptance": "All 124 chunks and 112 members SHA/size exact; original C3/C4/C5 criteria and offline cap pass, both exact physical verdicts and eight refinement pairs; no native rerun.",
+    "on_acceptance": "T.02 scope audit; GT remains open"
   },
   "last_change": {
-    "task": "T02-C01-full-R01-runner-review",
-    "parent_commit": "3d41e91637b1870d20b9bdf2b19cf71d80e82629",
+    "task": "T02-C01-full-fine-transfer",
+    "parent_commit": "15ce03ae35414a22c60408d37800f05f93b2e407",
     "log": "LOG.md",
-    "note": "Both R01 runner passes; coarse archive transferred, fine pending."
+    "note": "Fine 80 chunks stored atomically; full indexed evidence transfer complete, clean readback activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -612,17 +613,17 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-full-fine-transfer",
-          "status": "ready",
-          "base": "3d41e91637b1870d20b9bdf2b19cf71d80e82629",
+          "task": "T02-C01-full-stored-review",
+          "status": "running",
+          "base": "15ce03ae35414a22c60408d37800f05f93b2e407",
           "depends": [
-            "T02-C01-full-R01-runner-review"
+            "T02-C01-full-fine-transfer"
           ],
           "writes": [
-            "results/T02-C01/full/fine",
+            "evidence/T02*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 5
         }
       ],
       "join": {
@@ -635,10 +636,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "Offline evidence transfer; no native jobs"
+        "aggregate_job_cap_min": 5,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "Clean checkout offline evidence verification only; no native jobs"
       }
     }
   },
@@ -3610,7 +3611,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "full_R01_runner_pass_transfer_pending",
+    "status": "full_R01_stored_verification_activated",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3744,6 +3745,7 @@
         "name": "relay-ungrown",
         "ratio": 0.5000247151590598
       }
-    ]
+    ],
+    "full_archive_transfer_commit": "15ce03ae35414a22c60408d37800f05f93b2e407"
   }
 }
