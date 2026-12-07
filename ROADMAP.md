@@ -498,3 +498,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 full stored verifier preparation](evidence/T02-C01-full-stored-verifier-preparation.md): offline source prepared during independent frozen jobs; full runner review remains next.
 
 [C01 full initial negative/R01](evidence/T02-C01-full-initial-negative.md): both pair projection assertions at first reaction; diagnose empty subtree artifact, prospective minimal correction and bounded repeat. No acceptance.
+
+[C01 full R01 runner review](evidence/T02-C01-full-runner-review.md): both pass, all eight refinement pairs, coarse archive stored, fine transfer pending before final readback.

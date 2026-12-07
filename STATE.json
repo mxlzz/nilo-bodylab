@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-full-R01-review",
+  "current_task": "T02-C01-full-fine-transfer",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -551,7 +551,8 @@
     "T02-C01-historical-sizing-R01-review",
     "T02-C01-historical-stored-review",
     "T02-C01-full-activation",
-    "T02-C01-full-stored-verifier-source"
+    "T02-C01-full-stored-verifier-source",
+    "T02-C01-full-R01-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -590,17 +591,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-full-R01-review",
+    "task": "T02-C01-full-fine-transfer",
     "plan": "experiments/T02-C01/protocol.md",
-    "deliverable": "Review both diagnosis gates, actual old diff paths and exact physical mutation sensitivity, then full R01 outcomes and indexed archives. Preserve original failure and any new negatives.",
-    "acceptance": "Both jobs pass original C3/C4/C5 runner criteria; preserve all failures and verify clean stored archive before final acceptance.",
-    "on_acceptance": "Full stored verification then T.02 scope audit"
+    "deliverable": "Transfer remaining 80 fine chunks from CI47730207772 job146337595046, validate lengths/index and all 124 stored members; activate offline verification only after complete transfer.",
+    "acceptance": "44 coarse +80 fine chunk coverage, 112 files in indexes, exact stored SHA and unchanged physical/refinement checks pending offline CI.",
+    "on_acceptance": "Full clean-checkout stored verification"
   },
   "last_change": {
-    "task": "T02-C01-full-R01",
-    "parent_commit": "fe598427caec9f1d8f4b3b2455b75809341cc942",
+    "task": "T02-C01-full-R01-runner-review",
+    "parent_commit": "3d41e91637b1870d20b9bdf2b19cf71d80e82629",
     "log": "LOG.md",
-    "note": "Both original full jobs completed raw/replay and per-row checks, failed pair projection at first reaction. Minimal prospective evaluator repair, diagnostic gate and bounded R01 activated."
+    "note": "Both R01 runner passes; coarse archive transferred, fine pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -610,34 +611,18 @@
       "max_concurrent_cpu_jobs": 3,
       "active": [
         {
-          "id": "C-coarse",
-          "task": "T02-C01-full-R01-review",
-          "status": "running",
-          "base": "fe598427caec9f1d8f4b3b2455b75809341cc942",
+          "id": "C",
+          "task": "T02-C01-full-fine-transfer",
+          "status": "ready",
+          "base": "3d41e91637b1870d20b9bdf2b19cf71d80e82629",
           "depends": [
-            "T02-C01-historical-stored-review"
-          ],
-          "writes": [
-            "results/T02-C01/full/coarse",
-            "evidence/T02*",
-            "canonical records via join"
-          ],
-          "cpu_job_cap_min": 12
-        },
-        {
-          "id": "C-fine",
-          "task": "T02-C01-full-R01-review",
-          "status": "running",
-          "base": "fe598427caec9f1d8f4b3b2455b75809341cc942",
-          "depends": [
-            "T02-C01-historical-stored-review"
+            "T02-C01-full-R01-runner-review"
           ],
           "writes": [
             "results/T02-C01/full/fine",
-            "evidence/T02*",
-            "canonical records via join"
+            "canonical records"
           ],
-          "cpu_job_cap_min": 12
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
@@ -650,10 +635,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 24,
-        "simultaneous_jobs_max": 2,
-        "active_jobs": 2,
-        "condition": "R01 prospective comparator diagnosis gate then two full frozen batches; original negative preserved"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Offline evidence transfer; no native jobs"
       }
     }
   },
@@ -3625,7 +3610,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "full_R01_activated",
+    "status": "full_R01_runner_pass_transfer_pending",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3636,7 +3621,7 @@
     "reference_cap_s": 60,
     "reference_job_cap_min": 3,
     "native_aggregate_cap_min": 24,
-    "native_observations": 1,
+    "native_observations": 16,
     "reference_run": 47725330231,
     "reference_job": 146322181564,
     "reference_archives": {
@@ -3704,6 +3689,61 @@
       "per_row_checks_completed": 16,
       "final_verdict": false,
       "archive_emitted": false
-    }
+    },
+    "full_R01_run": 47730207772,
+    "full_R01_jobs": {
+      "coarse": 146337595133,
+      "fine": 146337595046
+    },
+    "full_archives": [
+      {
+        "name": "coarse",
+        "bytes": 2629225,
+        "chunks": 44,
+        "sha": "498f4ac0881a8c94a440a88777fd38cb805680fb3dc79c11aed352668b0c2c6d",
+        "raw": 91974834
+      },
+      {
+        "name": "fine",
+        "bytes": 4777989,
+        "chunks": 80,
+        "sha": "76ced6ee87fac09804f47f8961e5ac514bb460b91bcd5ce782f3aa4ec6d729d0",
+        "raw": 176347644
+      }
+    ],
+    "full_refinement_runner": [
+      {
+        "name": "direct-wear",
+        "ratio": 0.4999741086228581
+      },
+      {
+        "name": "relay-wear",
+        "ratio": 0.4999741086228581
+      },
+      {
+        "name": "direct-no-wear",
+        "ratio": 0.4999741086228581
+      },
+      {
+        "name": "relay-no-wear",
+        "ratio": 0.4999741086228581
+      },
+      {
+        "name": "direct-fixed",
+        "ratio": 0.4999729708616621
+      },
+      {
+        "name": "relay-fixed",
+        "ratio": 0.4999729708616621
+      },
+      {
+        "name": "direct-ungrown",
+        "ratio": 0.5000247151590598
+      },
+      {
+        "name": "relay-ungrown",
+        "ratio": 0.5000247151590598
+      }
+    ]
   }
 }
