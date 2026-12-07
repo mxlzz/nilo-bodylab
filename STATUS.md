@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. B01 C1–C5 accepted in frozen domain; all 118 archive chunks and 110 members exact, both physical verdicts and seven refinement pairs pass. T.02 scope audit retains active-body diversity gap; static screen next, no active jobs. T.03 waits T.02 disposition.
+Stage VI / GT open. B01 accepted restrictedly. Active-diversity screen selects matched-geometry physiological relay-path transfer using existing V01a interpreter; mobile core diversity remains unvalidated. C01 preregistration next; no active jobs. T.02 open, T.03 waits.

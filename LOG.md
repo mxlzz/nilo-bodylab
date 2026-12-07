@@ -1022,3 +1022,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 B01 full archive transfer complete: 76 fine +42 coarse chunks, exact indexed stored lengths, 110 indexed raw members. Clean-checkout offline archive/physics/refinement verifier activated, one free <=5min job; no native rerun. Parent dae678d494b1f9abb1424ba80e585830649c4fa5.
 
 - 2026-12-06 B01 stored CI47723013033/job146314776871 success: 110 exact members, 2 original physical verdicts, 7 refinement pairs, original C4 coverage; max8.05s/31356KiB. B01 C1–C5 accepted restrictedly. T.02 scope audit identifies fixed active-core profile; active-diversity screen next, no native jobs. Parent 14f2465b5ea82fe72c3039d286ce13159ee968e9.
+
+- 2026-12-06 T02 active-diversity static screen: V01a relay/link interpreter already called by K01; select matched B01 line geometry with BP→BC(relay)→N1(converter), same material and unchanged mobile A. Explicit core/latch constraints remain, no native/scalar execution, C01 preregistration next. AGENTS protocol already current. Parent a0686e8b664a096d220a6262241c5ef443d8b062.

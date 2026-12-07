@@ -468,3 +468,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [B01 full stored verification](experiments/T02-B01/full-stored-verification.md): all 118 chunks copied and lengths verified; offline SHA/member/physics/refinement readback activated before B01/T.02 audit.
 
 [B01 full stored review](evidence/T02-B01-full-stored-review.md): C1–C5 accepted. [T.02 scope audit](audits/T02-scope.md): active-body diversity gap remains; static discriminating screen before T.02 disposition; no native dispatch. T.03 waits, GT open.
+
+[Active diversity screen](evidence/T02-active-diversity-screen.md): select matched-geometry B relay-path functional contrast with unchanged A, reuse V01a interpreter; isolated C01 preregistration and scalar feasibility first. Mobile core geometry remains unvalidated; T.02/GT open.

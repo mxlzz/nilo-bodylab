@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-active-diversity-screen",
+  "current_task": "T02-C01-preregistration",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -536,7 +536,8 @@
     "T02-B01-full-matrix-runner-review",
     "T02-B01-full-evidence-transfer",
     "T02-B01-full-stored-review",
-    "T02-B01-scope-audit"
+    "T02-B01-scope-audit",
+    "T02-active-diversity-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -575,16 +576,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-active-diversity-screen",
-    "deliverable": "Static discriminating screen of active-body construction diversity: compare G07/V01/V02, K01 bindings/runtime and B01 constructor; identify minimum reusable active structural or functional variation, or justify restricted T.02 disposition without implying broader generator support.",
-    "acceptance": "Explicit capability envelope, baseline, alternatives, causal feasibility, evidence gaps and cost; choose bounded preregistration or justified restricted closure. No new native runs before preregistration.",
-    "on_acceptance": "Preregister only if a discriminating feasible transfer is identified; otherwise explicit T.02 scope disposition."
+    "task": "T02-C01-preregistration",
+    "deliverable": "Freeze matched-geometry direct vs relay-path functional B, independent scalar reference, exact case matrix and rejection/persistence/refinement criteria; preserve unchanged A and B01/K01 sources.",
+    "acceptance": "Falsifiable hypothesis, matched inventory and geometry, exact independent recurrence and finite closure plan, feasibility/negative controls, predeclared scientific tolerances and bounded free budget; no native implementation or execution.",
+    "on_acceptance": "Independent scalar feasibility implementation and verification before isolated contract changes"
   },
   "last_change": {
-    "task": "T02-B01-scope-audit",
-    "parent_commit": "14f2465b5ea82fe72c3039d286ce13159ee968e9",
+    "task": "T02-active-diversity-screen",
+    "parent_commit": "a0686e8b664a096d220a6262241c5ef443d8b062",
     "log": "LOG.md",
-    "note": "B01 C1–C5 accepted; T.02 remains open pending active-body diversity screen."
+    "note": "Select existing V01a relay interpreter transfer with matched line geometry; mobile core variation deferred, no new execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -595,15 +596,15 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-active-diversity-screen",
+          "task": "T02-C01-preregistration",
           "status": "ready",
-          "base": "14f2465b5ea82fe72c3039d286ce13159ee968e9",
+          "base": "a0686e8b664a096d220a6262241c5ef443d8b062",
           "depends": [
-            "T02-B01-scope-audit"
+            "T02-active-diversity-screen"
           ],
           "writes": [
+            "experiments/T02-C01",
             "evidence/T02*",
-            "experiments/T02*",
             "canonical records"
           ],
           "cpu_job_cap_min": 0
@@ -622,7 +623,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "Static screen only; no native dispatch"
+        "condition": "Preregistration only; no execution"
       }
     }
   },
@@ -3584,5 +3585,13 @@
         }
       }
     }
+  },
+  "t02_active_diversity": {
+    "status": "screen_complete",
+    "evidence": "evidence/T02-active-diversity-screen.md",
+    "base": "a0686e8b664a096d220a6262241c5ef443d8b062",
+    "selected": "matched_geometry_stationary_physiological_relay_path",
+    "mobile_core_diversity": "unvalidated_deferred",
+    "native_observations": 0
   }
 }
