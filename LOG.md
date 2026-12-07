@@ -1065,3 +1065,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T.03 library screen complete: static inspection of manifests, constructors, pins and accepted evidence; select literal catalog plus profile-isolated dispatch, preserve historical controls and limits. Expected 30 source rows/28 entries pending exact validation. No native run. AGENTS closing rule current. Parent 7b23e40270eed839c892b58610ae0b7c1bcefb15.
+
+
+- 2026-12-07 T03-A01 preregistration C1–C4. Previous write request rejected; HEAD unchanged before normal commit. 30 source rows, 28 expected entries, 23 negatives, four dynamic cases, 4080 steps/pass. No execution. Parent 5f2c954a4eb8825f849c6169d35c381e2bc1f21a.

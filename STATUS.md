@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T.03 static library screen complete: minimal literal catalog and isolated B01/C01 profile dispatch selected, not universal generator. T03-A01 preregistration next; T.04 waits. No native execution or human intervention required.
+Stage VI / GT open. T03-A01 preregistered. C1 catalog extraction implementation next; no native work until C1/C2 acceptance. T04 waits. No active compute.

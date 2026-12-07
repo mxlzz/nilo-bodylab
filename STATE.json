@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-preregistration",
+  "current_task": "T03-A01-catalog-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -557,7 +557,8 @@
     "T02-C01-full-stored-review",
     "T02-scope-final-audit",
     "T.02",
-    "T03-library-screen"
+    "T03-library-screen",
+    "T03-A01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -597,16 +598,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-preregistration",
-    "deliverable": "Preregister exact declarative catalog extraction, profile-isolated admission/mapping and native entrypoint validation protocol with baseline, controls and cost.",
-    "acceptance": "Freeze row provenance and identity/dedup rules, positive and negative cases, exact comparators, original physical tolerances where applicable, replay, resource caps and explicit rejection before implementation.",
-    "on_acceptance": "T03-A01 implementation; T.04 waits"
+    "task": "T03-A01-catalog-implementation",
+    "plan": "experiments/T03-A01/protocol.md",
+    "deliverable": "Implement catalog extraction, independent identity/provenance verifier and guarded C1 workflow.",
+    "acceptance": "Exact 30 row provenance, 28 expected entries, deterministic extraction and durable readback.",
+    "on_acceptance": "C1 review before C2 implementation"
   },
   "last_change": {
-    "task": "T03-library-screen",
-    "parent_commit": "7b23e40270eed839c892b58610ae0b7c1bcefb15",
+    "task": "T03-A01-preregistration",
+    "parent_commit": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "log": "LOG.md",
-    "note": "Minimal declarative catalog and isolated validated profile dispatch selected; no implementation or native run."
+    "note": "Preregistered C1–C4; previous rejected write left HEAD unchanged."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -617,18 +619,17 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-preregistration",
+          "task": "T03-A01-catalog-implementation",
           "status": "ready",
-          "base": "7b23e40270eed839c892b58610ae0b7c1bcefb15",
+          "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
           "depends": [
-            "T03-library-screen"
+            "T03-A01-preregistration"
           ],
           "writes": [
             "experiments/T03-A01",
-            "evidence/T03*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         }
       ],
       "join": {
@@ -640,10 +641,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "Preregistration only"
+        "condition": "C1 extraction only"
       }
     }
   },
@@ -3805,6 +3806,36 @@
     "expected_unique_entries": 28,
     "counts_provisional": true,
     "initial_only_reference": "T02-A01",
+    "native_observations": 0
+  },
+  "t03_a01": {
+    "status": "preregistered",
+    "protocol": "experiments/T03-A01/protocol.md",
+    "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
+    "source_rows": 30,
+    "expected_entries": 28,
+    "initial_cases": 28,
+    "admission_negatives": 23,
+    "dynamic_cases": [
+      [
+        "B01",
+        6
+      ],
+      [
+        "B01",
+        11
+      ],
+      [
+        "C01",
+        9
+      ],
+      [
+        "C01",
+        6
+      ]
+    ],
+    "steps_per_pass": 4080,
+    "restore_cuts": 4,
     "native_observations": 0
   }
 }

@@ -511,3 +511,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [T.03 library screen](evidence/T03-library-screen.md): select minimal literal catalog with explicit isolated B01/C01 profiles and exact validated admission, not merged runtime. A01 and historical controls remain reference-only; T03-A01 preregistration next, T.04 waits, GT open.
+
+
+[T03-A01 protocol](experiments/T03-A01/protocol.md): catalog identity, profile admission, native regression/restart; C1 implementation next, GT open.
