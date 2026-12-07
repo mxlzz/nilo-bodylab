@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C3-stored-review",
+  "current_task": "T03-A01-final-audit",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -568,7 +568,8 @@
     "T03-A01-C2-stored-review",
     "T03-A01-C3-entrypoint-source",
     "T03-A01-C3-evaluator-implementation",
-    "T03-A01-C3-runner-review"
+    "T03-A01-C3-runner-review",
+    "T03-A01-C3-stored-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -608,16 +609,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C3-stored-review",
-    "deliverable": "Review clean exact verification of both C3 archives, reconstructed aliases, suffixes and original verdicts; accept C3/C4 only after all resource and integrity gates.",
-    "acceptance": "Both gzip SHA and every member exact, 4 case identities, 4080 steps/pass, 1140 suffix, 22 negative reasons/counters and original verdicts exactly reproduced; 60s/256MiB per profile, job <=5min.",
-    "on_acceptance": "T03 final scope and alignment audit before T04"
+    "task": "T03-A01-final-audit",
+    "deliverable": "Audit accepted C1-C4 against T03 protocol, actual library interface, source provenance, scientific scope and D003; identify the highest-value T04 transfer gap and alternatives before any native changes.",
+    "acceptance": "Explicit restricted T03 verdict, limitations and traceable O1-O10 coverage; no claim of general organism generation or product readiness; dependencies and T04 next unit justified.",
+    "on_acceptance": "T04 scope and reference screening; GT remains open"
   },
   "last_change": {
-    "task": "T03-A01-C3-runner-review",
-    "parent_commit": "1a58b323533827eb6995897a66311d04460f5f90",
+    "task": "T03-A01-C3-stored-review",
+    "parent_commit": "65c2084c1f5c2c4bc6860f68354f09e7869aecb7",
     "log": "LOG.md",
-    "note": "Both profile runs positive, C01 archive transferred, clean offline verification activated. No C3/C4 acceptance yet."
+    "note": "Both original archive verdicts exact; C3/C4 pass, T03 restricted scope audit next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -628,17 +629,17 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C3-stored-review",
-          "status": "pending_runner",
-          "base": "1a58b323533827eb6995897a66311d04460f5f90",
+          "task": "T03-A01-final-audit",
+          "status": "ready",
+          "base": "65c2084c1f5c2c4bc6860f68354f09e7869aecb7",
           "depends": [
-            "T03-A01-C3-runner-review"
+            "T03-A01-C3-stored-review"
           ],
           "writes": [
-            "evidence/T03*",
+            "audits/T03*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
@@ -650,10 +651,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 5,
-        "simultaneous_jobs_max": 1,
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "Only clean offline C3 readback; no native work."
+        "condition": "T03 documentary scope audit only"
       }
     }
   },
@@ -3818,7 +3819,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c3_both_runner_pass_stored_pending",
+    "status": "c1_c2_c3_c4_accepted_audit_pending",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3943,7 +3944,7 @@
         "baseline_exact": true,
         "replay_exact": true,
         "restore_exact": true,
-        "stored_verified": false,
+        "stored_verified": true,
         "archive": {
           "chunks": 14,
           "raw_bytes": 29996277,
@@ -3978,7 +3979,7 @@
         "baseline_exact": true,
         "replay_exact": true,
         "restore_exact": true,
-        "stored_verified": false,
+        "stored_verified": true,
         "archive": {
           "chunks": 16,
           "raw_bytes": 34683044,
@@ -4001,7 +4002,32 @@
           "pack_s": 0.26,
           "pack_peak_KiB": 20112
         }
+      },
+      "stored_run": 47905941404,
+      "stored_job": 146930352591,
+      "stored_metrics": {
+        "b01_s": 0.42,
+        "b01_peak_KiB": 66704,
+        "c01_s": 0.47,
+        "c01_peak_KiB": 85752
       }
+    },
+    "c4": {
+      "pass_all": true,
+      "job_wall_s": {
+        "c1": 9,
+        "c1_stored": 11,
+        "c2": 35,
+        "c2_stored": 12,
+        "c3_b01": 34,
+        "c3_c01": 40,
+        "c3_stored": 12
+      },
+      "aggregate_job_wall_s": 153,
+      "peak_observed_KiB": 85752,
+      "queue_excluded": true,
+      "public_free_ci": true,
+      "scope": "experimental regression only; no PC-domain performance claim"
     }
   }
 }

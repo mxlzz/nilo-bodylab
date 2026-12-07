@@ -1110,3 +1110,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 C3 C01 CI47905501962/job146928816812 success: exact baseline/catalog/replay and two restores, 11 negatives, 7170 steps. Both profiles 13380 steps, 22 negatives, 30 chunks transferred. Clean exact archive/alias/verdict verification activated, C3/C4 pending. Parent 1a58b323533827eb6995897a66311d04460f5f90.
+
+
+- 2026-12-07 C3/C4 stored CI47905941404/job146930352591 success: both archives and original verdicts exact, 26 members/30 chunks, 22 negatives and all aliases verified. B01 .42s/66704KiB, C01 .47s/85752KiB; 153s aggregate successful job wall time, all caps met. C1-C4 accepted; T03 restricted final audit ready. Parent 65c2084c1f5c2c4bc6860f68354f09e7869aecb7.

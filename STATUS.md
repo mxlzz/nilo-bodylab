@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C1/C2 accepted. Both C3 profile runs passed: 12 full runs, 13380 native steps including 1140 restored suffix, 22 negatives. Thirty indexed chunks transferred; clean exact archive/alias/verdict verification activated. C3/C4 acceptance and T03 audit pending; T04 waits.
+Stage VI / GT open. T03-A01 C1-C4 passed; exact stored C3 archives/aliases/verdicts, four restores, 22 checkpoint negatives; all successful jobs within caps. Restricted T03 scope audit ready; T04 not started. No product or integration acceptance.

@@ -556,3 +556,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C3 C01 runner review](evidence/T03-A01-C3-C01-runner-review.md): both profiles positive, 4080 steps/pass and 1140 suffix, 22 negatives; both archives transferred and clean readback activated before C3/C4 acceptance.
+
+
+[C3/C4 stored acceptance](evidence/T03-A01-C3-C4-stored-review.md): both archives and complete verdicts exact, all job and mode caps met; restricted T03 scope audit next, T04 waits.
