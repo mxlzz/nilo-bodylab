@@ -1,0 +1,41 @@
+name: T03-A01 C2 stored readback
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t03-a01-c2-stored.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen initial evidence and exact offline evaluation
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "d01068762b847570cbe1516d363c0e9da0017d9e:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments ':(exclude)experiments/T03-A01/verify_c2_stored.py' results/T02-B01 results/T02-C01 results/T03-A01/C1
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          timed() {
+            local label="$1"; shift
+            timeout 60s /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          P=experiments/T03-A01
+          timed C1 python3 "$P/verify_stored.py" "$RUNNER_TEMP/catalog"
+          timed ARCHIVE python3 "$P/verify_c2_stored.py" "$RUNNER_TEMP/c2"
+          cp "$RUNNER_TEMP/c2/verdict.json" "$RUNNER_TEMP/original.json"
+          timed COMPARE python3 "$P/evaluate_c2.py" compare "$RUNNER_TEMP/catalog" "$RUNNER_TEMP/c2"
+          cmp "$RUNNER_TEMP/original.json" "$RUNNER_TEMP/c2/verdict.json"
+          echo T03_C2_STORED_PASS=true

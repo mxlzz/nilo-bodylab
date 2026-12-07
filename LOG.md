@@ -1083,3 +1083,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 C2 evaluator: original scalar readback adapted, 23 negatives, 28 entries per baseline/catalog/replay, exact historical initial member comparison and staged runtime with no results. Workflow activated; no result yet. Parent fb6ce9aca3d46fe248574e284e294b9bd278c7d7.
+
+
+- 2026-12-07 T03-A01 C2 CI47898312182/job146906754946 success; 84 initializations, 28 entries/30 source rows, 23 negatives, exact baseline/replay, archived comparison pass, max6.17s/61244KiB. Four archives/29 chunks transferred, clean readback activated. Zero native steps. Parent d01068762b847570cbe1516d363c0e9da0017d9e.

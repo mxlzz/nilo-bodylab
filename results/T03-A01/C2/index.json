@@ -1,0 +1,50 @@
+{
+  "run": 47898312182,
+  "job": 146906754946,
+  "source": "d01068762b847570cbe1516d363c0e9da0017d9e",
+  "archives": [
+    {
+      "chunks": 8,
+      "compressed_sha": "e477059d7357bf488e0de82dcd779298b4e3e4e4003787474bce1fd9bc93b427",
+      "compressed_size": 7170,
+      "name": "baseline.json",
+      "raw_sha": "c547ba133166dd7fc25c038a2ff106b027a759d124506d0e181994c637ce63f4",
+      "raw_size": 210784
+    },
+    {
+      "chunks": 9,
+      "compressed_sha": "8709fd09b9f7754106210412e73ca247bf47eb75d1706684037a28c78c28492e",
+      "compressed_size": 7662,
+      "name": "catalog.json",
+      "raw_sha": "f57b7ca6ded70d07dd07d2f8221a9121313f01509c4b937a2d5e18570f74ea57",
+      "raw_size": 218492
+    },
+    {
+      "chunks": 9,
+      "compressed_sha": "21b7e2f9de57842df616166e0974a8360f2e0d9352cae40f0ebf0eb64d53d104",
+      "compressed_size": 7536,
+      "name": "replay.json",
+      "raw_sha": "48384a7973cfcf412eab622361109fcfadf382ac5cd90a705e065ee641f755c9",
+      "raw_size": 217307
+    },
+    {
+      "chunks": 3,
+      "compressed_sha": "66ff1d1ccf3e173ebf04dfcb6dba5137f06ee6f534e29ffd059eaf30726ac26a",
+      "compressed_size": 2127,
+      "name": "verdict.json",
+      "raw_sha": "bccf1ddd1413b997fabd5927cfb81096091a1141dad58b3b1c0c6a5438a41ff2",
+      "raw_size": 8316
+    }
+  ],
+  "verdict": {
+    "archived_numeric": true,
+    "baseline_exact": true,
+    "entries": 28,
+    "initializations": 84,
+    "native_steps": 0,
+    "negative": 23,
+    "pass_all": true,
+    "replay_exact": true,
+    "source_rows": 30
+  }
+}

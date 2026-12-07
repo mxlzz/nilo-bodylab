@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C2-runner-review",
+  "current_task": "T03-A01-C2-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -563,7 +563,8 @@
     "T03-A01-C1-runner-review",
     "T03-A01-C1-stored-review",
     "T03-A01-C2-entrypoint-source",
-    "T03-A01-C2-evaluator-implementation"
+    "T03-A01-C2-evaluator-implementation",
+    "T03-A01-C2-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -603,16 +604,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C2-runner-review",
-    "deliverable": "Review C2 native initialization verdict, transfer indexed raw evidence and verify clean readback before acceptance.",
-    "acceptance": "28 entries/30 source mappings, 84 initializations, 23 negatives without dispatch, same-host exact baseline/replay and archived physical/discrete comparisons, resource caps.",
-    "on_acceptance": "C2 stored verification before C3"
+    "task": "T03-A01-C2-stored-review",
+    "deliverable": "Review exact stored archive and offline C2 verdict, accept only after all four archives and full original verdict reproduce.",
+    "acceptance": "Original compressed/raw hashes, sizes, exact verdict and 30 comparisons, resource caps.",
+    "on_acceptance": "T03-A01 C3 implementation"
   },
   "last_change": {
-    "task": "T03-A01-C2-evaluator-implementation",
-    "parent_commit": "fb6ce9aca3d46fe248574e284e294b9bd278c7d7",
+    "task": "T03-A01-C2-runner-review",
+    "parent_commit": "d01068762b847570cbe1516d363c0e9da0017d9e",
     "log": "LOG.md",
-    "note": "C2 scalar evaluator, all 23 negatives, staged runtime and guarded workflow; result not yet observed."
+    "note": "C2 native initial pass; 29 indexed chunks transferred, clean readback activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -623,14 +624,13 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C2-runner-review",
+          "task": "T03-A01-C2-stored-review",
           "status": "pending_runner",
-          "base": "fb6ce9aca3d46fe248574e284e294b9bd278c7d7",
+          "base": "d01068762b847570cbe1516d363c0e9da0017d9e",
           "depends": [
-            "T03-A01-C2-evaluator-implementation"
+            "T03-A01-C2-runner-review"
           ],
           "writes": [
-            "results/T03-A01",
             "evidence/T03*",
             "canonical records"
           ],
@@ -649,7 +649,7 @@
         "aggregate_job_cap_min": 5,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C2 zero-step workflow enabled; actual run status unverified"
+        "condition": "C2 clean stored readback only"
       }
     }
   },
@@ -3814,7 +3814,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c2_workflow_activated",
+    "status": "c2_runner_pass_stored_pending",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3841,7 +3841,7 @@
     ],
     "steps_per_pass": 4080,
     "restore_cuts": 4,
-    "native_observations": 0,
+    "native_observations": 84,
     "c1": {
       "run": 47894801762,
       "job": 146894353032,
@@ -3865,6 +3865,33 @@
         "archive_peak_KiB": 16220,
         "verifier_s": 0.05,
         "verifier_peak_KiB": 17976
+      }
+    },
+    "c2": {
+      "run": 47898312182,
+      "job": 146906754946,
+      "verdict": {
+        "archived_numeric": true,
+        "baseline_exact": true,
+        "entries": 28,
+        "initializations": 84,
+        "native_steps": 0,
+        "negative": 23,
+        "pass_all": true,
+        "replay_exact": true,
+        "source_rows": 30
+      },
+      "archive_chunks": 29,
+      "stored_verified": false,
+      "metrics": {
+        "baseline_s": 5.75,
+        "baseline_peak_KiB": 61244,
+        "catalog_s": 5.84,
+        "catalog_peak_KiB": 60752,
+        "replay_s": 6.17,
+        "replay_peak_KiB": 60744,
+        "compare_s": 0.9,
+        "compare_peak_KiB": 32724
       }
     }
   }
