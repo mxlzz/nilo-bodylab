@@ -1116,3 +1116,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03 final audit: C1–C4 accepted restricted executable scene library, 28 identities not 28 morphologies; no standalone individual or interactive agent API, no arbitrary cut/PC claim. D003 O1–O10 gaps retained. T04 candidate/reference screen unblocked, prioritize body/scene separation and causal persistent candidate; no native work or integration. Same-author audit. Parent 704927289740e68a7b87d477e3226e541169052d.
+
+
+- 2026-12-07 T04 candidate screen completed: F/P, G07/G08, D09, V01/V02, F01, K01/B01/T03 and upstream MuJoCo/Composer references compared. Construction currently debits four quanta and forces initial cmd1. Select explicit body/scene separation and command/no-command successor before active-core generalization. No execution/dependency changes, protocol next. Parent e1b70f1a5b258c8096b89addca09ed4532141b3f.

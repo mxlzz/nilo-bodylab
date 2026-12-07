@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T03 accepted restrictedly: exact executable scene library, 28 identities, four dynamic regression cases, exact archived evidence. Not independent organism generation or live agent interface. T04 candidate/reference screen ready; no final anatomy or integration. All D003 requirements retained.
+Stage VI / GT open. T03 restricted library accepted. T04 candidate screen selects separation of immutable body/instance/scene and explicit bounded external command versus no command, retaining frozen B01/K01 reference. No final anatomy, new dependencies or native execution. T04-A01 preregistration ready.

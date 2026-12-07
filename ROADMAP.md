@@ -562,3 +562,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [T.03 final audit](audits/T03-final.md): restricted exact executable scene library accepted, C1–C4 complete. T.04 candidate screen next: independent body/scene boundary, bounded live command/observation and causal persistent candidate; compare prior assets and alternatives before new implementation. GT open, no product acceptance.
+
+
+[T04 candidate screen](evidence/T04-candidate-screen.md): separate body/scene/instance identity and explicit command from construction, preserve native baseline; staged T04-A01 protocol next. No final anatomy or integration.

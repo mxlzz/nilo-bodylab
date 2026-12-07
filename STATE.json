@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-candidate-screen",
+  "current_task": "T04-A01-protocol",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -570,7 +570,8 @@
     "T03-A01-C3-evaluator-implementation",
     "T03-A01-C3-runner-review",
     "T03-A01-C3-stored-review",
-    "T03-A01-final-audit"
+    "T03-A01-final-audit",
+    "T04-candidate-screen"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -611,16 +612,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-candidate-screen",
-    "deliverable": "Screen prior candidate/runtime assets and reusable mechanisms against independent body/scene ownership, bounded command/observation, persistent physical/physiological candidate requirements; identify minimum discriminating T04 experiment and alternatives.",
-    "acceptance": "Explicit candidate gap matrix, compare reuse/adapt/generalize/alternate by evidence, license/version/cost, justify next prospective test without choosing final anatomy or integrating labs.",
-    "on_acceptance": "Preregister bounded T04 candidate experiment before native implementation"
+    "task": "T04-A01-protocol",
+    "deliverable": "Preregister T04-A01 staged body/scene mapping and explicit command boundary, exact legacy replay, no-command and rejection controls, physical ledgers, versioned persistence limitations and resources.",
+    "acceptance": "Fixed prospective cases and source hashes, independent evaluator, baseline and controls, measurable nonmutation and causal criteria, staged gates; no native changes before protocol.",
+    "on_acceptance": "Implement minimal body/scene contract preflight"
   },
   "last_change": {
-    "task": "T03-A01-final-audit",
-    "parent_commit": "704927289740e68a7b87d477e3226e541169052d",
+    "task": "T04-candidate-screen",
+    "parent_commit": "e1b70f1a5b258c8096b89addca09ed4532141b3f",
     "log": "LOG.md",
-    "note": "T03 accepted restrictedly; all D003 gaps carried forward, T04 candidate screen next."
+    "note": "Targeted internal/external reuse screen; selected staged separation and explicit command boundary, no execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -631,14 +632,14 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-candidate-screen",
+          "task": "T04-A01-protocol",
           "status": "ready",
-          "base": "704927289740e68a7b87d477e3226e541169052d",
+          "base": "e1b70f1a5b258c8096b89addca09ed4532141b3f",
           "depends": [
-            "T03-A01-final-audit"
+            "T04-candidate-screen"
           ],
           "writes": [
-            "evidence/T04*",
+            "experiments/T04-A01/protocol.md",
             "canonical records"
           ],
           "cpu_job_cap_min": 0
@@ -656,7 +657,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "T04 documentary reference screen only; no native dispatch"
+        "condition": "T04-A01 preregistration only"
       }
     }
   },
@@ -4033,5 +4034,13 @@
     },
     "final_audit": "audits/T03-final.md",
     "final_scope": "Exact executable historical scene library only; not independent body generator, live agent API, general morphology or product."
+  },
+  "t04_screen": {
+    "status": "accepted_documentary_screen",
+    "evidence": "evidence/T04-candidate-screen.md",
+    "base": "e1b70f1a5b258c8096b89addca09ed4532141b3f",
+    "selected": "Separate immutable body and scene/instance contract, then explicit bounded external command versus no command; isolated successor of B01/K01; frozen baseline.",
+    "native_steps": 0,
+    "external_dependencies_added": 0
   }
 }
