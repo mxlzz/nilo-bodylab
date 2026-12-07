@@ -1089,3 +1089,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 C2 stored CI47899018901/job146909231991 success; four exact archives, original full verdict byte-identical, 23 rejection reasons and 30 historical comparisons retained. Offline comparison .58s/33024KiB. C2 accepted, C3 next. Parent 65d13d3f6bae219c7c5ebf36fb25bb8a43337b8a.
+
+
+- 2026-12-07 T03-A01 C3 source: static fixed-case check, unchanged native trajectory/restore adapters and lossless trace instrumentation. 4080 steps/pass and 1140 suffix steps; manifest guard/evaluator/runner pending. No C3 native steps. Parent 73a9dd651dd0d711910491cdde47eef186aece89.

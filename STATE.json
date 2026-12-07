@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C3-implementation",
+  "current_task": "T03-A01-C3-evaluator-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -565,7 +565,8 @@
     "T03-A01-C2-entrypoint-source",
     "T03-A01-C2-evaluator-implementation",
     "T03-A01-C2-runner-review",
-    "T03-A01-C2-stored-review"
+    "T03-A01-C2-stored-review",
+    "T03-A01-C3-entrypoint-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -605,16 +606,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C3-implementation",
-    "deliverable": "Verify preregistered case identities, durations and step count against frozen manifests; implement isolated native trajectories and checkpoint/restart regression, preserving accepted profile physics.",
-    "acceptance": "Four fixed cases, exact same-host baseline and catalog/replay, all four restore cuts and preregistered rejection cases, exact archive and resource caps; resolve any prospective protocol inconsistency before dispatch.",
-    "on_acceptance": "C3 runner and stored review, then C4/T03 scope audit"
+    "task": "T03-A01-C3-evaluator-implementation",
+    "deliverable": "Implement exact trace/restart evaluator, all preregistered checkpoint negatives and sequential guarded profile workflows with lossless archive transport.",
+    "acceptance": "Frozen manifest identities checked before native steps; four cases/4080 steps per pass, 1140 suffix steps, same-host exact baseline/catalog/replay, four fresh restores; cross-profile and corrupted checkpoint controls, caps and durable evidence.",
+    "on_acceptance": "C3 workflow review before stored verification"
   },
   "last_change": {
-    "task": "T03-A01-C2-stored-review",
-    "parent_commit": "65d13d3f6bae219c7c5ebf36fb25bb8a43337b8a",
+    "task": "T03-A01-C3-entrypoint-source",
+    "parent_commit": "73a9dd651dd0d711910491cdde47eef186aece89",
     "log": "LOG.md",
-    "note": "C2 accepted after exact four-archive clean readback and full offline verdict reproduction; C3 ready."
+    "note": "Verified static case order/durations; dynamic run/restore and baseline source implemented. Evaluator/workflows pending; no C3 run."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -625,15 +626,14 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C3-implementation",
+          "task": "T03-A01-C3-evaluator-implementation",
           "status": "ready",
-          "base": "65d13d3f6bae219c7c5ebf36fb25bb8a43337b8a",
+          "base": "73a9dd651dd0d711910491cdde47eef186aece89",
           "depends": [
-            "T03-A01-C2-stored-review"
+            "T03-A01-C3-entrypoint-source"
           ],
           "writes": [
             "experiments/T03-A01",
-            "evidence/T03*",
             "canonical records"
           ],
           "cpu_job_cap_min": 0
@@ -651,7 +651,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "C3 source preparation; no dispatch before case and protocol check"
+        "condition": "C3 evaluator preparation, no dispatch"
       }
     }
   },
@@ -3816,7 +3816,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c2_accepted",
+    "status": "c3_entrypoint_source",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3905,6 +3905,14 @@
         "compare_s": 0.58,
         "compare_peak_KiB": 33024
       }
+    },
+    "c3": {
+      "case_source_checked_static": true,
+      "case_manifest_runtime_check_pending": true,
+      "steps_per_pass": 4080,
+      "suffix_steps": 1140,
+      "restores": 4,
+      "native_steps": 0
     }
   }
 }

@@ -535,3 +535,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [C2 stored acceptance](evidence/T03-A01-C2-stored-review.md): four archives exact, full original verdict reproduced offline. C2 accepted, C3 implementation ready; T04 waits.
+
+
+[C3 entrypoint source](evidence/T03-A01-C3-entrypoint-source.md): original four cases statically confirmed, 4080 steps/pass, 1140 suffix steps; native run/restore entrypoint and direct baseline source, evaluator and workflows next.
