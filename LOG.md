@@ -1113,3 +1113,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 C3/C4 stored CI47905941404/job146930352591 success: both archives and original verdicts exact, 26 members/30 chunks, 22 negatives and all aliases verified. B01 .42s/66704KiB, C01 .47s/85752KiB; 153s aggregate successful job wall time, all caps met. C1-C4 accepted; T03 restricted final audit ready. Parent 65c2084c1f5c2c4bc6860f68354f09e7869aecb7.
+
+
+- 2026-12-07 T03 final audit: C1–C4 accepted restricted executable scene library, 28 identities not 28 morphologies; no standalone individual or interactive agent API, no arbitrary cut/PC claim. D003 O1–O10 gaps retained. T04 candidate/reference screen unblocked, prioritize body/scene separation and causal persistent candidate; no native work or integration. Same-author audit. Parent 704927289740e68a7b87d477e3226e541169052d.

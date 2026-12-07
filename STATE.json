@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-final-audit",
+  "current_task": "T04-candidate-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -569,7 +569,8 @@
     "T03-A01-C3-entrypoint-source",
     "T03-A01-C3-evaluator-implementation",
     "T03-A01-C3-runner-review",
-    "T03-A01-C3-stored-review"
+    "T03-A01-C3-stored-review",
+    "T03-A01-final-audit"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -604,21 +605,22 @@
     "evidence/T01-joint-compatibility-audit.md",
     "audits/T01.md",
     "audits/T02-scope.md",
-    "audits/T02-final.md"
+    "audits/T02-final.md",
+    "audits/T03-final.md"
   ],
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-final-audit",
-    "deliverable": "Audit accepted C1-C4 against T03 protocol, actual library interface, source provenance, scientific scope and D003; identify the highest-value T04 transfer gap and alternatives before any native changes.",
-    "acceptance": "Explicit restricted T03 verdict, limitations and traceable O1-O10 coverage; no claim of general organism generation or product readiness; dependencies and T04 next unit justified.",
-    "on_acceptance": "T04 scope and reference screening; GT remains open"
+    "task": "T04-candidate-screen",
+    "deliverable": "Screen prior candidate/runtime assets and reusable mechanisms against independent body/scene ownership, bounded command/observation, persistent physical/physiological candidate requirements; identify minimum discriminating T04 experiment and alternatives.",
+    "acceptance": "Explicit candidate gap matrix, compare reuse/adapt/generalize/alternate by evidence, license/version/cost, justify next prospective test without choosing final anatomy or integrating labs.",
+    "on_acceptance": "Preregister bounded T04 candidate experiment before native implementation"
   },
   "last_change": {
-    "task": "T03-A01-C3-stored-review",
-    "parent_commit": "65c2084c1f5c2c4bc6860f68354f09e7869aecb7",
+    "task": "T03-A01-final-audit",
+    "parent_commit": "704927289740e68a7b87d477e3226e541169052d",
     "log": "LOG.md",
-    "note": "Both original archive verdicts exact; C3/C4 pass, T03 restricted scope audit next."
+    "note": "T03 accepted restrictedly; all D003 gaps carried forward, T04 candidate screen next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -629,32 +631,32 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-final-audit",
+          "task": "T04-candidate-screen",
           "status": "ready",
-          "base": "65c2084c1f5c2c4bc6860f68354f09e7869aecb7",
+          "base": "704927289740e68a7b87d477e3226e541169052d",
           "depends": [
-            "T03-A01-C3-stored-review"
+            "T03-A01-final-audit"
           ],
           "writes": [
-            "audits/T03*",
+            "evidence/T04*",
             "canonical records"
           ],
           "cpu_job_cap_min": 0
         }
       ],
       "join": {
-        "task": "T.03 library acceptance",
+        "task": "T.04 candidate acceptance",
         "requires": [
-          "T.02 restricted profiles accepted",
-          "T.03 screen and protocol",
-          "library validation and scope review"
+          "T.03 restricted library accepted",
+          "candidate screen and protocol",
+          "candidate experimental evidence and scope audit"
         ]
       },
       "batch_budget": {
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "T03 documentary scope audit only"
+        "condition": "T04 documentary reference screen only; no native dispatch"
       }
     }
   },
@@ -3819,7 +3821,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c1_c2_c3_c4_accepted_audit_pending",
+    "status": "accepted_restricted_scene_library",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -4028,6 +4030,8 @@
       "queue_excluded": true,
       "public_free_ci": true,
       "scope": "experimental regression only; no PC-domain performance claim"
-    }
+    },
+    "final_audit": "audits/T03-final.md",
+    "final_scope": "Exact executable historical scene library only; not independent body generator, live agent API, general morphology or product."
   }
 }

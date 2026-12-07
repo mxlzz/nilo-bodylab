@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T03-A01 C1-C4 passed; exact stored C3 archives/aliases/verdicts, four restores, 22 checkpoint negatives; all successful jobs within caps. Restricted T03 scope audit ready; T04 not started. No product or integration acceptance.
+Stage VI / GT open. T03 accepted restrictedly: exact executable scene library, 28 identities, four dynamic regression cases, exact archived evidence. Not independent organism generation or live agent interface. T04 candidate/reference screen ready; no final anatomy or integration. All D003 requirements retained.

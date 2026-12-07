@@ -559,3 +559,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C3/C4 stored acceptance](evidence/T03-A01-C3-C4-stored-review.md): both archives and complete verdicts exact, all job and mode caps met; restricted T03 scope audit next, T04 waits.
+
+
+[T.03 final audit](audits/T03-final.md): restricted exact executable scene library accepted, C1–C4 complete. T.04 candidate screen next: independent body/scene boundary, bounded live command/observation and causal persistent candidate; compare prior assets and alternatives before new implementation. GT open, no product acceptance.
