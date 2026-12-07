@@ -608,15 +608,15 @@
   "blocked_by": [],
   "next_action": {
     "task": "T03-A01-C3-runner-review",
-    "deliverable": "Review both sequential profile jobs, exact trajectory/restart verdicts and indexed archives; preserve raw evidence with clean readback before C3 acceptance.",
+    "deliverable": "Review first explicit B01 job and preserve verdict/archives before triggering C01 separately; unchanged joint acceptance.",
     "acceptance": "Four fixed cases, 4080 steps per pass, 1140 restored suffix steps, exact full baseline/catalog/replay and restores, 22 negatives including both cross-profile directions, caps and lossless archives.",
     "on_acceptance": "C3 stored verification, C4 and T03 scope audit"
   },
   "last_change": {
     "task": "T03-A01-C3-runner-review",
-    "parent_commit": "229f3315fddd77a7bfd9684d8a8adb2af35cfe8b",
+    "parent_commit": "2b3843b5bb7f1a2eaac97793f20a8c9dea46b69b",
     "log": "LOG.md",
-    "note": "Initial C3 workflow not recorded; one activation retry with stricter full source guard."
+    "note": "Both matrix activations absent; explicit single job B01 now, C01 deferred until B01 reviewed. No native result."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -629,7 +629,7 @@
           "id": "C",
           "task": "T03-A01-C3-runner-review",
           "status": "pending_runner",
-          "base": "229f3315fddd77a7bfd9684d8a8adb2af35cfe8b",
+          "base": "2b3843b5bb7f1a2eaac97793f20a8c9dea46b69b",
           "depends": [
             "T03-A01-C3-evaluator-implementation"
           ],
@@ -638,7 +638,7 @@
             "evidence/T03*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 24
+          "cpu_job_cap_min": 12
         }
       ],
       "join": {
@@ -650,10 +650,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 24,
+        "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "One activation retry after zero recorded runs; same two sequential profile jobs, same caps; verify no duplicate execution."
+        "condition": "B01 only; remaining 12 min C01 not yet dispatched. Same aggregate 24 min protocol. Verify no late matrix runs."
       }
     }
   },
@@ -3818,7 +3818,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c3_activation_retry_pending",
+    "status": "c3_single_profile_activation_pending",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3922,7 +3922,10 @@
         "first_observed_runs": 0,
         "first_combined_status_checks": 0,
         "retry_reason": "No recorded push workflow run; freeze complete C3 evaluator/entrypoint and use established explicit matrix syntax; one normal non-force commit, no physics changes.",
-        "retry_count": 1
+        "retry_count": 2,
+        "second_commit": "2b3843b5bb7f1a2eaac97793f20a8c9dea46b69b",
+        "second_observed_runs": 0,
+        "mode": "explicit single B01 job; C01 triggered only after B01 conclusion and evidence review"
       }
     }
   }

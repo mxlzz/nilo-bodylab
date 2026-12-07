@@ -1,4 +1,4 @@
-name: T03-A01 C3 dynamic native transfer
+name: T03-A01 C3 B01 native transfer
 on:
   workflow_dispatch:
   push:
@@ -7,13 +7,6 @@ on:
 permissions: {}
 jobs:
   trajectory:
-    strategy:
-      fail-fast: false
-      max-parallel: 1
-      matrix:
-        include:
-          - profile: B01
-          - profile: C01
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
@@ -47,7 +40,7 @@ jobs:
           stage="$RUNNER_TEMP/stage"
           data="$RUNNER_TEMP/catalog"
           out="$RUNNER_TEMP/c3"
-          profile='${{ matrix.profile }}'
+          profile=B01
           mkdir -p "$stage" "$out"
           python "$P/verify_stored.py" "$data"
           python "$P/verify_catalog.py" "$data"

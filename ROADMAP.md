@@ -544,3 +544,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 C3 activation diagnostic: first workflow not recorded, one normal retry with complete frozen source guard; no change to acceptance or resource caps.
+
+
+C3 activation fallback: explicit single B01 job, then separate C01 after review; unchanged scientific and aggregate resource criteria. Both prior matrix activations unrecorded.
