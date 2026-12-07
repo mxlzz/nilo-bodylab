@@ -1038,3 +1038,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 C01 C2 initial CI47726486141/job146325842027 failed before successor compile on stationary line profile; legacy compiler order BC,BP differs from spatial order. R01 isolated constructor/bindings correction, role-based bypass/cycle mutations; original criteria and free job cap unchanged; no native dynamics. Parent 24c4e659c06757f0f4184a2d5c2709c80fcea491.
 
 - 2026-12-06 C01 C2 R01 CI47726763164/job146326728032 success; 16/16 initial, 8 historical pairs, 29 negative before compile, exact replay .39s/.39s, zero steps. Dynamic runner source with original +3 rehashed B checkpoint mutations, no dynamic dispatch; independent evaluator next. Parent 40aac9291db8b106ce42d1d5c91984220dafb186.
+
+- 2026-12-06 C01 independent C3/C4 evaluator source adapted, archived historical comparison, exact per-round role/stock/ops and eight refinement pairs; no native dispatch. Historical-only sizing workflow next. Parent c678d976a7c0f48d7d12eebf7d0db513908f5b6e.
