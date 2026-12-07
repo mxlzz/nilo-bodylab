@@ -520,3 +520,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [C1 runner review](evidence/T03-A01-C1-runner-review.md): 30 rows/28 entries exact replay and independent verifier pass, eight chunks transferred, clean stored check activated before C1 acceptance.
+
+
+[C1 stored acceptance](evidence/T03-A01-C1-stored-review.md): both archives exact and original verdict reproduced; C1 accepted, C2 implementation ready. GT open.

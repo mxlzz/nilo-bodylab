@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C1-stored-review",
+  "current_task": "T03-A01-C2-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -560,7 +560,8 @@
     "T03-library-screen",
     "T03-A01-preregistration",
     "T03-A01-catalog-implementation",
-    "T03-A01-C1-runner-review"
+    "T03-A01-C1-runner-review",
+    "T03-A01-C1-stored-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -600,16 +601,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C1-stored-review",
-    "deliverable": "Review clean stored archive and exact independent C1 verdict; accept C1 only if all checks pass.",
-    "acceptance": "Both compressed/raw hashes and sizes exact, original verifier verdict exact, resource caps met.",
-    "on_acceptance": "T03-A01 C2 implementation"
+    "task": "T03-A01-C2-implementation",
+    "deliverable": "Implement strict catalog admission, isolated profile initialization and independent C2 evaluator under preregistered protocol; stage runtime without historical results.",
+    "acceptance": "Before dynamics, 28 exact initial entries and all 30 source rows represented, same-host baseline and replay, physical readback, all 23 admission negatives before worker dispatch, stored evidence.",
+    "on_acceptance": "C2 runner and stored review before C3"
   },
   "last_change": {
-    "task": "T03-A01-C1-runner-review",
-    "parent_commit": "3046acc95fab99d6e2c8dde7f682af2595c51df9",
+    "task": "T03-A01-C1-stored-review",
+    "parent_commit": "4715ca7368d1f1cd44eceb2ff3ebe0967cbbed98",
     "log": "LOG.md",
-    "note": "C1 runner pass, exact indexed transfer, clean readback activated."
+    "note": "C1 accepted after exact clean stored archive verification. C2 implementation unblocked."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -620,13 +621,15 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C1-stored-review",
-          "status": "pending_runner",
-          "base": "3046acc95fab99d6e2c8dde7f682af2595c51df9",
+          "task": "T03-A01-C2-implementation",
+          "status": "ready",
+          "base": "4715ca7368d1f1cd44eceb2ff3ebe0967cbbed98",
           "depends": [
-            "T03-A01-C1-runner-review"
+            "T03-A01-C1-stored-review"
           ],
           "writes": [
+            "experiments/T03-A01",
+            "library experimental assets",
             "evidence/T03*",
             "canonical records"
           ],
@@ -645,7 +648,7 @@
         "aggregate_job_cap_min": 5,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "Clean archive readback only, run pending verification"
+        "condition": "C2 job only after implementation and command freeze"
       }
     }
   },
@@ -3810,7 +3813,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c1_runner_pass_stored_pending",
+    "status": "c1_accepted",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3853,7 +3856,15 @@
         "source_rows": 30
       },
       "archive_chunks": 8,
-      "stored_verified": false
+      "stored_verified": true,
+      "stored_run": 47895737510,
+      "stored_job": 146897665479,
+      "stored_metrics": {
+        "archive_s": 0.02,
+        "archive_peak_KiB": 16220,
+        "verifier_s": 0.05,
+        "verifier_peak_KiB": 17976
+      }
     }
   }
 }
