@@ -505,3 +505,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [C01 full stored review](evidence/T02-C01-full-stored-review.md): C1–C5 accepted restrictedly, 124 chunks/112 members, both exact verdicts and all eight refinement pairs. Final T.02 scope audit next; T.03 waits, GT open.
+
+
+[T.02 final audit](audits/T02-final.md): accepted restricted experimental construction profiles A01 (initial-only), B01 (structural dynamic), C01 (functional dynamic); no single public generator or arbitrary mobile-core support. T.03 library screen unblocked; T.04 waits, GT open. Preserve profile envelopes, controls and evidence; no untested combination claim.

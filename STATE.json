@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-scope-final-audit",
+  "current_task": "T03-library-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -554,7 +554,9 @@
     "T02-C01-full-stored-verifier-source",
     "T02-C01-full-R01-runner-review",
     "T02-C01-full-fine-transfer",
-    "T02-C01-full-stored-review"
+    "T02-C01-full-stored-review",
+    "T02-scope-final-audit",
+    "T.02"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -588,21 +590,22 @@
     "audits/GV.md",
     "evidence/T01-joint-compatibility-audit.md",
     "audits/T01.md",
-    "audits/T02-scope.md"
+    "audits/T02-scope.md",
+    "audits/T02-final.md"
   ],
-  "pending_audit": "T02-scope-final-audit",
+  "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-scope-final-audit",
-    "deliverable": "Joint T.02 scope audit of A01, B01 and C01 against D003 O2/O4/O5/O9/O10, prior T02 scope audit and T01 restricted acceptance; explicit support and remaining gaps.",
-    "acceptance": "Evidence and limits reconciled; decide restricted acceptance or justified corrective unit; no claim of unrestricted generator or GT acceptance.",
-    "on_acceptance": "T.03 library screen conditional on audit disposition"
+    "task": "T03-library-screen",
+    "deliverable": "Screen reusable organism library alternatives and frozen validated profiles, controls, source pins, capability boundaries and provenance; select minimal library scope and discriminating acceptance plan.",
+    "acceptance": "Distinguish initial-only from dynamic evidence and separate profile envelopes; no union of untested combinations, oracle/runtime coupling or arbitrary anatomy. Compare existing reuse versus merged runtime and fixture collection; justify next protocol and retained gaps.",
+    "on_acceptance": "T.03 preregistration; T.04 remains dependent"
   },
   "last_change": {
-    "task": "T02-C01-full-stored-review",
-    "parent_commit": "b7d1d8ede31ebd15544e5628a5ffd2e77e747183",
+    "task": "T02-scope-final-audit",
+    "parent_commit": "38ed4081a362956528d5974522208c43590c9a87",
     "log": "LOG.md",
-    "note": "C1–C5 restricted acceptance; full exact stored readback and refinement pass; T.02 audit pending."
+    "note": "T.02 restricted experimental profile acceptance; T.03 library screen unblocked; GT unchanged."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -613,33 +616,32 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-scope-final-audit",
+          "task": "T03-library-screen",
           "status": "ready",
-          "base": "b7d1d8ede31ebd15544e5628a5ffd2e77e747183",
+          "base": "38ed4081a362956528d5974522208c43590c9a87",
           "depends": [
-            "T02-C01-full-stored-review"
+            "T.02"
           ],
           "writes": [
-            "audits/T02*",
+            "evidence/T03*",
             "canonical records"
           ],
           "cpu_job_cap_min": 0
         }
       ],
       "join": {
-        "task": "T.02 full contract acceptance",
+        "task": "T.03 library acceptance",
         "requires": [
-          "T.01 accepted restrictedly",
-          "T02-A01 provisional accepted",
-          "B01 C1–C5 accepted",
-          "active-body diversity scope disposition"
+          "T.02 restricted profiles accepted",
+          "T.03 screen and protocol",
+          "library validation and scope review"
         ]
       },
       "batch_budget": {
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "Documentary scope audit only"
+        "condition": "Documentary library screen only"
       }
     }
   },
@@ -3782,5 +3784,15 @@
       ]
     },
     "review": "evidence/T02-C01-full-stored-review.md"
+  },
+  "t02_joint_validation": {
+    "status": "accepted_restricted_profiles",
+    "audit": "audits/T02-final.md",
+    "a01": "provisional_initial_only",
+    "b01": "restricted_structural_dynamic",
+    "c01": "restricted_functional_dynamic",
+    "single_public_constructor": false,
+    "mobile_core_diversity": "unvalidated",
+    "gt": "open"
   }
 }

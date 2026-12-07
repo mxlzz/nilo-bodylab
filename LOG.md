@@ -1059,3 +1059,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 C01 full stored CI47732721090/job146345561308 success; 124 exact chunks/112 members, both physical verdicts exact, original C4 coverage and eight refinement pairs pass. Max13.35s/35824KiB; C1–C5 accepted restrictedly. T.02 scope audit next. No native rerun. Parent b7d1d8ede31ebd15544e5628a5ffd2e77e747183.
+
+
+- 2026-12-07 T.02 final same-author scope audit: restricted acceptance of data-defined construction/operation profiles after A01/B01/C01 evidence; explicit non-superset C01 domain and mobile-core diversity/product/PC gaps retained. T.03 library screen next; GT open. No new native execution. Parent 38ed4081a362956528d5974522208c43590c9a87.
