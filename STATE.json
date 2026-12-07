@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C1-runner-review",
+  "current_task": "T04-A01-C1-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -574,7 +574,8 @@
     "T04-candidate-screen",
     "T04-A01-protocol",
     "T04-A01-C1-contract-source",
-    "T04-A01-C1-evaluator-implementation"
+    "T04-A01-C1-evaluator-implementation",
+    "T04-A01-C1-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -615,16 +616,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C1-runner-review",
-    "deliverable": "Review C1 runner verdict, preserve archive and perform clean exact stored verification; correct failures before C2.",
-    "acceptance": "Four exact original mappings, four inverse mapped identity projections, alias isolation, all 20 explicit rejections, zero native allocations/steps and caps; replay byte exact.",
-    "on_acceptance": "C1 stored verification then C2 source"
+    "task": "T04-A01-C1-stored-review",
+    "deliverable": "Verify stored C1 gzip/raw hashes and all canonical records on clean checkout.",
+    "acceptance": "Seven indexed chunks, both hashes, canonical verdict and exact original/mapped/rejection checks.",
+    "on_acceptance": "C2 source"
   },
   "last_change": {
-    "task": "T04-A01-C1-evaluator-implementation",
-    "parent_commit": "5d0294b576faabb8612590acea329345a1c4b126",
+    "task": "T04-A01-C1-runner-review",
+    "parent_commit": "2168cabffa87ad56af6fd7586dee37191a202d6d",
     "log": "LOG.md",
-    "note": "Independent evaluator and isolated preflight workflow activated; results not yet verified."
+    "note": "Runner passed; exact archive transferred; clean verification pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -635,9 +636,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C1-runner-review",
+          "task": "T04-A01-C1-stored-review",
           "status": "pending_runner",
-          "base": "5d0294b576faabb8612590acea329345a1c4b126",
+          "base": "2168cabffa87ad56af6fd7586dee37191a202d6d",
           "depends": [
             "T04-A01-C1-evaluator-implementation"
           ],
@@ -661,7 +662,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C1 preflight only; verify run registration"
+        "condition": "C1 clean stored review only"
       }
     }
   },
@@ -4048,7 +4049,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c1_workflow_activated",
+    "status": "c1_stored_verification_activated",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4065,6 +4066,29 @@
     "no_command_steps_per_pass": 180,
     "total_trajectory_steps": 12960,
     "c1_negatives": 20,
-    "native_steps": 0
+    "native_steps": 0,
+    "c1": {
+      "run": 47909315118,
+      "job": 146942156220,
+      "source": "2168cabffa87ad56af6fd7586dee37191a202d6d",
+      "pass_all": true,
+      "rows": 4,
+      "renamed": 4,
+      "negatives": 20,
+      "native_steps": 0,
+      "allocations": 0,
+      "replay_exact": true,
+      "first_s": 3.43,
+      "replay_s": 3.45,
+      "peak_KiB": 55724,
+      "archive": {
+        "chunks": 7,
+        "gzip_bytes": 7763,
+        "raw_bytes": 127535,
+        "gzip_sha": "a980d4ce3c559f4e1224f43ecaaa0f01a992dbf48afe0193607d226aa024ebbb",
+        "raw_sha": "f0bed2d712ccb1838562e644cfd20ded2bcaae51e638f6f75f1f75dd5809d7aa"
+      },
+      "stored_verified": false
+    }
   }
 }

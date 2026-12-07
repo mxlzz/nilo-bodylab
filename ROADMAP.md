@@ -574,3 +574,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C1 evaluator source](evidence/T04-A01-C1-evaluator-source.md): isolated worker, exact original mappings, mapped identity and alias controls, twenty negatives, replay and lossless archive; preflight activated.
+
+
+[C1 runner review](evidence/T04-A01-C1-runner-review.md): exact mappings/replay and 20 negatives passed; seven chunks stored, clean readback activated before C2.

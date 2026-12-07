@@ -1,0 +1,56 @@
+name: T04-A01 C1 stored verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t04-a01-c1-stored.yml']
+permissions: {}
+jobs:
+  readback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Verify stored exact evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "2168cabffa87ad56af6fd7586dee37191a202d6d:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          git -C checkout diff --quiet refs/heads/frozen HEAD -- experiments results/T02-B01
+          cd checkout
+          timeout 60s /usr/bin/time -f '%e %M' python3 - <<'PY'
+          import base64,gzip,hashlib,json,sys
+          from pathlib import Path
+          sys.path.insert(0,'experiments/T04-A01')
+          import evaluate_c1 as e
+          p=Path('results/T04-A01/c1')
+          files=sorted(p.glob('chunk-*.b64'))
+          assert [x.name for x in files]==['chunk-%05d.b64'%i for i in range(7)]
+          packed=b''.join(base64.b64decode(x.read_text().strip(),validate=True) for x in files)
+          assert len(packed)==7763 and e.sha(packed)=='a980d4ce3c559f4e1224f43ecaaa0f01a992dbf48afe0193607d226aa024ebbb'
+          raw=gzip.decompress(packed)
+          assert len(raw)==127535 and e.sha(raw)=='f0bed2d712ccb1838562e644cfd20ded2bcaae51e638f6f75f1f75dd5809d7aa'
+          d=json.loads(raw)
+          assert e.canon(d)==raw
+          assert d['verdict']==dict(pass_all=True,rows=4,renamed=4,negatives=20,allocations=0,native_steps=0)
+          assert len(d['records'])==4
+          for r,z in zip(e.rows(),d['records']):
+              assert z['index']==r['index'] and z['request']==e.split(r['description'])
+              assert z['source_hashes']=={k:r[k+'_sha256'] for k in ('description','input','operations')}
+              v=z['result']['result']
+              assert z['result']['accepted'] and z['result']['alias_isolated'] and z['result']['allocations']==0
+              assert all(e.canon(v[k])==e.canon(r[k]) for k in ('description','input','dt','operations'))
+              e.independent(r['description'],v)
+              q,m=e.rename(z['request'])
+              assert z['renamed_request']==q and z['rename']==m
+              rz=z['renamed_result']
+              assert rz['accepted'] and rz['alias_isolated'] and rz['allocations']==0
+              assert e.canon(e.remap(rz['result'],{v:k for k,v in m.items()}))==e.canon(v)
+          expected=dict(e.negatives(d['records'][0]['request']))
+          assert set(expected)==set(d['negative'])
+          for k,v in d['negative'].items():
+              assert base64.b64decode(v['request_b64'],validate=True)==expected[k]
+              z=v['result']; assert not z['accepted'] and z['unchanged'] and z['reason'] and z['allocations']==0
+          print('T04_C1_STORED_PASS=true',d['verdict'])
+          PY

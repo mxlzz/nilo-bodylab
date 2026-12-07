@@ -1,0 +1,2 @@
+# T04-A01 C1 runner review
+2026-12-07. Source 2168cabffa87ad56af6fd7586dee37191a202d6d. [CI47909315118](https://github.com/mxlzz/nilo-bodylab/actions/runs/47909315118), job146942156220. Both passes identical: four original mappings, four renamed, 20 negatives, zero allocations/steps. First 3.43s/55724KiB, replay 3.45s/55716KiB. Archive 7 chunks, 7763 gzip bytes, 127535 raw bytes; SHA256 recorded in STATE. Clean stored readback pending. No native implementation or acceptance yet. Same-author evaluator, not independent replication.
