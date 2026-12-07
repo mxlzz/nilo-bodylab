@@ -1080,3 +1080,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 C2 source unit: catalog admission/list/inspect, isolated profile initialization and direct baseline workers implemented. Evaluator/23 controls and staged workflow next; no execution. Parent 3907ee667ac34dea37994bbcec4267da8f606070.
+
+
+- 2026-12-07 T03-A01 C2 evaluator: original scalar readback adapted, 23 negatives, 28 entries per baseline/catalog/replay, exact historical initial member comparison and staged runtime with no results. Workflow activated; no result yet. Parent fb6ce9aca3d46fe248574e284e294b9bd278c7d7.

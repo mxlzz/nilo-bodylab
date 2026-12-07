@@ -526,3 +526,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [C2 entrypoint source](evidence/T03-A01-C2-entrypoint-source.md): strict catalog admission and isolated step-zero workers implemented; independent evaluator and guarded workflow next. No native run.
+
+
+[C2 evaluator source](evidence/T03-A01-C2-evaluator-source.md): independent physical readback, 23 negatives, three initialization modes and archived comparison; guarded workflow activated. C2 runner review next.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C2-evaluator-implementation",
+  "current_task": "T03-A01-C2-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -562,7 +562,8 @@
     "T03-A01-catalog-implementation",
     "T03-A01-C1-runner-review",
     "T03-A01-C1-stored-review",
-    "T03-A01-C2-entrypoint-source"
+    "T03-A01-C2-entrypoint-source",
+    "T03-A01-C2-evaluator-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -602,16 +603,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C2-evaluator-implementation",
-    "deliverable": "Implement independent initial physical readback and admission controls; freeze staged execution and archive transport workflow.",
-    "acceptance": "All preregistered C2 comparisons and 23 controls implemented before dispatch; original profile sources unchanged; no dynamic steps.",
-    "on_acceptance": "C2 workflow runner review and durable evidence verification"
+    "task": "T03-A01-C2-runner-review",
+    "deliverable": "Review C2 native initialization verdict, transfer indexed raw evidence and verify clean readback before acceptance.",
+    "acceptance": "28 entries/30 source mappings, 84 initializations, 23 negatives without dispatch, same-host exact baseline/replay and archived physical/discrete comparisons, resource caps.",
+    "on_acceptance": "C2 stored verification before C3"
   },
   "last_change": {
-    "task": "T03-A01-C2-entrypoint-source",
-    "parent_commit": "3907ee667ac34dea37994bbcec4267da8f606070",
+    "task": "T03-A01-C2-evaluator-implementation",
+    "parent_commit": "fb6ce9aca3d46fe248574e284e294b9bd278c7d7",
     "log": "LOG.md",
-    "note": "Catalog admission and fresh-process native/baseline worker source; evaluator and workflow still pending; no execution."
+    "note": "C2 scalar evaluator, all 23 negatives, staged runtime and guarded workflow; result not yet observed."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -622,17 +623,18 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C2-evaluator-implementation",
-          "status": "ready",
-          "base": "3907ee667ac34dea37994bbcec4267da8f606070",
+          "task": "T03-A01-C2-runner-review",
+          "status": "pending_runner",
+          "base": "fb6ce9aca3d46fe248574e284e294b9bd278c7d7",
           "depends": [
-            "T03-A01-C2-entrypoint-source"
+            "T03-A01-C2-evaluator-implementation"
           ],
           "writes": [
-            "experiments/T03-A01",
+            "results/T03-A01",
+            "evidence/T03*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 5
         }
       ],
       "join": {
@@ -644,10 +646,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
+        "aggregate_job_cap_min": 5,
+        "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C2 evaluator and workflow preparation, no dispatch"
+        "condition": "C2 zero-step workflow enabled; actual run status unverified"
       }
     }
   },
@@ -3812,7 +3814,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c2_entrypoint_source",
+    "status": "c2_workflow_activated",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
