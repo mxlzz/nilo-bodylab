@@ -140,5 +140,43 @@
     "coarse": 42,
     "fine": 76
   },
-  "stored_verification_pending": true
+  "stored_verification_pending": false,
+  "stored_verification": {
+    "run": 47723013033,
+    "job": 146314776871,
+    "head": "14f2465b5ea82fe72c3039d286ce13159ee968e9",
+    "conclusion": "success",
+    "archive_exact": true,
+    "files": 110,
+    "chunks": 118,
+    "raw_bytes": 250885317,
+    "physics_exact": 2,
+    "rows": 14,
+    "refinement_pairs": 7,
+    "original_persistence_hash_coverage": true,
+    "platform": "Ubuntu 24.04.5; CPython 3.12.3; Intel Xeon 6975P-C; x86_64; one thread",
+    "timings": {
+      "archive_coarse": {
+        "seconds": 0.22,
+        "peak_kib": 23980
+      },
+      "physics_coarse": {
+        "seconds": 4.23,
+        "peak_kib": 29740
+      },
+      "archive_fine": {
+        "seconds": 0.38,
+        "peak_kib": 24372
+      },
+      "physics_fine": {
+        "seconds": 8.05,
+        "peak_kib": 31356
+      },
+      "refinement": {
+        "seconds": 0.01,
+        "peak_kib": 12160
+      }
+    },
+    "new_native_runs": 0
+  }
 }

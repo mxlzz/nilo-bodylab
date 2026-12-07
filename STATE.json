@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-full-stored-verification",
+  "current_task": "T02-active-diversity-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -534,7 +534,9 @@
     "T02-B01-historical-stored-review",
     "T02-B01-full-matrix-dispatch",
     "T02-B01-full-matrix-runner-review",
-    "T02-B01-full-evidence-transfer"
+    "T02-B01-full-evidence-transfer",
+    "T02-B01-full-stored-review",
+    "T02-B01-scope-audit"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -567,22 +569,22 @@
     "audits/GD.md",
     "audits/GV.md",
     "evidence/T01-joint-compatibility-audit.md",
-    "audits/T01.md"
+    "audits/T01.md",
+    "audits/T02-scope.md"
   ],
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-full-stored-verification",
-    "plan": "experiments/T02-B01/full-stored-verification.md",
-    "deliverable": "Review clean-checkout archive SHA, all 110 members, exact runner physics verdicts and 7 cross-dt refinement pairs; no native rerun",
-    "acceptance": "Both indexed archives exact, unchanged C3 verdicts, original C4/replay hash coverage, all 7 refinement pairs and offline budget pass",
-    "on_acceptance": "B01/T.02 scope audit"
+    "task": "T02-active-diversity-screen",
+    "deliverable": "Static discriminating screen of active-body construction diversity: compare G07/V01/V02, K01 bindings/runtime and B01 constructor; identify minimum reusable active structural or functional variation, or justify restricted T.02 disposition without implying broader generator support.",
+    "acceptance": "Explicit capability envelope, baseline, alternatives, causal feasibility, evidence gaps and cost; choose bounded preregistration or justified restricted closure. No new native runs before preregistration.",
+    "on_acceptance": "Preregister only if a discriminating feasible transfer is identified; otherwise explicit T.02 scope disposition."
   },
   "last_change": {
-    "task": "T02-B01-full-evidence-transfer",
-    "parent_commit": "dae678d494b1f9abb1424ba80e585830649c4fa5",
+    "task": "T02-B01-scope-audit",
+    "parent_commit": "14f2465b5ea82fe72c3039d286ce13159ee968e9",
     "log": "LOG.md",
-    "note": "118 stored chunks length-checked; clean-checkout offline verifier activated"
+    "note": "B01 C1–C5 accepted; T.02 remains open pending active-body diversity screen."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -593,34 +595,34 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-full-stored-verification",
-          "status": "running",
-          "base": "dae678d494b1f9abb1424ba80e585830649c4fa5",
+          "task": "T02-active-diversity-screen",
+          "status": "ready",
+          "base": "14f2465b5ea82fe72c3039d286ce13159ee968e9",
           "depends": [
-            "T02-B01-full-evidence-transfer"
+            "T02-B01-scope-audit"
           ],
           "writes": [
-            "experiments/T02-B01",
             "evidence/T02*",
-            "results/T02-B01",
-            ".github/workflows/t02-b01*"
+            "experiments/T02*",
+            "canonical records"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
         "task": "T.02 full contract acceptance",
         "requires": [
-          "T01-joint-validation accepted restrictedly",
-          "T02-A01-review accepted provisional",
-          "full dynamic contract preregistered and validated"
+          "T.01 accepted restrictedly",
+          "T02-A01 provisional accepted",
+          "B01 C1–C5 accepted",
+          "active-body diversity scope disposition"
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 5,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Free offline archive/physics/refinement verification; no native rerun"
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
+        "active_jobs": 0,
+        "condition": "Static screen only; no native dispatch"
       }
     }
   },
@@ -3189,7 +3191,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "full_archives_transferred_stored_verification_pending",
+    "status": "accepted_restricted_C1_C5",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
@@ -3361,7 +3363,7 @@
       "stored_physics_seconds": 1.22
     },
     "full_matrix": {
-      "status": "runner_pass",
+      "status": "accepted_stored",
       "workflow": ".github/workflows/t02-b01-full.yml",
       "rows": 14,
       "steps_per_pass": 15360,
@@ -3541,7 +3543,45 @@
           "coarse": 42,
           "fine": 76
         },
-        "stored_verification_pending": true
+        "stored_verification_pending": false,
+        "stored_verification": {
+          "run": 47723013033,
+          "job": 146314776871,
+          "head": "14f2465b5ea82fe72c3039d286ce13159ee968e9",
+          "conclusion": "success",
+          "archive_exact": true,
+          "files": 110,
+          "chunks": 118,
+          "raw_bytes": 250885317,
+          "physics_exact": 2,
+          "rows": 14,
+          "refinement_pairs": 7,
+          "original_persistence_hash_coverage": true,
+          "platform": "Ubuntu 24.04.5; CPython 3.12.3; Intel Xeon 6975P-C; x86_64; one thread",
+          "timings": {
+            "archive_coarse": {
+              "seconds": 0.22,
+              "peak_kib": 23980
+            },
+            "physics_coarse": {
+              "seconds": 4.23,
+              "peak_kib": 29740
+            },
+            "archive_fine": {
+              "seconds": 0.38,
+              "peak_kib": 24372
+            },
+            "physics_fine": {
+              "seconds": 8.05,
+              "peak_kib": 31356
+            },
+            "refinement": {
+              "seconds": 0.01,
+              "peak_kib": 12160
+            }
+          },
+          "new_native_runs": 0
+        }
       }
     }
   }
