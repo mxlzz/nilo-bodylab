@@ -494,3 +494,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 historical sizing R01 review](evidence/T02-C01-historical-sizing-review.md): direct row0 runner passes, seven chunks stored and offline verification activated; no reserved dispatch.
 
 [C01 historical stored review / full activation](evidence/T02-C01-historical-stored-review.md): historical evidence accepted; two independent full dt jobs activated, original criteria; results pending.
+
+[C01 full stored verifier preparation](evidence/T02-C01-full-stored-verifier-preparation.md): offline source prepared during independent frozen jobs; full runner review remains next.

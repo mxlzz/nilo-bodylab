@@ -550,7 +550,8 @@
     "T02-C01-historical-sizing-activation",
     "T02-C01-historical-sizing-R01-review",
     "T02-C01-historical-stored-review",
-    "T02-C01-full-activation"
+    "T02-C01-full-activation",
+    "T02-C01-full-stored-verifier-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -596,10 +597,10 @@
     "on_acceptance": "Full stored verification then T.02 scope audit"
   },
   "last_change": {
-    "task": "T02-C01-full-activation",
-    "parent_commit": "ee8ceb1d29ffc32e0b35a80f14b1de3a0545073c",
+    "task": "T02-C01-full-stored-verifier-source",
+    "parent_commit": "27278a518ac421febe9043e15c2940389d6b9410",
     "log": "LOG.md",
-    "note": "Historical stored acceptance, two independent full dt jobs activated."
+    "note": "Offline archive verifier prepared while both frozen jobs run; no result yet."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -3678,6 +3679,12 @@
     },
     "historical_stored_run": 47729024395,
     "historical_stored_job": 146333837501,
-    "historical_stored_verified": true
+    "historical_stored_verified": true,
+    "full_run": 47729714882,
+    "full_jobs": {
+      "coarse": 146336050004,
+      "fine": 146336049681
+    },
+    "full_stored_verifier_prepared": true
   }
 }
