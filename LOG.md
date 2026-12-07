@@ -1077,3 +1077,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 C1 stored CI47895737510/job146897665479 success; two exact compressed/raw archives and original 30-row/28-entry verdict, archive .02s/16220KiB, verifier .05s/17976KiB. C1 accepted, C2 implementation next. No native work. Parent 4715ca7368d1f1cd44eceb2ff3ebe0967cbbed98.
+
+
+- 2026-12-07 T03-A01 C2 source unit: catalog admission/list/inspect, isolated profile initialization and direct baseline workers implemented. Evaluator/23 controls and staged workflow next; no execution. Parent 3907ee667ac34dea37994bbcec4267da8f606070.

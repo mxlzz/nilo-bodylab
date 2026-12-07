@@ -523,3 +523,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [C1 stored acceptance](evidence/T03-A01-C1-stored-review.md): both archives exact and original verdict reproduced; C1 accepted, C2 implementation ready. GT open.
+
+
+[C2 entrypoint source](evidence/T03-A01-C2-entrypoint-source.md): strict catalog admission and isolated step-zero workers implemented; independent evaluator and guarded workflow next. No native run.

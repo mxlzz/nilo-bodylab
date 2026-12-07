@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C2-implementation",
+  "current_task": "T03-A01-C2-evaluator-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -561,7 +561,8 @@
     "T03-A01-preregistration",
     "T03-A01-catalog-implementation",
     "T03-A01-C1-runner-review",
-    "T03-A01-C1-stored-review"
+    "T03-A01-C1-stored-review",
+    "T03-A01-C2-entrypoint-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -601,16 +602,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C2-implementation",
-    "deliverable": "Implement strict catalog admission, isolated profile initialization and independent C2 evaluator under preregistered protocol; stage runtime without historical results.",
-    "acceptance": "Before dynamics, 28 exact initial entries and all 30 source rows represented, same-host baseline and replay, physical readback, all 23 admission negatives before worker dispatch, stored evidence.",
-    "on_acceptance": "C2 runner and stored review before C3"
+    "task": "T03-A01-C2-evaluator-implementation",
+    "deliverable": "Implement independent initial physical readback and admission controls; freeze staged execution and archive transport workflow.",
+    "acceptance": "All preregistered C2 comparisons and 23 controls implemented before dispatch; original profile sources unchanged; no dynamic steps.",
+    "on_acceptance": "C2 workflow runner review and durable evidence verification"
   },
   "last_change": {
-    "task": "T03-A01-C1-stored-review",
-    "parent_commit": "4715ca7368d1f1cd44eceb2ff3ebe0967cbbed98",
+    "task": "T03-A01-C2-entrypoint-source",
+    "parent_commit": "3907ee667ac34dea37994bbcec4267da8f606070",
     "log": "LOG.md",
-    "note": "C1 accepted after exact clean stored archive verification. C2 implementation unblocked."
+    "note": "Catalog admission and fresh-process native/baseline worker source; evaluator and workflow still pending; no execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -621,19 +622,17 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C2-implementation",
+          "task": "T03-A01-C2-evaluator-implementation",
           "status": "ready",
-          "base": "4715ca7368d1f1cd44eceb2ff3ebe0967cbbed98",
+          "base": "3907ee667ac34dea37994bbcec4267da8f606070",
           "depends": [
-            "T03-A01-C1-stored-review"
+            "T03-A01-C2-entrypoint-source"
           ],
           "writes": [
             "experiments/T03-A01",
-            "library experimental assets",
-            "evidence/T03*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 0
         }
       ],
       "join": {
@@ -645,10 +644,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 5,
-        "simultaneous_jobs_max": 1,
+        "aggregate_job_cap_min": 0,
+        "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "C2 job only after implementation and command freeze"
+        "condition": "C2 evaluator and workflow preparation, no dispatch"
       }
     }
   },
@@ -3813,7 +3812,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c1_accepted",
+    "status": "c2_entrypoint_source",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
