@@ -1107,3 +1107,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 C3 B01 CI47900843049/job146919924785 success: exact baseline/catalog/replay and two restores, 11 negatives, 6210 steps including suffix, max69252KiB. 14 indexed chunks transferred; clean readback pending. C01 single-profile activation next, no criterion changes. Parent fa9cf8d9ad5d3c639f7ad87337e2f7a5b66ae43c.
+
+
+- 2026-12-07 C3 C01 CI47905501962/job146928816812 success: exact baseline/catalog/replay and two restores, 11 negatives, 7170 steps. Both profiles 13380 steps, 22 negatives, 30 chunks transferred. Clean exact archive/alias/verdict verification activated, C3/C4 pending. Parent 1a58b323533827eb6995897a66311d04460f5f90.

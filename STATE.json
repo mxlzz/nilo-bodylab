@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-C3-runner-review",
+  "current_task": "T03-A01-C3-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -567,7 +567,8 @@
     "T03-A01-C2-runner-review",
     "T03-A01-C2-stored-review",
     "T03-A01-C3-entrypoint-source",
-    "T03-A01-C3-evaluator-implementation"
+    "T03-A01-C3-evaluator-implementation",
+    "T03-A01-C3-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -607,16 +608,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-C3-runner-review",
-    "deliverable": "Review C01 single-profile run, transfer indexed evidence and validate both stored archives before C3 acceptance.",
-    "acceptance": "Four fixed cases, 4080 steps per pass, 1140 restored suffix steps, exact full baseline/catalog/replay and restores, 22 negatives including both cross-profile directions, caps and lossless archives.",
-    "on_acceptance": "C3 stored verification, C4 and T03 scope audit"
+    "task": "T03-A01-C3-stored-review",
+    "deliverable": "Review clean exact verification of both C3 archives, reconstructed aliases, suffixes and original verdicts; accept C3/C4 only after all resource and integrity gates.",
+    "acceptance": "Both gzip SHA and every member exact, 4 case identities, 4080 steps/pass, 1140 suffix, 22 negative reasons/counters and original verdicts exactly reproduced; 60s/256MiB per profile, job <=5min.",
+    "on_acceptance": "T03 final scope and alignment audit before T04"
   },
   "last_change": {
     "task": "T03-A01-C3-runner-review",
-    "parent_commit": "fa9cf8d9ad5d3c639f7ad87337e2f7a5b66ae43c",
+    "parent_commit": "1a58b323533827eb6995897a66311d04460f5f90",
     "log": "LOG.md",
-    "note": "B01 runner pass and indexed archive transferred; activate unchanged C01 job sequentially. Clean archive verification pending."
+    "note": "Both profile runs positive, C01 archive transferred, clean offline verification activated. No C3/C4 acceptance yet."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -627,18 +628,17 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-C3-runner-review",
+          "task": "T03-A01-C3-stored-review",
           "status": "pending_runner",
-          "base": "fa9cf8d9ad5d3c639f7ad87337e2f7a5b66ae43c",
+          "base": "1a58b323533827eb6995897a66311d04460f5f90",
           "depends": [
-            "T03-A01-C3-evaluator-implementation"
+            "T03-A01-C3-runner-review"
           ],
           "writes": [
-            "results/T03-A01",
             "evidence/T03*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 12
+          "cpu_job_cap_min": 5
         }
       ],
       "join": {
@@ -650,10 +650,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 12,
+        "aggregate_job_cap_min": 5,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "B01 completed within cap; only C01 activation pending, same aggregate protocol"
+        "condition": "Only clean offline C3 readback; no native work."
       }
     }
   },
@@ -3818,7 +3818,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c3_b01_pass_c01_activation_pending",
+    "status": "c3_both_runner_pass_stored_pending",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3914,7 +3914,7 @@
       "steps_per_pass": 4080,
       "suffix_steps": 1140,
       "restores": 4,
-      "native_steps": 6210,
+      "native_steps": 13380,
       "workflow": "t03-a01-c3.yml",
       "expected_negatives": 22,
       "activation": {
@@ -3965,6 +3965,41 @@
           "compare_peak_KiB": 23412,
           "pack_s": 0.21,
           "pack_peak_KiB": 19844
+        }
+      },
+      "c01": {
+        "run": 47905501962,
+        "job": 146928816812,
+        "source": "1a58b323533827eb6995897a66311d04460f5f90",
+        "steps_per_pass": 2160,
+        "suffix_steps": 690,
+        "negatives": 11,
+        "pass_all": true,
+        "baseline_exact": true,
+        "replay_exact": true,
+        "restore_exact": true,
+        "stored_verified": false,
+        "archive": {
+          "chunks": 16,
+          "raw_bytes": 34683044,
+          "gzip_bytes": 903643,
+          "gzip_sha256": "732d2d4beb6a7433bb53c6422673340db35c98b43680f5892e973216a0d72488"
+        },
+        "metrics": {
+          "baseline_s": 5.96,
+          "baseline_peak_KiB": 68156,
+          "catalog_s": 5.91,
+          "catalog_peak_KiB": 68184,
+          "replay_s": 5.9,
+          "replay_peak_KiB": 68320,
+          "restore9_s": 2.36,
+          "restore9_peak_KiB": 69160,
+          "restore6_s": 1.22,
+          "restore6_peak_KiB": 69892,
+          "compare_s": 0.55,
+          "compare_peak_KiB": 23792,
+          "pack_s": 0.26,
+          "pack_peak_KiB": 20112
         }
       }
     }
