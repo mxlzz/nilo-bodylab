@@ -1,0 +1,44 @@
+name: T02-C01 historical evidence readback
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t02-c01-historical-stored.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Verify stored archive and unchanged offline evaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "8d257e3ed56e170fc0a6d2545f1243648c4b6fcf:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet 8d257e3ed56e170fc0a6d2545f1243648c4b6fcf "$GITHUB_SHA" -- experiments/T01-K01-native experiments/T01-K01-R01 experiments/T01-J03 experiments/T01-J04 experiments/T01-E01 experiments/T02-B01 experiments/T02-C01/evaluate_dynamic.py experiments/T02-C01/evaluate_persistence.py experiments/T02-C01/evaluate_restart.py experiments/T02-C01/compare_historical.py experiments/T02-C01/run_dynamic.py experiments/T02-C01/reference.py experiments/T02-C01/bindings.py experiments/T02-C01/constructor.py experiments/T02-C01/scene.py experiments/T02-C01/transactions.py experiments/T02-C01/driver.py experiments/T02-C01/checkpoint.py results/T01-K01-R01 results/T01-J03 results/T01-J02 results/T02-B01 results/T02-C01/manifest.json.gz.b64 results/T02-C01/oracle.json.gz.b64
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          timed ARCHIVE 60 python3 experiments/T02-C01/verify_historical.py results/T02-C01/historical "$RUNNER_TEMP/stored"
+          timed PHYSICS 60 python3 experiments/T02-C01/evaluate_dynamic.py "$RUNNER_TEMP/stored/raw" .001 0 | tee "$RUNNER_TEMP/physics.log"
+          python3 - "$RUNNER_TEMP/physics.log" <<'PY'
+          import json,sys
+          from pathlib import Path
+          v=json.loads(Path("results/T02-C01/historical/verdict.json").read_text())
+          lines=[json.loads(s.split("PHYSICAL_VERDICT=",1)[1]) for s in Path(sys.argv[1]).read_text().splitlines() if s.startswith("PHYSICAL_VERDICT=")]
+          assert lines==[v["physics"]]
+          print("HISTORICAL_STORED_PHYSICS_EXACT=true")
+          PY

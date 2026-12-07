@@ -1,0 +1,45 @@
+{
+  "chunk_bytes": 60000,
+  "chunks": 7,
+  "files": {
+    "row-00/cut-490.json": {
+      "bytes": 356584,
+      "sha256": "61308e6d508fc0ef1dc97f0dcdaa11ef18ab975d242080c7695808fe61f4046c"
+    },
+    "row-00/cut-680.json": {
+      "bytes": 476099,
+      "sha256": "5f52d8de76cdb04ddc9f358e53e8cd379699200bedf483aaa795e65b4a748dc8"
+    },
+    "row-00/cut-760.json": {
+      "bytes": 512329,
+      "sha256": "d74fb239d4fc44813163f15a1d7180b5ec8ae047d58322e6c9620b4cee140c78"
+    },
+    "row-00/initial.json": {
+      "bytes": 5010,
+      "sha256": "7a3812b0bf98822f8cae51051df017b76aa0d3d0eef3da7c7634c7e2e58c4c2b"
+    },
+    "row-00/restore-490.json": {
+      "bytes": 1655,
+      "sha256": "1456839f6273a76edb71b985b7997d677269eb7dbd0013643cdd93f9183900a8"
+    },
+    "row-00/restore-680.json": {
+      "bytes": 1764,
+      "sha256": "ca0c3ac0c620dce26545f8e079ed72884c601f98e5a77711dc62d3d4193b7130"
+    },
+    "row-00/restore-760.json": {
+      "bytes": 1763,
+      "sha256": "f3f6ac57e8561bfc892dc28d30905f6730cd4895a0bea597c73e3f4552a3941d"
+    },
+    "row-00/run.json": {
+      "bytes": 294,
+      "sha256": "934fc40421923bac6eb513512d490929ce08afa307f924fd1a04be0e7997e0c8"
+    },
+    "row-00/trace.jsonl": {
+      "bytes": 12513358,
+      "sha256": "9ef656a9a1414d12f83f3f81faac8db2e7f2491a84a224e9303dcb827fe5ddc1"
+    }
+  },
+  "gzip_bytes": 399008,
+  "gzip_sha256": "253ff8d3eb392994dce4e19ba86630c338a571b810508c7cbe58a9707539a2c2",
+  "raw_bytes": 13868856
+}
