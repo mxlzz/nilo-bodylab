@@ -608,15 +608,15 @@
   "blocked_by": [],
   "next_action": {
     "task": "T03-A01-C3-runner-review",
-    "deliverable": "Review first explicit B01 job and preserve verdict/archives before triggering C01 separately; unchanged joint acceptance.",
+    "deliverable": "Review C01 single-profile run, transfer indexed evidence and validate both stored archives before C3 acceptance.",
     "acceptance": "Four fixed cases, 4080 steps per pass, 1140 restored suffix steps, exact full baseline/catalog/replay and restores, 22 negatives including both cross-profile directions, caps and lossless archives.",
     "on_acceptance": "C3 stored verification, C4 and T03 scope audit"
   },
   "last_change": {
     "task": "T03-A01-C3-runner-review",
-    "parent_commit": "90230542eb832270779bc5a745a6f59431e90d5c",
+    "parent_commit": "fa9cf8d9ad5d3c639f7ad87337e2f7a5b66ae43c",
     "log": "LOG.md",
-    "note": "C3 B01 registered, activation diagnostic recorded; no new dispatch or physics changes."
+    "note": "B01 runner pass and indexed archive transferred; activate unchanged C01 job sequentially. Clean archive verification pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -629,7 +629,7 @@
           "id": "C",
           "task": "T03-A01-C3-runner-review",
           "status": "pending_runner",
-          "base": "2b3843b5bb7f1a2eaac97793f20a8c9dea46b69b",
+          "base": "fa9cf8d9ad5d3c639f7ad87337e2f7a5b66ae43c",
           "depends": [
             "T03-A01-C3-evaluator-implementation"
           ],
@@ -652,8 +652,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "B01 run 47900843049 registered; no C01 dispatch until reviewed; no duplicate activation"
+        "active_jobs": 0,
+        "condition": "B01 completed within cap; only C01 activation pending, same aggregate protocol"
       }
     }
   },
@@ -3818,7 +3818,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "c3_b01_run_registered",
+    "status": "c3_b01_pass_c01_activation_pending",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
@@ -3910,11 +3910,11 @@
     },
     "c3": {
       "case_source_checked_static": true,
-      "case_manifest_runtime_check_pending": true,
+      "case_manifest_runtime_check_pending": false,
       "steps_per_pass": 4080,
       "suffix_steps": 1140,
       "restores": 4,
-      "native_steps": 0,
+      "native_steps": 6210,
       "workflow": "t03-a01-c3.yml",
       "expected_negatives": 22,
       "activation": {
@@ -3929,8 +3929,43 @@
         "b01_run": 47900843049,
         "b01_sha": "90230542eb832270779bc5a745a6f59431e90d5c",
         "b01_created_at": "2026-12-07T19:30:14Z",
-        "b01_observed_status": "queued",
+        "b01_observed_status": "completed",
         "diagnosis": "Both matrix commits had no push run; single B01 job registered 8 seconds after commit. Historical matrix succeeded, documented syntax valid. Root cause unconfirmed, likely event/registration layer rather than native physics; no global outage reported Dec 7. No duplicate activation while registered run exists."
+      },
+      "b01": {
+        "run": 47900843049,
+        "job": 146919924785,
+        "source": "90230542eb832270779bc5a745a6f59431e90d5c",
+        "steps_per_pass": 1920,
+        "suffix_steps": 450,
+        "negatives": 11,
+        "pass_all": true,
+        "baseline_exact": true,
+        "replay_exact": true,
+        "restore_exact": true,
+        "stored_verified": false,
+        "archive": {
+          "chunks": 14,
+          "raw_bytes": 29996277,
+          "gzip_bytes": 802195,
+          "gzip_sha256": "30bd037a81bd349d657ff853bfbab245ef9715344a7ef3aeed9bfe92da78b053"
+        },
+        "metrics": {
+          "baseline_s": 4.51,
+          "baseline_peak_KiB": 67484,
+          "catalog_s": 4.52,
+          "catalog_peak_KiB": 67912,
+          "replay_s": 4.57,
+          "replay_peak_KiB": 67840,
+          "restore6_s": 1.59,
+          "restore6_peak_KiB": 68564,
+          "restore11_s": 0.98,
+          "restore11_peak_KiB": 69252,
+          "compare_s": 0.34,
+          "compare_peak_KiB": 23412,
+          "pack_s": 0.21,
+          "pack_peak_KiB": 19844
+        }
       }
     }
   }

@@ -1,0 +1,30 @@
+{
+  "baseline_exact": true,
+  "negatives": 11,
+  "pass_all": true,
+  "profile": "B01",
+  "replay_exact": true,
+  "restore_exact": true,
+  "rows": [
+    {
+      "checkpoint_sha": "298dd4f43b78d9265e9e58b740dab3a073023559c89a9ca72c9a393043222548",
+      "index": 6,
+      "negatives": 6,
+      "steps": 800,
+      "suffix": 310,
+      "suffix_sha": "f6c1a3e7861e448ccdd9ebcf6777f3289374886a1129bf98d983d759a58315e7",
+      "trace_sha": "282d7126bd64857d5fef3db8d394536219d63eae98e863d4e10810cc9ea5eb06"
+    },
+    {
+      "checkpoint_sha": "607c5b9f2df9f78608bae99c5f27bdae46cd486bc6ac15022df159f39aba85b4",
+      "index": 11,
+      "negatives": 5,
+      "steps": 1120,
+      "suffix": 140,
+      "suffix_sha": "442e68c368a1339fbd8c3285ef724de3d82152e546e410a7a7a7ff2e5cf2f529",
+      "trace_sha": "0c1ad4f5f367cb955e4255b7e71a7cb44337577cb679dcbf76fe2cac851285a0"
+    }
+  ],
+  "steps_per_pass": 1920,
+  "suffix_steps": 450
+}

@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C1/C2 accepted. C3 B01 run 47900843049 registered at exact single-profile commit, observed queued; earlier matrix pushes unrecorded, root cause unconfirmed. C01 awaits B01 review; no C3 acceptance.
+Stage VI / GT open. C1/C2 accepted. C3 B01 runner passed exact full trajectories and both restores, 11 negatives, 6210 native steps; 14 archive chunks transferred, clean readback pending. C01 single-profile workflow activated next. C4/T04 wait.

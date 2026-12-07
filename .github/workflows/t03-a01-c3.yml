@@ -1,4 +1,4 @@
-name: T03-A01 C3 B01 native transfer
+name: T03-A01 C3 C01 native transfer
 on:
   workflow_dispatch:
   push:
@@ -40,7 +40,7 @@ jobs:
           stage="$RUNNER_TEMP/stage"
           data="$RUNNER_TEMP/catalog"
           out="$RUNNER_TEMP/c3"
-          profile=B01
+          profile=C01
           mkdir -p "$stage" "$out"
           python "$P/verify_stored.py" "$data"
           python "$P/verify_catalog.py" "$data"

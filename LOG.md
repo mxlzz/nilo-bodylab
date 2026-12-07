@@ -1104,3 +1104,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 C3 activation diagnosis: both matrix pushes had zero runs; explicit B01 push registered CI47900843049 after 8s, observed queued. Historical matrix successful, official status no incident Dec 7; exact provider cause unconfirmed. No new dispatch, no criteria changes. See evidence/T03-A01-C3-activation-diagnostic.md. Parent 90230542eb832270779bc5a745a6f59431e90d5c.
+
+
+- 2026-12-07 C3 B01 CI47900843049/job146919924785 success: exact baseline/catalog/replay and two restores, 11 negatives, 6210 steps including suffix, max69252KiB. 14 indexed chunks transferred; clean readback pending. C01 single-profile activation next, no criterion changes. Parent fa9cf8d9ad5d3c639f7ad87337e2f7a5b66ae43c.
