@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C1-implementation",
+  "current_task": "T04-A01-C1-evaluator-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -572,7 +572,8 @@
     "T03-A01-C3-stored-review",
     "T03-A01-final-audit",
     "T04-candidate-screen",
-    "T04-A01-protocol"
+    "T04-A01-protocol",
+    "T04-A01-C1-contract-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -613,16 +614,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C1-implementation",
-    "deliverable": "Implement isolated immutable body/template-instance-scene contract and independent evaluator, exact four B01 mappings, mapped rename and 20 pre-allocation controls, without native steps.",
-    "acceptance": "C1 exact round-trip and independent material/identity/geometry readback, no alias or hidden command in template, 20 rejects before allocation, stored verification; no C2 dispatch before C1 accepted.",
-    "on_acceptance": "C2 explicit command admission and public observation boundary implementation"
+    "task": "T04-A01-C1-evaluator-implementation",
+    "deliverable": "Implement independent frozen-manifest splitter, four exact projections, identity remap, alias and 20 rejection controls; guarded isolated preflight workflow and archive.",
+    "acceptance": "All C1 protocol controls and exact comparisons, zero native allocations and steps; clean stored verification before C2.",
+    "on_acceptance": "C1 runner review"
   },
   "last_change": {
-    "task": "T04-A01-protocol",
-    "parent_commit": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
+    "task": "T04-A01-C1-contract-source",
+    "parent_commit": "8c0843a24c7949fd962e93713d59bd1ae58db76b",
     "log": "LOG.md",
-    "note": "Frozen staged prospective protocol, four historical cases, command/no-command and exact physical gates, no new native implementation."
+    "note": "Immutable template/instance/scene mapping source only; evaluator and execution pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -633,11 +634,11 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C1-implementation",
+          "task": "T04-A01-C1-evaluator-implementation",
           "status": "ready",
-          "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
+          "base": "8c0843a24c7949fd962e93713d59bd1ae58db76b",
           "depends": [
-            "T04-A01-protocol"
+            "T04-A01-C1-contract-source"
           ],
           "writes": [
             "experiments/T04-A01",
@@ -658,7 +659,7 @@
         "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 0,
         "active_jobs": 0,
-        "condition": "C1 source implementation only; preflight dispatch separately"
+        "condition": "C1 evaluator source only"
       }
     }
   },
@@ -4045,7 +4046,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "protocol_frozen",
+    "status": "c1_contract_source",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [

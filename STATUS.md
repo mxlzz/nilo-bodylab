@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T04-A01 protocol frozen: C1 immutable body/instance/scene split and exact mapping; C2 explicit initial command/observation; C3 legacy exact regression and no-command prefix; C4 resource and persistence-boundary audit. C1 source implementation next. No native execution, final candidate or integration.
+Stage VI / GT open. T04-A01 C1 contract source implemented, immutable templates and explicit instance/scene mapping, native-free preflight projection. Evaluator and guarded execution next; no C1 acceptance or native steps.

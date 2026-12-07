@@ -568,3 +568,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [T04-A01 preregistration](experiments/T04-A01/protocol.md): four frozen B01 cases, exact body/scene separation, explicit initial command and neutral construction, no-command physical prefix, staged gates and resource caps. C1 implementation next; arbitrary placement and fresh successor restart remain follow-on gaps.
+
+
+[C1 contract source](evidence/T04-A01-C1-contract-source.md): immutable template, explicit identity and scene composition, legacy projection; independent evaluator and guarded preflight next.

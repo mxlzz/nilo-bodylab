@@ -1122,3 +1122,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T04-A01 prospective protocol frozen: four B01 rows2/4/9/11, 4080 steps/pass, no-command .06s prefixes, 20 C1 negatives, exact baseline/replay, independent ledger and observation controls, versioned persistence boundary. 12960 trajectory steps planned, no execution. C1 source next; arbitrary placement/restore not claimed. Parent 9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1.
+
+
+- 2026-12-07 T04-A01 C1 contract source implemented, no native steps or acceptance. Independent exact mapping/rename/alias and 20 negative controls next. Parent 8c0843a24c7949fd962e93713d59bd1ae58db76b.
