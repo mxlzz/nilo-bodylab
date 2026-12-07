@@ -1046,3 +1046,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 C01 historical sizing CI47727998433/job146330612474 failed source guard before Python/native execution, commit file list confirms added preregistration only in guarded paths. R01 guard base corrected; original scope/criteria/caps unchanged, failure retained. Parent 4143834c097d0eadf5224c7233606e2d64c77b5a.
 
 - 2026-12-06 C01 historical R01 CI47728270163/job146331471549 success; 800 steps, 3 cuts,76 negatives, exact replay and historical comparison, raw11.62s/replay11.68s; seven chunks (399008 bytes) stored, offline readback activated. No relay dynamics. Parent 8d257e3ed56e170fc0a6d2545f1243648c4b6fcf.
+
+- 2026-12-06 C01 historical stored CI47729024395/job146333837501 success, 9 members/7 chunks and unchanged physical exact; archive .05s/23384KiB, physics .66s/25220KiB. Historical sizing accepted; full two-dt 16-row jobs activated (<=24min aggregate), no full result yet. Parent ee8ceb1d29ffc32e0b35a80f14b1de3a0545073c.

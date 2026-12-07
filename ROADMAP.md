@@ -492,3 +492,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 sizing initial negative/R01](evidence/T02-C01-historical-sizing-initial-negative.md): source guard rejected newly added protocol, no native steps; corrected guard base and repeat activated.
 
 [C01 historical sizing R01 review](evidence/T02-C01-historical-sizing-review.md): direct row0 runner passes, seven chunks stored and offline verification activated; no reserved dispatch.
+
+[C01 historical stored review / full activation](evidence/T02-C01-historical-stored-review.md): historical evidence accepted; two independent full dt jobs activated, original criteria; results pending.

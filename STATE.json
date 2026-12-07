@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-historical-stored-review",
+  "current_task": "T02-C01-full-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -548,7 +548,9 @@
     "T02-C01-dynamic-runner-source",
     "T02-C01-dynamic-evaluator",
     "T02-C01-historical-sizing-activation",
-    "T02-C01-historical-sizing-R01-review"
+    "T02-C01-historical-sizing-R01-review",
+    "T02-C01-historical-stored-review",
+    "T02-C01-full-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -587,17 +589,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-historical-stored-review",
-    "plan": "experiments/T02-C01/historical-sizing.md",
-    "deliverable": "Review offline clean-checkout archive/member SHA and exact unchanged C3 verdict; accept historical sizing only after readback; assess full batch cost.",
-    "acceptance": "9 exact members,7 chunks, 3 cuts/76 negatives, exact physical verdict, free <=5min and per-process <=60s/256MiB; no native rerun.",
-    "on_acceptance": "Activate reserved full two-dt runs"
+    "task": "T02-C01-full-runner-review",
+    "plan": "experiments/T02-C01/protocol.md",
+    "deliverable": "Review both full jobs: 16 rows, 32 cuts, 800 negatives, 56 dynamic controls per pass, 8 matched and 8 archived direct pairs, all resource caps; transfer indexed raw archives and verify cross-dt refinement.",
+    "acceptance": "Both jobs pass original C3/C4/C5 runner criteria; preserve all failures and verify clean stored archive before final acceptance.",
+    "on_acceptance": "Full stored verification then T.02 scope audit"
   },
   "last_change": {
-    "task": "T02-C01-historical-sizing-R01-review",
-    "parent_commit": "8d257e3ed56e170fc0a6d2545f1243648c4b6fcf",
+    "task": "T02-C01-full-activation",
+    "parent_commit": "ee8ceb1d29ffc32e0b35a80f14b1de3a0545073c",
     "log": "LOG.md",
-    "note": "Historical R01 passes, indexed evidence stored and readback activated."
+    "note": "Historical stored acceptance, two independent full dt jobs activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -607,21 +609,34 @@
       "max_concurrent_cpu_jobs": 3,
       "active": [
         {
-          "id": "C",
-          "task": "T02-C01-historical-stored-review",
+          "id": "C-coarse",
+          "task": "T02-C01-full-runner-review",
           "status": "running",
-          "base": "8d257e3ed56e170fc0a6d2545f1243648c4b6fcf",
+          "base": "ee8ceb1d29ffc32e0b35a80f14b1de3a0545073c",
           "depends": [
-            "T02-C01-preregistration"
+            "T02-C01-historical-stored-review"
           ],
           "writes": [
-            "experiments/T02-C01",
-            "results/T02-C01",
+            "results/T02-C01/full/coarse",
             "evidence/T02*",
-            ".github/workflows/t02-c01*",
-            "canonical records"
+            "canonical records via join"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 12
+        },
+        {
+          "id": "C-fine",
+          "task": "T02-C01-full-runner-review",
+          "status": "running",
+          "base": "ee8ceb1d29ffc32e0b35a80f14b1de3a0545073c",
+          "depends": [
+            "T02-C01-historical-stored-review"
+          ],
+          "writes": [
+            "results/T02-C01/full/fine",
+            "evidence/T02*",
+            "canonical records via join"
+          ],
+          "cpu_job_cap_min": 12
         }
       ],
       "join": {
@@ -634,10 +649,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 5,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Historical stored offline verification; no native treatment"
+        "aggregate_job_cap_min": 24,
+        "simultaneous_jobs_max": 2,
+        "active_jobs": 2,
+        "condition": "Two independent full dt batches on separate public runners; join before refinement/stored acceptance"
       }
     }
   },
@@ -3609,7 +3624,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "historical_sizing_runner_pass_stored_pending",
+    "status": "full_activated",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3660,6 +3675,9 @@
       "gzip_sha256": "253ff8d3eb392994dce4e19ba86630c338a571b810508c7cbe58a9707539a2c2",
       "chunks": 7,
       "members": 9
-    }
+    },
+    "historical_stored_run": 47729024395,
+    "historical_stored_job": 146333837501,
+    "historical_stored_verified": true
   }
 }
