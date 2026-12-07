@@ -1050,3 +1050,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 C01 historical stored CI47729024395/job146333837501 success, 9 members/7 chunks and unchanged physical exact; archive .05s/23384KiB, physics .66s/25220KiB. Historical sizing accepted; full two-dt 16-row jobs activated (<=24min aggregate), no full result yet. Parent ee8ceb1d29ffc32e0b35a80f14b1de3a0545073c.
 
 - 2026-12-06 C01 full CI47729714882 both jobs observed in progress; offline full archive verifier prepared without changing frozen runner/evaluator. AGENTS Chat Monitor already current. No full result. Parent 27278a518ac421febe9043e15c2940389d6b9410.
+
+- 2026-12-06 C01 full CI47729714882 both jobs completed all raw/replay rows and per-row checks, failed matched projection at first reaction (coarse20/fine40). Original logs retained; no full verdict or archive. R01 prospective empty-dict projection correction plus diagnostic gate and raw archive before physics; original runtime/criteria unchanged. Parent fe598427caec9f1d8f4b3b2455b75809341cc942.

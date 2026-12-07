@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C01 historical sizing accepted. Full C01 two-dt native matrix running at frozen commit, CI47729714882; both jobs observed in progress. Offline archive verifier source prepared; no full result yet. T.02 open.
+Stage VI / GT open. C01 full initial both batches completed raw/replay and per-row checks, failed matched projection at first reaction. R01 prospective empty-subtree correction and diagnostic gate activated; unchanged runtime/oracle/tolerances. Full acceptance pending. T.02 open.

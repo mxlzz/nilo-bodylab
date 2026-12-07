@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-full-runner-review",
+  "current_task": "T02-C01-full-R01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -590,17 +590,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-full-runner-review",
+    "task": "T02-C01-full-R01-review",
     "plan": "experiments/T02-C01/protocol.md",
-    "deliverable": "Review both full jobs: 16 rows, 32 cuts, 800 negatives, 56 dynamic controls per pass, 8 matched and 8 archived direct pairs, all resource caps; transfer indexed raw archives and verify cross-dt refinement.",
+    "deliverable": "Review both diagnosis gates, actual old diff paths and exact physical mutation sensitivity, then full R01 outcomes and indexed archives. Preserve original failure and any new negatives.",
     "acceptance": "Both jobs pass original C3/C4/C5 runner criteria; preserve all failures and verify clean stored archive before final acceptance.",
     "on_acceptance": "Full stored verification then T.02 scope audit"
   },
   "last_change": {
-    "task": "T02-C01-full-stored-verifier-source",
-    "parent_commit": "27278a518ac421febe9043e15c2940389d6b9410",
+    "task": "T02-C01-full-R01",
+    "parent_commit": "fe598427caec9f1d8f4b3b2455b75809341cc942",
     "log": "LOG.md",
-    "note": "Offline archive verifier prepared while both frozen jobs run; no result yet."
+    "note": "Both original full jobs completed raw/replay and per-row checks, failed pair projection at first reaction. Minimal prospective evaluator repair, diagnostic gate and bounded R01 activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -611,9 +611,9 @@
       "active": [
         {
           "id": "C-coarse",
-          "task": "T02-C01-full-runner-review",
+          "task": "T02-C01-full-R01-review",
           "status": "running",
-          "base": "ee8ceb1d29ffc32e0b35a80f14b1de3a0545073c",
+          "base": "fe598427caec9f1d8f4b3b2455b75809341cc942",
           "depends": [
             "T02-C01-historical-stored-review"
           ],
@@ -626,9 +626,9 @@
         },
         {
           "id": "C-fine",
-          "task": "T02-C01-full-runner-review",
+          "task": "T02-C01-full-R01-review",
           "status": "running",
-          "base": "ee8ceb1d29ffc32e0b35a80f14b1de3a0545073c",
+          "base": "fe598427caec9f1d8f4b3b2455b75809341cc942",
           "depends": [
             "T02-C01-historical-stored-review"
           ],
@@ -653,7 +653,7 @@
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 2,
         "active_jobs": 2,
-        "condition": "Two independent full dt batches on separate public runners; join before refinement/stored acceptance"
+        "condition": "R01 prospective comparator diagnosis gate then two full frozen batches; original negative preserved"
       }
     }
   },
@@ -3625,7 +3625,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "full_activated",
+    "status": "full_R01_activated",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3685,6 +3685,25 @@
       "coarse": 146336050004,
       "fine": 146336049681
     },
-    "full_stored_verifier_prepared": true
+    "full_stored_verifier_prepared": true,
+    "full_initial_negative": {
+      "run": 47729714882,
+      "head": "27278a518ac421febe9043e15c2940389d6b9410",
+      "coarse": {
+        "job": 146336050004,
+        "raw_s": 57.3,
+        "replay_s": 57.11,
+        "reason": "same-host material projection 20"
+      },
+      "fine": {
+        "job": 146336049681,
+        "raw_s": 76.93,
+        "replay_s": 76.84,
+        "reason": "same-host material projection 40"
+      },
+      "per_row_checks_completed": 16,
+      "final_verdict": false,
+      "archive_emitted": false
+    }
   }
 }

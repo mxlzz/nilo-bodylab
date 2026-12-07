@@ -248,7 +248,8 @@ def material_projection(x):
     if isinstance(x,dict):
         if "physical" in x and "recipe" in x:
             return {k:x[k] for k in ("step","physical","recipe","recipe_t","connector","vector","history","loss","fracture")}
-        return {k:v for k,a in x.items() if (v:=material_projection(a)) is not None}
+        branch={k:v for k,a in x.items() if (v:=material_projection(a)) is not None}
+        return branch or None
     if isinstance(x,list):
         vals=[material_projection(a) for a in x];return vals if any(v is not None for v in vals) else None
     return None
