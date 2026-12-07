@@ -1,0 +1,49 @@
+name: T02-C01 stored reference verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t02-c01-reference-stored.yml']
+permissions: {}
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Clean checkout exact archive hashes and unchanged scalar replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "e8008ed129780d9f8097bc90f9a5b68661df41f6:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet e8008ed129780d9f8097bc90f9a5b68661df41f6 "$GITHUB_SHA" -- experiments results/T01-K01-R01 results/T01-J03 results/T01-J02 results/T02-B01
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          timeout 60s /usr/bin/time -q -o "$RUNNER_TEMP/archive.time" -f '%e %M' python3 - "$RUNNER_TEMP" <<'PY'
+          import sys,gzip,base64,hashlib,json
+          from pathlib import Path
+          root=Path("results/T02-C01")
+          out=Path(sys.argv[1])/"stored";out.mkdir()
+          for name,size,sha in [("manifest",3389,"cd44ab4c47f5e3071e31e73f775aa9da5a214e1d7ce6c501843a4614770933c6"),("oracle",26056,"7e8901315df0237c88206cfc06588693e18a1d3c2f85d5fec8b4bae1244edf0c")]:
+              z=base64.b64decode((root/(name+".json.gz.b64")).read_text().strip(),validate=True)
+              assert len(z)==size
+              raw=gzip.decompress(z)
+              assert hashlib.sha256(raw).hexdigest()==sha
+              assert len(json.loads(raw))==16
+              (out/(name+".json")).write_bytes(raw)
+              print("STORED_"+name+"_SHA="+sha)
+          PY
+          printf 'ARCHIVE_TIME='; cat "$RUNNER_TEMP/archive.time"
+          awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' "$RUNNER_TEMP/archive.time"
+          timeout 60s /usr/bin/time -q -o "$RUNNER_TEMP/replay.time" -f '%e %M' python3 experiments/T02-C01/reference.py "$RUNNER_TEMP/replay"
+          printf 'REPLAY_TIME='; cat "$RUNNER_TEMP/replay.time"
+          awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' "$RUNNER_TEMP/replay.time"
+          for f in manifest oracle; do cmp "$RUNNER_TEMP/stored/$f.json" "$RUNNER_TEMP/replay/$f.json"; done
+          echo STORED_REFERENCE_EXACT=true

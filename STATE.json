@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-reference-review",
+  "current_task": "T02-C01-reference-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -539,7 +539,8 @@
     "T02-B01-scope-audit",
     "T02-active-diversity-screen",
     "T02-C01-preregistration",
-    "T02-C01-reference-implementation"
+    "T02-C01-reference-implementation",
+    "T02-C01-reference-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -578,17 +579,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-reference-review",
+    "task": "T02-C01-reference-stored-review",
     "plan": "experiments/T02-C01/protocol.md",
-    "deliverable": "Review bounded scalar job, all frozen predictions and exact replay; persist raw manifest/oracle hashes and chunks, verify clean readback before any native implementation.",
-    "acceptance": "16/16 C1, both runs <=60s/256MiB, exact replay and durable archive; preserve negatives if any.",
-    "on_acceptance": "C01 initial contract implementation"
+    "deliverable": "Review clean-checkout exact stored manifest/oracle hashes and unchanged scalar replay; accept C1 only if all pass.",
+    "acceptance": "16 rows, both archive SHA and lengths, exact replay, free <=3min and per process <=60s/256MiB; no native observations.",
+    "on_acceptance": "C01 isolated initial contract implementation"
   },
   "last_change": {
-    "task": "T02-C01-reference-implementation",
-    "parent_commit": "c0ccfc8575a90579ed403fea104fa14010ad0f51",
+    "task": "T02-C01-reference-review",
+    "parent_commit": "e8008ed129780d9f8097bc90f9a5b68661df41f6",
     "log": "LOG.md",
-    "note": "Independent scalar source and guarded free workflow activated; result pending."
+    "note": "Scalar runner success and exact replay; copied archive chunks, stored verification activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -599,9 +600,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-reference-review",
+          "task": "T02-C01-reference-stored-review",
           "status": "running",
-          "base": "c0ccfc8575a90579ed403fea104fa14010ad0f51",
+          "base": "e8008ed129780d9f8097bc90f9a5b68661df41f6",
           "depends": [
             "T02-C01-preregistration"
           ],
@@ -628,7 +629,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "C1 scalar-only prospective free budget; no job activated"
+        "condition": "Clean-checkout stored reference verification; no native execution"
       }
     }
   },
@@ -3600,7 +3601,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "reference_ci_activated",
+    "status": "reference_runner_pass_stored_pending",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3611,6 +3612,20 @@
     "reference_cap_s": 60,
     "reference_job_cap_min": 3,
     "native_aggregate_cap_min": 24,
-    "native_observations": 0
+    "native_observations": 0,
+    "reference_run": 47725330231,
+    "reference_job": 146322181564,
+    "reference_archives": {
+      "manifest": {
+        "sha256": "cd44ab4c47f5e3071e31e73f775aa9da5a214e1d7ce6c501843a4614770933c6",
+        "gzip_bytes": 3389,
+        "chunks": 1
+      },
+      "oracle": {
+        "sha256": "7e8901315df0237c88206cfc06588693e18a1d3c2f85d5fec8b4bae1244edf0c",
+        "gzip_bytes": 26056,
+        "chunks": 3
+      }
+    }
   }
 }

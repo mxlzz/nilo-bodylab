@@ -1,0 +1,163 @@
+{
+  "run": 47725330231,
+  "job": 146322181564,
+  "head": "e8008ed129780d9f8097bc90f9a5b68661df41f6",
+  "verdict": {
+    "C1": true,
+    "final": [
+      {
+        "dt": 0.001,
+        "final_E": 44,
+        "index": 0,
+        "name": "direct-wear",
+        "prefix_E": 56,
+        "terminal": 8
+      },
+      {
+        "dt": 0.001,
+        "final_E": 6,
+        "index": 1,
+        "name": "relay-wear",
+        "prefix_E": 15,
+        "terminal": 8
+      },
+      {
+        "dt": 0.001,
+        "final_E": 44,
+        "index": 2,
+        "name": "direct-no-wear",
+        "prefix_E": 56,
+        "terminal": null
+      },
+      {
+        "dt": 0.001,
+        "final_E": 6,
+        "index": 3,
+        "name": "relay-no-wear",
+        "prefix_E": 15,
+        "terminal": null
+      },
+      {
+        "dt": 0.001,
+        "final_E": 56,
+        "index": 4,
+        "name": "direct-fixed",
+        "prefix_E": 56,
+        "terminal": null
+      },
+      {
+        "dt": 0.001,
+        "final_E": 15,
+        "index": 5,
+        "name": "relay-fixed",
+        "prefix_E": 15,
+        "terminal": null
+      },
+      {
+        "dt": 0.001,
+        "final_E": 56,
+        "index": 6,
+        "name": "direct-ungrown",
+        "prefix_E": 56,
+        "terminal": null
+      },
+      {
+        "dt": 0.001,
+        "final_E": 15,
+        "index": 7,
+        "name": "relay-ungrown",
+        "prefix_E": 15,
+        "terminal": null
+      },
+      {
+        "dt": 0.0005,
+        "final_E": 44,
+        "index": 8,
+        "name": "direct-wear",
+        "prefix_E": 56,
+        "terminal": 8
+      },
+      {
+        "dt": 0.0005,
+        "final_E": 6,
+        "index": 9,
+        "name": "relay-wear",
+        "prefix_E": 15,
+        "terminal": 8
+      },
+      {
+        "dt": 0.0005,
+        "final_E": 44,
+        "index": 10,
+        "name": "direct-no-wear",
+        "prefix_E": 56,
+        "terminal": null
+      },
+      {
+        "dt": 0.0005,
+        "final_E": 6,
+        "index": 11,
+        "name": "relay-no-wear",
+        "prefix_E": 15,
+        "terminal": null
+      },
+      {
+        "dt": 0.0005,
+        "final_E": 56,
+        "index": 12,
+        "name": "direct-fixed",
+        "prefix_E": 56,
+        "terminal": null
+      },
+      {
+        "dt": 0.0005,
+        "final_E": 15,
+        "index": 13,
+        "name": "relay-fixed",
+        "prefix_E": 15,
+        "terminal": null
+      },
+      {
+        "dt": 0.0005,
+        "final_E": 56,
+        "index": 14,
+        "name": "direct-ungrown",
+        "prefix_E": 56,
+        "terminal": null
+      },
+      {
+        "dt": 0.0005,
+        "final_E": 15,
+        "index": 15,
+        "name": "relay-ungrown",
+        "prefix_E": 15,
+        "terminal": null
+      }
+    ],
+    "rows": 16
+  },
+  "timings": {
+    "raw": [
+      5.17,
+      36924
+    ],
+    "replay": [
+      5.26,
+      36464
+    ]
+  },
+  "archives": {
+    "manifest": {
+      "sha256": "cd44ab4c47f5e3071e31e73f775aa9da5a214e1d7ce6c501843a4614770933c6",
+      "gzip_bytes": 3389,
+      "chunks": 1
+    },
+    "oracle": {
+      "sha256": "7e8901315df0237c88206cfc06588693e18a1d3c2f85d5fec8b4bae1244edf0c",
+      "gzip_bytes": 26056,
+      "chunks": 3
+    }
+  },
+  "replay_exact": true,
+  "stored_verified": false
+}

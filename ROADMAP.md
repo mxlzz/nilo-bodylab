@@ -474,3 +474,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 protocol](experiments/T02-C01/protocol.md): 16 matched rows, fixed/ungrown and wear/no-wear controls, exact independent relay/stock/closure predictions, original physical tolerances and bounded free resources. C1 scalar implementation next; no native work before C1. T.02/GT open.
 
 [C01 reference source](experiments/T02-C01/reference.py) and [scalar workflow](.github/workflows/t02-c01-reference.yml): binary path recurrence, A D09 and frozen geometry checks, exact replay activated. Review before native changes.
+
+[C01 scalar review](evidence/T02-C01-reference-review.md): 16/16 and exact replay, frozen predictions confirmed; stored verification activated before C1 acceptance and native contract changes.

@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C01 independent relay-path reference implemented and guarded free scalar CI activated. Frozen 16 rows; no native work. Review C1 and durable evidence before constructor changes; T.02 open.
+Stage VI / GT open. C01 scalar reference runner 16/16, exact replay, cost pass. Both archives copied; clean-checkout stored verification activated. C1 final acceptance pending, no native work. T.02 open, T.03 waits.

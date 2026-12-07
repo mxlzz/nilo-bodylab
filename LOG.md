@@ -1028,3 +1028,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 T02-C01 preregistered: 16 matched direct/relay rows, 32 cuts, 800 checkpoint negatives and 56 dynamic negatives planned per pass, original tolerances, independent frozen B recurrence/A feasibility and finite closure, free staged budget. No scalar or native execution. Parent 1acef0593355083888318b9357a7e919527cee57.
 
 - 2026-12-06 C01 independent reference source and guarded <=3min free scalar workflow activated; 16 frozen cases, exact archive/direct comparisons, A reach and relay carryover predictions. No execution result or native observations yet. Parent c0ccfc8575a90579ed403fea104fa14010ad0f51.
+
+- 2026-12-06 C01 scalar CI47725330231/job146322181564 success; 16/16, raw5.17s/36924KiB replay5.26s/36464KiB, exact replay, four archive chunks copied (3389+26056 gzip bytes), stored SHA/replay verification activated. No native work. Parent e8008ed129780d9f8097bc90f9a5b68661df41f6.
