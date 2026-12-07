@@ -514,3 +514,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [T03-A01 protocol](experiments/T03-A01/protocol.md): catalog identity, profile admission, native regression/restart; C1 implementation next, GT open.
+
+
+[T03-A01 C1 extraction](experiments/T03-A01/extract.py), [independent verifier](experiments/T03-A01/verify_catalog.py) and [workflow](.github/workflows/t03-a01-catalog.yml) activated. Runner review and stored verification before C2.

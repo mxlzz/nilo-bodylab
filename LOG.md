@@ -1068,3 +1068,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 preregistration C1–C4. Previous write request rejected; HEAD unchanged before normal commit. 30 source rows, 28 expected entries, 23 negatives, four dynamic cases, 4080 steps/pass. No execution. Parent 5f2c954a4eb8825f849c6169d35c381e2bc1f21a.
+
+
+- 2026-12-07 T03-A01 C1 implementation: literal catalog extraction, separate provenance, independent row verifier and deterministic replay workflow activated; exact archive transport specified in workflow. No result or native run yet. Parent 0117dcb0bd501cccde8f4cc52fd500cfaf5ab6c4.

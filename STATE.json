@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T03-A01-catalog-implementation",
+  "current_task": "T03-A01-C1-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -558,7 +558,8 @@
     "T02-scope-final-audit",
     "T.02",
     "T03-library-screen",
-    "T03-A01-preregistration"
+    "T03-A01-preregistration",
+    "T03-A01-catalog-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -598,17 +599,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T03-A01-catalog-implementation",
-    "plan": "experiments/T03-A01/protocol.md",
-    "deliverable": "Implement catalog extraction, independent identity/provenance verifier and guarded C1 workflow.",
-    "acceptance": "Exact 30 row provenance, 28 expected entries, deterministic extraction and durable readback.",
-    "on_acceptance": "C1 review before C2 implementation"
+    "task": "T03-A01-C1-runner-review",
+    "deliverable": "Review C1 workflow verdict and transfer exact indexed catalog/provenance, then clean readback before acceptance.",
+    "acceptance": "All 30 source rows/28 identities, exact replay and verifier, resource caps, durable archive.",
+    "on_acceptance": "C1 stored verification then C2 implementation"
   },
   "last_change": {
-    "task": "T03-A01-preregistration",
-    "parent_commit": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
+    "task": "T03-A01-catalog-implementation",
+    "parent_commit": "0117dcb0bd501cccde8f4cc52fd500cfaf5ab6c4",
     "log": "LOG.md",
-    "note": "Preregistered C1–C4; previous rejected write left HEAD unchanged."
+    "note": "C1 stdlib extraction and independent verification implemented; workflow activated, results pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -619,14 +619,15 @@
       "active": [
         {
           "id": "C",
-          "task": "T03-A01-catalog-implementation",
-          "status": "ready",
-          "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
+          "task": "T03-A01-C1-runner-review",
+          "status": "pending_runner",
+          "base": "0117dcb0bd501cccde8f4cc52fd500cfaf5ab6c4",
           "depends": [
-            "T03-A01-preregistration"
+            "T03-A01-catalog-implementation"
           ],
           "writes": [
-            "experiments/T03-A01",
+            "results/T03-A01",
+            "evidence/T03*",
             "canonical records"
           ],
           "cpu_job_cap_min": 3
@@ -644,7 +645,7 @@
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C1 extraction only"
+        "condition": "C1 workflow enabled; actual run status unverified"
       }
     }
   },
@@ -3809,7 +3810,7 @@
     "native_observations": 0
   },
   "t03_a01": {
-    "status": "preregistered",
+    "status": "c1_workflow_activated",
     "protocol": "experiments/T03-A01/protocol.md",
     "base": "5f2c954a4eb8825f849c6169d35c381e2bc1f21a",
     "source_rows": 30,
