@@ -1,0 +1,2 @@
+# Full archive transfer
+Original runner CI47721239356, fine job146309143652. 76 exact indexed base64 chunks copied from logs at dae678d494b1f9abb1424ba80e585830649c4fa5, alongside 42 coarse chunks. GitHub directory readback confirms each encoded stored length, 118/118, and both indexes cover 110 raw members / 250885317 bytes. Content hashes pending clean-checkout verification. No native rerun or new scientific conclusion.

@@ -1017,3 +1017,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 B01 full CI47721239356 both jobs pass, 14 rows/15360 steps/34 cuts/754 checkpoint negatives per pass, exact replay/direct pairs, all refinement ratios ~.5, cost pass. Both indexes/verdicts and 42 coarse chunks copied, 76 fine pending. Parent 6d98c11fc601d2419f5500f1eadc3b33b4a63a13.
+
+
+- 2026-12-06 B01 full archive transfer complete: 76 fine +42 coarse chunks, exact indexed stored lengths, 110 indexed raw members. Clean-checkout offline archive/physics/refinement verifier activated, one free <=5min job; no native rerun. Parent dae678d494b1f9abb1424ba80e585830649c4fa5.

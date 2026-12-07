@@ -463,3 +463,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 full runner review](evidence/T02-B01-full-runner-review.md): 14/14 native, archive transfer pending before stored readback and T.02 audit.
+
+
+[B01 full stored verification](experiments/T02-B01/full-stored-verification.md): all 118 chunks copied and lengths verified; offline SHA/member/physics/refinement readback activated before B01/T.02 audit.
