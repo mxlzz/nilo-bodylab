@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-historical-sizing-dispatch",
+  "current_task": "T02-B01-historical-sizing-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -528,7 +528,8 @@
     "T02-B01-adapter-preflight-review",
     "T02-B01-dynamic-runner-source",
     "T02-B01-dynamic-evaluator-implementation",
-    "T02-B01-historical-sizing-preregistration"
+    "T02-B01-historical-sizing-preregistration",
+    "T02-B01-historical-sizing-dispatch"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -566,17 +567,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-historical-sizing-dispatch",
+    "task": "T02-B01-historical-sizing-review",
     "plan": "experiments/T02-B01/historical-sizing.md",
-    "deliverable": "Guarded historical-only native sizing rows0/1, exact replay, physical/persistence verdict and lossless archive",
-    "acceptance": "Both historical rows pass, exact direct/adapter trace, 6 cuts, all applicable negatives, original limits",
-    "on_acceptance": "Review sizing evidence and dispatch frozen reserved matrix"
+    "deliverable": "Review historical native sizing rows0/1, exact direct/adapter traces, replay/persistence and archive; assess full-matrix cost",
+    "acceptance": "Both cases pass unchanged C3/C4, six cuts, applicable negatives, all time/RSS caps; preserve complete evidence before reserved dispatch",
+    "on_acceptance": "T02-B01 bounded reserved matrix dispatch"
   },
   "last_change": {
-    "task": "T02-B01-dynamic-evaluator-implementation",
-    "parent_commit": "f912f802900d7d35dba20a70afef9f88c2e1020d",
+    "task": "T02-B01-historical-sizing-dispatch",
+    "parent_commit": "aa3e6281aa81b8ef73cd0b911269ae64646ce433",
     "log": "LOG.md",
-    "note": "Independent dynamic evaluator, persistence and refinement sources, historical sizing preregistered; no dispatch"
+    "note": "Historical-only native sizing activated, no reserved dynamic run"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -587,9 +588,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-historical-sizing-dispatch",
-          "status": "ready",
-          "base": "f912f802900d7d35dba20a70afef9f88c2e1020d",
+          "task": "T02-B01-historical-sizing-review",
+          "status": "awaiting_ci",
+          "base": "aa3e6281aa81b8ef73cd0b911269ae64646ce433",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -602,7 +603,7 @@
             "results/T02-B01",
             ".github/workflows/t02-b01*"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 12
         }
       ],
       "join": {
@@ -614,10 +615,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
-        "active_jobs": 0,
-        "condition": "Sizing workflow dispatch next"
+        "aggregate_job_cap_min": 12,
+        "simultaneous_jobs_max": 1,
+        "active_jobs": 1,
+        "condition": "Only historical rows0/1, no reserved morphology dynamics"
       }
     }
   },
@@ -3186,7 +3187,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "dynamic_evaluator_source_sizing_ready",
+    "status": "historical_sizing_ci_pending",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",

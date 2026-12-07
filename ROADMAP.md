@@ -451,3 +451,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 dynamic evaluator](evidence/T02-B01-dynamic-evaluator-source.md) and [historical sizing](experiments/T02-B01/historical-sizing.md): source/preregistration complete; historical direct/adapter test next.
+
+
+[B01 historical sizing workflow](.github/workflows/t02-b01-historical-sizing.yml): active; review evidence and cost before reserved dynamics.

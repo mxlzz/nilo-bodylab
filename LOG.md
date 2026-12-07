@@ -1005,3 +1005,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 B01 dynamic evaluator source adapted from K01 with actual line geometry and E3 integer ledger, persistence/refinement checks and historical-only sizing preregistration. No dispatch. Parent f912f802900d7d35dba20a70afef9f88c2e1020d.
+
+
+- 2026-12-06 B01 historical sizing workflow activated, frozen sources and rows0/1 only, <=12min free runner, unchanged physics and persistence thresholds. Parent aa3e6281aa81b8ef73cd0b911269ae64646ce433.
