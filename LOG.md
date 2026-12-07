@@ -1008,3 +1008,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 B01 historical sizing workflow activated, frozen sources and rows0/1 only, <=12min free runner, unchanged physics and persistence thresholds. Parent aa3e6281aa81b8ef73cd0b911269ae64646ce433.
+
+
+- 2026-12-06 B01 historical CI47720256184/job146306024668 C3/C4 historical-only pass; direct/adapter exact, 1600 steps, 6 cuts, 134 corruption negatives, raw22.63s. All 14 archive chunks copied; clean readback activated. Parent 9166538071d05107ab4b9a4972614f6f2f81d4aa.

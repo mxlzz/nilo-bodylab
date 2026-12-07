@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. B01 C1/C2 accepted. Historical-only dynamic sizing rows0/1 activated; exact direct/adapter, per-step physical and persistence checks and indexed raw archive pending. Reserved dynamics not dispatched.
+Stage VI / GT open. B01 C1/C2 accepted. Historical rows0/1 dynamic runner passes (1600 steps, 6 exact cuts, 134 corruption negatives), archive stored; clean readback pending. Reserved dynamics not dispatched.

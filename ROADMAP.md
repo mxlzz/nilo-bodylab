@@ -454,3 +454,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 historical sizing workflow](.github/workflows/t02-b01-historical-sizing.yml): active; review evidence and cost before reserved dynamics.
+
+
+[B01 historical sizing review](evidence/T02-B01-historical-sizing-review.md): historical runner passes; stored verification pending. Original two dt batch caps retained.

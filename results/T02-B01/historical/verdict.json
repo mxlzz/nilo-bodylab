@@ -1,0 +1,230 @@
+{
+  "run": 47720256184,
+  "job": 146306024668,
+  "head": "9166538071d05107ab4b9a4972614f6f2f81d4aa",
+  "physics": {
+    "C3": true,
+    "dt": 0.001,
+    "rows": [
+      {
+        "C3": true,
+        "continuation": "local-wear",
+        "coverage": [
+          [
+            "post-growth",
+            "absent"
+          ],
+          [
+            "post-growth",
+            "overrange"
+          ],
+          [
+            "pre-growth",
+            "in-range"
+          ]
+        ],
+        "development": "grown-plus",
+        "dt": 0.001,
+        "final_B_E": 44,
+        "index": 0,
+        "max_prefix_residual": 0.0015837616558638246,
+        "name": "direct",
+        "nonobservation_sha": "2e22f16489f51896fb1eb5d05d4c0f0502893bd38ab4a4ceaec07b09f5af0cc0",
+        "reach": {
+          "bad": 0,
+          "basal": false,
+          "edges": 0,
+          "renewal": false,
+          "states": 1,
+          "violations": 0
+        },
+        "steps": 800,
+        "terminal_round": 8
+      },
+      {
+        "C3": true,
+        "continuation": "local-wear",
+        "coverage": [
+          [
+            "post-growth",
+            "absent"
+          ],
+          [
+            "post-growth",
+            "overrange"
+          ],
+          [
+            "pre-growth",
+            "in-range"
+          ]
+        ],
+        "development": "grown-plus",
+        "dt": 0.001,
+        "final_B_E": 44,
+        "index": 1,
+        "max_prefix_residual": 0.0015837616558638246,
+        "name": "adapter",
+        "nonobservation_sha": "2e22f16489f51896fb1eb5d05d4c0f0502893bd38ab4a4ceaec07b09f5af0cc0",
+        "reach": {
+          "bad": 0,
+          "basal": false,
+          "edges": 0,
+          "renewal": false,
+          "states": 1,
+          "violations": 0
+        },
+        "steps": 800,
+        "terminal_round": 8
+      }
+    ]
+  },
+  "persistence": {
+    "C4": true,
+    "cuts": 6,
+    "dt": 0.001,
+    "negative_count": 134,
+    "replay_exact": true,
+    "rows": [
+      {
+        "C4": true,
+        "cuts": 3,
+        "files": {
+          "cut-490.json": "f904825425686b27261043fc53ae50ee420b1ed66aae52344ae44214f87b79c7",
+          "cut-680.json": "4a1b73800b59f3393825d2860d8bc12d79795690daf14179d2eb9dba3d41abc1",
+          "cut-760.json": "f9d477d2dd45ef223389f6bb15b12f44b29f7f84d03f9051c3c9552c9bb2bbaa",
+          "initial.json": "ef49507c8d01fba97a8e142c7a68b27447c512e309b2df209917331cc3ffd77a",
+          "restore-490.json": "00b8000b98182054fc6a5982bcbead118db2590b2bbb40512f8fef5d20ac3a9a",
+          "restore-680.json": "da8385fde48e2d475cea824d40773e71baddd6a57b3a466c5b57b20d2657a6b4",
+          "restore-760.json": "ca594179e748afd486d065e71562eeffda093f1b2361b5f12f66f1c5a2f1cd43",
+          "run.json": "6af492e405bc59fe3c6dbe1aace906106577c93283ae4c8706c494260784ca49",
+          "trace.jsonl": "c34eb46fb937eb58f157c96a71810ea1ea6065b01f3f5637fe57f7c347362593"
+        },
+        "index": 0,
+        "negative_count": 67,
+        "replay_exact": true
+      },
+      {
+        "C4": true,
+        "cuts": 3,
+        "files": {
+          "cut-490.json": "f904825425686b27261043fc53ae50ee420b1ed66aae52344ae44214f87b79c7",
+          "cut-680.json": "4a1b73800b59f3393825d2860d8bc12d79795690daf14179d2eb9dba3d41abc1",
+          "cut-760.json": "f9d477d2dd45ef223389f6bb15b12f44b29f7f84d03f9051c3c9552c9bb2bbaa",
+          "initial.json": "ef49507c8d01fba97a8e142c7a68b27447c512e309b2df209917331cc3ffd77a",
+          "restore-490.json": "00b8000b98182054fc6a5982bcbead118db2590b2bbb40512f8fef5d20ac3a9a",
+          "restore-680.json": "da8385fde48e2d475cea824d40773e71baddd6a57b3a466c5b57b20d2657a6b4",
+          "restore-760.json": "ca594179e748afd486d065e71562eeffda093f1b2361b5f12f66f1c5a2f1cd43",
+          "run.json": "7c38b2dbc3ecba8d972326e8aca452ebf8095f8c49bb81806d79a086079b5c65",
+          "trace.jsonl": "c34eb46fb937eb58f157c96a71810ea1ea6065b01f3f5637fe57f7c347362593"
+        },
+        "index": 1,
+        "negative_count": 67,
+        "replay_exact": true
+      }
+    ]
+  },
+  "index": {
+    "chunk_bytes": 60000,
+    "chunks": 14,
+    "files": {
+      "row-00/cut-490.json": {
+        "bytes": 342040,
+        "sha256": "f904825425686b27261043fc53ae50ee420b1ed66aae52344ae44214f87b79c7"
+      },
+      "row-00/cut-680.json": {
+        "bytes": 455819,
+        "sha256": "4a1b73800b59f3393825d2860d8bc12d79795690daf14179d2eb9dba3d41abc1"
+      },
+      "row-00/cut-760.json": {
+        "bytes": 490137,
+        "sha256": "f9d477d2dd45ef223389f6bb15b12f44b29f7f84d03f9051c3c9552c9bb2bbaa"
+      },
+      "row-00/initial.json": {
+        "bytes": 4771,
+        "sha256": "ef49507c8d01fba97a8e142c7a68b27447c512e309b2df209917331cc3ffd77a"
+      },
+      "row-00/restore-490.json": {
+        "bytes": 1484,
+        "sha256": "00b8000b98182054fc6a5982bcbead118db2590b2bbb40512f8fef5d20ac3a9a"
+      },
+      "row-00/restore-680.json": {
+        "bytes": 1593,
+        "sha256": "da8385fde48e2d475cea824d40773e71baddd6a57b3a466c5b57b20d2657a6b4"
+      },
+      "row-00/restore-760.json": {
+        "bytes": 1592,
+        "sha256": "ca594179e748afd486d065e71562eeffda093f1b2361b5f12f66f1c5a2f1cd43"
+      },
+      "row-00/run.json": {
+        "bytes": 294,
+        "sha256": "6af492e405bc59fe3c6dbe1aace906106577c93283ae4c8706c494260784ca49"
+      },
+      "row-00/trace.jsonl": {
+        "bytes": 11925896,
+        "sha256": "c34eb46fb937eb58f157c96a71810ea1ea6065b01f3f5637fe57f7c347362593"
+      },
+      "row-01/cut-490.json": {
+        "bytes": 342040,
+        "sha256": "f904825425686b27261043fc53ae50ee420b1ed66aae52344ae44214f87b79c7"
+      },
+      "row-01/cut-680.json": {
+        "bytes": 455819,
+        "sha256": "4a1b73800b59f3393825d2860d8bc12d79795690daf14179d2eb9dba3d41abc1"
+      },
+      "row-01/cut-760.json": {
+        "bytes": 490137,
+        "sha256": "f9d477d2dd45ef223389f6bb15b12f44b29f7f84d03f9051c3c9552c9bb2bbaa"
+      },
+      "row-01/initial.json": {
+        "bytes": 4771,
+        "sha256": "ef49507c8d01fba97a8e142c7a68b27447c512e309b2df209917331cc3ffd77a"
+      },
+      "row-01/restore-490.json": {
+        "bytes": 1484,
+        "sha256": "00b8000b98182054fc6a5982bcbead118db2590b2bbb40512f8fef5d20ac3a9a"
+      },
+      "row-01/restore-680.json": {
+        "bytes": 1593,
+        "sha256": "da8385fde48e2d475cea824d40773e71baddd6a57b3a466c5b57b20d2657a6b4"
+      },
+      "row-01/restore-760.json": {
+        "bytes": 1592,
+        "sha256": "ca594179e748afd486d065e71562eeffda093f1b2361b5f12f66f1c5a2f1cd43"
+      },
+      "row-01/run.json": {
+        "bytes": 294,
+        "sha256": "7c38b2dbc3ecba8d972326e8aca452ebf8095f8c49bb81806d79a086079b5c65"
+      },
+      "row-01/trace.jsonl": {
+        "bytes": 11925896,
+        "sha256": "c34eb46fb937eb58f157c96a71810ea1ea6065b01f3f5637fe57f7c347362593"
+      }
+    },
+    "gzip_bytes": 788110,
+    "gzip_sha256": "bda1e18dd94a86e685976179ea603fda34acca024c401ee7eb4e9e74500f7d8e",
+    "raw_bytes": 26447252
+  },
+  "times": {
+    "raw": {
+      "seconds": 22.63,
+      "peak_kib": 72644
+    },
+    "replay": {
+      "seconds": 22.47,
+      "peak_kib": 72788
+    },
+    "PHYSICS": {
+      "seconds": 1.92,
+      "peak_kib": 23536
+    },
+    "PERSISTENCE": {
+      "seconds": 0.62,
+      "peak_kib": 23112
+    },
+    "PACK": {
+      "seconds": 0.31,
+      "peak_kib": 19944
+    }
+  },
+  "stored_verification_pending": true
+}

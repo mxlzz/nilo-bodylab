@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-historical-sizing-review",
+  "current_task": "T02-B01-historical-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -529,7 +529,8 @@
     "T02-B01-dynamic-runner-source",
     "T02-B01-dynamic-evaluator-implementation",
     "T02-B01-historical-sizing-preregistration",
-    "T02-B01-historical-sizing-dispatch"
+    "T02-B01-historical-sizing-dispatch",
+    "T02-B01-historical-sizing-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -567,17 +568,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-historical-sizing-review",
+    "task": "T02-B01-historical-stored-review",
     "plan": "experiments/T02-B01/historical-sizing.md",
-    "deliverable": "Review historical native sizing rows0/1, exact direct/adapter traces, replay/persistence and archive; assess full-matrix cost",
-    "acceptance": "Both cases pass unchanged C3/C4, six cuts, applicable negatives, all time/RSS caps; preserve complete evidence before reserved dispatch",
-    "on_acceptance": "T02-B01 bounded reserved matrix dispatch"
+    "deliverable": "Verify stored historical archive and exact unchanged offline physics verdict; review before full matrix dispatch",
+    "acceptance": "18 files, exact archive SHA, persistence index and physics verdict, within 5min free runner",
+    "on_acceptance": "T02-B01 full matrix dispatch, two dt batches"
   },
   "last_change": {
-    "task": "T02-B01-historical-sizing-dispatch",
-    "parent_commit": "aa3e6281aa81b8ef73cd0b911269ae64646ce433",
+    "task": "T02-B01-historical-sizing-runner-review",
+    "parent_commit": "9166538071d05107ab4b9a4972614f6f2f81d4aa",
     "log": "LOG.md",
-    "note": "Historical-only native sizing activated, no reserved dynamic run"
+    "note": "Historical rows pass, archive stored, clean readback activated; no reserved dynamics"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -588,9 +589,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-historical-sizing-review",
+          "task": "T02-B01-historical-stored-review",
           "status": "awaiting_ci",
-          "base": "aa3e6281aa81b8ef73cd0b911269ae64646ce433",
+          "base": "9166538071d05107ab4b9a4972614f6f2f81d4aa",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -603,7 +604,7 @@
             "results/T02-B01",
             ".github/workflows/t02-b01*"
           ],
-          "cpu_job_cap_min": 12
+          "cpu_job_cap_min": 5
         }
       ],
       "join": {
@@ -615,10 +616,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 12,
+        "aggregate_job_cap_min": 5,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Only historical rows0/1, no reserved morphology dynamics"
+        "condition": "Historical archive clean readback only"
       }
     }
   },
@@ -3187,7 +3188,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "historical_sizing_ci_pending",
+    "status": "historical_sizing_pass_stored_verification_pending",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
@@ -3319,6 +3320,40 @@
       },
       "evidence": "evidence/T02-B01-preflight-review.md",
       "result": "results/T02-B01/preflight-verdict.json"
+    },
+    "historical": {
+      "run": 47720256184,
+      "job": 146306024668,
+      "head": "9166538071d05107ab4b9a4972614f6f2f81d4aa",
+      "rows": 2,
+      "steps": 1600,
+      "cuts": 6,
+      "negative_count": 134,
+      "times": {
+        "raw": {
+          "seconds": 22.63,
+          "peak_kib": 72644
+        },
+        "replay": {
+          "seconds": 22.47,
+          "peak_kib": 72788
+        },
+        "PHYSICS": {
+          "seconds": 1.92,
+          "peak_kib": 23536
+        },
+        "PERSISTENCE": {
+          "seconds": 0.62,
+          "peak_kib": 23112
+        },
+        "PACK": {
+          "seconds": 0.31,
+          "peak_kib": 19944
+        }
+      },
+      "archive": "results/T02-B01/historical",
+      "sha": "bda1e18dd94a86e685976179ea603fda34acca024c401ee7eb4e9e74500f7d8e",
+      "stored_verification_pending": true
     }
   }
 }
