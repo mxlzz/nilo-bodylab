@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-B01-historical-stored-review",
+  "current_task": "T02-B01-full-matrix-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -530,7 +530,9 @@
     "T02-B01-dynamic-evaluator-implementation",
     "T02-B01-historical-sizing-preregistration",
     "T02-B01-historical-sizing-dispatch",
-    "T02-B01-historical-sizing-runner-review"
+    "T02-B01-historical-sizing-runner-review",
+    "T02-B01-historical-stored-review",
+    "T02-B01-full-matrix-dispatch"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -568,17 +570,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-B01-historical-stored-review",
-    "plan": "experiments/T02-B01/historical-sizing.md",
-    "deliverable": "Verify stored historical archive and exact unchanged offline physics verdict; review before full matrix dispatch",
-    "acceptance": "18 files, exact archive SHA, persistence index and physics verdict, within 5min free runner",
-    "on_acceptance": "T02-B01 full matrix dispatch, two dt batches"
+    "task": "T02-B01-full-matrix-review",
+    "plan": "experiments/T02-B01/protocol.md",
+    "deliverable": "Review both frozen dt batches, physical and persistence verdicts, costs and complete raw archive indexes; preserve failures and evidence",
+    "acceptance": "14 rows, 15360 steps per pass, 34 cuts, exact replay/direct pair, unchanged per-step criteria, all original caps; cross-dt refinement and stored readback required subsequently",
+    "on_acceptance": "T02-B01 full evidence persistence and stored verification"
   },
   "last_change": {
-    "task": "T02-B01-historical-sizing-runner-review",
-    "parent_commit": "9166538071d05107ab4b9a4972614f6f2f81d4aa",
+    "task": "T02-B01-full-matrix-dispatch",
+    "parent_commit": "7175834caaaaf96099a25dfc90d295f8b5a4e520",
     "log": "LOG.md",
-    "note": "Historical rows pass, archive stored, clean readback activated; no reserved dynamics"
+    "note": "Historical stored verification accepted; full matrix activated with original caps"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -589,9 +591,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-B01-historical-stored-review",
+          "task": "T02-B01-full-matrix-review",
           "status": "awaiting_ci",
-          "base": "9166538071d05107ab4b9a4972614f6f2f81d4aa",
+          "base": "7175834caaaaf96099a25dfc90d295f8b5a4e520",
           "depends": [
             "T02-A01-review",
             "T02-gap-analysis",
@@ -604,7 +606,7 @@
             "results/T02-B01",
             ".github/workflows/t02-b01*"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 12
         }
       ],
       "join": {
@@ -616,10 +618,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 5,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Historical archive clean readback only"
+        "aggregate_job_cap_min": 24,
+        "simultaneous_jobs_max": 2,
+        "active_jobs": 2,
+        "condition": "B01 frozen full matrix, independent one-thread dt batches"
       }
     }
   },
@@ -3188,7 +3190,7 @@
     "gt_open": true
   },
   "t02_b01": {
-    "status": "historical_sizing_pass_stored_verification_pending",
+    "status": "full_matrix_ci_pending",
     "protocol": "experiments/T02-B01/protocol.md",
     "screen": "evidence/T02-full-contract-screen.md",
     "base": "73e674a2c94c8a142cb27ce6c8803f2acd84ab21",
@@ -3353,7 +3355,50 @@
       },
       "archive": "results/T02-B01/historical",
       "sha": "bda1e18dd94a86e685976179ea603fda34acca024c401ee7eb4e9e74500f7d8e",
-      "stored_verification_pending": true
+      "stored_verification_pending": false,
+      "stored_run": 47720953541,
+      "stored_job": 146308248695,
+      "stored_archive_seconds": 0.09,
+      "stored_physics_seconds": 1.22
+    },
+    "full_matrix": {
+      "status": "dispatched",
+      "workflow": ".github/workflows/t02-b01-full.yml",
+      "rows": 14,
+      "steps_per_pass": 15360,
+      "cuts": 34,
+      "batches": [
+        {
+          "name": "coarse",
+          "dt": 0.001,
+          "rows": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "steps": 5120
+        },
+        {
+          "name": "fine",
+          "dt": 0.0005,
+          "rows": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "steps": 10240
+        }
+      ],
+      "job_cap_min": 12,
+      "aggregate_job_cap_min": 24
     }
   }
 }

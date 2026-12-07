@@ -1,0 +1,64 @@
+name: T02-B01 full native dynamic transfer
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t02-b01-full.yml']
+permissions: {}
+jobs:
+  transfer:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - batch: coarse
+            dt: '0.001'
+          - batch: fine
+            dt: '0.0005'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen sources, seven rows per dt
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "7175834caaaaf96099a25dfc90d295f8b5a4e520:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet 7175834caaaaf96099a25dfc90d295f8b5a4e520 "$GITHUB_SHA" -- experiments results/T02-B01 results/T01-K01-R01 results/T01-J03 results/T01-J02
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          python - <<'PY'
+          import importlib.metadata as m
+          assert m.version("mujoco-core")=="4.0.1" and m.version("numpy")=="2.3.5"
+          for k in ("mujoco-core","numpy"):
+              d=m.distribution(k);print(k,d.version,d.metadata.get("License-Expression"),(d.metadata.get("License") or "").splitlines()[:1])
+          PY
+          python -m compileall -q experiments/T02-B01 experiments/T01-K01-native
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          P=experiments/T02-B01
+          K=experiments/T01-K01-native
+          DT='${{ matrix.dt }}'
+          BATCH='${{ matrix.batch }}'
+          echo "B01_BATCH=$BATCH DT=$DT"
+          timed RAW 300 python "$P/run_dynamic.py" batch "$RUNNER_TEMP/raw" "$DT"
+          timed REPLAY 300 python "$P/run_dynamic.py" batch "$RUNNER_TEMP/replay" "$DT"
+          timed PHYSICS 60 python "$P/evaluate_dynamic.py" "$RUNNER_TEMP/raw" "$DT"
+          timed PERSISTENCE 60 python "$P/evaluate_restart.py" "$RUNNER_TEMP/raw" "$RUNNER_TEMP/replay" "$DT"
+          timed PACK 60 python "$K/pack_evidence.py" "$RUNNER_TEMP/raw" "$RUNNER_TEMP/$BATCH.tar.gz"
+          echo B01_FULL_BATCH_PASS=true

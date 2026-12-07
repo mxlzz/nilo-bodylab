@@ -457,3 +457,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [B01 historical sizing review](evidence/T02-B01-historical-sizing-review.md): historical runner passes; stored verification pending. Original two dt batch caps retained.
+
+
+[B01 historical stored review](evidence/T02-B01-historical-stored-review.md): accepted. [Full matrix](.github/workflows/t02-b01-full.yml) activated; both dt results, evidence and refinement pending.

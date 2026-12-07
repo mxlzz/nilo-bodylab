@@ -1011,3 +1011,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-06 B01 historical CI47720256184/job146306024668 C3/C4 historical-only pass; direct/adapter exact, 1600 steps, 6 cuts, 134 corruption negatives, raw22.63s. All 14 archive chunks copied; clean readback activated. Parent 9166538071d05107ab4b9a4972614f6f2f81d4aa.
+
+
+- 2026-12-06 B01 historical stored CI47720953541/job146308248695 archive/18 members/physics exact; full 14-row matrix activated on two independent dt runners with unchanged 24min aggregate cap. Parent 7175834caaaaf96099a25dfc90d295f8b5a4e520.
