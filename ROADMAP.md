@@ -478,3 +478,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 scalar review](evidence/T02-C01-reference-review.md): 16/16 and exact replay, frozen predictions confirmed; stored verification activated before C1 acceptance and native contract changes.
 
 [C01 stored reference review and isolated contract source](evidence/T02-C01-reference-stored-review.md): C1 accepted, B direct/relay admission implemented; C2 initial mapping/preflight next. No native result.
+
+[C01 C2 preflight](experiments/T02-C01/preflight-protocol.md): frozen initial readback, direct historical pairs, 29 invalids and exact replay activated; no dynamic steps. Review pending.

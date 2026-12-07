@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C01 C1 accepted after clean stored verification. Isolated constructor/bindings source implemented, unchanged mechanics/reaction/transaction/checkpoint sources copied. C2 zero-step preflight implementation next; no active jobs or native observations. T.02 open.
+Stage VI / GT open. C1 accepted, C01 C2 zero-step preflight activated: 16 native initial mappings, 8 historical direct pairs, 29 invalid controls and exact replay. Review before dynamic work; no observed C2 result yet. T.02 open.

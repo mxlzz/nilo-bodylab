@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-preflight-implementation",
+  "current_task": "T02-C01-preflight-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -542,7 +542,8 @@
     "T02-C01-reference-implementation",
     "T02-C01-reference-review",
     "T02-C01-reference-stored-review",
-    "T02-C01-contract-source"
+    "T02-C01-contract-source",
+    "T02-C01-preflight-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -581,17 +582,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-preflight-implementation",
-    "plan": "experiments/T02-C01/protocol.md",
-    "deliverable": "Implement C2 guarded initial mapping/native readback and 29 invalid controls, exact replay, source equivalence/diff checks; activate free <=3min zero-step preflight.",
-    "acceptance": "16 exact description mappings/initial native readbacks, 29 independently rejected mutations before compile, input immutable, exact replay and budget; no dynamic steps.",
-    "on_acceptance": "C2 review then dynamic harness"
+    "task": "T02-C01-preflight-review",
+    "plan": "experiments/T02-C01/preflight-protocol.md",
+    "deliverable": "Review C2 CI 16 exact mappings/readbacks, 8 same-host historical direct comparisons, 29 invalids, exact replay and resource caps; persist full verdict before dynamic harness.",
+    "acceptance": "C2 pass all, zero native steps and exact replay; no source changes outside isolated successor; preserve failures.",
+    "on_acceptance": "C01 dynamic runner and independent evaluator implementation"
   },
   "last_change": {
-    "task": "T02-C01-contract-source",
-    "parent_commit": "8bd7202a76fa840cbd15d55ac65d55c0b410d61d",
+    "task": "T02-C01-preflight-implementation",
+    "parent_commit": "fa73b383fd91d7d38eb9588ce161525b36fa08c2",
     "log": "LOG.md",
-    "note": "C1 stored exact accepted; isolated C01 source written, native preflight pending"
+    "note": "C2 zero-step preflight source and guarded free workflow activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -602,9 +603,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-preflight-implementation",
-          "status": "ready",
-          "base": "8bd7202a76fa840cbd15d55ac65d55c0b410d61d",
+          "task": "T02-C01-preflight-review",
+          "status": "running",
+          "base": "fa73b383fd91d7d38eb9588ce161525b36fa08c2",
           "depends": [
             "T02-C01-preregistration"
           ],
@@ -630,8 +631,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "C2 preflight prospective; no job activated"
+        "active_jobs": 1,
+        "condition": "C2 zero-step initial preflight; no dynamics"
       }
     }
   },
@@ -3603,7 +3604,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "C1_accepted_contract_source",
+    "status": "C2_preflight_activated",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
