@@ -476,3 +476,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [C01 reference source](experiments/T02-C01/reference.py) and [scalar workflow](.github/workflows/t02-c01-reference.yml): binary path recurrence, A D09 and frozen geometry checks, exact replay activated. Review before native changes.
 
 [C01 scalar review](evidence/T02-C01-reference-review.md): 16/16 and exact replay, frozen predictions confirmed; stored verification activated before C1 acceptance and native contract changes.
+
+[C01 stored reference review and isolated contract source](evidence/T02-C01-reference-stored-review.md): C1 accepted, B direct/relay admission implemented; C2 initial mapping/preflight next. No native result.

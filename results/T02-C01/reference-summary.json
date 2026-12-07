@@ -159,5 +159,17 @@
     }
   },
   "replay_exact": true,
-  "stored_verified": false
+  "stored_verified": true,
+  "stored_run": 47725601093,
+  "stored_job": 146323036166,
+  "stored_timing": {
+    "archive": [
+      0.02,
+      19596
+    ],
+    "replay": [
+      4.27,
+      37200
+    ]
+  }
 }

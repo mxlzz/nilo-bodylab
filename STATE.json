@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-reference-stored-review",
+  "current_task": "T02-C01-preflight-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -540,7 +540,9 @@
     "T02-active-diversity-screen",
     "T02-C01-preregistration",
     "T02-C01-reference-implementation",
-    "T02-C01-reference-review"
+    "T02-C01-reference-review",
+    "T02-C01-reference-stored-review",
+    "T02-C01-contract-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -579,17 +581,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-reference-stored-review",
+    "task": "T02-C01-preflight-implementation",
     "plan": "experiments/T02-C01/protocol.md",
-    "deliverable": "Review clean-checkout exact stored manifest/oracle hashes and unchanged scalar replay; accept C1 only if all pass.",
-    "acceptance": "16 rows, both archive SHA and lengths, exact replay, free <=3min and per process <=60s/256MiB; no native observations.",
-    "on_acceptance": "C01 isolated initial contract implementation"
+    "deliverable": "Implement C2 guarded initial mapping/native readback and 29 invalid controls, exact replay, source equivalence/diff checks; activate free <=3min zero-step preflight.",
+    "acceptance": "16 exact description mappings/initial native readbacks, 29 independently rejected mutations before compile, input immutable, exact replay and budget; no dynamic steps.",
+    "on_acceptance": "C2 review then dynamic harness"
   },
   "last_change": {
-    "task": "T02-C01-reference-review",
-    "parent_commit": "e8008ed129780d9f8097bc90f9a5b68661df41f6",
+    "task": "T02-C01-contract-source",
+    "parent_commit": "8bd7202a76fa840cbd15d55ac65d55c0b410d61d",
     "log": "LOG.md",
-    "note": "Scalar runner success and exact replay; copied archive chunks, stored verification activated."
+    "note": "C1 stored exact accepted; isolated C01 source written, native preflight pending"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -600,9 +602,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-reference-stored-review",
-          "status": "running",
-          "base": "e8008ed129780d9f8097bc90f9a5b68661df41f6",
+          "task": "T02-C01-preflight-implementation",
+          "status": "ready",
+          "base": "8bd7202a76fa840cbd15d55ac65d55c0b410d61d",
           "depends": [
             "T02-C01-preregistration"
           ],
@@ -628,8 +630,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Clean-checkout stored reference verification; no native execution"
+        "active_jobs": 0,
+        "condition": "C2 preflight prospective; no job activated"
       }
     }
   },
@@ -3601,7 +3603,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "reference_runner_pass_stored_pending",
+    "status": "C1_accepted_contract_source",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,
@@ -3626,6 +3628,8 @@
         "gzip_bytes": 26056,
         "chunks": 3
       }
-    }
+    },
+    "stored_run": 47725601093,
+    "stored_job": 146323036166
   }
 }
