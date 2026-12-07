@@ -532,3 +532,6 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 
 
 [C2 runner review](evidence/T03-A01-C2-runner-review.md): native zero-step validation passed, all 23 controls, exact baseline/replay and 30 archived comparisons; four archives transferred, clean readback activated.
+
+
+[C2 stored acceptance](evidence/T03-A01-C2-stored-review.md): four archives exact, full original verdict reproduced offline. C2 accepted, C3 implementation ready; T04 waits.

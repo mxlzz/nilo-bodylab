@@ -1086,3 +1086,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T03-A01 C2 CI47898312182/job146906754946 success; 84 initializations, 28 entries/30 source rows, 23 negatives, exact baseline/replay, archived comparison pass, max6.17s/61244KiB. Four archives/29 chunks transferred, clean readback activated. Zero native steps. Parent d01068762b847570cbe1516d363c0e9da0017d9e.
+
+
+- 2026-12-07 T03-A01 C2 stored CI47899018901/job146909231991 success; four exact archives, original full verdict byte-identical, 23 rejection reasons and 30 historical comparisons retained. Offline comparison .58s/33024KiB. C2 accepted, C3 next. Parent 65d13d3f6bae219c7c5ebf36fb25bb8a43337b8a.
