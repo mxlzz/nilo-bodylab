@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-preregistration",
+  "current_task": "T02-C01-reference-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -537,7 +537,8 @@
     "T02-B01-full-evidence-transfer",
     "T02-B01-full-stored-review",
     "T02-B01-scope-audit",
-    "T02-active-diversity-screen"
+    "T02-active-diversity-screen",
+    "T02-C01-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -576,16 +577,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-preregistration",
-    "deliverable": "Freeze matched-geometry direct vs relay-path functional B, independent scalar reference, exact case matrix and rejection/persistence/refinement criteria; preserve unchanged A and B01/K01 sources.",
-    "acceptance": "Falsifiable hypothesis, matched inventory and geometry, exact independent recurrence and finite closure plan, feasibility/negative controls, predeclared scientific tolerances and bounded free budget; no native implementation or execution.",
-    "on_acceptance": "Independent scalar feasibility implementation and verification before isolated contract changes"
+    "task": "T02-C01-reference-implementation",
+    "plan": "experiments/T02-C01/protocol.md",
+    "deliverable": "Implement independent integer relay-path recurrence and frozen geometry/closure references, exact manifest/oracle/replay harness with source guards; activate bounded free scalar-only verification.",
+    "acceptance": "No native imports, exact archived direct control and frozen predictions, A closure/stock feasibility, all 16 rows, replay and cost; review result before constructor changes.",
+    "on_acceptance": "C1 run review and durable reference verification"
   },
   "last_change": {
-    "task": "T02-active-diversity-screen",
-    "parent_commit": "a0686e8b664a096d220a6262241c5ef443d8b062",
+    "task": "T02-C01-preregistration",
+    "parent_commit": "1acef0593355083888318b9357a7e919527cee57",
     "log": "LOG.md",
-    "note": "Select existing V01a relay interpreter transfer with matched line geometry; mobile core variation deferred, no new execution."
+    "note": "Freeze 16 matched rows and exact relay predictions/controls before reference implementation; no execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -596,18 +598,20 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-preregistration",
+          "task": "T02-C01-reference-implementation",
           "status": "ready",
-          "base": "a0686e8b664a096d220a6262241c5ef443d8b062",
+          "base": "1acef0593355083888318b9357a7e919527cee57",
           "depends": [
-            "T02-active-diversity-screen"
+            "T02-C01-preregistration"
           ],
           "writes": [
             "experiments/T02-C01",
+            "results/T02-C01",
             "evidence/T02*",
+            ".github/workflows/t02-c01*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 3
         }
       ],
       "join": {
@@ -620,10 +624,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
-        "simultaneous_jobs_max": 0,
+        "aggregate_job_cap_min": 3,
+        "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "Preregistration only; no execution"
+        "condition": "C1 scalar-only prospective free budget; no job activated"
       }
     }
   },
@@ -3587,11 +3591,25 @@
     }
   },
   "t02_active_diversity": {
-    "status": "screen_complete",
+    "status": "C01_preregistered",
     "evidence": "evidence/T02-active-diversity-screen.md",
     "base": "a0686e8b664a096d220a6262241c5ef443d8b062",
     "selected": "matched_geometry_stationary_physiological_relay_path",
     "mobile_core_diversity": "unvalidated_deferred",
+    "native_observations": 0
+  },
+  "t02_c01": {
+    "status": "preregistered",
+    "protocol": "experiments/T02-C01/protocol.md",
+    "base": "1acef0593355083888318b9357a7e919527cee57",
+    "rows": 16,
+    "full": 8,
+    "prefix": 8,
+    "cuts": 32,
+    "steps_per_pass": 16320,
+    "reference_cap_s": 60,
+    "reference_job_cap_min": 3,
+    "native_aggregate_cap_min": 24,
     "native_observations": 0
   }
 }

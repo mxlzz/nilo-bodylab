@@ -1024,3 +1024,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 B01 stored CI47723013033/job146314776871 success: 110 exact members, 2 original physical verdicts, 7 refinement pairs, original C4 coverage; max8.05s/31356KiB. B01 C1–C5 accepted restrictedly. T.02 scope audit identifies fixed active-core profile; active-diversity screen next, no native jobs. Parent 14f2465b5ea82fe72c3039d286ce13159ee968e9.
 
 - 2026-12-06 T02 active-diversity static screen: V01a relay/link interpreter already called by K01; select matched B01 line geometry with BP→BC(relay)→N1(converter), same material and unchanged mobile A. Explicit core/latch constraints remain, no native/scalar execution, C01 preregistration next. AGENTS protocol already current. Parent a0686e8b664a096d220a6262241c5ef443d8b062.
+
+- 2026-12-06 T02-C01 preregistered: 16 matched direct/relay rows, 32 cuts, 800 checkpoint negatives and 56 dynamic negatives planned per pass, original tolerances, independent frozen B recurrence/A feasibility and finite closure, free staged budget. No scalar or native execution. Parent 1acef0593355083888318b9357a7e919527cee57.

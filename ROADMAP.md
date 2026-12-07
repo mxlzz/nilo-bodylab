@@ -470,3 +470,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [B01 full stored review](evidence/T02-B01-full-stored-review.md): C1–C5 accepted. [T.02 scope audit](audits/T02-scope.md): active-body diversity gap remains; static discriminating screen before T.02 disposition; no native dispatch. T.03 waits, GT open.
 
 [Active diversity screen](evidence/T02-active-diversity-screen.md): select matched-geometry B relay-path functional contrast with unchanged A, reuse V01a interpreter; isolated C01 preregistration and scalar feasibility first. Mobile core geometry remains unvalidated; T.02/GT open.
+
+[C01 protocol](experiments/T02-C01/protocol.md): 16 matched rows, fixed/ungrown and wear/no-wear controls, exact independent relay/stock/closure predictions, original physical tolerances and bounded free resources. C1 scalar implementation next; no native work before C1. T.02/GT open.
