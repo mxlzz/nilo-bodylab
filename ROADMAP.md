@@ -472,3 +472,5 @@ G.01 [matriz inicial](evidence/G01.md) completada documentalmente con D003; sigu
 [Active diversity screen](evidence/T02-active-diversity-screen.md): select matched-geometry B relay-path functional contrast with unchanged A, reuse V01a interpreter; isolated C01 preregistration and scalar feasibility first. Mobile core geometry remains unvalidated; T.02/GT open.
 
 [C01 protocol](experiments/T02-C01/protocol.md): 16 matched rows, fixed/ungrown and wear/no-wear controls, exact independent relay/stock/closure predictions, original physical tolerances and bounded free resources. C1 scalar implementation next; no native work before C1. T.02/GT open.
+
+[C01 reference source](experiments/T02-C01/reference.py) and [scalar workflow](.github/workflows/t02-c01-reference.yml): binary path recurrence, A D09 and frozen geometry checks, exact replay activated. Review before native changes.

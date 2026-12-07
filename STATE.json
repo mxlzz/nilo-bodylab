@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T02-C01-reference-implementation",
+  "current_task": "T02-C01-reference-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -538,7 +538,8 @@
     "T02-B01-full-stored-review",
     "T02-B01-scope-audit",
     "T02-active-diversity-screen",
-    "T02-C01-preregistration"
+    "T02-C01-preregistration",
+    "T02-C01-reference-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -577,17 +578,17 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T02-C01-reference-implementation",
+    "task": "T02-C01-reference-review",
     "plan": "experiments/T02-C01/protocol.md",
-    "deliverable": "Implement independent integer relay-path recurrence and frozen geometry/closure references, exact manifest/oracle/replay harness with source guards; activate bounded free scalar-only verification.",
-    "acceptance": "No native imports, exact archived direct control and frozen predictions, A closure/stock feasibility, all 16 rows, replay and cost; review result before constructor changes.",
-    "on_acceptance": "C1 run review and durable reference verification"
+    "deliverable": "Review bounded scalar job, all frozen predictions and exact replay; persist raw manifest/oracle hashes and chunks, verify clean readback before any native implementation.",
+    "acceptance": "16/16 C1, both runs <=60s/256MiB, exact replay and durable archive; preserve negatives if any.",
+    "on_acceptance": "C01 initial contract implementation"
   },
   "last_change": {
-    "task": "T02-C01-preregistration",
-    "parent_commit": "1acef0593355083888318b9357a7e919527cee57",
+    "task": "T02-C01-reference-implementation",
+    "parent_commit": "c0ccfc8575a90579ed403fea104fa14010ad0f51",
     "log": "LOG.md",
-    "note": "Freeze 16 matched rows and exact relay predictions/controls before reference implementation; no execution."
+    "note": "Independent scalar source and guarded free workflow activated; result pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -598,9 +599,9 @@
       "active": [
         {
           "id": "C",
-          "task": "T02-C01-reference-implementation",
-          "status": "ready",
-          "base": "1acef0593355083888318b9357a7e919527cee57",
+          "task": "T02-C01-reference-review",
+          "status": "running",
+          "base": "c0ccfc8575a90579ed403fea104fa14010ad0f51",
           "depends": [
             "T02-C01-preregistration"
           ],
@@ -626,7 +627,7 @@
       "batch_budget": {
         "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
+        "active_jobs": 1,
         "condition": "C1 scalar-only prospective free budget; no job activated"
       }
     }
@@ -3599,7 +3600,7 @@
     "native_observations": 0
   },
   "t02_c01": {
-    "status": "preregistered",
+    "status": "reference_ci_activated",
     "protocol": "experiments/T02-C01/protocol.md",
     "base": "1acef0593355083888318b9357a7e919527cee57",
     "rows": 16,

@@ -1026,3 +1026,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-06 T02 active-diversity static screen: V01a relay/link interpreter already called by K01; select matched B01 line geometry with BP→BC(relay)→N1(converter), same material and unchanged mobile A. Explicit core/latch constraints remain, no native/scalar execution, C01 preregistration next. AGENTS protocol already current. Parent a0686e8b664a096d220a6262241c5ef443d8b062.
 
 - 2026-12-06 T02-C01 preregistered: 16 matched direct/relay rows, 32 cuts, 800 checkpoint negatives and 56 dynamic negatives planned per pass, original tolerances, independent frozen B recurrence/A feasibility and finite closure, free staged budget. No scalar or native execution. Parent 1acef0593355083888318b9357a7e919527cee57.
+
+- 2026-12-06 C01 independent reference source and guarded <=3min free scalar workflow activated; 16 frozen cases, exact archive/direct comparisons, A reach and relay carryover predictions. No execution result or native observations yet. Parent c0ccfc8575a90579ed403fea104fa14010ad0f51.
