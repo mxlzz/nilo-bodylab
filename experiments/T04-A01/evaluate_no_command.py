@@ -94,6 +94,29 @@ def verify_no_command(r,root):
                 result=reaction(t,b,r["input"]["priority"]);ck(result[b["core_owner"]],"active basal progression")
                 rounds.append(dict(step=i,basal=result))
             else:ck(t["physiology"] is None and t["after_react"] is None and t["observation"] is None,"round timing")
+            chemical=t["after_react"] if i%period==0 else p
+            want=copy.deepcopy(chemical["states"]);top=copy.deepcopy(chemical["topology"])
+            for tx in t["fracture"]:
+                if tx.get("reason") is not None:
+                    eq(tx["pre"]["states"],tx["post"]["states"],"rejected repair state")
+                    eq(tx["pre"]["topology"],tx["post"]["topology"],"rejected repair topology")
+                    continue
+                a=b["core_owner"];member=b["connector_member"];f0=tx["pre"]["fracture"];f1=tx["post"]["fracture"]
+                if tx["kind"]=="fracture":
+                    ck(f0["connected"] and not f1["connected"] and tx["pre"]["connector"]["U"]>=.01,"fracture predicate")
+                    near(f1["sink"]-f0["sink"],tx["pre"]["connector"]["U"])
+                    ck(want[a]["nodes"][member]==dict(fuel=0,integrity=0,precursor=0,waste=0),"detached material state")
+                    del want[a]["nodes"][member];del top["roles"][a][member];top["owners"][member]="environment"
+                else:
+                    ck(tx["kind"]=="repair" and not f0["connected"] and f1["connected"] and i-f0["broken"]>=period and f0["precursor"]>=1 and want[a]["E"]>=2 and tx["pre"]["connector"]["D"]<=.96,"repair predicate")
+                    want[a]["E"]-=2;want[a]["Q"]+=2;want[a]["nodes"][member]=dict(fuel=0,integrity=0,precursor=0,waste=0)
+                    top["owners"][member]=a;top["roles"][a][member]="inert"
+                eq(tx["post"]["states"],want,"connector state delta")
+                eq(tx["post"]["topology"],top,"connector ownership delta")
+            eq(n["states"],want,"post-step owner accounting");eq(n["stock"],chemical["stock"],"post-step donor accounting");eq(n["topology"],top,"post-step topology")
+            near(t["balance"]["energy"],energy(rec))
+            near(math.dist(t["balance"]["P_residual"],[x-y for x,y in zip(n["physical"]["P"],P0)]),0.)
+            near(t["balance"]["L_residual"],n["physical"]["L"]-L0)
             resid=energy(rec)-E0;near(t["balance"]["residual"],resid);near(t["balance"]["external"],0.)
             ck(abs(resid)<=3*dt,"energy tolerance");maxerr=max(maxerr,abs(resid))
             near(math.dist(n["physical"]["P"],P0),0.);near(n["physical"]["L"],L0)

@@ -604,3 +604,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 ## D006 — Prioridades y agrupación operativa aprobadas (2026-12-08)
 [Decisión D006](decisions/D006.md): cerrar T04-A01 C3/C4 sin extensión innecesaria; siguiente candidato persistente y funcionamiento no guionado, diversidad activa real, desarrollo/mantenimiento/deterioro/viabilidad integral, interfaces y producto con prueba PC y GT. Prioridades de inversión, preparar independientes según D005. Agrupar unidades compatibles, automatizar controles y conservación de evidencia; no reducir rigor, criterios, límites ni alcance D003. T04-A01 permanece abierto, C3 siguiente.
+
+[C3 grouped evaluator and activation](evidence/T04-A01-C3-evaluator-source.md): complete frozen matrix/orchestration, historical physical verdict, independent no-command accounting, lossless aliases and guarded coarse job. Review and consolidate before fine. D006 operational grouping, no criteria change.
