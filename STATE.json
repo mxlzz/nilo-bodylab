@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C3-coarse-stored-review",
+  "current_task": "T04-A01-C3-fine-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -585,7 +585,8 @@
     "T04-A01-C3-no-command-evaluator-source",
     "D006-operational-consolidation",
     "T04-A01-C3-evaluator",
-    "T04-A01-C3-coarse-runner-review"
+    "T04-A01-C3-coarse-runner-review",
+    "T04-A01-C3-coarse-stored-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -627,16 +628,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C3-coarse-stored-review",
-    "deliverable": "Verify coarse archive clean readback and original evaluator, then activate fine dt if accepted.",
-    "acceptance": "10 chunks, indexed 25 members and exact original verdict, all aliases and physical criteria, 60s/256MiB offline cap.",
-    "on_acceptance": "Fine C3 workflow activation"
+    "task": "T04-A01-C3-fine-runner-review",
+    "deliverable": "Review fine C3 verdict; preserve lossless evidence, verify clean readback, then C4 boundary/resource audit.",
+    "acceptance": "8640 steps, exact paid and no-command replay, historical B01 physical verdict, three actual basal rounds, eight horizon rejections, original fine residual tolerance and resource caps.",
+    "on_acceptance": "C3 fine stored verification then C4 audit"
   },
   "last_change": {
-    "task": "T04-A01-C3-coarse-runner-review",
-    "parent_commit": "71877235f6350841fc827d942ee9904546556ddb",
+    "task": "T04-A01-C3-coarse-stored-review",
+    "parent_commit": "5f05774ce1247e315bf0df5a3538632321840814",
     "log": "LOG.md",
-    "note": "4320 coarse steps passed, ten chunks and index transferred, clean readback activated; fine waits."
+    "note": "Coarse exact stored evidence accepted and fine job activated in same unit."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -647,11 +648,11 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C3-coarse-stored-review",
+          "task": "T04-A01-C3-fine-runner-review",
           "status": "pending_runner",
-          "base": "71877235f6350841fc827d942ee9904546556ddb",
+          "base": "5f05774ce1247e315bf0df5a3538632321840814",
           "depends": [
-            "T04-A01-C3-coarse-runner-review"
+            "T04-A01-C3-coarse-stored-review"
           ],
           "writes": [
             "results/T04-A01",
@@ -4060,7 +4061,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c3_coarse_stored_verification_activated",
+    "status": "c3_fine_workflow_activated",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4220,6 +4221,15 @@
           "pack": 0.15
         },
         "peak_KiB": 64952,
+        "stored_verified": true,
+        "stored_run": 48082568274,
+        "stored_job": 147534269292,
+        "stored_s": 1.96,
+        "stored_peak_KiB": 25932
+      },
+      "fine": {
+        "workflow": ".github/workflows/t04-a01-c3.yml",
+        "planned_steps": 8640,
         "stored_verified": false
       }
     }

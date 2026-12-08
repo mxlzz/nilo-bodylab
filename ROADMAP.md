@@ -608,3 +608,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [C3 grouped evaluator and activation](evidence/T04-A01-C3-evaluator-source.md): complete frozen matrix/orchestration, historical physical verdict, independent no-command accounting, lossless aliases and guarded coarse job. Review and consolidate before fine. D006 operational grouping, no criteria change.
 
 [C3 coarse runner review](evidence/T04-A01-C3-coarse-runner-review.md): 4320 steps, all coarse criteria passed; lossless archive and clean readback activated before fine.
+
+[C3 coarse stored acceptance](evidence/T04-A01-C3-coarse-stored-review.md): exact evidence and verdict confirmed; fine activation under frozen protocol and unchanged evaluator.
