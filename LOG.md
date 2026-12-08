@@ -1131,3 +1131,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-07 T04-A01 C1 CI47909315118/job146942156220 success; four original/four renamed mappings, 20 negatives, exact replay, zero allocations/steps; 3.43/3.45s and max55724KiB. Seven archive chunks transferred; clean stored verification activated. Parent 2168cabffa87ad56af6fd7586dee37191a202d6d.
+
+
+- 2026-12-08 T04-A01 C1 stored CI47913695649/job146957686974 success (run Dec 7 UTC), seven chunks and exact canonical records verified; .03s/18704KiB. C1 accepted, C2 source ready. No native steps. Parent dc24fe789b73194b6b0c68d9beb7557003900f8f.

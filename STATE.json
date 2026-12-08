@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C1-stored-review",
+  "current_task": "T04-A01-C2-source",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -575,7 +575,8 @@
     "T04-A01-protocol",
     "T04-A01-C1-contract-source",
     "T04-A01-C1-evaluator-implementation",
-    "T04-A01-C1-runner-review"
+    "T04-A01-C1-runner-review",
+    "T04-A01-C1-stored-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -616,16 +617,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C1-stored-review",
-    "deliverable": "Verify stored C1 gzip/raw hashes and all canonical records on clean checkout.",
-    "acceptance": "Seven indexed chunks, both hashes, canonical verdict and exact original/mapped/rejection checks.",
-    "on_acceptance": "C2 source"
+    "task": "T04-A01-C2-source",
+    "deliverable": "Implement isolated neutral initialization, explicit command admission and copy-only observation using frozen B01/K01 kernels.",
+    "acceptance": "C2 protocol exact pre-debit and paid initial records, no mutation on rejection, pure guard controls, no hidden command; evaluator and preflight before C3.",
+    "on_acceptance": "C2 runner and clean stored review"
   },
   "last_change": {
-    "task": "T04-A01-C1-runner-review",
-    "parent_commit": "2168cabffa87ad56af6fd7586dee37191a202d6d",
+    "task": "T04-A01-C1-stored-review",
+    "parent_commit": "dc24fe789b73194b6b0c68d9beb7557003900f8f",
     "log": "LOG.md",
-    "note": "Runner passed; exact archive transferred; clean verification pending."
+    "note": "C1 exact stored verification passed; C2 source unblocked."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -636,18 +637,18 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C1-stored-review",
-          "status": "pending_runner",
-          "base": "2168cabffa87ad56af6fd7586dee37191a202d6d",
+          "task": "T04-A01-C2-source",
+          "status": "ready",
+          "base": "dc24fe789b73194b6b0c68d9beb7557003900f8f",
           "depends": [
-            "T04-A01-C1-evaluator-implementation"
+            "T04-A01-C1-stored-review"
           ],
           "writes": [
             "results/T04-A01",
             "evidence/T04*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 3
+          "cpu_job_cap_min": 5
         }
       ],
       "join": {
@@ -659,10 +660,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
+        "aggregate_job_cap_min": 5,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C1 clean stored review only"
+        "condition": "C2 only; source and evaluator before execution"
       }
     }
   },
@@ -4049,7 +4050,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c1_stored_verification_activated",
+    "status": "c1_accepted_c2_ready",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4088,7 +4089,11 @@
         "gzip_sha": "a980d4ce3c559f4e1224f43ecaaa0f01a992dbf48afe0193607d226aa024ebbb",
         "raw_sha": "f0bed2d712ccb1838562e644cfd20ded2bcaae51e638f6f75f1f75dd5809d7aa"
       },
-      "stored_verified": false
+      "stored_verified": true,
+      "stored_run": 47913695649,
+      "stored_job": 146957686974,
+      "stored_s": 0.03,
+      "stored_peak_KiB": 18704
     }
   }
 }

@@ -577,3 +577,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C1 runner review](evidence/T04-A01-C1-runner-review.md): exact mappings/replay and 20 negatives passed; seven chunks stored, clean readback activated before C2.
+
+
+[C1 stored acceptance](evidence/T04-A01-C1-stored-review.md): exact archive, original/mapped records and negative controls verified. C1 accepted; C2 neutral construction and explicit admission source next.
