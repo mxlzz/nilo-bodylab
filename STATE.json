@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C2-runner-review",
+  "current_task": "T04-A01-C2-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -578,7 +578,8 @@
     "T04-A01-C1-runner-review",
     "T04-A01-C1-stored-review",
     "T04-A01-C2-source",
-    "T04-A01-C2-evaluator"
+    "T04-A01-C2-evaluator",
+    "T04-A01-C2-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -619,16 +620,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C2-runner-review",
-    "deliverable": "Review R01 guarded run; preserve failure if any, archive only after exact acceptance.",
-    "acceptance": "Four neutral and paid exact cases, four zero noops, 37 native rejection checks including one step late, two pure guards, exact replay and original caps.",
-    "on_acceptance": "C2 stored verification"
+    "task": "T04-A01-C2-stored-review",
+    "deliverable": "Verify stored C2 archive and exact original evaluator verdict from clean checkout.",
+    "acceptance": "11 chunks, gzip/raw SHA256, canonical records, full original verify and pure rejection checks; no native rerun.",
+    "on_acceptance": "C3 source"
   },
   "last_change": {
-    "task": "T04-A01-C2-R01",
-    "parent_commit": "2827b10ea28c003abd3773b3b8d234fe16d99a16",
+    "task": "T04-A01-C2-runner-review",
+    "parent_commit": "eafeaebffeb28eda01caacdf00827599c2d01b41",
     "log": "LOG.md",
-    "note": "Initial exact comparison failed; representation correction and diagnostic; original criteria retained."
+    "note": "R01 runner passed; archive transferred, stored verification pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -639,11 +640,11 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C2-runner-review",
+          "task": "T04-A01-C2-stored-review",
           "status": "pending_runner",
-          "base": "2827b10ea28c003abd3773b3b8d234fe16d99a16",
+          "base": "eafeaebffeb28eda01caacdf00827599c2d01b41",
           "depends": [
-            "T04-A01-C2-evaluator"
+            "T04-A01-C2-runner-review"
           ],
           "writes": [
             "results/T04-A01",
@@ -4052,7 +4053,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c2_r01_workflow_activated",
+    "status": "c2_stored_verification_activated",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4069,7 +4070,7 @@
     "no_command_steps_per_pass": 180,
     "total_trajectory_steps": 12960,
     "c1_negatives": 20,
-    "native_steps": 0,
+    "native_steps": 3,
     "c1": {
       "run": 47909315118,
       "job": 146942156220,
@@ -4099,8 +4100,8 @@
     },
     "c2": {
       "source": "experiments/T04-A01/separated_joint.py",
-      "native_steps": 0,
-      "executed": false,
+      "native_steps": 2,
+      "executed": true,
       "workflow": ".github/workflows/t04-a01-c2.yml",
       "planned_native_rejections_per_pass": 37,
       "planned_pure_rejections_per_pass": 2,
@@ -4114,7 +4115,26 @@
         "native_steps_executed_at_least": 1,
         "archive": false
       },
-      "revision": "R01: convert admitted integer to historical float in internal paid record only; diagnostic path/type mismatch; no physical or criteria change"
+      "revision": "R01: convert admitted integer to historical float in internal paid record only; diagnostic path/type mismatch; no physical or criteria change",
+      "run": 48073234464,
+      "job": 147501339000,
+      "run_source": "eafeaebffeb28eda01caacdf00827599c2d01b41",
+      "pass_all": true,
+      "rows": 4,
+      "native_rejections_per_pass": 37,
+      "pure_rejections_per_pass": 2,
+      "replay_exact": true,
+      "first_s": 1.43,
+      "replay_s": 1.43,
+      "peak_KiB": 62808,
+      "archive": {
+        "chunks": 11,
+        "gzip_bytes": 12219,
+        "raw_bytes": 845291,
+        "gzip_sha": "89119bbd4aae8b53314df3a48950be5c0bdbcf7315256d3e18e9b2b183df165f",
+        "raw_sha": "051abc679bf2a21f7363d3c2738700b368ead33ec311363dceba0f1650e25aac"
+      },
+      "stored_verified": false
     }
   }
 }

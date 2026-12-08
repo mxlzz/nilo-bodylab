@@ -1143,3 +1143,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-08 T04-A01 C2 initial CI48071817906/job147496343890 failed exact legacy paid comparison on first row. Static source shows historical choose returns float while successor stored int. R01 stores admitted command as float internally, exact evaluator expectation and first-difference diagnostic; unchanged integer input guard, physics and original caps. Initial failure retained, no C2 acceptance. Parent 2827b10ea28c003abd3773b3b8d234fe16d99a16.
+
+
+- 2026-12-08 T04-A01 C2 R01 CI48073234464/job147501339000 success; 4/4 neutral/paid, 4 zero, 37 native/2 pure rejections per pass, exact replay; 1.43s each, max62808KiB, one setup step/pass. Eleven chunks transferred; clean stored verification activated. Initial failed run retained, at least one additional setup step. Parent eafeaebffeb28eda01caacdf00827599c2d01b41.

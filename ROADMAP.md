@@ -589,3 +589,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C2 initial negative/R01](evidence/T04-A01-C2-initial-negative.md): exact paid record comparison failed; minimal historical numeric representation correction and diagnostic, repeat activated under original criteria.
+
+
+[C2 R01 runner review](evidence/T04-A01-C2-runner-review.md): exact paid and neutral comparisons, all controls and replay passed, eleven archive chunks transferred; clean readback before C3.

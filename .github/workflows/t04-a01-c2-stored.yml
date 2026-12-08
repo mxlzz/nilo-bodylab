@@ -1,0 +1,53 @@
+name: T04-A01 C2 stored verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/t04-a01-c2-stored.yml']
+permissions: {}
+jobs:
+  readback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify stored C2 exact evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "eafeaebffeb28eda01caacdf00827599c2d01b41:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          git -C checkout diff --quiet refs/heads/frozen HEAD -- experiments results/T02-B01
+          cd checkout
+          timeout 60s /usr/bin/time -f '%e %M' -o "$RUNNER_TEMP/readback.time" python3 - <<'PY'
+          import base64,gzip,json,sys
+          from pathlib import Path
+          sys.path.insert(0,'experiments/T04-A01')
+          import evaluate_c2 as e
+          from evaluate_c1 import sha
+          p=Path('results/T04-A01/c2')
+          files=sorted(p.glob('chunk-*.b64'))
+          assert [x.name for x in files]==['chunk-%05d.b64'%i for i in range(11)]
+          packed=b''.join(base64.b64decode(x.read_text().strip(),validate=True) for x in files)
+          assert len(packed)==12219 and sha(packed)=='89119bbd4aae8b53314df3a48950be5c0bdbcf7315256d3e18e9b2b183df165f'
+          raw=gzip.decompress(packed)
+          assert len(raw)==845291 and sha(raw)=='051abc679bf2a21f7363d3c2738700b368ead33ec311363dceba0f1650e25aac'
+          d=json.loads(raw)
+          assert e.canon(d)==raw
+          assert d['verdict']==dict(pass_all=True,rows=4,native_rejections=37,pure_rejections=2,native_steps=1,zero_noops=4,positive_commands=4)
+          assert len(d['records'])==4
+          for r,z in zip(e.rows(),d['records']):
+              assert z['index']==r['index']
+              e.eq(z['contract'],e.split(r['description']),'stored contract')
+              e.verify(r,z['baseline'],z['successor'])
+          p=dict(request=dict(owner='A',command=1),owner='A',step=0,connected=True,connector_owned=True,reserve=4,actuator=e.NEUTRAL)
+          cases=[dict(p,reserve=3),dict(p,connected=False)]
+          pure=d['pure']
+          assert pure['native_steps']==0 and len(pure['pure'])==2
+          for q,z in zip(cases,pure['pure']):
+              e.eq(q,z['request'],'pure request')
+              assert z['unchanged'] and z['accepted'] is None and bool(z['reason'])
+          print('T04_C2_STORED_PASS=true',d['verdict'])
+          PY
+          cat "$RUNNER_TEMP/readback.time"
+          awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' "$RUNNER_TEMP/readback.time"
