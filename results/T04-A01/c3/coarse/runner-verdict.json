@@ -1,0 +1,37 @@
+{
+  "dt": 0.001,
+  "horizon_rejections": 8,
+  "no_command": {
+    "max_residual": 0.00001892816192139435,
+    "pass_all": true,
+    "rounds": [
+      {
+        "basal": {
+          "A": true,
+          "B": true
+        },
+        "step": 20
+      },
+      {
+        "basal": {
+          "A": true,
+          "B": true
+        },
+        "step": 40
+      },
+      {
+        "basal": {
+          "A": true,
+          "B": true
+        },
+        "step": 60
+      }
+    ],
+    "steps": 60
+  },
+  "no_command_exact": true,
+  "paid_exact": true,
+  "pass_all": true,
+  "replay_exact": true,
+  "steps": 4320
+}

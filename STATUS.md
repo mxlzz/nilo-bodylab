@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. D006 capability batching active. T04-A01 C3 coarse workflow activated: frozen B01 physical evaluator, four full/paired conditions plus replay (4320 total steps), no-command independent ledgers, exact stream comparisons and lossless alias archive. Runner review pending; fine waits. No C3 result yet.
+Stage VI / GT open. C3 coarse 4320 steps passed: exact paid and absent/zero/replay, three basal rounds for A/B, eight horizon rejections, max no-command residual 1.892816192139435e-05 J. Ten chunks/25 members transferred; clean readback activated. Fine waits.
