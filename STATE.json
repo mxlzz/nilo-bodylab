@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C3-fine-stored-review",
+  "current_task": "T04-A02-persistence-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -587,7 +587,11 @@
     "T04-A01-C3-evaluator",
     "T04-A01-C3-coarse-runner-review",
     "T04-A01-C3-coarse-stored-review",
-    "T04-A01-C3-fine-runner-review"
+    "T04-A01-C3-fine-runner-review",
+    "T04-A01-C3-fine-stored-review",
+    "T04-A01-C4-audit",
+    "T04-A01",
+    "T04-A02-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -629,16 +633,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C3-fine-stored-review",
-    "deliverable": "Verify fine archive clean readback and original evaluator, then audit C4 resources and versioned persistence boundary and preregister next candidate capability.",
-    "acceptance": "19 chunks, indexed 25 members and exact original verdict, all aliases and physical criteria, 60s/256MiB offline cap.",
-    "on_acceptance": "C3 acceptance and C4 boundary/resource audit"
+    "task": "T04-A02-persistence-implementation",
+    "deliverable": "Implement versioned early-cut successor persistence, witness validation and fresh restore evaluator; guarded sequential coarse then fine execution.",
+    "acceptance": "T04-A02 frozen protocol; 12 exact restores, 48 negatives, zero loader native advances, 8640 planned capture/suffix steps and full evidence.",
+    "on_acceptance": "T04-A02 runner and stored review; broaden unscripted candidate only after gate"
   },
   "last_change": {
-    "task": "T04-A01-C3-fine-runner-review",
-    "parent_commit": "6b03a2ab887dcab188e9a2a1660c87207abebd8e",
+    "task": "T04-A02-preregistration",
+    "parent_commit": "e7f3211cedcd0aa9ef627657e4fa5a21aeaf00c3",
     "log": "LOG.md",
-    "note": "8640 fine steps passed, all 19 chunks transferred, clean readback activated."
+    "note": "C3 stored verified, C4 audit and persistence contract frozen; A01 accepted restrictedly, A02 prospective protocol."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -649,15 +653,16 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C3-fine-stored-review",
-          "status": "pending_runner",
-          "base": "6b03a2ab887dcab188e9a2a1660c87207abebd8e",
+          "task": "T04-A02-persistence-implementation",
+          "status": "ready",
+          "base": "e7f3211cedcd0aa9ef627657e4fa5a21aeaf00c3",
           "depends": [
-            "T04-A01-C3-fine-runner-review"
+            "T04-A01"
           ],
           "writes": [
-            "results/T04-A01",
-            "evidence/T04*",
+            "experiments/T04-A02",
+            "results/T04-A02",
+            "evidence/T04-A02*",
             "canonical records"
           ],
           "cpu_job_cap_min": 12
@@ -675,7 +680,7 @@
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C3 two sequential dt jobs, no dispatch before evaluator"
+        "condition": "A02 sequential dt jobs; no execution until source and evaluator"
       }
     }
   },
@@ -4062,7 +4067,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c3_fine_stored_verification_activated",
+    "status": "accepted_restricted",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4231,7 +4236,7 @@
       "fine": {
         "workflow": ".github/workflows/t04-a01-c3.yml",
         "planned_steps": 8640,
-        "stored_verified": false,
+        "stored_verified": true,
         "run": 48082958832,
         "job": 147535653042,
         "source": "6b03a2ab887dcab188e9a2a1660c87207abebd8e",
@@ -4287,8 +4292,42 @@
           "compare": 3.48,
           "pack": 0.29
         },
-        "peak_KiB": 65188
-      }
+        "peak_KiB": 65188,
+        "stored_run": 48084201691,
+        "stored_job": 147540125115,
+        "stored_s": 3.76,
+        "stored_peak_KiB": 25992
+      },
+      "accepted": true
+    },
+    "c4": {
+      "accepted": true,
+      "audit": "audits/T04-A01.md",
+      "persistence_contract": "experiments/T04-A01/persistence-v1.md",
+      "fresh_restore": false,
+      "peak_KiB": 65188,
+      "log_spans_s": [
+        23.269,
+        6.589,
+        15.811,
+        14.935,
+        8.464,
+        22.964,
+        11.524,
+        37.069,
+        12.516
+      ]
     }
+  },
+  "t04_a02": {
+    "status": "preregistered",
+    "protocol": "experiments/T04-A02/protocol.md",
+    "base": "e7f3211cedcd0aa9ef627657e4fa5a21aeaf00c3",
+    "capture_steps": 4440,
+    "suffix_steps": 4200,
+    "planned_native_steps": 8640,
+    "restores": 12,
+    "negative_controls": 48,
+    "executed": false
   }
 }

@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. Both C3 native resolutions passed (12960 total steps); coarse stored evidence verified. Fine 8640 steps, exact paid/absent/zero/replay, three basal rounds both owners, eight horizon rejects, max no-command residual 9.46321611472456e-06 J. 19 chunks/25 members transferred; fine clean readback activated. C3 acceptance and C4 audit pending.
+Stage VI / GT open. T04-A01 restricted acceptance after C1–C4, 12960 C3 steps and exact stored verification. Versioned persistence contract frozen; T04-A02 preregistered early-cut fresh resume (12 restores, 48 negatives, 8640 planned steps). Implementation/evaluator/guarded dispatch next. No fresh successor restore or prolonged viability yet.
