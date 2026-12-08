@@ -620,15 +620,15 @@
   "blocked_by": [],
   "next_action": {
     "task": "T04-A01-C2-runner-review",
-    "deliverable": "Review guarded C2 run and preserve raw archive; clean readback before C3.",
+    "deliverable": "Review R01 guarded run; preserve failure if any, archive only after exact acceptance.",
     "acceptance": "Four neutral and paid exact cases, four zero noops, 37 native rejection checks including one step late, two pure guards, exact replay and original caps.",
     "on_acceptance": "C2 stored verification"
   },
   "last_change": {
-    "task": "T04-A01-C2-evaluator",
-    "parent_commit": "2c7764fa81e0a02bdaf8739beb6e3bb079231bb1",
+    "task": "T04-A01-C2-R01",
+    "parent_commit": "2827b10ea28c003abd3773b3b8d234fe16d99a16",
     "log": "LOG.md",
-    "note": "C2 isolated worker and independent evaluator source, workflow activated; no results."
+    "note": "Initial exact comparison failed; representation correction and diagnostic; original criteria retained."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -641,7 +641,7 @@
           "id": "C",
           "task": "T04-A01-C2-runner-review",
           "status": "pending_runner",
-          "base": "2c7764fa81e0a02bdaf8739beb6e3bb079231bb1",
+          "base": "2827b10ea28c003abd3773b3b8d234fe16d99a16",
           "depends": [
             "T04-A01-C2-evaluator"
           ],
@@ -4052,7 +4052,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c2_workflow_activated",
+    "status": "c2_r01_workflow_activated",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4104,7 +4104,17 @@
       "workflow": ".github/workflows/t04-a01-c2.yml",
       "planned_native_rejections_per_pass": 37,
       "planned_pure_rejections_per_pass": 2,
-      "planned_native_steps_per_pass": 1
+      "planned_native_steps_per_pass": 1,
+      "initial_failure": {
+        "run": 48071817906,
+        "job": 147496343890,
+        "source": "2827b10ea28c003abd3773b3b8d234fe16d99a16",
+        "assertion": "exact legacy paid",
+        "diagnosis": "Static source shows legacy choose returns float, successor stored integer; exact JSON differs. Additional differences not excluded pending repeat.",
+        "native_steps_executed_at_least": 1,
+        "archive": false
+      },
+      "revision": "R01: convert admitted integer to historical float in internal paid record only; diagnostic path/type mismatch; no physical or criteria change"
     }
   }
 }

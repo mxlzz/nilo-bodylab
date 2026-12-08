@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T04-A01 C2 isolated worker/evaluator and guarded workflow activated. Four exact neutral/paid comparisons, zero noops, 37 native and two pure rejection checks per pass, one late setup step/pass, exact replay. No C2 run result yet. C3 waits.
+Stage VI / GT open. T04-A01 C2 initial runner failed exact legacy paid comparison; static diagnosis int vs float internal command. R01 minimal representation correction and diagnostic activated, unchanged criteria/physics/caps. C2 not accepted. C3 waits.

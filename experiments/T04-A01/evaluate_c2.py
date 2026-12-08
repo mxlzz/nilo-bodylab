@@ -4,8 +4,23 @@ from pathlib import Path
 from evaluate_c1 import canon,ck,rows,split
 
 NEUTRAL=dict(reason=None,command=0,debit=0,phase="settled",escrow=0.,heat=0.,work=0.)
-PAID=dict(reason=None,command=1,debit=4,phase="active",escrow=.1,heat=0.,work=0.)
-def eq(a,b,why):ck(canon(a)==canon(b),why)
+PAID=dict(reason=None,command=1.0,debit=4,phase="active",escrow=.1,heat=0.,work=0.)
+def first_difference(a,b,path="$"):
+    if type(a)!=type(b):return (path,type(a).__name__,type(b).__name__,repr(a)[:200],repr(b)[:200])
+    if isinstance(a,dict):
+        if set(a)!=set(b):return (path,"keys",sorted(set(a)^set(b)))
+        for k in sorted(a):
+            d=first_difference(a[k],b[k],path+"."+k)
+            if d:return d
+    elif isinstance(a,list):
+        if len(a)!=len(b):return (path,"length",len(a),len(b))
+        for i,(x,y) in enumerate(zip(a,b)):
+            d=first_difference(x,y,path+"["+str(i)+"]")
+            if d:return d
+    elif canon(a)!=canon(b):return (path,repr(a)[:200],repr(b)[:200])
+    return None
+def eq(a,b,why):
+    if canon(a)!=canon(b):raise AssertionError(why+": "+repr(first_difference(a,b)))
 def dispatch(stage,q):
     r=subprocess.run([sys.executable,str(stage/"experiments/T04-A01/c2_worker.py")],
         input=canon(q),capture_output=True,timeout=30,cwd=stage)

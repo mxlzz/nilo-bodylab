@@ -19,11 +19,12 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "2c7764fa81e0a02bdaf8739beb6e3bb079231bb1:refs/heads/frozen" "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1:refs/heads/profiles"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "2827b10ea28c003abd3773b3b8d234fe16d99a16:refs/heads/frozen" "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1:refs/heads/profiles"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
           git -C checkout diff --quiet refs/heads/profiles "$GITHUB_SHA" -- experiments ':(exclude)experiments/T04-A01' results/T02-B01
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T04-A01/body_contract.py experiments/T04-A01/protocol.md experiments/T04-A01/separated_joint.py experiments/T04-A01/evaluate_c1.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T04-A01/body_contract.py experiments/T04-A01/protocol.md experiments/T04-A01/evaluate_c1.py experiments/T04-A01/c2_worker.py
+          # R01 permits only successor/evaluator representation correction.
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'

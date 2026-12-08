@@ -1140,3 +1140,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-08 T04-A01 C2 evaluator and isolated workflow activated: four neutral/paid baseline comparisons, 37 native rejections and two synthetic pure guards per pass, one step late setup, original caps and exact replay. No result or acceptance. Parent 2c7764fa81e0a02bdaf8739beb6e3bb079231bb1.
+
+
+- 2026-12-08 T04-A01 C2 initial CI48071817906/job147496343890 failed exact legacy paid comparison on first row. Static source shows historical choose returns float while successor stored int. R01 stores admitted command as float internally, exact evaluator expectation and first-difference diagnostic; unchanged integer input guard, physics and original caps. Initial failure retained, no C2 acceptance. Parent 2827b10ea28c003abd3773b3b8d234fe16d99a16.

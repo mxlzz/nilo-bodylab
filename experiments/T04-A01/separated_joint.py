@@ -50,5 +50,5 @@ class SeparatedJoint(Joint):
                        s.owners[s.b["connector_member"]]==a,s.states[a]["E"],self.a)
         if not paid:return False
         s.states[a]["E"]-=4
-        self.a=dict(reason=None,command=1,debit=4,phase="active",escrow=.1,heat=0.,work=0.)
+        self.a=dict(reason=None,command=float(request["command"]),debit=4,phase="active",escrow=.1,heat=0.,work=0.)
         return True
