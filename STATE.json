@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C2-evaluator",
+  "current_task": "T04-A01-C2-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -577,7 +577,8 @@
     "T04-A01-C1-evaluator-implementation",
     "T04-A01-C1-runner-review",
     "T04-A01-C1-stored-review",
-    "T04-A01-C2-source"
+    "T04-A01-C2-source",
+    "T04-A01-C2-evaluator"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -618,16 +619,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C2-evaluator",
-    "deliverable": "Implement isolated C2 worker, independent initial-state/command/observation evaluator, pure guard negatives and guarded workflow.",
-    "acceptance": "Frozen C2 criteria, exact native record/vector, no mutation on rejects, one step for late-command test, resource caps and archive.",
-    "on_acceptance": "C2 runner review then stored review"
+    "task": "T04-A01-C2-runner-review",
+    "deliverable": "Review guarded C2 run and preserve raw archive; clean readback before C3.",
+    "acceptance": "Four neutral and paid exact cases, four zero noops, 37 native rejection checks including one step late, two pure guards, exact replay and original caps.",
+    "on_acceptance": "C2 stored verification"
   },
   "last_change": {
-    "task": "T04-A01-C2-source",
-    "parent_commit": "d9ceebb7482d8e5dfdb6e5d176bc2a6413dfe49e",
+    "task": "T04-A01-C2-evaluator",
+    "parent_commit": "2c7764fa81e0a02bdaf8739beb6e3bb079231bb1",
     "log": "LOG.md",
-    "note": "Minimal successor source, static only. Native execution not performed."
+    "note": "C2 isolated worker and independent evaluator source, workflow activated; no results."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -638,11 +639,11 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C2-evaluator",
-          "status": "ready",
-          "base": "d9ceebb7482d8e5dfdb6e5d176bc2a6413dfe49e",
+          "task": "T04-A01-C2-runner-review",
+          "status": "pending_runner",
+          "base": "2c7764fa81e0a02bdaf8739beb6e3bb079231bb1",
           "depends": [
-            "T04-A01-C2-source"
+            "T04-A01-C2-evaluator"
           ],
           "writes": [
             "results/T04-A01",
@@ -4051,7 +4052,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c2_source_implemented_static",
+    "status": "c2_workflow_activated",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4099,7 +4100,11 @@
     "c2": {
       "source": "experiments/T04-A01/separated_joint.py",
       "native_steps": 0,
-      "executed": false
+      "executed": false,
+      "workflow": ".github/workflows/t04-a01-c2.yml",
+      "planned_native_rejections_per_pass": 37,
+      "planned_pure_rejections_per_pass": 2,
+      "planned_native_steps_per_pass": 1
     }
   }
 }

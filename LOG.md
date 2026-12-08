@@ -1137,3 +1137,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-08 T04-A01 C2 minimal successor source implemented using inherited frozen K01 dynamics and B01 contract projection, no legacy Joint constructor call; pure command guard, neutral initialization and copy-only observation. Static only; evaluator and guarded workflow next. Parent d9ceebb7482d8e5dfdb6e5d176bc2a6413dfe49e.
+
+
+- 2026-12-08 T04-A01 C2 evaluator and isolated workflow activated: four neutral/paid baseline comparisons, 37 native rejections and two synthetic pure guards per pass, one step late setup, original caps and exact replay. No result or acceptance. Parent 2c7764fa81e0a02bdaf8739beb6e3bb079231bb1.

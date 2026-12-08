@@ -583,3 +583,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C2 successor source](evidence/T04-A01-C2-source.md): minimal isolated neutral initialization and explicit admission; unchanged native dynamics, independent evaluator and guarded preflight next.
+
+
+[C2 evaluator source](evidence/T04-A01-C2-evaluator-source.md): isolated runtime, direct baseline/pre-debit scene and independent exact comparisons, guarded workflow; runner review next.
