@@ -595,3 +595,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C2 stored acceptance](evidence/T04-A01-C2-stored-review.md): exact archive and original verdict verified; C3 source next, original protocol and scope retained.
+
+
+[C3 trajectory source](evidence/T04-A01-C3-source.md): bounded external caller, lossless native and public streams, historical control and command-free variants; independent evaluator and staged workflow next.

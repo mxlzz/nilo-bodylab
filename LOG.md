@@ -1149,3 +1149,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-08 T04-A01 C2 stored CI48073695062/job147502941536 success; eleven chunks, exact original verdict and controls verified, .07s/25464KiB. C2 accepted, C3 source ready. No new native steps. Parent 9c2aabf614859d55f72934ffd5702cf6ead7b32b.
+
+
+- 2026-12-08 T04-A01 C3 source: bounded public observation/command/single-step callbacks, separate private instrumentation, direct historical Joint and successor workers, explicit command or absence, horizon rejection, canonical streaming trajectory files and member hashes. Static only; independent physical evaluator and guarded first dt workflow next. Parent 0646053e7bc5e78cffad4884291d07d91e1e9ddc.
