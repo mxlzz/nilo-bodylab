@@ -1146,3 +1146,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-08 T04-A01 C2 R01 CI48073234464/job147501339000 success; 4/4 neutral/paid, 4 zero, 37 native/2 pure rejections per pass, exact replay; 1.43s each, max62808KiB, one setup step/pass. Eleven chunks transferred; clean stored verification activated. Initial failed run retained, at least one additional setup step. Parent eafeaebffeb28eda01caacdf00827599c2d01b41.
+
+
+- 2026-12-08 T04-A01 C2 stored CI48073695062/job147502941536 success; eleven chunks, exact original verdict and controls verified, .07s/25464KiB. C2 accepted, C3 source ready. No new native steps. Parent 9c2aabf614859d55f72934ffd5702cf6ead7b32b.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C2-stored-review",
+  "current_task": "T04-A01-C3-source",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -579,7 +579,8 @@
     "T04-A01-C1-stored-review",
     "T04-A01-C2-source",
     "T04-A01-C2-evaluator",
-    "T04-A01-C2-runner-review"
+    "T04-A01-C2-runner-review",
+    "T04-A01-C2-stored-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -620,16 +621,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C2-stored-review",
-    "deliverable": "Verify stored C2 archive and exact original evaluator verdict from clean checkout.",
-    "acceptance": "11 chunks, gzip/raw SHA256, canonical records, full original verify and pure rejection checks; no native rerun.",
-    "on_acceptance": "C3 source"
+    "task": "T04-A01-C3-source",
+    "deliverable": "Implement isolated external single-step driver and baseline/successor/no-command trajectory capture, then independent evaluator and staged workflows.",
+    "acceptance": "Frozen C3 protocol: 4 paid cases exact, row2/9 no-command vs zero prefix with physiology and balances, horizon rejection, lossless evidence, sequential dt jobs.",
+    "on_acceptance": "C3 evaluator then runner review"
   },
   "last_change": {
-    "task": "T04-A01-C2-runner-review",
-    "parent_commit": "eafeaebffeb28eda01caacdf00827599c2d01b41",
+    "task": "T04-A01-C2-stored-review",
+    "parent_commit": "9c2aabf614859d55f72934ffd5702cf6ead7b32b",
     "log": "LOG.md",
-    "note": "R01 runner passed; archive transferred, stored verification pending."
+    "note": "C2 exact stored verification passed; C3 source ready."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -640,18 +641,18 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C2-stored-review",
-          "status": "pending_runner",
-          "base": "eafeaebffeb28eda01caacdf00827599c2d01b41",
+          "task": "T04-A01-C3-source",
+          "status": "ready",
+          "base": "9c2aabf614859d55f72934ffd5702cf6ead7b32b",
           "depends": [
-            "T04-A01-C2-runner-review"
+            "T04-A01-C2-stored-review"
           ],
           "writes": [
             "results/T04-A01",
             "evidence/T04*",
             "canonical records"
           ],
-          "cpu_job_cap_min": 5
+          "cpu_job_cap_min": 12
         }
       ],
       "join": {
@@ -663,10 +664,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 5,
+        "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
         "active_jobs": 0,
-        "condition": "C2 only; source and evaluator before execution"
+        "condition": "C3 two sequential dt jobs, no dispatch before evaluator"
       }
     }
   },
@@ -4053,7 +4054,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c2_stored_verification_activated",
+    "status": "c2_accepted_c3_ready",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4134,7 +4135,11 @@
         "gzip_sha": "89119bbd4aae8b53314df3a48950be5c0bdbcf7315256d3e18e9b2b183df165f",
         "raw_sha": "051abc679bf2a21f7363d3c2738700b368ead33ec311363dceba0f1650e25aac"
       },
-      "stored_verified": false
+      "stored_verified": true,
+      "stored_run": 48073695062,
+      "stored_job": 147502941536,
+      "stored_s": 0.07,
+      "stored_peak_KiB": 25464
     }
   }
 }

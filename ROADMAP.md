@@ -592,3 +592,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C2 R01 runner review](evidence/T04-A01-C2-runner-review.md): exact paid and neutral comparisons, all controls and replay passed, eleven archive chunks transferred; clean readback before C3.
+
+
+[C2 stored acceptance](evidence/T04-A01-C2-stored-review.md): exact archive and original verdict verified; C3 source next, original protocol and scope retained.
