@@ -614,3 +614,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [C3 fine runner review](evidence/T04-A01-C3-fine-runner-review.md): 8640 steps, all fine criteria passed; 19 lossless chunks transferred and clean readback activated before C3 acceptance and C4 audit.
 
 [T04-A01 audit](audits/T04-A01.md): C1–C4 accepted restrictedly, fine archive verified. [Persistence contract](experiments/T04-A01/persistence-v1.md) frozen, [T04-A02 protocol](experiments/T04-A02/protocol.md) fresh early-cut restore prerequisite for persistent candidate; grouped implementation/evaluator/dispatch next. T04/GT open; unscripted extended viability and diverse active body still required.
+
+[T04-A02 persistence source](evidence/T04-A02-persistence-source.md): versioned early-cut loader and isolated capture/restore/negative worker, exact readback and actual native advance count; evaluator and dispatch pending, no accepted restoration.
