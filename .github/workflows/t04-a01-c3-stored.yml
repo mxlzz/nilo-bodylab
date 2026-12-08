@@ -1,4 +1,4 @@
-name: T04-A01 C3 coarse stored verification
+name: T04-A01 C3 fine stored verification
 on:
   workflow_dispatch:
   push:
@@ -19,11 +19,11 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "71877235f6350841fc827d942ee9904546556ddb:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "6b03a2ab887dcab188e9a2a1660c87207abebd8e:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen HEAD -- experiments ':(exclude)experiments/T04-A01/verify_c3_stored.py' results/T02-B01 results/T04-A01/c1 results/T04-A01/c2
+          git -C checkout diff --quiet refs/heads/frozen HEAD -- experiments results/T02-B01 results/T04-A01/c1 results/T04-A01/c2 results/T04-A01/c3/coarse
           cd checkout
-          timeout 60s /usr/bin/time -f '%e %M' -o "$RUNNER_TEMP/readback.time" python3 experiments/T04-A01/verify_c3_stored.py 0.001 results/T04-A01/c3/coarse "$RUNNER_TEMP/readback"
+          timeout 60s /usr/bin/time -f '%e %M' -o "$RUNNER_TEMP/readback.time" python3 experiments/T04-A01/verify_c3_stored.py 0.0005 results/T04-A01/c3/fine "$RUNNER_TEMP/readback"
           cat "$RUNNER_TEMP/readback.time"
           awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' "$RUNNER_TEMP/readback.time"

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A01-C3-fine-runner-review",
+  "current_task": "T04-A01-C3-fine-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -586,7 +586,8 @@
     "D006-operational-consolidation",
     "T04-A01-C3-evaluator",
     "T04-A01-C3-coarse-runner-review",
-    "T04-A01-C3-coarse-stored-review"
+    "T04-A01-C3-coarse-stored-review",
+    "T04-A01-C3-fine-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -628,16 +629,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A01-C3-fine-runner-review",
-    "deliverable": "Review fine C3 verdict; preserve lossless evidence, verify clean readback, then C4 boundary/resource audit.",
-    "acceptance": "8640 steps, exact paid and no-command replay, historical B01 physical verdict, three actual basal rounds, eight horizon rejections, original fine residual tolerance and resource caps.",
-    "on_acceptance": "C3 fine stored verification then C4 audit"
+    "task": "T04-A01-C3-fine-stored-review",
+    "deliverable": "Verify fine archive clean readback and original evaluator, then audit C4 resources and versioned persistence boundary and preregister next candidate capability.",
+    "acceptance": "19 chunks, indexed 25 members and exact original verdict, all aliases and physical criteria, 60s/256MiB offline cap.",
+    "on_acceptance": "C3 acceptance and C4 boundary/resource audit"
   },
   "last_change": {
-    "task": "T04-A01-C3-coarse-stored-review",
-    "parent_commit": "5f05774ce1247e315bf0df5a3538632321840814",
+    "task": "T04-A01-C3-fine-runner-review",
+    "parent_commit": "6b03a2ab887dcab188e9a2a1660c87207abebd8e",
     "log": "LOG.md",
-    "note": "Coarse exact stored evidence accepted and fine job activated in same unit."
+    "note": "8640 fine steps passed, all 19 chunks transferred, clean readback activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -648,11 +649,11 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A01-C3-fine-runner-review",
+          "task": "T04-A01-C3-fine-stored-review",
           "status": "pending_runner",
-          "base": "5f05774ce1247e315bf0df5a3538632321840814",
+          "base": "6b03a2ab887dcab188e9a2a1660c87207abebd8e",
           "depends": [
-            "T04-A01-C3-coarse-stored-review"
+            "T04-A01-C3-fine-runner-review"
           ],
           "writes": [
             "results/T04-A01",
@@ -4061,7 +4062,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c3_fine_workflow_activated",
+    "status": "c3_fine_stored_verification_activated",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4078,7 +4079,7 @@
     "no_command_steps_per_pass": 180,
     "total_trajectory_steps": 12960,
     "c1_negatives": 20,
-    "native_steps": 4323,
+    "native_steps": 12963,
     "c1": {
       "run": 47909315118,
       "job": 146942156220,
@@ -4154,7 +4155,7 @@
         "experiments/T04-A01/c3_worker.py"
       ],
       "executed": true,
-      "native_steps": 4320,
+      "native_steps": 12960,
       "planned_by_dt": {
         "0.001": 4320,
         "0.0005": 8640
@@ -4230,7 +4231,63 @@
       "fine": {
         "workflow": ".github/workflows/t04-a01-c3.yml",
         "planned_steps": 8640,
-        "stored_verified": false
+        "stored_verified": false,
+        "run": 48082958832,
+        "job": 147535653042,
+        "source": "6b03a2ab887dcab188e9a2a1660c87207abebd8e",
+        "verdict": {
+          "dt": 0.0005,
+          "horizon_rejections": 8,
+          "no_command": {
+            "max_residual": 0.00000946321611472456,
+            "pass_all": true,
+            "rounds": [
+              {
+                "basal": {
+                  "A": true,
+                  "B": true
+                },
+                "step": 40
+              },
+              {
+                "basal": {
+                  "A": true,
+                  "B": true
+                },
+                "step": 80
+              },
+              {
+                "basal": {
+                  "A": true,
+                  "B": true
+                },
+                "step": 120
+              }
+            ],
+            "steps": 120
+          },
+          "no_command_exact": true,
+          "paid_exact": true,
+          "pass_all": true,
+          "replay_exact": true,
+          "steps": 8640
+        },
+        "archive": {
+          "chunks": 19,
+          "gzip_bytes": 1112845,
+          "gzip_sha256": "1f3282fc1c5a538dd834fd79f22d1ef6e56f50c83f126613b8125e6286585eb6",
+          "raw_bytes": 43614567,
+          "members": 25
+        },
+        "times_s": {
+          "baseline": 6.51,
+          "paid": 6.19,
+          "replay": 6.15,
+          "prefix": 1.62,
+          "compare": 3.48,
+          "pack": 0.29
+        },
+        "peak_KiB": 65188
       }
     }
   }

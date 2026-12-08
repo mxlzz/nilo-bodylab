@@ -610,3 +610,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [C3 coarse runner review](evidence/T04-A01-C3-coarse-runner-review.md): 4320 steps, all coarse criteria passed; lossless archive and clean readback activated before fine.
 
 [C3 coarse stored acceptance](evidence/T04-A01-C3-coarse-stored-review.md): exact evidence and verdict confirmed; fine activation under frozen protocol and unchanged evaluator.
+
+[C3 fine runner review](evidence/T04-A01-C3-fine-runner-review.md): 8640 steps, all fine criteria passed; 19 lossless chunks transferred and clean readback activated before C3 acceptance and C4 audit.

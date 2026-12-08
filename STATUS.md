@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. C3 coarse accepted after exact clean stored verification (1.96s/25932KiB). Fine dt=.0005 job activated, 8640 planned steps. C3/C4 remain open pending fine evidence and audit.
+Stage VI / GT open. Both C3 native resolutions passed (12960 total steps); coarse stored evidence verified. Fine 8640 steps, exact paid/absent/zero/replay, three basal rounds both owners, eight horizon rejects, max no-command residual 9.46321611472456e-06 J. 19 chunks/25 members transferred; fine clean readback activated. C3 acceptance and C4 audit pending.
