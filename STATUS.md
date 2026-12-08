@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T04-A02 versioned early-cut persistence loader and fresh-process capture/restore worker implemented (static). Strict binding, admission, witness ledger and current model/vector reconstruction without mechanical prefix replay. Evaluator/controls/archive/guarded coarse dispatch next; no restore or native result yet.
+Stage VI / GT open. T04-A02 complete early-cut loader/worker and offline fresh restore evaluator, 24 negative cases/coarse, exact suffix aliases and guarded coarse workflow activated. 2880 planned steps, six fresh restores, fine waits. No result or restored capability yet.

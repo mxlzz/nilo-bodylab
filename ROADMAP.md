@@ -616,3 +616,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [T04-A01 audit](audits/T04-A01.md): C1–C4 accepted restrictedly, fine archive verified. [Persistence contract](experiments/T04-A01/persistence-v1.md) frozen, [T04-A02 protocol](experiments/T04-A02/protocol.md) fresh early-cut restore prerequisite for persistent candidate; grouped implementation/evaluator/dispatch next. T04/GT open; unscripted extended viability and diverse active body still required.
 
 [T04-A02 persistence source](evidence/T04-A02-persistence-source.md): versioned early-cut loader and isolated capture/restore/negative worker, exact readback and actual native advance count; evaluator and dispatch pending, no accepted restoration.
+
+[T04-A02 evaluator/activation](evidence/T04-A02-evaluator-source.md): grouped full matrix, exact fresh suffix, original physical evaluators, negative controls and lossless aliases; coarse activated, fine depends on stored acceptance.

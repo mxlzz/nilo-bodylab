@@ -32,7 +32,7 @@ def metadata(contract,request,horizon,cut):
     if request is not None:
         fields(request,"owner command");require(type(request["owner"])==str and request["owner"]==owner and type(request["command"])==int and request["command"] in (0,1),"admission request")
     source=sources()
-    for k in ("T02-B01/constructor.py","T04-A01/body_contract.py","T04-A01/separated_joint.py","T04-A02/persistence.py"):
+    for k in ("T02-B01/constructor.py","T01-C01/run.py","T01-C01/config.json","T04-A01/body_contract.py","T04-A01/separated_joint.py","T04-A01/live_step.py","T04-A01/c3_worker.py","T04-A02/persistence.py","T04-A02/worker.py"):
         source[k]=digest((ROOT/k).read_bytes())
     return dict(contract=copy.deepcopy(contract),contract_sha=h(contract),templates={k:h(t) for k,t in contract["templates"].items()},
                 instances_sha=h(contract["instances"]),scene_sha=h(contract["scene"]),operations_sha=h(ops),input_sha=h(inp),

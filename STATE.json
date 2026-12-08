@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A02-evaluator-dispatch",
+  "current_task": "T04-A02-coarse-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -592,7 +592,8 @@
     "T04-A01-C4-audit",
     "T04-A01",
     "T04-A02-preregistration",
-    "T04-A02-persistence-implementation"
+    "T04-A02-persistence-implementation",
+    "T04-A02-evaluator-dispatch"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -634,16 +635,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A02-evaluator-dispatch",
-    "deliverable": "Finish frozen fresh-process evaluator, 48 negative cases, exact suffix/physical comparisons, archive/readback and sequential coarse activation.",
-    "acceptance": "T04-A02 unchanged protocol; source review and guarded coarse run before fine.",
-    "on_acceptance": "T04-A02 coarse runner review"
+    "task": "T04-A02-coarse-runner-review",
+    "deliverable": "Review coarse fresh restore, 24 negative results and original physical evaluator; transfer exact evidence and clean readback before fine.",
+    "acceptance": "2880 native steps, six fresh exact restores, 24 negatives, zero loader steps and original physical/resource criteria.",
+    "on_acceptance": "Coarse stored acceptance then sequential fine"
   },
   "last_change": {
-    "task": "T04-A02-persistence-implementation",
-    "parent_commit": "c29f142129c272b821f7d807104880cd011701ec",
+    "task": "T04-A02-evaluator-dispatch",
+    "parent_commit": "c264da9f30aa2bee49398c4f317f602acbfb3d9e",
     "log": "LOG.md",
-    "note": "Versioned early-cut envelope, witness replay without mechanical stepping, current native model reconstruction and capture/restore worker static."
+    "note": "Grouped full evaluator/negative matrix, lossless suffix aliases, source fingerprint expansion and guarded coarse activation."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -654,11 +655,11 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A02-evaluator-dispatch",
-          "status": "ready",
-          "base": "c29f142129c272b821f7d807104880cd011701ec",
+          "task": "T04-A02-coarse-runner-review",
+          "status": "pending_runner",
+          "base": "c264da9f30aa2bee49398c4f317f602acbfb3d9e",
           "depends": [
-            "T04-A02-persistence-implementation"
+            "T04-A02-evaluator-dispatch"
           ],
           "writes": [
             "experiments/T04-A02",
@@ -4321,7 +4322,7 @@
     }
   },
   "t04_a02": {
-    "status": "persistence_source_static",
+    "status": "coarse_workflow_activated",
     "protocol": "experiments/T04-A02/protocol.md",
     "base": "e7f3211cedcd0aa9ef627657e4fa5a21aeaf00c3",
     "capture_steps": 4440,
@@ -4333,6 +4334,10 @@
     "sources": [
       "experiments/T04-A02/persistence.py",
       "experiments/T04-A02/worker.py"
-    ]
+    ],
+    "evaluator": "experiments/T04-A02/evaluate.py",
+    "workflow": ".github/workflows/t04-a02.yml",
+    "coarse_planned_steps": 2880,
+    "fine_planned_steps": 5760
   }
 }
