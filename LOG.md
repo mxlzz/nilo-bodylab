@@ -1134,3 +1134,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-08 T04-A01 C1 stored CI47913695649/job146957686974 success (run Dec 7 UTC), seven chunks and exact canonical records verified; .03s/18704KiB. C1 accepted, C2 source ready. No native steps. Parent dc24fe789b73194b6b0c68d9beb7557003900f8f.
+
+
+- 2026-12-08 T04-A01 C2 minimal successor source implemented using inherited frozen K01 dynamics and B01 contract projection, no legacy Joint constructor call; pure command guard, neutral initialization and copy-only observation. Static only; evaluator and guarded workflow next. Parent d9ceebb7482d8e5dfdb6e5d176bc2a6413dfe49e.

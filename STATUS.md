@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T04-A01 C1 accepted: four original/four renamed mappings, 20 negatives, exact replay and clean stored verification, zero native allocations/steps. C2 isolated neutral initialization and explicit command admission next. C3 waits.
+Stage VI / GT open. T04-A01 C1 accepted. C2 minimal isolated successor source implemented (static only): neutral construction, pure admission guard, explicit paid initial command and public observation copy. Independent evaluator and guarded workflow next. No native C2 execution or acceptance. C3 waits.

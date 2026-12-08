@@ -580,3 +580,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C1 stored acceptance](evidence/T04-A01-C1-stored-review.md): exact archive, original/mapped records and negative controls verified. C1 accepted; C2 neutral construction and explicit admission source next.
+
+
+[C2 successor source](evidence/T04-A01-C2-source.md): minimal isolated neutral initialization and explicit admission; unchanged native dynamics, independent evaluator and guarded preflight next.
