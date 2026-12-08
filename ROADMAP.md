@@ -601,3 +601,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C3 no-command evaluator source](evidence/T04-A01-C3-no-command-evaluator-source.md): independent scalar accounting and physiology checks; paid historical comparison and orchestration next, no run.
+
+## D006 — Prioridades y agrupación operativa aprobadas (2026-12-08)
+[Decisión D006](decisions/D006.md): cerrar T04-A01 C3/C4 sin extensión innecesaria; siguiente candidato persistente y funcionamiento no guionado, diversidad activa real, desarrollo/mantenimiento/deterioro/viabilidad integral, interfaces y producto con prueba PC y GT. Prioridades de inversión, preparar independientes según D005. Agrupar unidades compatibles, automatizar controles y conservación de evidencia; no reducir rigor, criterios, límites ni alcance D003. T04-A01 permanece abierto, C3 siguiente.

@@ -582,14 +582,16 @@
     "T04-A01-C2-runner-review",
     "T04-A01-C2-stored-review",
     "T04-A01-C3-source",
-    "T04-A01-C3-no-command-evaluator-source"
+    "T04-A01-C3-no-command-evaluator-source",
+    "D006-operational-consolidation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
     "decisions/D002.md",
     "decisions/D003.md",
     "decisions/D004.md",
-    "decisions/D005.md"
+    "decisions/D005.md",
+    "decisions/D006.md"
   ],
   "initial_evidence": [
     "RESEARCH.md",
@@ -629,10 +631,10 @@
     "on_acceptance": "C3 coarse runner review then fine dispatch"
   },
   "last_change": {
-    "task": "T04-A01-C3-no-command-evaluator-source",
-    "parent_commit": "581b82645dc626c7c4f1ac5cc95fe321de3b56fa",
+    "task": "D006-operational-consolidation",
+    "parent_commit": "0734b1eee18ad60c1bab04f13116e8040b15051c",
     "log": "LOG.md",
-    "note": "Offline command-free prefix evaluator static; orchestration pending."
+    "note": "User-approved functional batching and priority order; C3 criteria unchanged."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",

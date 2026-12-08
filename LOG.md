@@ -1155,3 +1155,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-08 C3 offline no-command evaluator source: independent local contact/transport/intake/conversion/basal/repair ledger, material inventory, scalar kinetic/elastic/chemical balance, zero motor and three physiology rounds. Reuses historical tolerance; no run or acceptance. Historical B01 evaluator/orchestration/archive next. Parent 581b82645dc626c7c4f1ac5cc95fe321de3b56fa.
+
+- 2026-12-08 D006 approved by user: operational batching by functional capability, automate unchanged checks/archives, prioritize persistent unscripted candidate, active diversity, integral viability and product. D003/GT and frozen C3 gates unchanged; no native execution. Parent 0734b1eee18ad60c1bab04f13116e8040b15051c.

@@ -31,3 +31,6 @@ See [D004](decisions/D004.md). Distinguish physical/causal failure, incomplete o
 
 ## D005 — Paralelización selectiva (2026-12-04)
 Ver [D005](decisions/D005.md). Registrar dependencias, bases congeladas, presupuesto agregado, conjuntos de lectura/escritura y próxima unidad por línea. Máximo tres líneas y tres runners de un hilo inicialmente, sin contención en mediciones comparativas; reconciliar HEAD y validar composición antes de cierre. No abrir trabajo dependiente antes de evidencia ni multiplicar experimentos por ocupar capacidad.
+
+## D006 — Ciclos por capacidad (2026-12-08)
+Ver [D006](decisions/D006.md). Agrupar operaciones compatibles de diseño, implementación, ejecución, verificación y registro; conservar preregistro, separación evaluador/controlador, controles, tolerancias, negativos, trazas lossless, hashes, recursos y aceptación. Automatizar operaciones repetibles y elegir regresiones prospectivamente según impacto y evidencia; no omitir matrices ya congeladas. Priorizar candidato persistente y no guionado, diversidad activa, viabilidad integral, producto/PC. D005 intacto; ninguna reducción de R1–R7/O1–O10/GT.
