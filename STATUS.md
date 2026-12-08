@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T04-A01 C3 bounded live-step interface and isolated lossless trajectory worker implemented (static only). Independent streaming evaluator, historical comparison and guarded coarse workflow next. No C3 native steps or results.
+Stage VI / GT open. C3 bounded live-step worker and offline no-command physical evaluator source implemented, static only. Historical B01 evaluation, orchestration, archive and guarded first dt workflow next. No C3 native steps/results.

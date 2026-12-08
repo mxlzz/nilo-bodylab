@@ -581,7 +581,8 @@
     "T04-A01-C2-evaluator",
     "T04-A01-C2-runner-review",
     "T04-A01-C2-stored-review",
-    "T04-A01-C3-source"
+    "T04-A01-C3-source",
+    "T04-A01-C3-no-command-evaluator-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -623,15 +624,15 @@
   "blocked_by": [],
   "next_action": {
     "task": "T04-A01-C3-evaluator",
-    "deliverable": "Independent streaming physical evaluator and exact comparisons, historical B01 verdict comparison, archive transport and first dt guarded workflow.",
+    "deliverable": "Complete C3 orchestrator, historical B01 evaluator replay and archived verdict comparison, lossless aliases/transport and first dt guarded workflow.",
     "acceptance": "C3 frozen criteria; per-dt full trajectories and absent/zero prefixes, all balances and basal event/ledger checks, exact replay and horizon negatives; no dispatch before source checks.",
     "on_acceptance": "C3 coarse runner review then fine dispatch"
   },
   "last_change": {
-    "task": "T04-A01-C3-source",
-    "parent_commit": "0646053e7bc5e78cffad4884291d07d91e1e9ddc",
+    "task": "T04-A01-C3-no-command-evaluator-source",
+    "parent_commit": "581b82645dc626c7c4f1ac5cc95fe321de3b56fa",
     "log": "LOG.md",
-    "note": "Bounded single-step interface and isolated lossless trajectory worker, static only."
+    "note": "Offline command-free prefix evaluator static; orchestration pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4055,7 +4056,7 @@
     "external_dependencies_added": 0
   },
   "t04_a01": {
-    "status": "c3_source_implemented_static",
+    "status": "c3_partial_evaluator_static",
     "protocol": "experiments/T04-A01/protocol.md",
     "base": "9399fcf25213c1c2406b2bbaee68ec8e0b0a96b1",
     "rows": [
@@ -4152,7 +4153,8 @@
       "planned_by_dt": {
         "0.001": 4320,
         "0.0005": 8640
-      }
+      },
+      "no_command_evaluator": "experiments/T04-A01/evaluate_no_command.py"
     }
   }
 }

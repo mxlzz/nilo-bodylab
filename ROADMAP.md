@@ -598,3 +598,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 
 [C3 trajectory source](evidence/T04-A01-C3-source.md): bounded external caller, lossless native and public streams, historical control and command-free variants; independent evaluator and staged workflow next.
+
+
+[C3 no-command evaluator source](evidence/T04-A01-C3-no-command-evaluator-source.md): independent scalar accounting and physiology checks; paid historical comparison and orchestration next, no run.

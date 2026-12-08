@@ -1152,3 +1152,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 
 - 2026-12-08 T04-A01 C3 source: bounded public observation/command/single-step callbacks, separate private instrumentation, direct historical Joint and successor workers, explicit command or absence, horizon rejection, canonical streaming trajectory files and member hashes. Static only; independent physical evaluator and guarded first dt workflow next. Parent 0646053e7bc5e78cffad4884291d07d91e1e9ddc.
+
+
+- 2026-12-08 C3 offline no-command evaluator source: independent local contact/transport/intake/conversion/basal/repair ledger, material inventory, scalar kinetic/elastic/chemical balance, zero motor and three physiology rounds. Reuses historical tolerance; no run or acceptance. Historical B01 evaluator/orchestration/archive next. Parent 581b82645dc626c7c4f1ac5cc95fe321de3b56fa.
