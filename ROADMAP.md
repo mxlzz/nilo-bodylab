@@ -629,3 +629,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [A02 final acceptance](audits/T04-A02.md) and [reference implementation](reference/README.md): historical persistence closed restrictedly, B1.0 coarse grouped experiment activated. Follow REFERENCE_ROADMAP.md.
 
 [B1.0 coarse runner review](evidence/B1.0-coarse-runner-review.md): 13200 steps, four cases, replay/restore and ten negatives passed. Archive transferred; clean readback before fine. [Rust screen](evidence/D007-rust-screen.md) deferred migration, D007 remains operative.
+
+[B1.0 coarse stored acceptance](evidence/B1.0-coarse-stored-review.md): exact archive and full frozen verdict verified, fine activated under original criteria.

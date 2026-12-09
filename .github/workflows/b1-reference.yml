@@ -1,4 +1,4 @@
-name: B1.0 coarse reference body
+name: B1.0 fine reference body
 on:
   workflow_dispatch:
   push:
@@ -19,10 +19,10 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "116d10d67862c1bad7abd65767d4104a4ab3088e:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "0251875a794dbfb503987ec37d12c62e4d91093c:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py experiments/B1.0/protocol.md
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py experiments/B1.0/protocol.md reference experiments/B1.0/worker.py experiments/B1.0/evaluate.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
@@ -31,7 +31,7 @@ jobs:
           python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
           stage="$RUNNER_TEMP/stage"
           out="$RUNNER_TEMP/b1"
-          dt=0.001
+          dt=0.0005
           mkdir -p "$stage" "$out"
           cp --parents reference/body.py reference/run.py reference/example.json experiments/B1.0/worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
           test ! -e "$stage/results"

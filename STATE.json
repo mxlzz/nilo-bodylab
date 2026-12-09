@@ -4485,7 +4485,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.0",
-    "status": "coarse_stored_verification_activated",
+    "status": "fine_workflow_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4514,7 +4514,11 @@
         "gzip_sha256": "39f5221bd8d09f6c4ef0967693c647b56cef75b3df2a0cf69c96096305a1303f",
         "raw_bytes": 16307539
       },
-      "stored_status": "pending"
+      "stored_status": "accepted",
+      "stored_run": 48301776585,
+      "stored_job": 148295674330,
+      "stored_s": 0.32,
+      "stored_peak_KiB": 29544
     },
     "rust_screen": "evidence/D007-rust-screen.md"
   }

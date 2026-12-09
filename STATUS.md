@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. D007 reference program active. A02 accepted restrictedly. B1.0 coarse runner passed: 13200 steps, 4 resource cases, exact replay/fresh restore, 10 negatives, zero energy residual in fixed no-work domain. Twelve archive chunks committed; clean stored verification activated, fine waits. B1.0 and B1 not accepted. Rust documentary screen: defer migration/dependencies, profile real workloads and retain Python/MuJoCo baseline.
+GT open. D007 active. A02 accepted restrictedly. B1.0 coarse accepted: 13200 steps, all four resource cases, exact replay/fresh restore, ten negatives; complete lossless archive independently read back by frozen evaluator in clean checkout. Fine dt=.0005 activated (26400 planned steps), no fine result yet. B1.0/B1 open. Rust screened, no migration/dependency change.
