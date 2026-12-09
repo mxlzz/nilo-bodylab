@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A02-fine-runner-review",
+  "current_task": "B1.0-reference-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -595,7 +595,11 @@
     "T04-A02-persistence-implementation",
     "T04-A02-evaluator-dispatch",
     "T04-A02-coarse-runner-review",
-    "T04-A02-coarse-stored-review"
+    "T04-A02-coarse-stored-review",
+    "D007-reference-strategy",
+    "B0-component-screen",
+    "B1.0-preregistration",
+    "T04-A02-fine-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -603,7 +607,8 @@
     "decisions/D003.md",
     "decisions/D004.md",
     "decisions/D005.md",
-    "decisions/D006.md"
+    "decisions/D006.md",
+    "decisions/D007.md"
   ],
   "initial_evidence": [
     "RESEARCH.md",
@@ -637,16 +642,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A02-fine-runner-review",
-    "deliverable": "Review fine A02 experiment, transfer lossless evidence and activate clean readback; audit A02 and prepare sustained candidate only after acceptance.",
-    "acceptance": "5760 native steps, six fresh exact restores, 24 negatives, zero loader advances, original physical criteria and resource caps.",
-    "on_acceptance": "Fine stored verification and A02 scope audit"
+    "task": "B1.0-reference-implementation",
+    "deliverable": "Implement executable reference fixed body and grouped independent evaluation, activate coarse B1.0 under frozen protocol while A02 stored verification runs.",
+    "acceptance": "B1.0 preregistered 120 rounds, four analytic resource contrasts, observation purity/replay, fresh fixed-state restore, strict boundaries and physics; no future schedule.",
+    "on_acceptance": "B1.0 coarse runner and archived review; fine then B1.1"
   },
   "last_change": {
-    "task": "T04-A02-coarse-stored-review",
-    "parent_commit": "3ab82ca6e97133c1fa7a08c0b99575a0a661865e",
+    "task": "D007-reference-strategy",
+    "parent_commit": "a4dc34646faa00d003e83d92c1832113ed77edab",
     "log": "LOG.md",
-    "note": "Coarse archive accepted; fine workflow activated with unchanged loader and evaluator."
+    "note": "Approved cumulative reference development, B0 screen and B1.0 preregistered; A02 fine passed and stored verification activated independently."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -657,34 +662,51 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A02-fine-runner-review",
+          "task": "T04-A02-fine-stored-review",
           "status": "pending_runner",
-          "base": "3ab82ca6e97133c1fa7a08c0b99575a0a661865e",
+          "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
           "depends": [
-            "T04-A02-coarse-stored-review"
+            "T04-A02-fine-runner-review"
           ],
           "writes": [
-            "experiments/T04-A02",
             "results/T04-A02",
             "evidence/T04-A02*",
-            "canonical records"
+            "audits/T04-A02.md"
+          ],
+          "cpu_job_cap_min": 5
+        },
+        {
+          "id": "B",
+          "task": "B1.0-reference-implementation",
+          "status": "ready",
+          "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
+          "depends": [
+            "D007-reference-strategy",
+            "B0-component-screen",
+            "B1.0-preregistration"
+          ],
+          "writes": [
+            "reference",
+            "experiments/B1.0",
+            "results/B1.0",
+            "evidence/B1.0*"
           ],
           "cpu_job_cap_min": 12
         }
       ],
       "join": {
-        "task": "T.04 candidate acceptance",
+        "task": "B5/GT acceptance",
         "requires": [
-          "T.03 restricted library accepted",
-          "candidate screen and protocol",
-          "candidate experimental evidence and scope audit"
+          "T04/BodyLab candidate and persistence verified in current reference scope",
+          "B1–B5 functional deliverables",
+          "D003 O1–O10 and R1–R7 audit"
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 24,
-        "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "A02 sequential dt jobs; no execution until source and evaluator"
+        "aggregate_job_cap_min": 29,
+        "simultaneous_jobs_max": 2,
+        "active_jobs": 1,
+        "condition": "A02 final offline readback 5min + B1.0 two sequential dt jobs 12min each. Distinct runner hosts; no concurrent comparative timing on same host."
       }
     }
   },
@@ -4324,7 +4346,7 @@
     }
   },
   "t04_a02": {
-    "status": "fine_workflow_activated",
+    "status": "fine_stored_verification_activated",
     "protocol": "experiments/T04-A02/protocol.md",
     "base": "e7f3211cedcd0aa9ef627657e4fa5a21aeaf00c3",
     "capture_steps": 4440,
@@ -4341,7 +4363,7 @@
     "workflow": ".github/workflows/t04-a02.yml",
     "coarse_planned_steps": 2880,
     "fine_planned_steps": 5760,
-    "native_steps": 2880,
+    "native_steps": 8640,
     "coarse": {
       "run": 48092817623,
       "job": 147570764080,
@@ -4408,7 +4430,75 @@
     "fine": {
       "workflow": ".github/workflows/t04-a02.yml",
       "planned_steps": 5760,
-      "stored_verified": false
+      "stored_verified": false,
+      "run": 48293189588,
+      "job": 148265700095,
+      "source": "a4dc34646faa00d003e83d92c1832113ed77edab",
+      "verdict": {
+        "capture_steps": 2960,
+        "dt": 0.0005,
+        "negative_count": 24,
+        "no_command": {
+          "max_residual": 0.00000946321611472456,
+          "pass_all": true,
+          "rounds": [
+            {
+              "basal": {
+                "A": true,
+                "B": true
+              },
+              "step": 40
+            },
+            {
+              "basal": {
+                "A": true,
+                "B": true
+              },
+              "step": 80
+            },
+            {
+              "basal": {
+                "A": true,
+                "B": true
+              },
+              "step": 120
+            }
+          ],
+          "steps": 120
+        },
+        "pass_all": true,
+        "steps": 5760,
+        "suffix_steps": 2800
+      },
+      "restores": 6,
+      "loader_native_steps": 0,
+      "archive": {
+        "chunks": 22,
+        "gzip_bytes": 1311837,
+        "gzip_sha256": "beb66cef2c8681c50f645eec6a1f7b3e9c610e1cf47717a9f6a0b79bfb47b715",
+        "raw_bytes": 49679269,
+        "members": 43
+      },
+      "times_s": {
+        "capture": 7.74,
+        "restore": 8.87,
+        "negative": 7.49,
+        "compare": 5.52,
+        "pack": 0.35
+      },
+      "peak_KiB": 145688
     }
+  },
+  "reference_program": {
+    "decision": "decisions/D007.md",
+    "roadmap": "REFERENCE_ROADMAP.md",
+    "active": "B1.0",
+    "status": "preregistered",
+    "screen": "evidence/B0-component-screen.md",
+    "protocol": "experiments/B1.0/protocol.md",
+    "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
+    "planned_native_steps": 39600,
+    "accepted_versions": [],
+    "legacy_archive": "T01–T04 retained; T04/GT open"
   }
 }

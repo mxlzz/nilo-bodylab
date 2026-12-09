@@ -14,3 +14,6 @@ Fundamentos comunes y primer cuerpo sencillo de morfología fija; después de va
 - [Evidencias](evidence/README.md), [auditorías](audits/README.md), [experimentos](experiments/README.md).
 
 [Coordinación Nilo](https://github.com/mxlzz/Nilo_public/blob/main/docs/PROGRAMA_INVESTIGACION_NILO.md). Laboratorio independiente: entorno y controlador de prueba; no esperar ni modificar otros labs. Para comenzar, configurar las instrucciones ChatGPT y enviar «Continuá».
+
+## Desarrollo de referencia (D007)
+[Plan operativo vigente B0–B5](REFERENCE_ROADMAP.md). Los experimentos anteriores son evidencia preservada; BodyLab 1.0 aún no aceptado. El primer cuerpo de referencia ejecutable está en preparación.

@@ -622,3 +622,6 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [T04-A02 coarse runner review](evidence/T04-A02-coarse-runner-review.md): six exact fresh restores, 24 invalid states rejected, zero mechanical replay in loader; evidence transferred and clean readback activated before fine.
 
 [A02 coarse stored acceptance](evidence/T04-A02-coarse-stored-review.md): exact evidence and six-restore/24-negative verdict confirmed; fine activation on frozen sources.
+
+## D007 — Replanteo estratégico aprobado (2026-12-09)
+[Decisión](decisions/D007.md) y [plan operativo vigente B0–B5](REFERENCE_ROADMAP.md). Este documento conserva historial T01–T07 y gates; no se eliminan requisitos ni se declara GT. [B0 cribado](evidence/B0-component-screen.md), [B1.0 preregistro](experiments/B1.0/protocol.md), primera entrega funcional sobre núcleo rígido genérico sin cronograma. A02 fine passed; archived readback runs independently.

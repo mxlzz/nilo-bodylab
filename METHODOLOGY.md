@@ -34,3 +34,6 @@ Ver [D005](decisions/D005.md). Registrar dependencias, bases congeladas, presupu
 
 ## D006 — Ciclos por capacidad (2026-12-08)
 Ver [D006](decisions/D006.md). Agrupar operaciones compatibles de diseño, implementación, ejecución, verificación y registro; conservar preregistro, separación evaluador/controlador, controles, tolerancias, negativos, trazas lossless, hashes, recursos y aceptación. Automatizar operaciones repetibles y elegir regresiones prospectivamente según impacto y evidencia; no omitir matrices ya congeladas. Priorizar candidato persistente y no guionado, diversidad activa, viabilidad integral, producto/PC. D005 intacto; ninguna reducción de R1–R7/O1–O10/GT.
+
+## D007 — Cuerpo de referencia acumulativo
+Ver [D007](decisions/D007.md) y [plan vigente](REFERENCE_ROADMAP.md). La unidad de entrega es software ejecutable que adquiere una capacidad observable; comparar la versión precedente y controles, congelar hipótesis y aceptación antes de ejecución, automatizar registro y conservar evidencias. No inferir transferencia de resultados de módulos aislados ni relajar el gate GT. B1.0 fijo como baseline; P y X según evidencia, no evolución generacional implícita.

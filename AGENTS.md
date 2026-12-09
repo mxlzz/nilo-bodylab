@@ -16,3 +16,5 @@ Leer [coordinación Nilo](https://github.com/mxlzz/Nilo_public/blob/main/docs/PR
 9. D005: máximo tres líneas activas dentro de la misma campaña, DAG de dependencias, base congelada y conjuntos de escritura; trabajar en unidades listas sin bloquear independientes. Coordinar presupuesto y aceptación conjunta; no saltar gates.
 
 10. D006: priorizar capacidades funcionales y brechas D003; agrupar implementación, evaluación, ejecución y consolidación cuando dependencias lo permitan. Automatizar regresión/archivo/verificación sin reducir criterios ni evidencia. Reusar controles congelados; justificar ampliaciones. Mantener D005, criterios GT y P/fijo/X. No contar microtareas como avance científico.
+
+11. D007: REFERENCE_ROADMAP.md es el plan operativo vigente; entregar versiones funcionales acumulativas de reference/, no secuencias de fixtures. Conservar ROADMAP histórico, D003/GT, D005/D006 y evidencias. Abrir ensayos aislados solo por brecha discriminante del candidato; no imponer acciones, ni aceptar versiones sin controles.

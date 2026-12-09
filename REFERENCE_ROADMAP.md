@@ -1,0 +1,13 @@
+# BodyLab — plan operativo de referencia (D007)
+2026-12-09. Vigente para ejecución; ROADMAP.md histórico mantiene requisitos/gates. D003 intacto. Objetivo: software funcional que construya y mantenga cuerpos físicamente diversos para Nilo y sus habitantes; no una sola especie.
+
+| Campaña | Artefacto y criterio de salida | Correspondencia |
+|---|---|---|
+| B0 | Evidencia previa conservada, A02 cerrada cuando readback pase, selección basada en capacidad/coste/licencia. No nuevo gate administrativo. | T01–T03, T04-A01/A02 |
+| B1 | Referencia ejecutable que avanza por pasos causales, metabolismo sostenido con recursos y privación, observaciones locales, actuador externo con coste y sin política, estado persistente. Versiones mínimas acumulativas, comparación con controles y horizonte basado en agotamiento, no .06s. | T04, O1/O3/O5/O6/O10 |
+| B2 | Plantillas, instancias y escena independientes, al menos dos geometrías activas funcionalmente diferentes y combinación reservada con leyes comunes. | T02/T03 transferidos, T04, O2/O6/O9 |
+| B3 | Crecimiento/daño/reparación/desarrollo dentro de vida, controles fijo/P y privación, pérdida irreversible de mantenimiento integral bajo operaciones declaradas; sin contador. Persistencia después de cambios. | T04, O3/O4/O5/O7 |
+| B4 | Coexistencia real de cuerpos activos diversos, recursos finitos y contacto, aislamiento, perturbaciones y coste medido. | T04/T05, O8/O9 |
+| B5 | Paquete reproducible e interfaces versionadas con sustitutos, dominio PC explícito validado, generalización reservada, candidato Nilo y auditoría GT contra todos O1–O10. No integración efectiva sin autorización. | T05/T06/T07, O9/O10/GT |
+
+B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérprete V01-A01a y compilador G07, sin controlador de metas ni cronograma de crecimiento/actuación. Sustituir el driver experimental por interfaz de vida de pasos y observación, separación declarativa del cuerpo y ambiente, cuatro contrastes de recursos y reserva inicial con horizonte de agotamiento. Reusar estado nativo para restauración fija si resulta aplicable; no afirmar compatibilidad con schema5/A02. B1.1: acción externa con trabajo/energía y perturbación física, sin temporizador de fixture (comparar K01 primitives/otras arquitecturas); B1.2: integrar persistencia y daño/mantenimiento según brecha; B1 no se acepta hasta cumplir salida. P crecimiento y X posteriormente; no escoger morfología final. Las versiones no son gates de mera administración y pueden agruparse en un mismo ciclo. No repetir bancos completos históricos si no cambian mecanismos. D005/D006 vigentes.

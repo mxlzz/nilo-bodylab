@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. A02 coarse accepted: six exact fresh restores, 24 negatives, zero loader steps and verified stored evidence. Fine dt=.0005 workflow activated (5760 planned steps, six restores, 24 negatives). A02 remains open pending fine evidence and audit.
+GT open. D007 approved: cumulative reference software B0–B5, REFERENCE_ROADMAP.md canonical operational plan; prior evidence unchanged. A02 fine 5760 steps passed, 12/12 restores and 48/48 negatives across dt, zero loader advances; fine archive transferred, final readback pending. B1.0 preregistered 39600 steps across two dt, fixed body and long resource contrasts; implementation next, no B1.0 result. Independent A02 closure and B1.0 development within D005.
