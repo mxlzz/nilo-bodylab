@@ -4484,13 +4484,15 @@
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
-    "active": "B1.0",
-    "status": "fine_stored_verification_activated",
+    "active": "B1.1",
+    "status": "preregistered",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
     "planned_native_steps": 39600,
-    "accepted_versions": [],
+    "accepted_versions": [
+      "B1.0"
+    ],
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "implementation": "reference/body.py",
     "entrypoint": "reference/run.py",
@@ -4537,7 +4539,20 @@
         "gzip_sha256": "b5568b773f1e92478d80cf2129a7c30c6f11bee64b6ff09dda24bf298a620262",
         "raw_bytes": 32336483
       },
-      "stored_status": "pending"
+      "stored_status": "accepted",
+      "stored_run": 48332124156,
+      "stored_job": 148403172736,
+      "stored_s": 0.58,
+      "stored_peak_KiB": 41488,
+      "refinement_pass": true
+    },
+    "b1_0_audit": "audits/B1.0.md",
+    "b1_1": {
+      "protocol": "experiments/B1.1/protocol.md",
+      "screen": "evidence/B1.1-component-screen.md",
+      "base": "ccabf7e764809a55af39c6417f4d41c217aa78c0",
+      "status": "preregistered",
+      "planned_steps": 0
     }
   }
 }

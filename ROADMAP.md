@@ -633,3 +633,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [B1.0 coarse stored acceptance](evidence/B1.0-coarse-stored-review.md): exact archive and full frozen verdict verified, fine activated under original criteria.
 
 [B1.0 fine runner review](evidence/B1.0-fine-runner-review.md): both resolutions pass, full fine archive transferred; final readback pending.
+
+[B1.0 accepted](audits/B1.0.md) and [B1.1 preregistration](experiments/B1.1/protocol.md): local paid contact actuation, external perturbation, original fixed baseline preserved. B1/GT open.

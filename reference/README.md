@@ -1,5 +1,5 @@
 # BodyLab reference — B1.0 development
-First fixed planar body, separate initial body/environment configuration, continuous physical stepping, local observation and resource-dependent metabolism. No action policy or scheduled growth/exchange. Not a complete organism, not BodyLab 1.0; pending experimental acceptance.
+First fixed planar body, separate initial body/environment configuration, continuous physical stepping, local observation and resource-dependent metabolism. No action policy or scheduled growth/exchange. Not a complete organism, not BodyLab 1.0; accepted within the preregistered co-moving fixed-body domain; see audits/B1.0.md.
 
 From repository root with CPython 3.12 and pinned dependencies on the tested runner platform:
 
