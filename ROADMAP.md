@@ -625,3 +625,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 
 ## D007 — Replanteo estratégico aprobado (2026-12-09)
 [Decisión](decisions/D007.md) y [plan operativo vigente B0–B5](REFERENCE_ROADMAP.md). Este documento conserva historial T01–T07 y gates; no se eliminan requisitos ni se declara GT. [B0 cribado](evidence/B0-component-screen.md), [B1.0 preregistro](experiments/B1.0/protocol.md), primera entrega funcional sobre núcleo rígido genérico sin cronograma. A02 fine passed; archived readback runs independently.
+
+[A02 final acceptance](audits/T04-A02.md) and [reference implementation](reference/README.md): historical persistence closed restrictedly, B1.0 coarse grouped experiment activated. Follow REFERENCE_ROADMAP.md.

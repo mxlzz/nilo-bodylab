@@ -17,3 +17,5 @@ Fundamentos comunes y primer cuerpo sencillo de morfología fija; después de va
 
 ## Desarrollo de referencia (D007)
 [Plan operativo vigente B0–B5](REFERENCE_ROADMAP.md). Los experimentos anteriores son evidencia preservada; BodyLab 1.0 aún no aceptado. El primer cuerpo de referencia ejecutable está en preparación.
+
+[Reference runtime and CLI](reference/README.md) (B1.0 development; validation pending). Historical persistence accepted within early-cut profile.

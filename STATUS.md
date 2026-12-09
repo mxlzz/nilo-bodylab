@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. D007 approved: cumulative reference software B0–B5, REFERENCE_ROADMAP.md canonical operational plan; prior evidence unchanged. A02 fine 5760 steps passed, 12/12 restores and 48/48 negatives across dt, zero loader advances; fine archive transferred, final readback pending. B1.0 preregistered 39600 steps across two dt, fixed body and long resource contrasts; implementation next, no B1.0 result. Independent A02 closure and B1.0 development within D005.
+GT open. D007 reference program active. A02 accepted restrictedly: 8640 steps, 12 exact restores, 48 negatives, zero loader advances and both archives verified. B1.0 executable fixed reference source and CLI implemented, grouped evaluator and coarse workflow activated: 13200 planned steps, four resource cases, replay, fresh restore, ten negatives. Fine after coarse stored acceptance. No B1.0 result yet; B1 remains open.

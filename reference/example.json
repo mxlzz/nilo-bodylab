@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "dt": 0.001,
+  "body": {
+    "template": "port-converter-v1",
+    "owner": "A",
+    "origin_m": [
+      0,
+      0
+    ],
+    "velocity": [
+      0.1,
+      0,
+      0
+    ],
+    "reserve_quanta": 4
+  },
+  "environment": {
+    "donor": {
+      "position_m": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "stock_quanta": 120
+    }
+  }
+}

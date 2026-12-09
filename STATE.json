@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B1.0-reference-implementation",
+  "current_task": "B1.0-coarse-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -599,7 +599,10 @@
     "D007-reference-strategy",
     "B0-component-screen",
     "B1.0-preregistration",
-    "T04-A02-fine-runner-review"
+    "T04-A02-fine-runner-review",
+    "T04-A02-fine-stored-review",
+    "T04-A02-acceptance",
+    "B1.0-reference-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -642,16 +645,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B1.0-reference-implementation",
-    "deliverable": "Implement executable reference fixed body and grouped independent evaluation, activate coarse B1.0 under frozen protocol while A02 stored verification runs.",
-    "acceptance": "B1.0 preregistered 120 rounds, four analytic resource contrasts, observation purity/replay, fresh fixed-state restore, strict boundaries and physics; no future schedule.",
-    "on_acceptance": "B1.0 coarse runner and archived review; fine then B1.1"
+    "task": "B1.0-coarse-runner-review",
+    "deliverable": "Review grouped B1.0 coarse verdict and raw archive, verify readback, then fine; preserve any failures and do not claim B1 complete.",
+    "acceptance": "13200 native steps, 120 rounds x4, analytic resource/physics invariants, observation purity, one exact fresh restore, ten negative controls and archive integrity.",
+    "on_acceptance": "B1.0 fine activation on same sources after coarse stored acceptance"
   },
   "last_change": {
-    "task": "D007-reference-strategy",
-    "parent_commit": "a4dc34646faa00d003e83d92c1832113ed77edab",
+    "task": "B1.0-reference-implementation",
+    "parent_commit": "116d10d67862c1bad7abd65767d4104a4ab3088e",
     "log": "LOG.md",
-    "note": "Approved cumulative reference development, B0 screen and B1.0 preregistered; A02 fine passed and stored verification activated independently."
+    "note": "A02 final archive accepted; B1.0 fixed reference implementation, CLI, evaluator and coarse workflow activated. No new native result yet."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -661,29 +664,13 @@
       "max_concurrent_cpu_jobs": 3,
       "active": [
         {
-          "id": "C",
-          "task": "T04-A02-fine-stored-review",
-          "status": "pending_runner",
-          "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
-          "depends": [
-            "T04-A02-fine-runner-review"
-          ],
-          "writes": [
-            "results/T04-A02",
-            "evidence/T04-A02*",
-            "audits/T04-A02.md"
-          ],
-          "cpu_job_cap_min": 5
-        },
-        {
           "id": "B",
-          "task": "B1.0-reference-implementation",
-          "status": "ready",
-          "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
+          "task": "B1.0-coarse-runner-review",
+          "status": "pending_runner",
+          "base": "116d10d67862c1bad7abd65767d4104a4ab3088e",
           "depends": [
-            "D007-reference-strategy",
-            "B0-component-screen",
-            "B1.0-preregistration"
+            "B1.0-preregistration",
+            "B1.0-reference-implementation"
           ],
           "writes": [
             "reference",
@@ -703,10 +690,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 29,
-        "simultaneous_jobs_max": 2,
+        "aggregate_job_cap_min": 24,
+        "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "A02 final offline readback 5min + B1.0 two sequential dt jobs 12min each. Distinct runner hosts; no concurrent comparative timing on same host."
+        "condition": "B1.0 two sequential dt jobs, fine after coarse acceptance."
       }
     }
   },
@@ -4346,7 +4333,7 @@
     }
   },
   "t04_a02": {
-    "status": "fine_stored_verification_activated",
+    "status": "accepted_restricted",
     "protocol": "experiments/T04-A02/protocol.md",
     "base": "e7f3211cedcd0aa9ef627657e4fa5a21aeaf00c3",
     "capture_steps": 4440,
@@ -4430,7 +4417,7 @@
     "fine": {
       "workflow": ".github/workflows/t04-a02.yml",
       "planned_steps": 5760,
-      "stored_verified": false,
+      "stored_verified": true,
       "run": 48293189588,
       "job": 148265700095,
       "source": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4486,19 +4473,30 @@
         "compare": 5.52,
         "pack": 0.35
       },
-      "peak_KiB": 145688
-    }
+      "peak_KiB": 145688,
+      "stored_run": 48298170189,
+      "stored_job": 148282992132,
+      "stored_s": 5.82,
+      "stored_peak_KiB": 145376
+    },
+    "audit": "audits/T04-A02.md"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.0",
-    "status": "preregistered",
+    "status": "coarse_workflow_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
     "planned_native_steps": 39600,
     "accepted_versions": [],
-    "legacy_archive": "T01–T04 retained; T04/GT open"
+    "legacy_archive": "T01–T04 retained; T04/GT open",
+    "implementation": "reference/body.py",
+    "entrypoint": "reference/run.py",
+    "evaluator": "experiments/B1.0/evaluate.py",
+    "workflow": ".github/workflows/b1-reference.yml",
+    "coarse_planned_steps": 13200,
+    "fine_planned_steps": 26400
   }
 }
