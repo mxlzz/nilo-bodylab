@@ -1,0 +1,36 @@
+{
+  "capture_steps": 1480,
+  "dt": 0.001,
+  "negative_count": 24,
+  "no_command": {
+    "max_residual": 0.00001892816192139435,
+    "pass_all": true,
+    "rounds": [
+      {
+        "basal": {
+          "A": true,
+          "B": true
+        },
+        "step": 20
+      },
+      {
+        "basal": {
+          "A": true,
+          "B": true
+        },
+        "step": 40
+      },
+      {
+        "basal": {
+          "A": true,
+          "B": true
+        },
+        "step": 60
+      }
+    ],
+    "steps": 60
+  },
+  "pass_all": true,
+  "steps": 2880,
+  "suffix_steps": 1400
+}

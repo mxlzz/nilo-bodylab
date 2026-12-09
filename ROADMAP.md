@@ -618,3 +618,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [T04-A02 persistence source](evidence/T04-A02-persistence-source.md): versioned early-cut loader and isolated capture/restore/negative worker, exact readback and actual native advance count; evaluator and dispatch pending, no accepted restoration.
 
 [T04-A02 evaluator/activation](evidence/T04-A02-evaluator-source.md): grouped full matrix, exact fresh suffix, original physical evaluators, negative controls and lossless aliases; coarse activated, fine depends on stored acceptance.
+
+[T04-A02 coarse runner review](evidence/T04-A02-coarse-runner-review.md): six exact fresh restores, 24 invalid states rejected, zero mechanical replay in loader; evidence transferred and clean readback activated before fine.

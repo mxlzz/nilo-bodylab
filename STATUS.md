@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T04-A02 complete early-cut loader/worker and offline fresh restore evaluator, 24 negative cases/coarse, exact suffix aliases and guarded coarse workflow activated. 2880 planned steps, six fresh restores, fine waits. No result or restored capability yet.
+Stage VI / GT open. T04-A02 coarse native experiment passed: 2880 steps, six exact fresh-process restores, zero mechanical replay in loader, 24 rejected invalid checkpoints, unchanged physical criteria. 12 chunks/43 members transferred; clean readback activated. Fine waits; no full persistence acceptance yet.

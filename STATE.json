@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A02-coarse-runner-review",
+  "current_task": "T04-A02-coarse-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -593,7 +593,8 @@
     "T04-A01",
     "T04-A02-preregistration",
     "T04-A02-persistence-implementation",
-    "T04-A02-evaluator-dispatch"
+    "T04-A02-evaluator-dispatch",
+    "T04-A02-coarse-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -635,16 +636,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A02-coarse-runner-review",
-    "deliverable": "Review coarse fresh restore, 24 negative results and original physical evaluator; transfer exact evidence and clean readback before fine.",
-    "acceptance": "2880 native steps, six fresh exact restores, 24 negatives, zero loader steps and original physical/resource criteria.",
-    "on_acceptance": "Coarse stored acceptance then sequential fine"
+    "task": "T04-A02-coarse-stored-review",
+    "deliverable": "Verify coarse A02 archive, exact original verdict and suffix aliases in clean checkout; activate fine resolution on frozen sources only after acceptance.",
+    "acceptance": "12 chunks, 43 indexed archive members, complete original six-restore/24-negative verdict and alias integrity, readback 60s/256MiB.",
+    "on_acceptance": "Sequential A02 fine activation"
   },
   "last_change": {
-    "task": "T04-A02-evaluator-dispatch",
-    "parent_commit": "c264da9f30aa2bee49398c4f317f602acbfb3d9e",
+    "task": "T04-A02-coarse-runner-review",
+    "parent_commit": "4587847378acd01d26be401740dfda4db8251bf3",
     "log": "LOG.md",
-    "note": "Grouped full evaluator/negative matrix, lossless suffix aliases, source fingerprint expansion and guarded coarse activation."
+    "note": "2880 coarse steps passed, six fresh exact restores without loader steps, 24 negatives; lossless evidence transferred and clean readback activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -655,11 +656,11 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A02-coarse-runner-review",
+          "task": "T04-A02-coarse-stored-review",
           "status": "pending_runner",
-          "base": "c264da9f30aa2bee49398c4f317f602acbfb3d9e",
+          "base": "4587847378acd01d26be401740dfda4db8251bf3",
           "depends": [
-            "T04-A02-evaluator-dispatch"
+            "T04-A02-coarse-runner-review"
           ],
           "writes": [
             "experiments/T04-A02",
@@ -4322,7 +4323,7 @@
     }
   },
   "t04_a02": {
-    "status": "coarse_workflow_activated",
+    "status": "coarse_stored_verification_activated",
     "protocol": "experiments/T04-A02/protocol.md",
     "base": "e7f3211cedcd0aa9ef627657e4fa5a21aeaf00c3",
     "capture_steps": 4440,
@@ -4330,7 +4331,7 @@
     "planned_native_steps": 8640,
     "restores": 12,
     "negative_controls": 48,
-    "executed": false,
+    "executed": true,
     "sources": [
       "experiments/T04-A02/persistence.py",
       "experiments/T04-A02/worker.py"
@@ -4338,6 +4339,66 @@
     "evaluator": "experiments/T04-A02/evaluate.py",
     "workflow": ".github/workflows/t04-a02.yml",
     "coarse_planned_steps": 2880,
-    "fine_planned_steps": 5760
+    "fine_planned_steps": 5760,
+    "native_steps": 2880,
+    "coarse": {
+      "run": 48092817623,
+      "job": 147570764080,
+      "source": "4587847378acd01d26be401740dfda4db8251bf3",
+      "verdict": {
+        "capture_steps": 1480,
+        "dt": 0.001,
+        "negative_count": 24,
+        "no_command": {
+          "max_residual": 0.00001892816192139435,
+          "pass_all": true,
+          "rounds": [
+            {
+              "basal": {
+                "A": true,
+                "B": true
+              },
+              "step": 20
+            },
+            {
+              "basal": {
+                "A": true,
+                "B": true
+              },
+              "step": 40
+            },
+            {
+              "basal": {
+                "A": true,
+                "B": true
+              },
+              "step": 60
+            }
+          ],
+          "steps": 60
+        },
+        "pass_all": true,
+        "steps": 2880,
+        "suffix_steps": 1400
+      },
+      "restores": 6,
+      "loader_native_steps": 0,
+      "archive": {
+        "chunks": 12,
+        "gzip_bytes": 699068,
+        "gzip_sha256": "b33b7bd190f9b85e86303f43329f780e6c9d9161352c077f85a19d432fea1079",
+        "raw_bytes": 25177214,
+        "members": 43
+      },
+      "times_s": {
+        "capture": 4.19,
+        "restore": 4.95,
+        "negative": 5.21,
+        "compare": 2.75,
+        "pack": 0.19
+      },
+      "peak_KiB": 84404,
+      "stored_verified": false
+    }
   }
 }
