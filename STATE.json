@@ -4485,7 +4485,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.0",
-    "status": "fine_workflow_activated",
+    "status": "fine_stored_verification_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4520,6 +4520,24 @@
       "stored_s": 0.32,
       "stored_peak_KiB": 29544
     },
-    "rust_screen": "evidence/D007-rust-screen.md"
+    "rust_screen": "evidence/D007-rust-screen.md",
+    "fine": {
+      "run": 48301950548,
+      "job": 148296291425,
+      "source": "32b00e78eeeef0e863758238b3e989f201afef74",
+      "steps": 26400,
+      "pass_all": true,
+      "restores": 1,
+      "negatives": 10,
+      "archive": {
+        "path": "experiments/B1.0/archive/fine/",
+        "chunks": 21,
+        "members": 46,
+        "gzip_bytes": 1256362,
+        "gzip_sha256": "b5568b773f1e92478d80cf2129a7c30c6f11bee64b6ff09dda24bf298a620262",
+        "raw_bytes": 32336483
+      },
+      "stored_status": "pending"
+    }
   }
 }

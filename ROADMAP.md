@@ -631,3 +631,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [B1.0 coarse runner review](evidence/B1.0-coarse-runner-review.md): 13200 steps, four cases, replay/restore and ten negatives passed. Archive transferred; clean readback before fine. [Rust screen](evidence/D007-rust-screen.md) deferred migration, D007 remains operative.
 
 [B1.0 coarse stored acceptance](evidence/B1.0-coarse-stored-review.md): exact archive and full frozen verdict verified, fine activated under original criteria.
+
+[B1.0 fine runner review](evidence/B1.0-fine-runner-review.md): both resolutions pass, full fine archive transferred; final readback pending.

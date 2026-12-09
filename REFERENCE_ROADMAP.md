@@ -17,3 +17,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-09: B1.0 coarse runner passed all frozen criteria; lossless archive committed and clean readback activated before fine. [Rust screen](evidence/D007-rust-screen.md): retain Python/MuJoCo, revisit own-code kernels when measured need exists; no new gate or dependency.
 
 2026-12-09: B1.0 coarse archived acceptance confirmed in clean runner; fine activation under frozen protocol, B1.0 remains open.
+
+2026-12-09: B1.0 fine runner passed, 39600 total steps, both resolutions reproduce analytic outcomes. Fine archive committed and clean readback activated before B1.0 final acceptance.

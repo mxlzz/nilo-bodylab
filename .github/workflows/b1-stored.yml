@@ -1,4 +1,4 @@
-name: B1.0 coarse stored verification
+name: B1.0 fine stored verification
 on:
   workflow_dispatch:
   push:
@@ -24,4 +24,13 @@ jobs:
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
           git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0/evaluate.py experiments/B1.0/worker.py experiments/B1.0/protocol.md experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01
           cd checkout
-          /usr/bin/time -f 'STORED_TIME=%e %M' bash -e -c 'python3 experiments/B1.0/verify_archive.py experiments/B1.0/archive/coarse "$RUNNER_TEMP/decoded"; python3 experiments/B1.0/evaluate.py readback .001 "$RUNNER_TEMP/decoded" "$RUNNER_TEMP/restored"'
+          /usr/bin/time -f 'STORED_TIME=%e %M' bash -e -c 'python3 experiments/B1.0/verify_archive.py experiments/B1.0/archive/fine "$RUNNER_TEMP/decoded"; python3 experiments/B1.0/evaluate.py readback .0005 "$RUNNER_TEMP/decoded" "$RUNNER_TEMP/restored"'
+          mkdir -p "$RUNNER_TEMP/coarse"
+          python3 experiments/B1.0/verify_archive.py experiments/B1.0/archive/coarse "$RUNNER_TEMP/coarse/decoded"
+          python3 - "$RUNNER_TEMP/coarse/decoded/verdict.json" "$RUNNER_TEMP/decoded/verdict.json" <<'PY'
+          import json,sys
+          a,b=[json.load(open(p)) for p in sys.argv[1:]]
+          assert set(a["cases"])==set(b["cases"])
+          assert all(a["cases"][k]["signature"]==b["cases"][k]["signature"] for k in a["cases"])
+          print("B1_REFINEMENT_PASS=true")
+          PY
