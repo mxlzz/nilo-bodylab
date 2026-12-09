@@ -21,3 +21,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-09: B1.0 fine runner passed, 39600 total steps, both resolutions reproduce analytic outcomes. Fine archive committed and clean readback activated before B1.0 final acceptance.
 
 2026-12-09: [B1.0 acceptance](audits/B1.0.md) after exact complete archive and reaction refinement checks; first functional reference accepted within co-moving fixed-body domain. [B1.1 protocol](experiments/B1.1/protocol.md) introduces ideal local contact impulse and external perturbation without new morphology/motor/dependencies; B1.2 must validate active-state persistence and remaining maintenance gap. No B1.1 run yet.
+
+2026-12-09: B1.1 reference/active.py and interactive run_active.py, isolated worker and scalar evaluator implemented; coarse activated. B1.0 source unchanged; no accepted actuation yet. Active-state persistence deferred explicitly to B1.2.

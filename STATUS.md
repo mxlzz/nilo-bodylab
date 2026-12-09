@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. D007 active. B1.0 accepted restrictedly: 39600 steps, both resolutions, 480 identical reaction signatures across resolutions, two exact restores, 20 negatives, both complete archives checked. B1.1 preregistered contact impulse actuator and external perturbation; implementation/evaluator next. No B1.1 simulation yet; active-state persistence remains B1.2 gap. B1/GT open; Rust deferred.
+GT open. D007 active. B1.0 accepted restrictedly after 39600 steps and exact archived refinement. B1.1 paid ideal local contact impulse + donor perturbation runtime, interactive CLI, isolated worker and scalar evaluator implemented; coarse workflow activated (24000 planned steps). No B1.1 results yet; fine after coarse readback. Active checkpoint explicitly unsupported until B1.2. No final actuator anatomy or migration; Rust deferred.
