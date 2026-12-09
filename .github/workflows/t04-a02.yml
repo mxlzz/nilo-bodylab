@@ -1,4 +1,4 @@
-name: T04-A02 coarse fresh persistence
+name: T04-A02 fine fresh persistence
 on:
   workflow_dispatch:
   push:
@@ -19,11 +19,11 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "c264da9f30aa2bee49398c4f317f602acbfb3d9e:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "4587847378acd01d26be401740dfda4db8251bf3:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
           git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments ':(exclude)experiments/T04-A02' results/T02-B01 results/T04-A01
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T04-A02/protocol.md experiments/T04-A02/worker.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/T04-A02/protocol.md experiments/T04-A02/worker.py experiments/T04-A02/persistence.py experiments/T04-A02/evaluate.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
@@ -33,7 +33,7 @@ jobs:
           P=experiments/T04-A01
           stage="$RUNNER_TEMP/stage"
           out="$RUNNER_TEMP/a02"
-          dt=0.001
+          dt=0.0005
           mkdir -p "$stage" "$out"
           cp --parents "$P/body_contract.py" "$P/separated_joint.py" "$P/live_step.py" "$P/c3_worker.py" experiments/T04-A02/persistence.py experiments/T04-A02/worker.py experiments/T02-B01/constructor.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py experiments/T01-F01/probe_controller.py experiments/U3-C01/requirements.txt "$stage"
           for f in bindings.py driver.py checkpoint.py scene.py transactions.py; do cp --parents "experiments/T01-K01-native/$f" "$stage"; done

@@ -1,3 +1,3 @@
 # BodyLab status
 
-Stage VI / GT open. T04-A02 coarse native experiment passed: 2880 steps, six exact fresh-process restores, zero mechanical replay in loader, 24 rejected invalid checkpoints, unchanged physical criteria. 12 chunks/43 members transferred; clean readback activated. Fine waits; no full persistence acceptance yet.
+Stage VI / GT open. A02 coarse accepted: six exact fresh restores, 24 negatives, zero loader steps and verified stored evidence. Fine dt=.0005 workflow activated (5760 planned steps, six restores, 24 negatives). A02 remains open pending fine evidence and audit.

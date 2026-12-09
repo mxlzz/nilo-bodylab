@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "T04-A02-coarse-stored-review",
+  "current_task": "T04-A02-fine-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -594,7 +594,8 @@
     "T04-A02-preregistration",
     "T04-A02-persistence-implementation",
     "T04-A02-evaluator-dispatch",
-    "T04-A02-coarse-runner-review"
+    "T04-A02-coarse-runner-review",
+    "T04-A02-coarse-stored-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -636,16 +637,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "T04-A02-coarse-stored-review",
-    "deliverable": "Verify coarse A02 archive, exact original verdict and suffix aliases in clean checkout; activate fine resolution on frozen sources only after acceptance.",
-    "acceptance": "12 chunks, 43 indexed archive members, complete original six-restore/24-negative verdict and alias integrity, readback 60s/256MiB.",
-    "on_acceptance": "Sequential A02 fine activation"
+    "task": "T04-A02-fine-runner-review",
+    "deliverable": "Review fine A02 experiment, transfer lossless evidence and activate clean readback; audit A02 and prepare sustained candidate only after acceptance.",
+    "acceptance": "5760 native steps, six fresh exact restores, 24 negatives, zero loader advances, original physical criteria and resource caps.",
+    "on_acceptance": "Fine stored verification and A02 scope audit"
   },
   "last_change": {
-    "task": "T04-A02-coarse-runner-review",
-    "parent_commit": "4587847378acd01d26be401740dfda4db8251bf3",
+    "task": "T04-A02-coarse-stored-review",
+    "parent_commit": "3ab82ca6e97133c1fa7a08c0b99575a0a661865e",
     "log": "LOG.md",
-    "note": "2880 coarse steps passed, six fresh exact restores without loader steps, 24 negatives; lossless evidence transferred and clean readback activated."
+    "note": "Coarse archive accepted; fine workflow activated with unchanged loader and evaluator."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -656,11 +657,11 @@
       "active": [
         {
           "id": "C",
-          "task": "T04-A02-coarse-stored-review",
+          "task": "T04-A02-fine-runner-review",
           "status": "pending_runner",
-          "base": "4587847378acd01d26be401740dfda4db8251bf3",
+          "base": "3ab82ca6e97133c1fa7a08c0b99575a0a661865e",
           "depends": [
-            "T04-A02-coarse-runner-review"
+            "T04-A02-coarse-stored-review"
           ],
           "writes": [
             "experiments/T04-A02",
@@ -4323,7 +4324,7 @@
     }
   },
   "t04_a02": {
-    "status": "coarse_stored_verification_activated",
+    "status": "fine_workflow_activated",
     "protocol": "experiments/T04-A02/protocol.md",
     "base": "e7f3211cedcd0aa9ef627657e4fa5a21aeaf00c3",
     "capture_steps": 4440,
@@ -4398,6 +4399,15 @@
         "pack": 0.19
       },
       "peak_KiB": 84404,
+      "stored_verified": true,
+      "stored_run": 48229047052,
+      "stored_job": 148047919167,
+      "stored_s": 4.25,
+      "stored_peak_KiB": 84864
+    },
+    "fine": {
+      "workflow": ".github/workflows/t04-a02.yml",
+      "planned_steps": 5760,
       "stored_verified": false
     }
   }
