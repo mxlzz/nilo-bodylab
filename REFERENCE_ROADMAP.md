@@ -41,3 +41,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: B1.2 coarse passed all criteria; lossless evidence transferred, clean verification activated before fine. B1 remains open.
 
 2026-12-10: B1.2 coarse archive clean readback passed; fine resolution activated under unchanged scientific source and protocol. B1.2/B1 remain open until final evidence.
+
+2026-12-10: B1.2 fine native run passed; both resolutions agree in terminal states, actions and ledger. Fine archive committed; full clean readback and reaction-signature comparison before B1.2/B1 acceptance.
