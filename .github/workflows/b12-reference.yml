@@ -1,0 +1,50 @@
+name: B1.2 coarse persistent active maintenance
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b12-reference.yml']
+permissions: {}
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Frozen grouped B1.2 validation
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "36033d6b7a6ffa2b999086d541b8b3f3a36fd8ea:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2/protocol.md experiments/B1.2/worker.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/b12";dt=0.001;resolution=coarse
+          mkdir -p "$stage" "$out"
+          cp --parents reference/body.py reference/active.py reference/persistent.py reference/run_persistent.py experiments/B1.2/worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
+          test ! -e "$stage/results"
+          test ! -e "$stage/experiments/B1.2/evaluate.py"
+          python -m compileall -q reference experiments/B1.2 "$stage"
+          python experiments/B1.0/verify_archive.py "experiments/B1.1/archive/$resolution" "$RUNNER_TEMP/baseline-packed"
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          for mode in capture restore negative; do
+            timed "$mode" 300 python experiments/B1.2/evaluate.py "$mode" "$dt" "$stage" "$out"
+          done
+          timed COMPARE 120 python experiments/B1.2/evaluate.py archive "$dt" "$out" "$RUNNER_TEMP/archive" "$RUNNER_TEMP/baseline-packed"
+          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$RUNNER_TEMP/archive" "$RUNNER_TEMP/b12.tar.gz"
+          echo B12_RUNNER_PASS=true

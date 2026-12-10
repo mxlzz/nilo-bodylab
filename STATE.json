@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B1.2-grouped-evaluator-activation",
+  "current_task": "B1.2-coarse-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -617,7 +617,9 @@
     "B1.1-acceptance",
     "B1.2-screen",
     "B1.2-preregistration",
-    "B1.2-runtime-implementation"
+    "B1.2-runtime-implementation",
+    "B1.2-grouped-evaluator",
+    "B1.2-coarse-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -662,16 +664,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B1.2-grouped-evaluator-activation",
-    "deliverable": "Complete independent scalar evaluator and archive/runner workflow for frozen B1.2 protocol; then coarse evidence.",
-    "acceptance": "No physical acceptance before both resolutions and clean archive verification.",
-    "on_acceptance": "Review grouped coarse run"
+    "task": "B1.2-coarse-runner-review",
+    "deliverable": "Review coarse runner, preserve full evidence and verify clean readback before fine.",
+    "acceptance": "2735 planned native steps, ten exact fresh restores, zero loader advances, twelve negative controls, independent scalar oracle, exact B1.1 prefixes and archive integrity.",
+    "on_acceptance": "Activate fine only after coarse stored acceptance"
   },
   "last_change": {
-    "task": "B1.2-runtime-implementation",
-    "parent_commit": "353ba722c1dee33a594eb72421b7c9c19736486c",
+    "task": "B1.2-coarse-activation",
+    "parent_commit": "36033d6b7a6ffa2b999086d541b8b3f3a36fd8ea",
     "log": "LOG.md",
-    "note": "Versioned active checkpoint, wear scene and interactive CLI plus fresh-process worker implemented; static only."
+    "note": "Frozen matrix independent oracle and fresh-process orchestration, public standard free coarse workflow activated. No result."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4502,7 +4504,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.2",
-    "status": "b1_2_source_implemented",
+    "status": "b1_2_coarse_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4623,7 +4625,7 @@
       "audit": "audits/B1.1.md"
     },
     "b1_2": {
-      "status": "source_implemented",
+      "status": "coarse_activated",
       "base": "a1b67eb8d4313ca214fdb7b6d65f4d24f7c98295",
       "screen": "evidence/B1.2-component-screen.md",
       "protocol": "experiments/B1.2/protocol.md",
@@ -4632,7 +4634,9 @@
       "fine_planned_steps": 5475,
       "runtime": "reference/persistent.py",
       "cli": "reference/run_persistent.py",
-      "worker": "experiments/B1.2/worker.py"
+      "worker": "experiments/B1.2/worker.py",
+      "evaluator": "experiments/B1.2/evaluate.py",
+      "workflow": ".github/workflows/b12-reference.yml"
     }
   }
 }

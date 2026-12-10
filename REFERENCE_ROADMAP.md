@@ -35,3 +35,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: [B1.2 screen](evidence/B1.2-component-screen.md) and [preregistered grouped protocol](experiments/B1.2/protocol.md): active checkpoint and finite operation-induced wear/repair, frozen predecessor comparator. No run yet.
 
 2026-12-10: B1.2 successor runtime, interactive checkpoint CLI and isolated worker implemented. Evaluator and guarded run next; no native result.
+
+2026-12-10: B1.2 grouped independent oracle and guarded public coarse runner activated, 2735 planned steps. No acceptance yet.
