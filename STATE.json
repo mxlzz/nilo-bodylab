@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B3-grouped-evaluator-activation",
+  "current_task": "B3-coarse-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -640,7 +640,9 @@
     "B2-acceptance",
     "B3-component-screen",
     "B3-preregistration",
-    "B3-runtime-implementation"
+    "B3-runtime-implementation",
+    "B3-grouped-evaluator",
+    "B3-coarse-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -685,16 +687,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B3-grouped-evaluator-activation",
-    "deliverable": "Independent physical/physiological and reachability oracle; activate grouped coarse validation.",
-    "acceptance": "4838 steps planned, 13 restores, 20 negatives, fixed/P and closure controls plus exact B2 regression.",
-    "on_acceptance": "Review coarse evidence"
+    "task": "B3-coarse-runner-review",
+    "deliverable": "Review grouped B3 native coarse result; preserve evidence and conditionally activate fine after clean readback.",
+    "acceptance": "4838 steps, 13 exact restores, 20 negatives, native paid growth, fixed/P and deprivation/recovery, closed-trap proof and exact B2 control.",
+    "on_acceptance": "Archive coarse and group clean gate with frozen fine."
   },
   "last_change": {
-    "task": "B3-runtime-implementation",
-    "parent_commit": "6ab22929fc78ade0ad60367438c74ac05c8da5c3",
+    "task": "B3-coarse-activation",
+    "parent_commit": "2dea898097a5347041aab4cb54b1dc348e60fa90",
     "log": "LOG.md",
-    "note": "Reuse B2 stepping, Scene.grow at local reaction boundary, strict derived history restore; no execution."
+    "note": "Independent scalar physical, chemical and optimistic reachability oracle, frozen public coarse workflow."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4525,7 +4527,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B3",
-    "status": "b3_source_implemented",
+    "status": "b3_coarse_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -6027,7 +6029,7 @@
       "audit": "audits/B2.md"
     },
     "b3": {
-      "status": "source_implemented",
+      "status": "coarse_activated",
       "base": "f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9",
       "screen": "evidence/B3-component-screen.md",
       "protocol": "experiments/B3/protocol.md",
@@ -6036,7 +6038,9 @@
       "fine_planned_steps": 9678,
       "runtime": "reference/developing.py",
       "cli": "reference/run_developing.py",
-      "worker": "experiments/B3/worker.py"
+      "worker": "experiments/B3/worker.py",
+      "evaluator": "experiments/B3/evaluate.py",
+      "workflow": ".github/workflows/b3-reference.yml"
     }
   }
 }

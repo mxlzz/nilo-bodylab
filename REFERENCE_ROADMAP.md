@@ -61,3 +61,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: [B3 screen](evidence/B3-component-screen.md) and [grouped life-cycle protocol](experiments/B3/protocol.md) frozen. Reuse paid native material incorporation, finite wear/repair and closure reasoning; no scripted growth, no new dependencies. Implementation next; no result.
 
 2026-12-10: B3 developing body runtime and interactive CLI/worker implemented; local growth and dynamic-state persistence, no execution yet.
+
+2026-12-10: B3 grouped independent physical/chemical and closure evaluator implemented; coarse validation activated, 4838 planned steps. No B3 result.
