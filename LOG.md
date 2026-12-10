@@ -1215,3 +1215,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-10 B2 screen and prospective protocol: reuse G07/native Scene and V01/MaintenanceScene/ActiveBody; generalized template/instance/scene and ledger, four graph descriptions incl reserved combination, 10 captures/15 restores per dt, 23630 planned native steps; no B2 implementation or execution. Parent d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8.
 
 - 2026-12-10 B2 grouped runtime source: graph predicates and namespace prevalidation, common ActiveBody/MaintenanceScene, generalized energy/momentum and fixed recipe restore, CLI/example and isolated worker including 25 negative probes. Static only; evaluator/activation next. Parent 4e5a85fce1636b5c3ee7143e113044b621a700d5.
+
+- 2026-12-10 B2 grouped evaluator and coarse activation: independent geometry/COM/inertia and transport/maintenance recurrence, frozen B1.1/B1.2 prefix checks, exact suffix restore, 25 negatives and held-out D contrast. 7875 steps planned; public standard free runner, unchanged protocol and pinned stack. No result. Parent e0744cf3f87d659f66fd9be4446ca4dc3abe58ab.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B2-grouped-evaluator-activation",
+  "current_task": "B2-coarse-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -629,7 +629,9 @@
     "B1-capability-audit",
     "B2-component-screen",
     "B2-preregistration",
-    "B2-runtime-implementation"
+    "B2-runtime-implementation",
+    "B2-grouped-evaluator",
+    "B2-coarse-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -674,16 +676,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B2-grouped-evaluator-activation",
-    "deliverable": "Generalized independent scalar evaluator, negative verification and guarded coarse run for frozen B2 matrix.",
-    "acceptance": "7875 planned steps, 15 exact restores, 25 negatives, all common-law and B1 overlap criteria.",
-    "on_acceptance": "Review coarse evidence"
+    "task": "B2-coarse-runner-review",
+    "deliverable": "Review grouped coarse native result, preserve full evidence, clean stored check before fine.",
+    "acceptance": "7875 steps, 15 exact restores, 25 negatives, four predecessor prefixes, common scalar laws and held-out composition.",
+    "on_acceptance": "Archive and verify coarse; activate frozen fine."
   },
   "last_change": {
-    "task": "B2-runtime-implementation",
-    "parent_commit": "4e5a85fce1636b5c3ee7143e113044b621a700d5",
+    "task": "B2-coarse-activation",
+    "parent_commit": "e0744cf3f87d659f66fd9be4446ca4dc3abe58ab",
     "log": "LOG.md",
-    "note": "Declarative graph validation/namespace, existing active/maintenance stepping, generalized fixed restore and worker. Static only."
+    "note": "Grouped scalar oracle and free public runner activated, frozen predecessor comparisons and independent held-out composition."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4514,7 +4516,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B2",
-    "status": "b2_source_implemented",
+    "status": "b2_coarse_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -5071,7 +5073,7 @@
     },
     "b1_audit": "audits/B1.md",
     "b2": {
-      "status": "source_implemented",
+      "status": "coarse_activated",
       "base": "d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8",
       "screen": "evidence/B2-component-screen.md",
       "protocol": "experiments/B2/protocol.md",
@@ -5080,7 +5082,9 @@
       "fine_planned_steps": 15755,
       "runtime": "reference/diverse.py",
       "cli": "reference/run_diverse.py",
-      "worker": "experiments/B2/worker.py"
+      "worker": "experiments/B2/worker.py",
+      "evaluator": "experiments/B2/evaluate.py",
+      "workflow": ".github/workflows/b2-reference.yml"
     }
   }
 }

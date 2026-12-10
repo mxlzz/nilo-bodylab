@@ -49,3 +49,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: [B2 screen](evidence/B2-component-screen.md) and [grouped protocol](experiments/B2/protocol.md) frozen before implementation. Active structural/functional diversity and held-out composition, preserve B1 overlap, no new dependencies. No B2 result.
 
 2026-12-10: B2 declarative body runtime, interactive CLI and isolated worker implemented; scalar evaluator and native validation next. No result yet.
+
+2026-12-10: B2 independent scalar evaluator and guarded free coarse run activated, 7875 planned steps. No acceptance yet.
