@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B1.2-coarse-runner-review",
+  "current_task": "B1.2-coarse-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -619,7 +619,8 @@
     "B1.2-preregistration",
     "B1.2-runtime-implementation",
     "B1.2-grouped-evaluator",
-    "B1.2-coarse-activation"
+    "B1.2-coarse-activation",
+    "B1.2-coarse-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -664,16 +665,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B1.2-coarse-runner-review",
-    "deliverable": "Review coarse runner, preserve full evidence and verify clean readback before fine.",
-    "acceptance": "2735 planned native steps, ten exact fresh restores, zero loader advances, twelve negative controls, independent scalar oracle, exact B1.1 prefixes and archive integrity.",
-    "on_acceptance": "Activate fine only after coarse stored acceptance"
+    "task": "B1.2-coarse-stored-review",
+    "deliverable": "Review clean archive readback and exact reproduced verdict; activate fine only if it passes.",
+    "acceptance": "Both archive hashes and B12_STORED_PASS true; original verdict unchanged.",
+    "on_acceptance": "Activate 5475-step fine run with frozen evaluator/runtime."
   },
   "last_change": {
-    "task": "B1.2-coarse-activation",
-    "parent_commit": "36033d6b7a6ffa2b999086d541b8b3f3a36fd8ea",
+    "task": "B1.2-coarse-stored-review",
+    "parent_commit": "e654eea5b8bc8c4b22065f188b777280d0991548",
     "log": "LOG.md",
-    "note": "Frozen matrix independent oracle and fresh-process orchestration, public standard free coarse workflow activated. No result."
+    "note": "Coarse all criteria passed; lossless archive transferred, clean readback activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4504,7 +4505,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.2",
-    "status": "b1_2_coarse_activated",
+    "status": "b1_2_coarse_stored_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4625,7 +4626,7 @@
       "audit": "audits/B1.1.md"
     },
     "b1_2": {
-      "status": "coarse_activated",
+      "status": "coarse_stored_activated",
       "base": "a1b67eb8d4313ca214fdb7b6d65f4d24f7c98295",
       "screen": "evidence/B1.2-component-screen.md",
       "protocol": "experiments/B1.2/protocol.md",
@@ -4636,7 +4637,212 @@
       "cli": "reference/run_persistent.py",
       "worker": "experiments/B1.2/worker.py",
       "evaluator": "experiments/B1.2/evaluate.py",
-      "workflow": ".github/workflows/b12-reference.yml"
+      "workflow": ".github/workflows/b12-reference.yml",
+      "coarse": {
+        "run": 48628375059,
+        "job": 149445244822,
+        "source": "e654eea5b8bc8c4b22065f188b777280d0991548",
+        "verdict": {
+          "cases": {
+            "neutral": {
+              "actions": [],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "max_energy_residual": 0,
+              "max_momentum_residual": 5.551115123125783e-17,
+              "restores": 2,
+              "steps": 539,
+              "terminal": {
+                "E": 28,
+                "Q": 36,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 108
+              }
+            },
+            "perturb": {
+              "actions": [
+                [
+                  "perturb",
+                  "accepted"
+                ],
+                [
+                  "push",
+                  "contact"
+                ]
+              ],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0.05,
+                "external_work_J": 0.00625
+              },
+              "max_energy_residual": 0,
+              "max_momentum_residual": 5.551115123125783e-17,
+              "restores": 2,
+              "steps": 559,
+              "terminal": {
+                "E": 0,
+                "Q": 14,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 118
+              }
+            },
+            "push": {
+              "actions": [
+                [
+                  "push",
+                  "accepted"
+                ]
+              ],
+              "ledger": {
+                "actuator_heat_J": 0.0175,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "max_energy_residual": 0,
+              "max_momentum_residual": 5.551115123125783e-17,
+              "restores": 2,
+              "steps": 559,
+              "terminal": {
+                "E": 0,
+                "Q": 13,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 118
+              }
+            },
+            "wear": {
+              "actions": [],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "max_energy_residual": 0,
+              "max_momentum_residual": 5.551115123125783e-17,
+              "restores": 2,
+              "steps": 539,
+              "terminal": {
+                "E": 0,
+                "Q": 24,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 4
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 4
+                  }
+                },
+                "x": 116
+              }
+            },
+            "wear-push": {
+              "actions": [
+                [
+                  "push",
+                  "accepted"
+                ]
+              ],
+              "ledger": {
+                "actuator_heat_J": 0.0175,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "max_energy_residual": 0,
+              "max_momentum_residual": 5.551115123125783e-17,
+              "restores": 2,
+              "steps": 539,
+              "terminal": {
+                "E": 0,
+                "Q": 18,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 1,
+                    "precursor": 0,
+                    "waste": 3
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 1,
+                    "precursor": 0,
+                    "waste": 3
+                  }
+                },
+                "x": 117
+              }
+            }
+          },
+          "dt": 0.001,
+          "negative_count": 12,
+          "pass_all": true,
+          "restores": 10,
+          "steps": 2735
+        },
+        "times_s": {
+          "capture": 1.96,
+          "restore": 3.43,
+          "negative": 0.3,
+          "COMPARE": 0.16,
+          "PACK": 0.12
+        },
+        "peak_KiB": 65656,
+        "archive": {
+          "path": "experiments/B1.2/archive/coarse/",
+          "chunks": 4,
+          "members": 65,
+          "gzip_bytes": 230420,
+          "gzip_sha256": "9c03fa67dca77be9184f33bcd2e73e298c633fd9cdde82c21b2fcbfb134cbace",
+          "raw_bytes": 5433823
+        },
+        "stored_status": "pending"
+      }
     }
   }
 }

@@ -1,0 +1,34 @@
+name: B1.2 coarse stored verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b12-stored.yml']
+permissions: {}
+jobs:
+  stored:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Clean offline baseline and persistent archive verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "e654eea5b8bc8c4b22065f188b777280d0991548:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2/protocol.md experiments/B1.2/worker.py experiments/B1.2/evaluate.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01
+          cd checkout
+          dt=.001; resolution=coarse
+          export dt resolution
+          /usr/bin/time -f 'STORED_TIME=%e %M' bash -e -c '
+            mkdir -p "$RUNNER_TEMP/base" "$RUNNER_TEMP/persistent"
+            python3 experiments/B1.0/verify_archive.py "experiments/B1.1/archive/$resolution" "$RUNNER_TEMP/base/decoded"
+            python3 experiments/B1.0/verify_archive.py "experiments/B1.2/archive/$resolution" "$RUNNER_TEMP/persistent/decoded"
+            python3 experiments/B1.2/evaluate.py readback "$dt" "$RUNNER_TEMP/persistent/decoded" "$RUNNER_TEMP/persistent/restored" "$RUNNER_TEMP/base/decoded"
+          '
