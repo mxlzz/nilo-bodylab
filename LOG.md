@@ -1225,3 +1225,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-10 B2 final clean CI48653188354/job149533822251: six archive hashes, two B2_STORED_PASS, B2_REFINEMENT_PASS true, 1.38s/53856KiB. B2 restricted exit accepted, no more fixed-geometry variants. B3 component screen and life-cycle protocol next; GT open. Parent a170a9a9c6619fa02891ceb7c5228f21010f47d0.
 
 - 2026-12-10 B3 component screen and preregistration: reuse Scene.grow and V01 plus D09 closure reasoning, no scripted growth, fixed/P and deprivation/recovery, growth then paid actuation and exact B2 projection; 8 captures/13 restores per dt, 14516 steps planned, no B3 execution. Parent f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9.
+
+- 2026-12-10 B3 runtime source: optional independent raw material, local paid growth following common reactions, no deliberate command, strict derived history and recipe restore, active ledger and 20 negative probes. Static implementation only; evaluator next. Parent 6ab22929fc78ade0ad60367438c74ac05c8da5c3.

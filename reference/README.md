@@ -19,3 +19,6 @@ ActiveBody extends the fixed runtime without changing B1.0. `python reference/ru
 
 ## B2 (accepted restrictedly)
 `python reference/run_diverse.py --config reference/example_diverse.json --wear --checkpoint state.json`. Explicit template graph, body instance and donor scene data; same step/save/resume command interface. Fixed planar symmetric domain; four configurations and active restoration accepted in audits/B2.md. General morphology and life cycle not validated.
+
+## B3 development (unvalidated)
+`python reference/run_developing.py --config reference/example_developing.json --wear --checkpoint state.json`. Local paid material incorporation at reaction boundaries when enabled; raw material is separate until transfer; fixed control and same command API. New versioned checkpoint for actual grown topology. No accepted development or viability claim yet.

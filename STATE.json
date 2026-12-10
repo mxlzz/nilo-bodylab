@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B3-grouped-implementation",
+  "current_task": "B3-grouped-evaluator-activation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -639,7 +639,8 @@
     "B2-final-stored-review",
     "B2-acceptance",
     "B3-component-screen",
-    "B3-preregistration"
+    "B3-preregistration",
+    "B3-runtime-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -684,16 +685,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B3-grouped-implementation",
-    "deliverable": "Implement cumulative growth/viability runtime, persistence and independent grouped evaluator; activate coarse validation.",
-    "acceptance": "Frozen B3 protocol, explicit fixed/P contrast, causal growth/repair and closure, no regression, 4838 coarse native steps, no result before execution.",
-    "on_acceptance": "Review coarse evidence, group clean readback with conditional fine."
+    "task": "B3-grouped-evaluator-activation",
+    "deliverable": "Independent physical/physiological and reachability oracle; activate grouped coarse validation.",
+    "acceptance": "4838 steps planned, 13 restores, 20 negatives, fixed/P and closure controls plus exact B2 regression.",
+    "on_acceptance": "Review coarse evidence"
   },
   "last_change": {
-    "task": "B3-preregistration",
-    "parent_commit": "f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9",
+    "task": "B3-runtime-implementation",
+    "parent_commit": "6ab22929fc78ade0ad60367438c74ac05c8da5c3",
     "log": "LOG.md",
-    "note": "Reuse existing material transaction and closed trap proof; grouped fixed/P, deprived/recoverable, dynamic trap and active post-growth regression."
+    "note": "Reuse B2 stepping, Scene.grow at local reaction boundary, strict derived history restore; no execution."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4524,7 +4525,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B3",
-    "status": "b3_preregistered",
+    "status": "b3_source_implemented",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -6026,13 +6027,16 @@
       "audit": "audits/B2.md"
     },
     "b3": {
-      "status": "preregistered",
+      "status": "source_implemented",
       "base": "f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9",
       "screen": "evidence/B3-component-screen.md",
       "protocol": "experiments/B3/protocol.md",
       "planned_steps": 14516,
       "coarse_planned_steps": 4838,
-      "fine_planned_steps": 9678
+      "fine_planned_steps": 9678,
+      "runtime": "reference/developing.py",
+      "cli": "reference/run_developing.py",
+      "worker": "experiments/B3/worker.py"
     }
   }
 }
