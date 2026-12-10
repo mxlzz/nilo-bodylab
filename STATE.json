@@ -4485,7 +4485,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.1",
-    "status": "b1_1_coarse_workflow_activated",
+    "status": "b1_1_coarse_stored_verification_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4551,14 +4551,31 @@
       "protocol": "experiments/B1.1/protocol.md",
       "screen": "evidence/B1.1-component-screen.md",
       "base": "ccabf7e764809a55af39c6417f4d41c217aa78c0",
-      "status": "coarse_workflow_activated",
+      "status": "coarse_stored_verification_activated",
       "planned_steps": 72000,
       "coarse_planned_steps": 24000,
       "fine_planned_steps": 48000,
       "runtime": "reference/active.py",
       "cli": "reference/run_active.py",
       "evaluator": "experiments/B1.1/evaluate.py",
-      "workflow": ".github/workflows/b11-reference.yml"
+      "workflow": ".github/workflows/b11-reference.yml",
+      "coarse": {
+        "run": 48333561699,
+        "job": 148408310406,
+        "source": "3ac5a1c7de322ac21df99cc8448b66cd470b7cb9",
+        "steps": 24000,
+        "pass_all": true,
+        "negatives": 7,
+        "archive": {
+          "path": "experiments/B1.1/archive/coarse/",
+          "chunks": 24,
+          "members": 40,
+          "gzip_bytes": 1421996,
+          "gzip_sha256": "d94ad9fae4eae3d7cdd4bef5c7b59194c3fe8191df89f7f0d85dae36f6605995",
+          "raw_bytes": 37079633
+        },
+        "stored_status": "pending"
+      }
     }
   }
 }
