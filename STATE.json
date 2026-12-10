@@ -4485,7 +4485,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.1",
-    "status": "b1_1_fine_workflow_activated",
+    "status": "b1_1_fine_stored_verification_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4551,7 +4551,7 @@
       "protocol": "experiments/B1.1/protocol.md",
       "screen": "evidence/B1.1-component-screen.md",
       "base": "ccabf7e764809a55af39c6417f4d41c217aa78c0",
-      "status": "fine_workflow_activated",
+      "status": "fine_stored_verification_activated",
       "planned_steps": 72000,
       "coarse_planned_steps": 24000,
       "fine_planned_steps": 48000,
@@ -4579,6 +4579,23 @@
         "stored_job": 149253016888,
         "stored_s": 1.67,
         "stored_peak_KiB": 31356
+      },
+      "fine": {
+        "run": 48603317413,
+        "job": 149355316069,
+        "source": "1945737b5aecc0ab2f8f345a42d3fb7b092661a8",
+        "steps": 48000,
+        "pass_all": true,
+        "negatives": 7,
+        "archive": {
+          "path": "experiments/B1.1/archive/fine/",
+          "chunks": 44,
+          "members": 40,
+          "gzip_bytes": 2592311,
+          "gzip_sha256": "9a61371dd6bd5d893e9fda89c0634f9722eb193e329b549013d876c7f6f88008",
+          "raw_bytes": 73543543
+        },
+        "stored_status": "pending"
       }
     }
   }

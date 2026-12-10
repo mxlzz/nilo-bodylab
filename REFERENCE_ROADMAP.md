@@ -27,3 +27,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: B1.1 coarse runner passed all frozen criteria; archive committed and clean verification activated before fine. Active checkpoint remains B1.2 gap.
 
 2026-12-10: B1.1 coarse stored verification passed; fine activated under frozen protocol and exact original runtime/evaluator. B1.1 remains open until both archived resolutions and signature/admission agreement verified.
+
+2026-12-10: B1.1 fine runner passed; 72000 total native steps, exact neutral and replay controls, both terminal/admission outcomes match. Fine evidence committed, clean readback and cross-resolution signature comparison activated before B1.1 acceptance.
