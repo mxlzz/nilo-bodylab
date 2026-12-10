@@ -1213,3 +1213,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-10 B1.2 final clean CI48645453536/job149506176072: four archive hashes, two B12_STORED_PASS and B12_REFINEMENT_PASS true, .67s/53824KiB; exact reaction signatures/admissions/terminal states, no new native steps. B1.2 and B1 accepted restrictedly; audit records scope and narrower successor config domain. B2 screen next, GT open. Parent 4756942aa0b010a36c4abd7f0e7d0c22c9e8e236.
 
 - 2026-12-10 B2 screen and prospective protocol: reuse G07/native Scene and V01/MaintenanceScene/ActiveBody; generalized template/instance/scene and ledger, four graph descriptions incl reserved combination, 10 captures/15 restores per dt, 23630 planned native steps; no B2 implementation or execution. Parent d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8.
+
+- 2026-12-10 B2 grouped runtime source: graph predicates and namespace prevalidation, common ActiveBody/MaintenanceScene, generalized energy/momentum and fixed recipe restore, CLI/example and isolated worker including 25 negative probes. Static only; evaluator/activation next. Parent 4e5a85fce1636b5c3ee7143e113044b621a700d5.

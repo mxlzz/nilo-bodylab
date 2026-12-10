@@ -16,3 +16,6 @@ ActiveBody extends the fixed runtime without changing B1.0. `python reference/ru
 
 ## B1.2 (accepted restrictedly)
 `python reference/run_persistent.py --config reference/example.json --wear --checkpoint body-state.json` supports the prior commands and explicit `save`; use `--resume body-state.json --cursor N` with the same config/wear. New versioned state, not compatible with old schemas; narrow frozen collinear domain. Active restart verified in both resolutions; see audits/B1.2.md. No structural death or general morphology claim.
+
+## B2 development (unvalidated)
+`python reference/run_diverse.py --config reference/example_diverse.json --wear --checkpoint state.json`. Explicit template graph, body instance and donor scene data; same step/save/resume command interface. Fixed planar symmetric domain; no accepted diversity or restoration claim yet.

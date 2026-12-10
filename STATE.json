@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B2-grouped-implementation",
+  "current_task": "B2-grouped-evaluator-activation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -628,7 +628,8 @@
     "B1.2-acceptance",
     "B1-capability-audit",
     "B2-component-screen",
-    "B2-preregistration"
+    "B2-preregistration",
+    "B2-runtime-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -673,16 +674,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B2-grouped-implementation",
-    "deliverable": "Implement declarative template/instance/scene successor reusing B1 mechanics and physiology, generalized checkpoint and isolated scalar evaluator; activate grouped coarse validation.",
-    "acceptance": "Frozen B2 protocol, no new dependencies, predecessor overlap exact; 7875 coarse native steps planned; no result until execution.",
-    "on_acceptance": "Review coarse evidence and archive before fine."
+    "task": "B2-grouped-evaluator-activation",
+    "deliverable": "Generalized independent scalar evaluator, negative verification and guarded coarse run for frozen B2 matrix.",
+    "acceptance": "7875 planned steps, 15 exact restores, 25 negatives, all common-law and B1 overlap criteria.",
+    "on_acceptance": "Review coarse evidence"
   },
   "last_change": {
-    "task": "B2-preregistration",
-    "parent_commit": "d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8",
+    "task": "B2-runtime-implementation",
+    "parent_commit": "4e5a85fce1636b5c3ee7143e113044b621a700d5",
     "log": "LOG.md",
-    "note": "Select generic rigid graph and common V01 interpreter; freeze matched geometry/transport and reserved symmetric composition matrix."
+    "note": "Declarative graph validation/namespace, existing active/maintenance stepping, generalized fixed restore and worker. Static only."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4513,7 +4514,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B2",
-    "status": "b2_preregistered",
+    "status": "b2_source_implemented",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -5070,13 +5071,16 @@
     },
     "b1_audit": "audits/B1.md",
     "b2": {
-      "status": "preregistered",
+      "status": "source_implemented",
       "base": "d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8",
       "screen": "evidence/B2-component-screen.md",
       "protocol": "experiments/B2/protocol.md",
       "planned_steps": 23630,
       "coarse_planned_steps": 7875,
-      "fine_planned_steps": 15755
+      "fine_planned_steps": 15755,
+      "runtime": "reference/diverse.py",
+      "cli": "reference/run_diverse.py",
+      "worker": "experiments/B2/worker.py"
     }
   }
 }

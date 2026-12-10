@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "dt": 0.001,
+  "template": {
+    "schema": 1,
+    "nodes": [
+      {
+        "id": "P",
+        "p": [
+          0,
+          0
+        ],
+        "role": "port"
+      },
+      {
+        "id": "R",
+        "p": [
+          -0.5,
+          0
+        ],
+        "role": "relay"
+      },
+      {
+        "id": "C",
+        "p": [
+          -1,
+          0
+        ],
+        "role": "converter"
+      }
+    ],
+    "edges": [
+      [
+        "P",
+        "R"
+      ],
+      [
+        "R",
+        "C"
+      ]
+    ],
+    "links": [
+      [
+        "P",
+        "R"
+      ],
+      [
+        "R",
+        "C"
+      ]
+    ]
+  },
+  "body": {
+    "owner": "A",
+    "origin_m": [
+      0,
+      0
+    ],
+    "velocity": [
+      0.1,
+      0,
+      0
+    ],
+    "reserve_quanta": 4
+  },
+  "environment": {
+    "donor": {
+      "position_m": [
+        0.5,
+        0
+      ],
+      "velocity": [
+        0.1,
+        0,
+        0
+      ],
+      "stock_quanta": 120
+    }
+  }
+}

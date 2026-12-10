@@ -47,3 +47,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: [B1.2 acceptance](audits/B1.2.md) and [B1 exit audit](audits/B1.md): both resolutions and archives verified. B1 accepted within tested fixed-body domain; B2 active diversity next, preserve fixed comparator and active persistence/maintenance; GT open.
 
 2026-12-10: [B2 screen](evidence/B2-component-screen.md) and [grouped protocol](experiments/B2/protocol.md) frozen before implementation. Active structural/functional diversity and held-out composition, preserve B1 overlap, no new dependencies. No B2 result.
+
+2026-12-10: B2 declarative body runtime, interactive CLI and isolated worker implemented; scalar evaluator and native validation next. No result yet.
