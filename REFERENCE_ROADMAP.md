@@ -25,3 +25,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-09: B1.1 reference/active.py and interactive run_active.py, isolated worker and scalar evaluator implemented; coarse activated. B1.0 source unchanged; no accepted actuation yet. Active-state persistence deferred explicitly to B1.2.
 
 2026-12-10: B1.1 coarse runner passed all frozen criteria; archive committed and clean verification activated before fine. Active checkpoint remains B1.2 gap.
+
+2026-12-10: B1.1 coarse stored verification passed; fine activated under frozen protocol and exact original runtime/evaluator. B1.1 remains open until both archived resolutions and signature/admission agreement verified.

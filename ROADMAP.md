@@ -639,3 +639,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [B1.1 implementation](evidence/B1.1-implementation.md): successor source, explicit command and perturbation, neutral regression and independent evaluator; coarse run activated, no result yet.
 
 [B1.1 coarse review](evidence/B1.1-coarse-runner-review.md): 24000 steps, all physical and exact regression controls passed; archive transferred, clean readback before fine.
+
+[B1.1 coarse stored acceptance](evidence/B1.1-coarse-stored-review.md): exact archive and frozen verdict verified; fine activated.
