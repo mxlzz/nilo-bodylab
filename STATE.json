@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B1.2-coarse-stored-review",
+  "current_task": "B1.2-fine-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -620,7 +620,9 @@
     "B1.2-runtime-implementation",
     "B1.2-grouped-evaluator",
     "B1.2-coarse-activation",
-    "B1.2-coarse-runner-review"
+    "B1.2-coarse-runner-review",
+    "B1.2-coarse-stored-review",
+    "B1.2-fine-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -665,16 +667,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B1.2-coarse-stored-review",
-    "deliverable": "Review clean archive readback and exact reproduced verdict; activate fine only if it passes.",
-    "acceptance": "Both archive hashes and B12_STORED_PASS true; original verdict unchanged.",
-    "on_acceptance": "Activate 5475-step fine run with frozen evaluator/runtime."
+    "task": "B1.2-fine-runner-review",
+    "deliverable": "Review fine runner; preserve evidence, verify clean readback and cross-dt signatures before B1.2/B1 acceptance.",
+    "acceptance": "5475 native steps, ten exact fresh restores, zero loader advances, twelve negative controls, independent scalar oracle, exact B1.1 prefixes and archive integrity; cross-dt agreement.",
+    "on_acceptance": "Audit B1.2 and B1 capability exit; B2 only after acceptance."
   },
   "last_change": {
-    "task": "B1.2-coarse-stored-review",
-    "parent_commit": "e654eea5b8bc8c4b22065f188b777280d0991548",
+    "task": "B1.2-fine-activation",
+    "parent_commit": "4d1776a45ed6d0a12aa604fdcea381e717ad9273",
     "log": "LOG.md",
-    "note": "Coarse all criteria passed; lossless archive transferred, clean readback activated."
+    "note": "Coarse clean archive verification passed; fine activated under frozen original runtime/evaluator/protocol."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4505,7 +4507,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.2",
-    "status": "b1_2_coarse_stored_activated",
+    "status": "b1_2_fine_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4626,7 +4628,7 @@
       "audit": "audits/B1.1.md"
     },
     "b1_2": {
-      "status": "coarse_stored_activated",
+      "status": "fine_activated",
       "base": "a1b67eb8d4313ca214fdb7b6d65f4d24f7c98295",
       "screen": "evidence/B1.2-component-screen.md",
       "protocol": "experiments/B1.2/protocol.md",
@@ -4841,7 +4843,11 @@
           "gzip_sha256": "9c03fa67dca77be9184f33bcd2e73e298c633fd9cdde82c21b2fcbfb134cbace",
           "raw_bytes": 5433823
         },
-        "stored_status": "pending"
+        "stored_status": "accepted",
+        "stored_run": 48643461500,
+        "stored_job": 149499045074,
+        "stored_s": 0.26,
+        "stored_peak_KiB": 31388
       }
     }
   }

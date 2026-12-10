@@ -1,4 +1,4 @@
-name: B1.2 coarse persistent active maintenance
+name: B1.2 fine persistent active maintenance
 on:
   workflow_dispatch:
   push:
@@ -19,17 +19,17 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "36033d6b7a6ffa2b999086d541b8b3f3a36fd8ea:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "e654eea5b8bc8c4b22065f188b777280d0991548:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2/protocol.md experiments/B1.2/worker.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2/protocol.md experiments/B1.2/worker.py experiments/B1.2/evaluate.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
           python3 -m venv "$RUNNER_TEMP/env"
           source "$RUNNER_TEMP/env/bin/activate"
           python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/b12";dt=0.001;resolution=coarse
+          stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/b12";dt=0.0005;resolution=fine
           mkdir -p "$stage" "$out"
           cp --parents reference/body.py reference/active.py reference/persistent.py reference/run_persistent.py experiments/B1.2/worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
           test ! -e "$stage/results"
