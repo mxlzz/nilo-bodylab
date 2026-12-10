@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. D007 active. B1 accepted restrictedly (B1.0/B1.1/B1.2); final B1.2 archive/refinement CI48645453536 passed. Executable fixed causal body, resource metabolism, paid external actuation, finite maintenance, exact active restore in tested domain. B2 component screen and grouped protocol next. General morphology, development, irreversible viability, coexistence and product remain open.
+GT open. D007 active. B1.0–B1.2 and B1 accepted restrictedly. B2 screen and grouped preregistration frozen: independent template/instance/scene, four graph configurations including reserved symmetric composition, common active/maintenance/persistence laws, 23630 planned native steps. Implementation and coarse validation next; no B2 native result.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B2-component-screen-and-protocol",
+  "current_task": "B2-grouped-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -626,7 +626,9 @@
     "B1.2-fine-runner-review",
     "B1.2-final-stored-review",
     "B1.2-acceptance",
-    "B1-capability-audit"
+    "B1-capability-audit",
+    "B2-component-screen",
+    "B2-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -671,16 +673,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B2-component-screen-and-protocol",
-    "deliverable": "Select reusable geometry/compiler/physiology and preregister grouped B2 executable diverse reference with frozen B1 controls, two active geometries and reserved combination.",
-    "acceptance": "Explicit template/instance/scene separation, common laws, causal active geometric differences, holdout, baseline regression, persistence and budgets; no new morphology result until executed.",
-    "on_acceptance": "Implement grouped B2 candidate and validate"
+    "task": "B2-grouped-implementation",
+    "deliverable": "Implement declarative template/instance/scene successor reusing B1 mechanics and physiology, generalized checkpoint and isolated scalar evaluator; activate grouped coarse validation.",
+    "acceptance": "Frozen B2 protocol, no new dependencies, predecessor overlap exact; 7875 coarse native steps planned; no result until execution.",
+    "on_acceptance": "Review coarse evidence and archive before fine."
   },
   "last_change": {
-    "task": "B1-capability-audit",
-    "parent_commit": "4756942aa0b010a36c4abd7f0e7d0c22c9e8e236",
+    "task": "B2-preregistration",
+    "parent_commit": "d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8",
     "log": "LOG.md",
-    "note": "B1.2 final clean archive/refinement verified; accept restricted B1, B2 screening next; GT open."
+    "note": "Select generic rigid graph and common V01 interpreter; freeze matched geometry/transport and reserved symmetric composition matrix."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4511,7 +4513,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B2",
-    "status": "b1_accepted_restricted_b2_next",
+    "status": "b2_preregistered",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -5066,6 +5068,15 @@
       },
       "audit": "audits/B1.2.md"
     },
-    "b1_audit": "audits/B1.md"
+    "b1_audit": "audits/B1.md",
+    "b2": {
+      "status": "preregistered",
+      "base": "d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8",
+      "screen": "evidence/B2-component-screen.md",
+      "protocol": "experiments/B2/protocol.md",
+      "planned_steps": 23630,
+      "coarse_planned_steps": 7875,
+      "fine_planned_steps": 15755
+    }
   }
 }
