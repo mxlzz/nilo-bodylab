@@ -57,3 +57,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: B2 grouped coarse readback and fine passed, all native criteria and exact cross-dt summary agreement. Fine archive committed; final clean readback/refinement before closing B2 and advancing B3. No additional fixed morphology variants planned.
 
 2026-12-10: [B2 restricted capability acceptance](audits/B2.md), both archived resolutions and full signatures verified. B3 life-cycle campaign next; no further fixed geometry expansion without evidence of need.
+
+2026-12-10: [B3 screen](evidence/B3-component-screen.md) and [grouped life-cycle protocol](experiments/B3/protocol.md) frozen. Reuse paid native material incorporation, finite wear/repair and closure reasoning; no scripted growth, no new dependencies. Implementation next; no result.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B3-component-screen-and-protocol",
+  "current_task": "B3-grouped-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -637,7 +637,9 @@
     "B2-fine-activation",
     "B2-fine-runner-review",
     "B2-final-stored-review",
-    "B2-acceptance"
+    "B2-acceptance",
+    "B3-component-screen",
+    "B3-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -682,16 +684,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B3-component-screen-and-protocol",
-    "deliverable": "Select existing native growth/repair and viability mechanisms; preregister cumulative B3 life-cycle campaign with fixed/P controls and persistent individual state.",
-    "acceptance": "Material/energy/mechanical causal growth, local repair/privation, irreversible viability under declared future operations, exact persistence, B2 overlap and explicit bounds; no claims before native execution.",
-    "on_acceptance": "Implement and validate grouped B3 candidate."
+    "task": "B3-grouped-implementation",
+    "deliverable": "Implement cumulative growth/viability runtime, persistence and independent grouped evaluator; activate coarse validation.",
+    "acceptance": "Frozen B3 protocol, explicit fixed/P contrast, causal growth/repair and closure, no regression, 4838 coarse native steps, no result before execution.",
+    "on_acceptance": "Review coarse evidence, group clean readback with conditional fine."
   },
   "last_change": {
-    "task": "B2-acceptance",
-    "parent_commit": "a170a9a9c6619fa02891ceb7c5228f21010f47d0",
+    "task": "B3-preregistration",
+    "parent_commit": "f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9",
     "log": "LOG.md",
-    "note": "B2 both resolutions and full archives verified; accept restricted capability exit, B3 next."
+    "note": "Reuse existing material transaction and closed trap proof; grouped fixed/P, deprived/recoverable, dynamic trap and active post-growth regression."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4522,7 +4524,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B3",
-    "status": "b2_accepted_restricted_b3_next",
+    "status": "b3_preregistered",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -6022,6 +6024,15 @@
         "refinement_pass": true
       },
       "audit": "audits/B2.md"
+    },
+    "b3": {
+      "status": "preregistered",
+      "base": "f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9",
+      "screen": "evidence/B3-component-screen.md",
+      "protocol": "experiments/B3/protocol.md",
+      "planned_steps": 14516,
+      "coarse_planned_steps": 4838,
+      "fine_planned_steps": 9678
     }
   }
 }
