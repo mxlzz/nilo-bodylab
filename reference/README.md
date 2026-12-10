@@ -14,5 +14,5 @@ CLI prints only local public observations and cursor. Persistence bound to fixed
 ## B1.1 (accepted restrictedly)
 ActiveBody extends the fixed runtime without changing B1.0. `python reference/run_active.py --config reference/example.json` accepts one external operation per line: `step`, `zero`, `push`, `perturb` (environment-side), `observe`, `quit`. No built-in action schedule. The ideal push requires local co-moving collinear contact and one energy quantum, exchanges momentum with the donor, and accounts for heat/work. Active-state checkpoint is explicitly unsupported pending B1.2; neutral checkpoint remains available. No anatomical/peak-force validation. See experiments/B1.1/protocol.md.
 
-## B1.2 development (unvalidated)
-`python reference/run_persistent.py --config reference/example.json --wear --checkpoint body-state.json` supports the prior commands and explicit `save`; use `--resume body-state.json --cursor N` with the same config/wear. New versioned state, not compatible with old schemas; narrow frozen collinear domain. No structural death or validated restoration claim until campaign passes.
+## B1.2 (accepted restrictedly)
+`python reference/run_persistent.py --config reference/example.json --wear --checkpoint body-state.json` supports the prior commands and explicit `save`; use `--resume body-state.json --cursor N` with the same config/wear. New versioned state, not compatible with old schemas; narrow frozen collinear domain. Active restart verified in both resolutions; see audits/B1.2.md. No structural death or general morphology claim.

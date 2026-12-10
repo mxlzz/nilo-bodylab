@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B1.2-final-stored-review",
+  "current_task": "B2-component-screen-and-protocol",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -623,7 +623,10 @@
     "B1.2-coarse-runner-review",
     "B1.2-coarse-stored-review",
     "B1.2-fine-activation",
-    "B1.2-fine-runner-review"
+    "B1.2-fine-runner-review",
+    "B1.2-final-stored-review",
+    "B1.2-acceptance",
+    "B1-capability-audit"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -668,16 +671,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B1.2-final-stored-review",
-    "deliverable": "Review clean verification of both archives and exact reaction signatures; audit B1.2 and B1 exit.",
-    "acceptance": "Four archive hashes, both B12_STORED_PASS and B12_REFINEMENT_PASS true, full frozen verdicts unchanged.",
-    "on_acceptance": "Accept restricted B1.2/B1 and proceed to B2 screen if capability criteria satisfied."
+    "task": "B2-component-screen-and-protocol",
+    "deliverable": "Select reusable geometry/compiler/physiology and preregister grouped B2 executable diverse reference with frozen B1 controls, two active geometries and reserved combination.",
+    "acceptance": "Explicit template/instance/scene separation, common laws, causal active geometric differences, holdout, baseline regression, persistence and budgets; no new morphology result until executed.",
+    "on_acceptance": "Implement grouped B2 candidate and validate"
   },
   "last_change": {
-    "task": "B1.2-final-stored-review",
-    "parent_commit": "a2fba461fcb6e0464f6453485e09d7a9cf2c150f",
+    "task": "B1-capability-audit",
+    "parent_commit": "4756942aa0b010a36c4abd7f0e7d0c22c9e8e236",
     "log": "LOG.md",
-    "note": "Fine all criteria passed, coarse/fine summary terminal/actions/ledger exact; clean full archive/refinement verification activated."
+    "note": "B1.2 final clean archive/refinement verified; accept restricted B1, B2 screening next; GT open."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4507,15 +4510,16 @@
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
-    "active": "B1.2",
-    "status": "b1_2_final_stored_activated",
+    "active": "B2",
+    "status": "b1_accepted_restricted_b2_next",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
     "planned_native_steps": 39600,
     "accepted_versions": [
       "B1.0",
-      "B1.1"
+      "B1.1",
+      "B1.2"
     ],
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "implementation": "reference/body.py",
@@ -4629,7 +4633,7 @@
       "audit": "audits/B1.1.md"
     },
     "b1_2": {
-      "status": "final_stored_activated",
+      "status": "accepted_restricted",
       "base": "a1b67eb8d4313ca214fdb7b6d65f4d24f7c98295",
       "screen": "evidence/B1.2-component-screen.md",
       "protocol": "experiments/B1.2/protocol.md",
@@ -5053,8 +5057,15 @@
           "gzip_sha256": "ab52b188f149e8a43af8ff35de9254da9c5c9b3f468ceb55d3824032bd70ad0c",
           "raw_bytes": 10619440
         },
-        "stored_status": "pending"
-      }
-    }
+        "stored_status": "accepted",
+        "stored_run": 48645453536,
+        "stored_job": 149506176072,
+        "stored_s": 0.67,
+        "stored_peak_KiB": 53824,
+        "refinement_pass": true
+      },
+      "audit": "audits/B1.2.md"
+    },
+    "b1_audit": "audits/B1.md"
   }
 }

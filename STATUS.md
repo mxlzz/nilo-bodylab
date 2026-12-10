@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. D007 active. B1.0/B1.1 accepted restrictedly. B1.2 both native resolutions passed: 8210 steps, 20 fresh exact restores without loader advances, 24 negative controls; terminal states/actions/ledger exact across resolutions. Seven fine archive chunks committed, final clean readback and full reaction-signature comparison activated. B1.2/B1 final acceptance pending.
+GT open. D007 active. B1 accepted restrictedly (B1.0/B1.1/B1.2); final B1.2 archive/refinement CI48645453536 passed. Executable fixed causal body, resource metabolism, paid external actuation, finite maintenance, exact active restore in tested domain. B2 component screen and grouped protocol next. General morphology, development, irreversible viability, coexistence and product remain open.
