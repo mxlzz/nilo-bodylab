@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B1.2-grouped-implementation",
+  "current_task": "B1.2-grouped-evaluator-activation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -616,7 +616,8 @@
     "B1.1-fine-stored-review",
     "B1.1-acceptance",
     "B1.2-screen",
-    "B1.2-preregistration"
+    "B1.2-preregistration",
+    "B1.2-runtime-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -661,16 +662,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B1.2-grouped-implementation",
-    "deliverable": "Implement versioned active restore and optional existing wear/repair law; grouped independent evaluator and guarded free coarse run.",
-    "acceptance": "Frozen B1.2 protocol; no acceptance without both native and archived results.",
-    "on_acceptance": "Review coarse evidence, verify stored archive, then fine"
+    "task": "B1.2-grouped-evaluator-activation",
+    "deliverable": "Complete independent scalar evaluator and archive/runner workflow for frozen B1.2 protocol; then coarse evidence.",
+    "acceptance": "No physical acceptance before both resolutions and clean archive verification.",
+    "on_acceptance": "Review grouped coarse run"
   },
   "last_change": {
-    "task": "B1.2-preregistration",
-    "parent_commit": "a1b67eb8d4313ca214fdb7b6d65f4d24f7c98295",
+    "task": "B1.2-runtime-implementation",
+    "parent_commit": "353ba722c1dee33a594eb72421b7c9c19736486c",
     "log": "LOG.md",
-    "note": "Select existing native loader and wear/repair reaction; freeze grouped matrix before implementation."
+    "note": "Versioned active checkpoint, wear scene and interactive CLI plus fresh-process worker implemented; static only."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4501,7 +4502,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B1.2",
-    "status": "b1_2_preregistered",
+    "status": "b1_2_source_implemented",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4622,13 +4623,16 @@
       "audit": "audits/B1.1.md"
     },
     "b1_2": {
-      "status": "preregistered",
+      "status": "source_implemented",
       "base": "a1b67eb8d4313ca214fdb7b6d65f4d24f7c98295",
       "screen": "evidence/B1.2-component-screen.md",
       "protocol": "experiments/B1.2/protocol.md",
       "planned_steps": 8210,
       "coarse_planned_steps": 2735,
-      "fine_planned_steps": 5475
+      "fine_planned_steps": 5475,
+      "runtime": "reference/persistent.py",
+      "cli": "reference/run_persistent.py",
+      "worker": "experiments/B1.2/worker.py"
     }
   }
 }

@@ -11,5 +11,8 @@ python reference/run.py --config reference/example.json --steps 1200 --resume bo
 
 CLI prints only local public observations and cursor. Persistence bound to fixed topology, config and source/environment; no migration from previous profiles. Python API Body.observe(), Body.advance(), Body.checkpoint(), Body.restore(). Private instrumentation is distinct from caller; not a sandbox. Current scope co-moving planar components, no deliberate actuation, wear, growth or arbitrary morphology yet. See frozen B1.0 protocol and reference roadmap.
 
-## B1.1 development (not yet accepted)
+## B1.1 (accepted restrictedly)
 ActiveBody extends the fixed runtime without changing B1.0. `python reference/run_active.py --config reference/example.json` accepts one external operation per line: `step`, `zero`, `push`, `perturb` (environment-side), `observe`, `quit`. No built-in action schedule. The ideal push requires local co-moving collinear contact and one energy quantum, exchanges momentum with the donor, and accounts for heat/work. Active-state checkpoint is explicitly unsupported pending B1.2; neutral checkpoint remains available. No anatomical/peak-force validation. See experiments/B1.1/protocol.md.
+
+## B1.2 development (unvalidated)
+`python reference/run_persistent.py --config reference/example.json --wear --checkpoint body-state.json` supports the prior commands and explicit `save`; use `--resume body-state.json --cursor N` with the same config/wear. New versioned state, not compatible with old schemas; narrow frozen collinear domain. No structural death or validated restoration claim until campaign passes.
