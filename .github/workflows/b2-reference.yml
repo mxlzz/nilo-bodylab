@@ -1,4 +1,4 @@
-name: B2 coarse declarative active diversity
+name: B2 coarse readback and conditional fine validation
 on:
   workflow_dispatch:
   push:
@@ -8,28 +8,54 @@ permissions: {}
 jobs:
   reference:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 17
     env:
       PYTHONHASHSEED: '0'
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
     steps:
-      - name: Frozen grouped B2 validation
+      - name: Verify coarse archive before any fine native execution
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init coarse-checkout
+          git -C coarse-checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "f6741126e681924d7b2759615373ab1c560b2fb1:refs/heads/frozen"
+          git -C coarse-checkout checkout --detach refs/heads/input
+          test "$(git -C coarse-checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C coarse-checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2/protocol.md experiments/B2/worker.py experiments/B2/evaluate.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01
+          cd coarse-checkout
+          root="$RUNNER_TEMP/b2-coarse-check"
+          mkdir -p "$root/baselines/b11-parent" "$root/baselines/b12-parent" "$root/persistent"
+          export root
+          timeout 300s /usr/bin/time -q -o "$RUNNER_TEMP/coarse-stored.time" -f '%e %M' bash -e -c '
+            python3 experiments/B1.0/verify_archive.py experiments/B1.1/archive/coarse "$root/baselines/b11-parent/decoded"
+            python3 experiments/B1.0/verify_archive.py experiments/B1.2/archive/coarse "$root/baselines/b12-parent/decoded"
+            ln -s "$root/baselines/b11-parent/decoded" "$root/baselines/b11"
+            ln -s "$root/baselines/b12-parent/decoded" "$root/baselines/b12"
+            python3 experiments/B1.0/verify_archive.py experiments/B2/archive/coarse "$root/persistent/decoded"
+            python3 experiments/B2/evaluate.py readback .001 "$root/persistent/decoded" "$root/persistent/restored" "$root/baselines"
+          '
+          printf 'COARSE_STORED_TIME='; cat "$RUNNER_TEMP/coarse-stored.time"
+          awk 'NF!=2 || $1>300 || $2>262144 {exit 1}' "$RUNNER_TEMP/coarse-stored.time"
+          echo B2_COARSE_GATE_PASS=true
+      - name: Frozen grouped B2 fine validation
+        timeout-minutes: 12
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "e0744cf3f87d659f66fd9be4446ca4dc3abe58ab:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "f6741126e681924d7b2759615373ab1c560b2fb1:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2/protocol.md experiments/B2/worker.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2/protocol.md experiments/B2/worker.py experiments/B2/evaluate.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
           python3 -m venv "$RUNNER_TEMP/env"
           source "$RUNNER_TEMP/env/bin/activate"
           python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/b2";dt=0.001;resolution=coarse
+          stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/b2";dt=0.0005;resolution=fine
           mkdir -p "$stage" "$out"
           cp --parents reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/run_diverse.py experiments/B2/worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
           test ! -e "$stage/results"

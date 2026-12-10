@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. D007 active. B1 accepted restrictedly. B2 declarative active diverse runtime, independent scalar evaluator and free public coarse workflow activated; 7875 native steps, 15 fresh restores, 25 negatives planned. Fine waits for coarse archived acceptance. No B2 native result yet.
+GT open. D007 active. B1 accepted restrictedly. B2 coarse passed all 7875 steps, 15 exact restores and 25 negatives, four predecessor prefixes, mass-dependent motion and distinct transport including held-out D. Twelve coarse chunks committed. Grouped clean coarse readback and conditional fine (15755 steps) activated; fine runs only if coarse stored verification succeeds. No B2 final acceptance.
