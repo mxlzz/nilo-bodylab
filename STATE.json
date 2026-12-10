@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B2-coarse-stored-and-fine-review",
+  "current_task": "B2-final-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -632,7 +632,10 @@
     "B2-runtime-implementation",
     "B2-grouped-evaluator",
     "B2-coarse-activation",
-    "B2-coarse-runner-review"
+    "B2-coarse-runner-review",
+    "B2-coarse-stored-review",
+    "B2-fine-activation",
+    "B2-fine-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -677,16 +680,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B2-coarse-stored-and-fine-review",
-    "deliverable": "Review clean coarse readback gate and conditional fine native run; preserve fine evidence and verify both archives/refinement.",
-    "acceptance": "Coarse B2_STORED_PASS and B2_COARSE_GATE_PASS; only then 15755 fine steps, 15 restores, 25 negatives, B2_RUNNER_PASS; no acceptance if any fails.",
-    "on_acceptance": "Final clean readback and cross-dt check then B2 capability audit and B3."
+    "task": "B2-final-stored-review",
+    "deliverable": "Confirm final archive hashes and full frozen cross-dt signatures, close B2 and proceed to B3 component screen.",
+    "acceptance": "Six archive hashes, two B2_STORED_PASS, B2_REFINEMENT_PASS, resource caps; B2 exit audit.",
+    "on_acceptance": "B3 growth, repair and irreversible viability campaign, no more fixed-geometry expansion."
   },
   "last_change": {
-    "task": "B2-coarse-stored-and-fine-review",
-    "parent_commit": "f6741126e681924d7b2759615373ab1c560b2fb1",
+    "task": "B2-final-stored-review",
+    "parent_commit": "7b1613ed57eff529a09bd12e77cf9c675f22f7c8",
     "log": "LOG.md",
-    "note": "All coarse frozen criteria passed; archive committed and coarse readback grouped with conditional fine in same workflow, no native fine before gate success."
+    "note": "Grouped coarse clean gate and fine passed. Exact summary cross-dt, fine archive committed and final clean readback activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4517,7 +4520,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B2",
-    "status": "b2_coarse_stored_conditional_fine_activated",
+    "status": "b2_final_stored_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -5074,7 +5077,7 @@
     },
     "b1_audit": "audits/B1.md",
     "b2": {
-      "status": "coarse_stored_conditional_fine_activated",
+      "status": "final_stored_activated",
       "base": "d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8",
       "screen": "evidence/B2-component-screen.md",
       "protocol": "experiments/B2/protocol.md",
@@ -5543,6 +5546,470 @@
           "gzip_bytes": 660819,
           "gzip_sha256": "cf017f485ee9fd74571f28b31d64427d2f60f18ace4fb466abdcb0a64e1e5dd6",
           "raw_bytes": 16782418
+        },
+        "stored_status": "accepted",
+        "stored_run": 48651578262,
+        "stored_job": 149528133329,
+        "stored_s": 0.49,
+        "stored_peak_KiB": 31392
+      },
+      "fine": {
+        "run": 48651578262,
+        "job": 149528133329,
+        "source": "7b1613ed57eff529a09bd12e77cf9c675f22f7c8",
+        "verdict": {
+          "cases": {
+            "A-finite": {
+              "actions": [],
+              "body_velocity": 0.1,
+              "inertia": 0.175,
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 2,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "restores": 1,
+              "steps": 2400,
+              "terminal": {
+                "E": 0,
+                "Q": 54,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 0
+              }
+            },
+            "A-neutral": {
+              "actions": [],
+              "body_velocity": 0.1,
+              "inertia": 0.175,
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 2,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "restores": 1,
+              "steps": 720,
+              "terminal": {
+                "E": 28,
+                "Q": 36,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 108
+              }
+            },
+            "A-perturb": {
+              "actions": [
+                [
+                  "perturb",
+                  "accepted"
+                ],
+                [
+                  "push",
+                  "contact"
+                ]
+              ],
+              "body_velocity": 0.1,
+              "inertia": 0.175,
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0.05,
+                "external_work_J": 0.00625
+              },
+              "mass": 2,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 1.3877787807814457e-17,
+              "restores": 2,
+              "steps": 1119,
+              "terminal": {
+                "E": 0,
+                "Q": 14,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 118
+              }
+            },
+            "A-wear-push": {
+              "actions": [
+                [
+                  "push",
+                  "accepted"
+                ]
+              ],
+              "body_velocity": 0.05,
+              "inertia": 0.175,
+              "ledger": {
+                "actuator_heat_J": 0.0175,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 2,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "restores": 2,
+              "steps": 1079,
+              "terminal": {
+                "E": 0,
+                "Q": 18,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 1,
+                    "precursor": 0,
+                    "waste": 3
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 1,
+                    "precursor": 0,
+                    "waste": 3
+                  }
+                },
+                "x": 117
+              }
+            },
+            "B-finite": {
+              "actions": [],
+              "body_velocity": 0.1,
+              "inertia": 0.575,
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 3,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "restores": 1,
+              "steps": 2400,
+              "terminal": {
+                "E": 0,
+                "Q": 54,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AI": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 0
+              }
+            },
+            "B-wear-push": {
+              "actions": [
+                [
+                  "push",
+                  "accepted"
+                ]
+              ],
+              "body_velocity": 0.06666666666666668,
+              "inertia": 0.575,
+              "ledger": {
+                "actuator_heat_J": 0.018333333333333333,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 3,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "restores": 2,
+              "steps": 1079,
+              "terminal": {
+                "E": 0,
+                "Q": 18,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 1,
+                    "precursor": 0,
+                    "waste": 3
+                  },
+                  "AI": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 1,
+                    "precursor": 0,
+                    "waste": 3
+                  }
+                },
+                "x": 117
+              }
+            },
+            "C-finite": {
+              "actions": [],
+              "body_velocity": 0.1,
+              "inertia": 0.575,
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 3,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "restores": 1,
+              "steps": 2400,
+              "terminal": {
+                "E": 0,
+                "Q": 54,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AR": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  }
+                },
+                "x": 0
+              }
+            },
+            "C-wear-push": {
+              "actions": [
+                [
+                  "push",
+                  "accepted"
+                ]
+              ],
+              "body_velocity": 0.06666666666666668,
+              "inertia": 0.575,
+              "ledger": {
+                "actuator_heat_J": 0.018333333333333333,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 3,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "restores": 2,
+              "steps": 1079,
+              "terminal": {
+                "E": 0,
+                "Q": 13,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 0,
+                    "waste": 2
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 0,
+                    "waste": 2
+                  },
+                  "AR": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  }
+                },
+                "x": 118
+              }
+            },
+            "D-finite": {
+              "actions": [],
+              "body_velocity": 0.1,
+              "inertia": 1.125,
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 5,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "restores": 1,
+              "steps": 2400,
+              "terminal": {
+                "E": 0,
+                "Q": 54,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AR": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "AU": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "AV": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  }
+                },
+                "x": 0
+              }
+            },
+            "D-wear-push": {
+              "actions": [
+                [
+                  "push",
+                  "accepted"
+                ]
+              ],
+              "body_velocity": 0.08,
+              "inertia": 1.125,
+              "ledger": {
+                "actuator_heat_J": 0.019000000000000003,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 5,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "restores": 2,
+              "steps": 1079,
+              "terminal": {
+                "E": 0,
+                "Q": 13,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 0,
+                    "waste": 2
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 0,
+                    "waste": 2
+                  },
+                  "AR": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "AU": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "AV": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  }
+                },
+                "x": 118
+              }
+            }
+          },
+          "dt": 0.0005,
+          "negative_count": 25,
+          "pass_all": true,
+          "restores": 15,
+          "steps": 15755
+        },
+        "times_s": {
+          "capture": 5.73,
+          "restore": 5.3,
+          "negative": 0.19,
+          "COMPARE": 0.52,
+          "PACK": 0.3
+        },
+        "peak_KiB": 65512,
+        "archive": {
+          "path": "experiments/B2/archive/fine/",
+          "chunks": 21,
+          "members": 109,
+          "gzip_bytes": 1207056,
+          "gzip_sha256": "f1e177fe4b6d9a0b1c56e6bef5f685f49cc98303b11022ec8dd21a8cc50ce8bd",
+          "raw_bytes": 32986365
         },
         "stored_status": "pending"
       }

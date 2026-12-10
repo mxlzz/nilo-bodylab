@@ -1,0 +1,59 @@
+name: B2 final stored and refinement verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b2-stored.yml']
+permissions: {}
+jobs:
+  stored:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Verify both resolutions and compare frozen reaction signatures
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "7b1613ed57eff529a09bd12e77cf9c675f22f7c8:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2/protocol.md experiments/B2/worker.py experiments/B2/evaluate.py experiments/B2/archive/coarse experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01
+          cd checkout
+          timeout 300s /usr/bin/time -q -o "$RUNNER_TEMP/stored.time" -f '%e %M' bash -e -c '
+            for resolution in coarse fine; do
+              if [ "$resolution" = coarse ]; then dt=.001; else dt=.0005; fi
+              root="$RUNNER_TEMP/$resolution"
+              mkdir -p "$root/baselines/b11-parent" "$root/baselines/b12-parent" "$root/persistent"
+              python3 experiments/B1.0/verify_archive.py "experiments/B1.1/archive/$resolution" "$root/baselines/b11-parent/decoded"
+              python3 experiments/B1.0/verify_archive.py "experiments/B1.2/archive/$resolution" "$root/baselines/b12-parent/decoded"
+              ln -s "$root/baselines/b11-parent/decoded" "$root/baselines/b11"
+              ln -s "$root/baselines/b12-parent/decoded" "$root/baselines/b12"
+              python3 experiments/B1.0/verify_archive.py "experiments/B2/archive/$resolution" "$root/persistent/decoded"
+              python3 experiments/B2/evaluate.py readback "$dt" "$root/persistent/decoded" "$root/persistent/restored" "$root/baselines"
+            done
+            python3 - "$RUNNER_TEMP" <<PY
+          import json,sys,pathlib,math
+          root=pathlib.Path(sys.argv[1])
+          a,b=[json.loads((root/r/"persistent/decoded/verdict.json").read_text()) for r in ("coarse","fine")]
+          assert a["pass_all"] and b["pass_all"]
+          assert (a["steps"],b["steps"])==(7875,15755)
+          assert a["cases"].keys()==b["cases"].keys()
+          for k in a["cases"]:
+              x,y=a["cases"][k],b["cases"][k]
+              for field in ("signature","actions","terminal","mass"):
+                  assert x[field]==y[field],(k,field)
+              for field,tol in (("inertia",1e-12),("body_velocity",1e-9)):
+                  assert math.isclose(x[field],y[field],rel_tol=0,abs_tol=tol),(k,field)
+              assert x["ledger"].keys()==y["ledger"].keys()
+              for field in x["ledger"]:
+                  assert math.isclose(x["ledger"][field],y["ledger"][field],rel_tol=0,abs_tol=1e-9),(k,field)
+          print("B2_REFINEMENT_PASS=true")
+          PY
+          '
+          printf 'STORED_TIME='; cat "$RUNNER_TEMP/stored.time"
+          awk 'NF!=2 || $1>300 || $2>262144 {exit 1}' "$RUNNER_TEMP/stored.time"

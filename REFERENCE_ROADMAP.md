@@ -53,3 +53,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: B2 independent scalar evaluator and guarded free coarse run activated, 7875 planned steps. No acceptance yet.
 
 2026-12-10: B2 coarse native run passed all frozen criteria including held-out composition. Archive committed; coarse clean readback and conditional fine grouped in one workflow (fine only after gate success), avoiding administrative turns without reducing evidence. B2 remains open.
+
+2026-12-10: B2 grouped coarse readback and fine passed, all native criteria and exact cross-dt summary agreement. Fine archive committed; final clean readback/refinement before closing B2 and advancing B3. No additional fixed morphology variants planned.
