@@ -55,3 +55,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: B2 coarse native run passed all frozen criteria including held-out composition. Archive committed; coarse clean readback and conditional fine grouped in one workflow (fine only after gate success), avoiding administrative turns without reducing evidence. B2 remains open.
 
 2026-12-10: B2 grouped coarse readback and fine passed, all native criteria and exact cross-dt summary agreement. Fine archive committed; final clean readback/refinement before closing B2 and advancing B3. No additional fixed morphology variants planned.
+
+2026-12-10: [B2 restricted capability acceptance](audits/B2.md), both archived resolutions and full signatures verified. B3 life-cycle campaign next; no further fixed geometry expansion without evidence of need.

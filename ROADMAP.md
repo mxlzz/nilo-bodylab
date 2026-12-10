@@ -645,3 +645,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [B1.1 fine runner review](evidence/B1.1-fine-runner-review.md): both native resolutions passed; fine archive stored and exact cross-resolution verification pending.
 
 [B1.2 and B1 restricted exit](audits/B1.md): final stored/refinement verified; D007 B2 active diversity next. T04/GT open.
+
+[B2 restricted exit](audits/B2.md): active declarative diversity and persistence verified; D007 B3 life cycle next. T04/GT open.

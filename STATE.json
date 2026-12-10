@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B2-final-stored-review",
+  "current_task": "B3-component-screen-and-protocol",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -635,7 +635,9 @@
     "B2-coarse-runner-review",
     "B2-coarse-stored-review",
     "B2-fine-activation",
-    "B2-fine-runner-review"
+    "B2-fine-runner-review",
+    "B2-final-stored-review",
+    "B2-acceptance"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -680,16 +682,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B2-final-stored-review",
-    "deliverable": "Confirm final archive hashes and full frozen cross-dt signatures, close B2 and proceed to B3 component screen.",
-    "acceptance": "Six archive hashes, two B2_STORED_PASS, B2_REFINEMENT_PASS, resource caps; B2 exit audit.",
-    "on_acceptance": "B3 growth, repair and irreversible viability campaign, no more fixed-geometry expansion."
+    "task": "B3-component-screen-and-protocol",
+    "deliverable": "Select existing native growth/repair and viability mechanisms; preregister cumulative B3 life-cycle campaign with fixed/P controls and persistent individual state.",
+    "acceptance": "Material/energy/mechanical causal growth, local repair/privation, irreversible viability under declared future operations, exact persistence, B2 overlap and explicit bounds; no claims before native execution.",
+    "on_acceptance": "Implement and validate grouped B3 candidate."
   },
   "last_change": {
-    "task": "B2-final-stored-review",
-    "parent_commit": "7b1613ed57eff529a09bd12e77cf9c675f22f7c8",
+    "task": "B2-acceptance",
+    "parent_commit": "a170a9a9c6619fa02891ceb7c5228f21010f47d0",
     "log": "LOG.md",
-    "note": "Grouped coarse clean gate and fine passed. Exact summary cross-dt, fine archive committed and final clean readback activated."
+    "note": "B2 both resolutions and full archives verified; accept restricted capability exit, B3 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4519,8 +4521,8 @@
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
-    "active": "B2",
-    "status": "b2_final_stored_activated",
+    "active": "B3",
+    "status": "b2_accepted_restricted_b3_next",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4528,7 +4530,8 @@
     "accepted_versions": [
       "B1.0",
       "B1.1",
-      "B1.2"
+      "B1.2",
+      "B2"
     ],
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "implementation": "reference/body.py",
@@ -5077,7 +5080,7 @@
     },
     "b1_audit": "audits/B1.md",
     "b2": {
-      "status": "final_stored_activated",
+      "status": "accepted_restricted",
       "base": "d7f7bd6cc2f302eb7af26632a32576a83ba6e5c8",
       "screen": "evidence/B2-component-screen.md",
       "protocol": "experiments/B2/protocol.md",
@@ -6011,8 +6014,14 @@
           "gzip_sha256": "f1e177fe4b6d9a0b1c56e6bef5f685f49cc98303b11022ec8dd21a8cc50ce8bd",
           "raw_bytes": 32986365
         },
-        "stored_status": "pending"
-      }
+        "stored_status": "accepted",
+        "stored_run": 48653188354,
+        "stored_job": 149533822251,
+        "stored_s": 1.38,
+        "stored_peak_KiB": 53856,
+        "refinement_pass": true
+      },
+      "audit": "audits/B2.md"
     }
   }
 }
