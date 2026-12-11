@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B4-component-screen-and-protocol",
+  "current_task": "B4-grouped-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -648,7 +648,9 @@
     "B3-fine-activation",
     "B3-fine-runner-review",
     "B3-final-stored-review",
-    "B3-acceptance"
+    "B3-acceptance",
+    "B4-component-screen",
+    "B4-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -693,16 +695,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B4-component-screen-and-protocol",
-    "deliverable": "Screen and preregister grouped shared native scene with diverse active developing individuals, finite shared stock, physical interactions and persistence.",
-    "acceptance": "Common local laws, actual ownership and per-body isolation, shared resource conservation, bounded physical interaction, developmental and B3 overlap, explicit arbitration and resource bounds.",
-    "on_acceptance": "Implement and validate grouped B4 candidate."
+    "task": "B4-grouped-implementation",
+    "deliverable": "Implement shared native scene, addressed individual commands/observations, shared stock, growth/restore and grouped independent oracle; activate coarse.",
+    "acceptance": "Frozen B4 protocol, 5320 planned coarse steps, 15 restores, 25 negatives; no claims before execution.",
+    "on_acceptance": "Archive coarse and group stored gate with conditional fine."
   },
   "last_change": {
-    "task": "B3-acceptance",
-    "parent_commit": "c0890b27c7f67bd49fe4ed3a3e887acaa5573304",
+    "task": "B4-preregistration",
+    "parent_commit": "753a3e3db7b75808d5c193dd2844fb7c17306166",
     "log": "LOG.md",
-    "note": "Both resolutions and full stored signatures verified. Restricted B3 capability accepted; B4 next."
+    "note": "Reuse native multi-owner scene, V01 and V03/V04 evidence, grouped competition/growth/actuation and actual collision controls, separate explicit arbitration."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4533,7 +4535,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B4",
-    "status": "b3_accepted_restricted_b4_next",
+    "status": "b4_preregistered",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -7261,6 +7263,16 @@
         "refinement_pass": true
       },
       "audit": "audits/B3.md"
+    },
+    "b4": {
+      "status": "preregistered",
+      "base": "753a3e3db7b75808d5c193dd2844fb7c17306166",
+      "screen": "evidence/B4-component-screen.md",
+      "protocol": "experiments/B4/protocol.md",
+      "planned_steps": 15960,
+      "coarse_planned_steps": 5320,
+      "fine_planned_steps": 10640,
+      "restores_per_dt": 15
     }
   }
 }
