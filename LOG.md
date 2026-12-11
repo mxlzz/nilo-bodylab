@@ -1239,3 +1239,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-11 B3 final clean CI48766811359/job149920506799: four archive hashes, two B3_STORED_PASS, B3_REFINEMENT_PASS true, .88s/28276KiB. B3 restricted exit accepted; preserve limits and initial failure. No further isolated growth cases. B4 shared scene next; GT open. Parent c0890b27c7f67bd49fe4ed3a3e887acaa5573304.
 
 - 2026-12-11 B4 screen and preregistration: reuse V03/V04 native interaction/shared stock, Scene/V01/B3; explicit priority, diverse common scene, growth/actuation, impact and remote control, exact B3 overlap. 10 captures/15 restores per dt, 15960 planned native steps; no execution. Parent 753a3e3db7b75808d5c193dd2844fb7c17306166.
+
+- 2026-12-11 B4 shared runtime source: native multi-owner scene and explicit serial allocation, local observation/command, growth/actuation, contact and strict derived history restore, worker with 25 negative probes. Static implementation only. Parent fd12754c77e7061bb592b7aba968032906d91e0a.
