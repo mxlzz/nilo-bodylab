@@ -75,3 +75,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-11: [B4 screen](evidence/B4-component-screen.md) and [grouped coexistence protocol](experiments/B4/protocol.md) frozen; shared stock, growth/actuation and native impact, explicit allocation/ownership. Implementation next, no result.
 
 2026-12-11: B4 shared runtime and CLI/worker implemented, independent evaluator and coarse validation next; no execution yet.
+
+2026-12-11: B4 grouped scalar oracle and native collision impulse checks implemented; free coarse validation activated. No B4 result.

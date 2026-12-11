@@ -28,7 +28,7 @@ def main(q,out):
             before=alloc;reject(name,lambda:Community(v,wear));need(alloc==before,"allocated invalid input")
         initbad("duplicate-owner",lambda v:v["instances"][1].update(owner="A"))
         initbad("namespace",lambda v:v["development"]["raw"].update(id="AP"))
-        initbad("overlap",lambda v:v["development"]["raw"].update(position_m=[-1.,0]))
+        initbad("overlap",lambda v:v["instances"][1].update(origin_m=[-.5,0],sign=1))
         initbad("priority",lambda v:v.update(priority=["A","A"]))
         initbad("orientation",lambda v:v["instances"][0].update(sign=True))
         initbad("raw-owner",lambda v:v["development"]["raw"].update(owner="Z"))

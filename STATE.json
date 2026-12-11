@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B4-grouped-evaluator-activation",
+  "current_task": "B4-coarse-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -651,7 +651,9 @@
     "B3-acceptance",
     "B4-component-screen",
     "B4-preregistration",
-    "B4-runtime-implementation"
+    "B4-runtime-implementation",
+    "B4-grouped-evaluator",
+    "B4-coarse-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -696,16 +698,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B4-grouped-evaluator-activation",
-    "deliverable": "Implement independent scalar oracle, physical interaction checks and grouped runner; activate frozen coarse matrix.",
-    "acceptance": "5320 steps, 15 restores, 25 negative controls, exact B3 projection, shared resource/actuation/growth and native impact.",
-    "on_acceptance": "Review coarse evidence"
+    "task": "B4-coarse-runner-review",
+    "deliverable": "Review grouped B4 native coarse result; preserve evidence and group clean readback with conditional fine.",
+    "acceptance": "5320 steps, 15 exact restores, 25 negatives, actual finite stock and addressed growth/actuation, impact and remote control, exact B3 projection.",
+    "on_acceptance": "Archive coarse and group clean gate with frozen fine."
   },
   "last_change": {
-    "task": "B4-runtime-implementation",
-    "parent_commit": "fd12754c77e7061bb592b7aba968032906d91e0a",
+    "task": "B4-coarse-activation",
+    "parent_commit": "053c488d2469b439e09f40cb9eeed1a2c13be9b5",
     "log": "LOG.md",
-    "note": "Shared native scene, addressed observations/commands, explicit serial resource priority, growth, dynamic native restore; static source only."
+    "note": "Separate scalar oracle and native impulse/interaction control, actual overlap negative witness refined before execution, unchanged matrix/criteria; frozen public coarse workflow."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4536,7 +4538,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B4",
-    "status": "b4_source_implemented",
+    "status": "b4_coarse_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -7266,7 +7268,7 @@
       "audit": "audits/B3.md"
     },
     "b4": {
-      "status": "source_implemented",
+      "status": "coarse_activated",
       "base": "753a3e3db7b75808d5c193dd2844fb7c17306166",
       "screen": "evidence/B4-component-screen.md",
       "protocol": "experiments/B4/protocol.md",
@@ -7276,7 +7278,9 @@
       "restores_per_dt": 15,
       "runtime": "reference/community.py",
       "cli": "reference/run_community.py",
-      "worker": "experiments/B4/worker.py"
+      "worker": "experiments/B4/worker.py",
+      "evaluator": "experiments/B4/evaluate.py",
+      "workflow": ".github/workflows/b4-reference.yml"
     }
   }
 }
