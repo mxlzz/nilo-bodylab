@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B3-final-stored-review",
+  "current_task": "B4-component-screen-and-protocol",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -646,7 +646,9 @@
     "B3-coarse-runner-review",
     "B3-coarse-stored-review",
     "B3-fine-activation",
-    "B3-fine-runner-review"
+    "B3-fine-runner-review",
+    "B3-final-stored-review",
+    "B3-acceptance"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -691,16 +693,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B3-final-stored-review",
-    "deliverable": "Confirm final archive hashes and full frozen cross-dt signatures, close B3 and proceed to B4 component screen.",
-    "acceptance": "Four archive hashes, two B3_STORED_PASS, B3_REFINEMENT_PASS, resource caps; B3 exit audit.",
-    "on_acceptance": "B4 coexistence, finite shared resource and physical interactions, no more isolated growth variants."
+    "task": "B4-component-screen-and-protocol",
+    "deliverable": "Screen and preregister grouped shared native scene with diverse active developing individuals, finite shared stock, physical interactions and persistence.",
+    "acceptance": "Common local laws, actual ownership and per-body isolation, shared resource conservation, bounded physical interaction, developmental and B3 overlap, explicit arbitration and resource bounds.",
+    "on_acceptance": "Implement and validate grouped B4 candidate."
   },
   "last_change": {
-    "task": "B3-final-stored-review",
-    "parent_commit": "d27440d4ee3cae55b6537ce5b46de2ea47c178df",
+    "task": "B3-acceptance",
+    "parent_commit": "c0890b27c7f67bd49fe4ed3a3e887acaa5573304",
     "log": "LOG.md",
-    "note": "Grouped coarse clean gate and fine passed. Exact summary cross-dt, fine archive committed and final clean readback activated."
+    "note": "Both resolutions and full stored signatures verified. Restricted B3 capability accepted; B4 next."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4530,8 +4532,8 @@
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
-    "active": "B3",
-    "status": "b3_final_stored_activated",
+    "active": "B4",
+    "status": "b3_accepted_restricted_b4_next",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -4540,7 +4542,8 @@
       "B1.0",
       "B1.1",
       "B1.2",
-      "B2"
+      "B2",
+      "B3"
     ],
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "implementation": "reference/body.py",
@@ -6033,7 +6036,7 @@
       "audit": "audits/B2.md"
     },
     "b3": {
-      "status": "final_stored_activated",
+      "status": "accepted_restricted",
       "base": "f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9",
       "screen": "evidence/B3-component-screen.md",
       "protocol": "experiments/B3/protocol.md",
@@ -7250,8 +7253,14 @@
           "gzip_sha256": "cfc79ccce1a54d234f6dde1a7214a872a72e6134473740090b34a128592e686c",
           "raw_bytes": 22876215
         },
-        "stored_status": "pending"
-      }
+        "stored_status": "accepted",
+        "stored_run": 48766811359,
+        "stored_job": 149920506799,
+        "stored_s": 0.88,
+        "stored_peak_KiB": 28276,
+        "refinement_pass": true
+      },
+      "audit": "audits/B3.md"
     }
   }
 }
