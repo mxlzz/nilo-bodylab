@@ -77,3 +77,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-11: B4 shared runtime and CLI/worker implemented, independent evaluator and coarse validation next; no execution yet.
 
 2026-12-11: B4 grouped scalar oracle and native collision impulse checks implemented; free coarse validation activated. No B4 result.
+
+2026-12-11: B4 initial preflight rejected added example file; source guard corrected, no native result, frozen grouped validation reactivated.
