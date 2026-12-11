@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B3-coarse-runner-review",
+  "current_task": "B3-coarse-stored-and-fine-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -642,7 +642,8 @@
     "B3-preregistration",
     "B3-runtime-implementation",
     "B3-grouped-evaluator",
-    "B3-coarse-activation"
+    "B3-coarse-activation",
+    "B3-coarse-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -687,16 +688,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B3-coarse-runner-review",
-    "deliverable": "Review grouped B3 native coarse result; preserve evidence and conditionally activate fine after clean readback.",
-    "acceptance": "4838 steps, 13 exact restores, 20 negatives, native paid growth, fixed/P and deprivation/recovery, closed-trap proof and exact B2 control.",
-    "on_acceptance": "Archive coarse and group clean gate with frozen fine."
+    "task": "B3-coarse-stored-and-fine-review",
+    "deliverable": "Review clean coarse readback gate and conditional fine native run; preserve fine evidence and verify both archives/refinement.",
+    "acceptance": "Coarse B3_STORED_PASS and B3_COARSE_GATE_PASS; only then 9678 fine steps, 13 restores, 20 negatives, B3_RUNNER_PASS; no acceptance if any fails.",
+    "on_acceptance": "Final clean readback and cross-dt check then B3 capability audit and B4."
   },
   "last_change": {
-    "task": "B3-coarse-correction",
-    "parent_commit": "c1c12d3c1e3ee11995217fd4a45fe2e3fbfdd7fe",
+    "task": "B3-coarse-stored-and-fine-review",
+    "parent_commit": "085edeb864d0d4a1ae31905365ac536a3c231ef5",
     "log": "LOG.md",
-    "note": "Retain failed verdict; correct canonical typed negative witness only, same runtime, protocol, worker and cases; free bounded repeat."
+    "note": "R01 all coarse criteria passed; archive committed and coarse readback grouped with conditional fine, no native fine before gate success."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4527,7 +4528,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B3",
-    "status": "b3_coarse_r01_activated",
+    "status": "b3_coarse_stored_conditional_fine_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -6029,7 +6030,7 @@
       "audit": "audits/B2.md"
     },
     "b3": {
-      "status": "coarse_r01_activated",
+      "status": "coarse_stored_conditional_fine_activated",
       "base": "f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9",
       "screen": "evidence/B3-component-screen.md",
       "protocol": "experiments/B3/protocol.md",
@@ -6053,6 +6054,601 @@
           "negative": 0.24
         },
         "peak_KiB": 65936
+      },
+      "coarse": {
+        "run": 48762438564,
+        "job": 149905529581,
+        "source": "085edeb864d0d4a1ae31905365ac536a3c231ef5",
+        "verdict": {
+          "cases": {
+            "b2-control": {
+              "actions": [
+                [
+                  "push",
+                  "accepted"
+                ]
+              ],
+              "basal_missed": 7,
+              "basal_served": 5,
+              "body_velocity": 0.08,
+              "first_trap": null,
+              "growth": [],
+              "ledger": {
+                "actuator_heat_J": 0.019000000000000003,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 5,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "reach": {
+                "edges": 44,
+                "positive_reserve": true,
+                "states": 30,
+                "trap": false
+              },
+              "restores": 2,
+              "steps": 539,
+              "terminal": {
+                "E": 0,
+                "Q": 13,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 0,
+                    "waste": 2
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 0,
+                    "waste": 2
+                  },
+                  "AR": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "AU": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "AV": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  }
+                },
+                "x": 118
+              }
+            },
+            "deprived": {
+              "actions": [],
+              "basal_missed": 12,
+              "basal_served": 0,
+              "body_velocity": 0.1,
+              "first_trap": null,
+              "growth": [
+                [
+                  1,
+                  false,
+                  "energy"
+                ],
+                [
+                  2,
+                  false,
+                  "energy"
+                ],
+                [
+                  3,
+                  false,
+                  "energy"
+                ],
+                [
+                  4,
+                  false,
+                  "energy"
+                ],
+                [
+                  5,
+                  false,
+                  "energy"
+                ],
+                [
+                  6,
+                  false,
+                  "energy"
+                ],
+                [
+                  7,
+                  false,
+                  "energy"
+                ],
+                [
+                  8,
+                  false,
+                  "energy"
+                ],
+                [
+                  9,
+                  false,
+                  "energy"
+                ],
+                [
+                  10,
+                  false,
+                  "energy"
+                ],
+                [
+                  11,
+                  false,
+                  "energy"
+                ],
+                [
+                  12,
+                  false,
+                  "energy"
+                ]
+              ],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 2,
+              "max_energy_residual": 3.469446951953614e-18,
+              "max_momentum_residual": 0,
+              "reach": {
+                "edges": 0,
+                "positive_reserve": false,
+                "states": 1,
+                "trap": false
+              },
+              "restores": 1,
+              "steps": 360,
+              "terminal": {
+                "E": 0,
+                "Q": 0,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 0
+              }
+            },
+            "fixed": {
+              "actions": [],
+              "basal_missed": 8,
+              "basal_served": 12,
+              "body_velocity": 0.1,
+              "first_trap": 12,
+              "growth": [],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 2,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "reach": {
+                "edges": 0,
+                "positive_reserve": false,
+                "states": 1,
+                "trap": true
+              },
+              "restores": 2,
+              "steps": 980,
+              "terminal": {
+                "E": 0,
+                "Q": 24,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 4
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 4
+                  }
+                },
+                "x": 8
+              }
+            },
+            "plastic": {
+              "actions": [],
+              "basal_missed": 10,
+              "basal_served": 10,
+              "body_velocity": 0.1,
+              "first_trap": 10,
+              "growth": [
+                [
+                  1,
+                  true,
+                  null
+                ]
+              ],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 3,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "reach": {
+                "edges": 0,
+                "positive_reserve": false,
+                "states": 1,
+                "trap": true
+              },
+              "restores": 2,
+              "steps": 980,
+              "terminal": {
+                "E": 0,
+                "Q": 24,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 4
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 4
+                  },
+                  "G": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  }
+                },
+                "x": 8
+              }
+            },
+            "recover": {
+              "actions": [],
+              "basal_missed": 0,
+              "basal_served": 6,
+              "body_velocity": 0.1,
+              "first_trap": null,
+              "growth": [],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 2,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "reach": {
+                "edges": 3,
+                "positive_reserve": true,
+                "states": 4,
+                "trap": false
+              },
+              "restores": 1,
+              "steps": 180,
+              "terminal": {
+                "E": 3,
+                "Q": 12,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 0
+              }
+            },
+            "relay-push": {
+              "actions": [
+                [
+                  "push",
+                  "accepted"
+                ]
+              ],
+              "basal_missed": 5,
+              "basal_served": 7,
+              "body_velocity": 0.07500000000000001,
+              "first_trap": null,
+              "growth": [
+                [
+                  1,
+                  true,
+                  null
+                ]
+              ],
+              "ledger": {
+                "actuator_heat_J": 0.018750000000000003,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 4,
+              "max_energy_residual": 2.220446049250313e-16,
+              "max_momentum_residual": 0,
+              "reach": {
+                "edges": 2444,
+                "positive_reserve": true,
+                "states": 1054,
+                "trap": false
+              },
+              "restores": 2,
+              "steps": 639,
+              "terminal": {
+                "E": 0,
+                "Q": 13,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AR": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  },
+                  "G": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 0
+                  }
+                },
+                "x": 10
+              }
+            },
+            "remote-donor": {
+              "actions": [],
+              "basal_missed": 6,
+              "basal_served": 0,
+              "body_velocity": 0.1,
+              "first_trap": null,
+              "growth": [],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 2,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "reach": {
+                "edges": 85,
+                "positive_reserve": true,
+                "states": 51,
+                "trap": false
+              },
+              "restores": 1,
+              "steps": 180,
+              "terminal": {
+                "E": 0,
+                "Q": 0,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 2,
+                    "precursor": 2,
+                    "waste": 0
+                  }
+                },
+                "x": 3
+              }
+            },
+            "remote-raw": {
+              "actions": [],
+              "basal_missed": 8,
+              "basal_served": 12,
+              "body_velocity": 0.1,
+              "first_trap": 12,
+              "growth": [
+                [
+                  1,
+                  false,
+                  "remote"
+                ],
+                [
+                  2,
+                  false,
+                  "remote"
+                ],
+                [
+                  3,
+                  false,
+                  "remote"
+                ],
+                [
+                  4,
+                  false,
+                  "remote"
+                ],
+                [
+                  5,
+                  false,
+                  "remote"
+                ],
+                [
+                  6,
+                  false,
+                  "remote"
+                ],
+                [
+                  7,
+                  false,
+                  "remote"
+                ],
+                [
+                  8,
+                  false,
+                  "remote"
+                ],
+                [
+                  9,
+                  false,
+                  "remote"
+                ],
+                [
+                  10,
+                  false,
+                  "remote"
+                ],
+                [
+                  11,
+                  false,
+                  "remote"
+                ],
+                [
+                  12,
+                  false,
+                  "remote"
+                ],
+                [
+                  13,
+                  false,
+                  "remote"
+                ],
+                [
+                  14,
+                  false,
+                  "remote"
+                ],
+                [
+                  15,
+                  false,
+                  "remote"
+                ],
+                [
+                  16,
+                  false,
+                  "remote"
+                ],
+                [
+                  17,
+                  false,
+                  "remote"
+                ],
+                [
+                  18,
+                  false,
+                  "remote"
+                ],
+                [
+                  19,
+                  false,
+                  "remote"
+                ],
+                [
+                  20,
+                  false,
+                  "remote"
+                ]
+              ],
+              "ledger": {
+                "actuator_heat_J": 0,
+                "external_impulse_Ns": 0,
+                "external_work_J": 0
+              },
+              "mass": 2,
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "reach": {
+                "edges": 0,
+                "positive_reserve": false,
+                "states": 1,
+                "trap": true
+              },
+              "restores": 2,
+              "steps": 980,
+              "terminal": {
+                "E": 0,
+                "Q": 24,
+                "nodes": {
+                  "AC": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 4
+                  },
+                  "AP": {
+                    "fuel": 0,
+                    "integrity": 0,
+                    "precursor": 0,
+                    "waste": 4
+                  }
+                },
+                "x": 8
+              }
+            }
+          },
+          "dt": 0.001,
+          "negative_count": 20,
+          "pass_all": true,
+          "restores": 13,
+          "steps": 4838
+        },
+        "times_s": {
+          "capture": 3.45,
+          "restore": 4.98,
+          "negative": 0.25,
+          "COMPARE": 0.23,
+          "PACK": 0.15
+        },
+        "peak_KiB": 65888,
+        "archive": {
+          "path": "experiments/B3/archive/coarse/",
+          "chunks": 8,
+          "members": 97,
+          "gzip_bytes": 453622,
+          "gzip_sha256": "fcb5f0f1da1fd7720b32ac8db4323212b873a497a241c8a09267599ab61012bb",
+          "raw_bytes": 11773616
+        },
+        "stored_status": "pending"
       }
     }
   }

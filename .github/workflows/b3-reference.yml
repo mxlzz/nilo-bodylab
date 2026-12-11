@@ -1,4 +1,4 @@
-name: B3 coarse R01 typed negative witness
+name: B3 coarse readback and conditional fine validation
 on:
   workflow_dispatch:
   push:
@@ -8,29 +8,51 @@ permissions: {}
 jobs:
   reference:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 17
     env:
       PYTHONHASHSEED: '0'
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
     steps:
-      - name: Frozen grouped B3 validation
+      - name: Verify coarse archive before any fine native execution
+        timeout-minutes: 5
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init coarse-checkout
+          git -C coarse-checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "085edeb864d0d4a1ae31905365ac536a3c231ef5:refs/heads/frozen"
+          git -C coarse-checkout checkout --detach refs/heads/input
+          test "$(git -C coarse-checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C coarse-checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B2 experiments/B3/protocol.md experiments/B3/worker.py experiments/B3/evaluate.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01
+          cd coarse-checkout
+          root="$RUNNER_TEMP/b3-coarse-check"
+          mkdir -p "$root/baselines" "$root/persistent"
+          export root
+          timeout 300s /usr/bin/time -q -o "$RUNNER_TEMP/coarse-stored.time" -f '%e %M' bash -e -c '
+            python3 experiments/B1.0/verify_archive.py experiments/B2/archive/coarse "$root/baselines/decoded"
+            python3 experiments/B1.0/verify_archive.py experiments/B3/archive/coarse "$root/persistent/decoded"
+            python3 experiments/B3/evaluate.py readback .001 "$root/persistent/decoded" "$root/persistent/restored" "$root/baselines/decoded"
+          '
+          printf 'COARSE_STORED_TIME='; cat "$RUNNER_TEMP/coarse-stored.time"
+          awk 'NF!=2 || $1>300 || $2>262144 {exit 1}' "$RUNNER_TEMP/coarse-stored.time"
+          echo B3_COARSE_GATE_PASS=true
+      - name: Frozen grouped B3 fine validation
         timeout-minutes: 12
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "c1c12d3c1e3ee11995217fd4a45fe2e3fbfdd7fe:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "085edeb864d0d4a1ae31905365ac536a3c231ef5:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2 experiments/B3/protocol.md experiments/B3/worker.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2 experiments/B3/protocol.md experiments/B3/worker.py experiments/B3/evaluate.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
           python3 -m venv "$RUNNER_TEMP/env"
           source "$RUNNER_TEMP/env/bin/activate"
           python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/b3";dt=0.001;resolution=coarse
+          stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/b3";dt=0.0005;resolution=fine
           mkdir -p "$stage" "$out"
           cp --parents reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/developing.py reference/run_developing.py experiments/B3/worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
           test ! -e "$stage/results"
