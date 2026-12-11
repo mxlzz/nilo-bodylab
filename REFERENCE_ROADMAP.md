@@ -67,3 +67,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-11: [B3 initial failure](evidence/B3-initial-coarse-failure.md) retained; typed negative witness evaluator correction only, unchanged physical campaign repeated once. No acceptance yet.
 
 2026-12-11: B3 R01 coarse passed all criteria. Archive committed; clean coarse readback and conditional fine grouped without reducing evidence. B3 remains open.
+
+2026-12-11: B3 coarse stored and fine passed; exact cross-dt summary agreement, fine archive committed; final clean verification before closing B3 and advancing coexistence.
