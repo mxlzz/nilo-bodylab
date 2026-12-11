@@ -1,4 +1,4 @@
-name: B3 coarse persistent development and viability
+name: B3 coarse R01 typed negative witness
 on:
   workflow_dispatch:
   push:
@@ -20,7 +20,7 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "2dea898097a5347041aab4cb54b1dc348e60fa90:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "c1c12d3c1e3ee11995217fd4a45fe2e3fbfdd7fe:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
           git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2 experiments/B3/protocol.md experiments/B3/worker.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py

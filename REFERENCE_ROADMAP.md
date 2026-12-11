@@ -63,3 +63,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-10: B3 developing body runtime and interactive CLI/worker implemented; local growth and dynamic-state persistence, no execution yet.
 
 2026-12-10: B3 grouped independent physical/chemical and closure evaluator implemented; coarse validation activated, 4838 planned steps. No B3 result.
+
+2026-12-11: [B3 initial failure](evidence/B3-initial-coarse-failure.md) retained; typed negative witness evaluator correction only, unchanged physical campaign repeated once. No acceptance yet.

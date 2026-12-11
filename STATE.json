@@ -693,10 +693,10 @@
     "on_acceptance": "Archive coarse and group clean gate with frozen fine."
   },
   "last_change": {
-    "task": "B3-coarse-activation",
-    "parent_commit": "2dea898097a5347041aab4cb54b1dc348e60fa90",
+    "task": "B3-coarse-correction",
+    "parent_commit": "c1c12d3c1e3ee11995217fd4a45fe2e3fbfdd7fe",
     "log": "LOG.md",
-    "note": "Independent scalar physical, chemical and optimistic reachability oracle, frozen public coarse workflow."
+    "note": "Retain failed verdict; correct canonical typed negative witness only, same runtime, protocol, worker and cases; free bounded repeat."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4527,7 +4527,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B3",
-    "status": "b3_coarse_activated",
+    "status": "b3_coarse_r01_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -6029,7 +6029,7 @@
       "audit": "audits/B2.md"
     },
     "b3": {
-      "status": "coarse_activated",
+      "status": "coarse_r01_activated",
       "base": "f1eb16cfcd2f46c09d35e6b0ecd4d7179f92d8f9",
       "screen": "evidence/B3-component-screen.md",
       "protocol": "experiments/B3/protocol.md",
@@ -6040,7 +6040,20 @@
       "cli": "reference/run_developing.py",
       "worker": "experiments/B3/worker.py",
       "evaluator": "experiments/B3/evaluate.py",
-      "workflow": ".github/workflows/b3-reference.yml"
+      "workflow": ".github/workflows/b3-reference.yml",
+      "initial_failure": {
+        "run": 48655564656,
+        "job": 149542297899,
+        "source": "c1c12d3c1e3ee11995217fd4a45fe2e3fbfdd7fe",
+        "stage": "COMPARE",
+        "reason": "Python bool/int equality in negative request witness; all case checks and native modes passed before assertion; full verdict/packed archive not produced.",
+        "times_s": {
+          "capture": 3.4,
+          "restore": 4.87,
+          "negative": 0.24
+        },
+        "peak_KiB": 65936
+      }
     }
   }
 }

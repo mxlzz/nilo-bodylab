@@ -1229,3 +1229,5 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-10 B3 runtime source: optional independent raw material, local paid growth following common reactions, no deliberate command, strict derived history and recipe restore, active ledger and 20 negative probes. Static implementation only; evaluator next. Parent 6ab22929fc78ade0ad60367438c74ac05c8da5c3.
 
 - 2026-12-10 B3 independent scalar physical/chemical growth and reachability evaluator, exact B2 overlap and guarded public coarse runner activated. 4838 native steps planned, 13 fresh restores, 20 negatives; no result. Parent 2dea898097a5347041aab4cb54b1dc348e60fa90.
+
+- 2026-12-11 B3 CI48655564656/job149542297899 failed at evaluator negative typed input witness after all native modes and case checks. True==1 dictionary comparison; worker rejected integer flag as intended. No verdict/archive; original failure preserved. R01 canonical JSON identity and explicit type assertion only; same frozen runtime/worker/protocol/criteria and free budget, grouped coarse repeat activated. Parent c1c12d3c1e3ee11995217fd4a45fe2e3fbfdd7fe.

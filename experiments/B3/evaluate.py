@@ -232,7 +232,8 @@ def verify(dt,out,base):
     res=load(d/"result.json");variants=load(d/"variants.json");ck(res["steps"]==0 and res["invalid_initial_allocations"]==0 and set(res["reasons"])==names and all(res["reasons"].values()) and set(variants)==names,"negatives")
     original=neg_q(out,dt);cfg=original["config"];cp=original["checkpoint"]
     ck(variants["command"]=={"command":1} and variants["cursor"]["cursor"]==original["cut"]+1 and variants["digest"]["checkpoint"]["sha256"]=="0"*64,"negative identity")
-    for k in ("raw-id","overlap","anchor","off-axis","flag"):ck(variants[k]["config"]!=cfg and variants[k]["wear"]==original["wear"],"invalid input")
+    for k in ("raw-id","overlap","anchor","off-axis","flag"):ck(canon(variants[k]["config"])!=canon(cfg) and variants[k]["wear"]==original["wear"],"invalid input")
+    ck(type(variants["flag"]["config"]["development"]["enabled"])==int and variants["flag"]["config"]["development"]["enabled"]==1 and cfg["development"]["enabled"] is True,"invalid flag type witness")
     ck(variants["config"]["config"]!=cfg and variants["config"]["checkpoint"]==cp,"binding witness")
     for k in names-{"raw-id","overlap","anchor","off-axis","flag","command","config","cursor","digest"}:ck(variants[k]["checkpoint"]!=cp and variants[k]["config"]==cfg,"altered checkpoint")
     steps=sum(v["steps"] for v in cases.values());restores=sum(v["restores"] for v in cases.values());ck(steps==(4838 if dt==.001 else 9678) and restores==13,"planned steps")
