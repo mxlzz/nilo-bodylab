@@ -1,4 +1,4 @@
-name: B5 scale archive and conditional product
+name: B5 product R01 — corrected example identity
 on:
   workflow_dispatch:
   push:
@@ -19,10 +19,10 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "693b4e52c8d11ae96564328fff1bff8426f8d265:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "1eb2fdf5c271ee08170acdc0a706e47e053b16b0:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/developing.py reference/community.py reference/population.py experiments/B4 experiments/B5/scale-protocol.md experiments/B5/scale_worker.py experiments/B5/scale_evaluate.py experiments/B5/build_bundle.py experiments/B5/readback.py experiments/B5/archive/baseline experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/developing.py reference/community.py reference/population.py reference/session.py reference/example_candidate.json experiments/B5/product-protocol.md experiments/B5/build_product.py experiments/B5/product_probe.py experiments/B5/archive/scale experiments/B4 experiments/B5/scale-protocol.md experiments/B5/scale_worker.py experiments/B5/scale_evaluate.py experiments/B5/build_bundle.py experiments/B5/readback.py experiments/B5/archive/baseline experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:'
@@ -39,9 +39,23 @@ jobs:
           timed SCALE_STORED 300 python3 experiments/B5/scale_evaluate.py verify "$stage" "$scale" "$base"
           cmp "$scale/verdict.json" "$RUNNER_TEMP/stored-verdict.json"
           echo B5_SCALE_STORED_PASS=true
+          python3 - "$scale" <<'PY'
+          import json,sys,importlib.util
+          from pathlib import Path
+          def read(p):return json.loads(Path(p).read_bytes())
+          expected=read(Path(sys.argv[1])/"local/request.json")["config"]
+          assert read("reference/example_population.json")==expected,"population example != frozen local case"
+          spec=importlib.util.spec_from_file_location("b4_oracle","experiments/B4/evaluate.py")
+          m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+          assert read("reference/example_candidate.json")==m.matrix(.001)["shared-growth-push"]["config"],"candidate example != frozen B4 case"
+          print("B5_PRODUCT_EXAMPLE_IDENTITY_PASS=true",flush=True)
+          PY
           python3 -m venv "$RUNNER_TEMP/env"
           source "$RUNNER_TEMP/env/bin/activate"
           python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          timed PRODUCT 300 python experiments/B5/product_evaluate.py "$stage" "$out"
+          if ! timed PRODUCT 300 python experiments/B5/product_evaluate.py "$stage" "$out"; then
+            if [ -d "$out" ]; then timed FAILED_PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/product-failed.tar.gz"; fi
+            exit 1
+          fi
           timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/product.tar.gz"
           echo B5_PRODUCT_RUNNER_PASS=true

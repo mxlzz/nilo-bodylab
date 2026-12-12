@@ -37,6 +37,7 @@ def main(stage,out):
             rec=p0["native"]["payload"]["record"]
             ck(rec["topology"]["owners"]["G"]=="A" and len(rec["history"])==1 and p0["ledger"]["A"]["paid"]==1 and p0["ledger"]["B"]["paid"]==0,"candidate growth and actuation")
         else:ck(all(x["x"]==0 and x["d"]==0 for x in p0["stocks"].values()),"independent finite stocks")
+        print("B5_PRODUCT_CASE_PASS="+name,flush=True)
     ck(total==1920,"planned steps")
     verdict=dict(pass_all=True,steps=total,bundle_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),profiles=2,restores=3,negatives=7)
     (out/"verdict.json").write_bytes(canon(verdict)+b"\n")

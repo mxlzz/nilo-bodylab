@@ -679,7 +679,10 @@
     "B5-scale-runner-review",
     "B5-scale-archive-transfer",
     "B5-product-preregistration",
-    "B5-product-interface-activation"
+    "B5-product-interface-activation",
+    "B5-scale-stored-acceptance",
+    "B5-product-initial-failure-review",
+    "B5-product-R01-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -726,15 +729,15 @@
   "blocked_by": [],
   "next_action": {
     "task": "B5-product-runner-review",
-    "deliverable": "Review fresh scale archive and identical verdict, deterministic combined product package, versioned host interface parity and fresh-process restore; then audit GT and actual PC execution needs.",
-    "acceptance": "Both archives clean, scale re-evaluation exact, two-dt active candidate and 3-body resource parity and exact restore, scope explicit, no new scientific laws.",
-    "on_acceptance": "Archive product evidence, assess PC execution and GT gaps without premature BodyLab 1.0 acceptance."
+    "deliverable": "Review R01 combined package, per-case markers and complete verdict; archive evidence and assess GT and PC benchmark.",
+    "acceptance": "Unchanged product protocol, exact example identity to frozen B4 and scale matrix, 1920 native steps, three exact restores, seven negative probes, deterministic package.",
+    "on_acceptance": "Archive product evidence and audit remaining GT/PC gaps."
   },
   "last_change": {
-    "task": "B5-scale-review-and-product-activation",
-    "parent_commit": "693b4e52c8d11ae96564328fff1bff8426f8d265",
+    "task": "B5-scale-stored-acceptance-and-product-R01",
+    "parent_commit": "1eb2fdf5c271ee08170acdc0a706e47e053b16b0",
     "log": "LOG.md",
-    "note": "Scale correctness and N64 performance pass; archive transferred. Group clean scale readback with explicit profile interface and product package. No dynamics source modification."
+    "note": "Both archive hashes and exact scale re-evaluation passed. Product failed on missing second donor identity; corrected example only, added preflight and diagnostics."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -747,7 +750,7 @@
           "id": "B",
           "task": "B5-product-runner-review",
           "status": "pending_runner",
-          "base": "693b4e52c8d11ae96564328fff1bff8426f8d265",
+          "base": "1eb2fdf5c271ee08170acdc0a706e47e053b16b0",
           "depends": [
             "B5-scale-runner-review",
             "B5-product-preregistration"
@@ -4565,7 +4568,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_scale_stored_product_activated",
+    "status": "b5_product_r01_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9420,7 +9423,7 @@
       }
     },
     "b5": {
-      "status": "scale_stored_product_activated",
+      "status": "product_r01_activated",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -9453,7 +9456,7 @@
       },
       "scale": {
         "protocol": "experiments/B5/scale-protocol.md",
-        "status": "native_pass",
+        "status": "accepted_restricted",
         "runtime": "reference/population.py",
         "target": "N64 resource median >=1x simulated second per wall second, <=256MiB, one CPU thread; actual PC pending",
         "base": "751e55f5f165ef439efa156d423092f1941b6857",
@@ -9560,16 +9563,31 @@
           "gzip_bytes": 1071475,
           "gzip_sha256": "5869d10d589ca0b5142631e9a9d776cda1d8e4e41bc5758a0c8f6fd223805493"
         },
-        "stored_status": "pending"
+        "stored_status": "passed",
+        "stored_run": 48987378193,
+        "stored_job": 150673867529,
+        "stored_time_s": 0.47,
+        "stored_peak_KiB": 36164
       },
       "product": {
-        "status": "activated",
+        "status": "r01_activated",
         "protocol": "experiments/B5/product-protocol.md",
         "api": "reference/session.py",
         "builder": "experiments/B5/build_product.py",
         "probe": "experiments/B5/product_probe.py",
         "planned_steps": 1920,
-        "base": "693b4e52c8d11ae96564328fff1bff8426f8d265"
+        "base": "693b4e52c8d11ae96564328fff1bff8426f8d265",
+        "initial_failure": {
+          "run": 48987378193,
+          "job": 150673867529,
+          "source": "1eb2fdf5c271ee08170acdc0a706e47e053b16b0",
+          "stage": "population/direct initialization",
+          "error": "ValueError: invalid config: 'id'",
+          "cause": "example_population.json donors[1] missing id D1",
+          "dynamic_cases_prior_to_failure": "both reached past evaluator checks by control flow; no full verdict or product archive",
+          "scale_stored_pass": true
+        },
+        "revision": "R01 adds missing D1 id to intended frozen local case, preflight example identity and per-case markers; no backend, facade, criteria or matrix change"
       }
     }
   }
