@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-implementation",
+  "current_task": "B5-lifecycle-evaluator-activation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -699,7 +699,8 @@
     "B5-dynamic-fine-runner-review",
     "B5-dynamic-final-stored-review",
     "B5-dynamic-restricted-acceptance",
-    "B5-lifecycle-gap-screen-preregistration"
+    "B5-lifecycle-gap-screen-preregistration",
+    "B5-lifecycle-runtime-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -746,16 +747,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-implementation",
-    "deliverable": "Versioned cumulative shared physiology runtime, independent evaluator and grouped coarse validation",
-    "acceptance": "Frozen B5-E protocol, exact B5-D projections and new wear/chain/scale controls; native correctness before scale, no GT acceptance",
-    "on_acceptance": "Archive and evaluate coarse, conditional fine and active performance"
+    "task": "B5-lifecycle-evaluator-activation",
+    "deliverable": "Isolated successor worker and independent wear/chain/scale oracle, grouped coarse activation",
+    "acceptance": "Frozen A/B/C criteria; predecessor projection, repeated material transfer, wear/repair/trap and measured active workload; no result before execution",
+    "on_acceptance": "Evaluate and archive coarse and conditional scale"
   },
   "last_change": {
-    "task": "B5-dynamic-accept-and-lifecycle-preregister",
-    "parent_commit": "01f75949703b8cf8f9291e382fa8d12196b295ae",
+    "task": "B5-lifecycle-runtime-source",
+    "parent_commit": "82c652685bd1679afe6161817c42064ce82635cd",
     "log": "LOG.md",
-    "note": "Full stored refinement passes. B5-E selected and preregistered, no new native steps"
+    "note": "Versioned subclass with inherited native growth, local sensing and wear; source only"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4568,7 +4569,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_dynamic_accepted_lifecycle_preregistered",
+    "status": "b5_lifecycle_runtime_implemented",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9767,7 +9768,7 @@
         }
       },
       "lifecycle": {
-        "status": "preregistered",
+        "status": "runtime_implemented",
         "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
         "protocol": "experiments/B5/lifecycle-protocol.md",
         "screen": "evidence/B5-E-gap-screen.md",
@@ -9777,7 +9778,8 @@
           "developing": 16,
           "median_s_max": 1,
           "peak_KiB_max": 262144
-        }
+        },
+        "runtime": "reference/lifecycle_population.py"
       }
     }
   }

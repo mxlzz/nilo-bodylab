@@ -1293,3 +1293,6 @@ CI48998045273/job150707834902 coarse stored gate passed .32s/31736KiB; fine full
 
 ## B5-D restricted acceptance and B5-E preregistration — 2026-12-12
 CI48999406888/job150712273966 final both stored verdicts and full exact cross-resolution signatures pass, zero native steps in readback. Accept restricted active scene, 9000 steps, 16 restores, 30 negatives; GT open. Screen G2/B3/B5, reuse wear/repair and native projection; defer ungrounded thermal/hydric coupling. Freeze B5-E repeated local growth, shared life cycle and N64 mixed active performance; no new run. Base 01f75949703b8cf8f9291e382fa8d12196b295ae.
+
+## B5-E lifecycle runtime source — 2026-12-12
+New versioned subclass reuses B5-D growth/observation/native/checkpoint and Population wear chemistry, adds ordered raw chain and inventory/ownership validation. Static source only, independent evaluator/worker next. No measured scale or new native result. Base 82c652685bd1679afe6161817c42064ce82635cd.
