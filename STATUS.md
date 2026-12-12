@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open; D007 B1–B4 accepted restrictedly. B5 baseline, fixed population scale and combined product package accepted restrictedly after exact archive readback. N64 3.62x, N128 1.77x on measured server CPU; no dynamic-scale claim. Next: actual-PC benchmark preparation and discriminating GT gap screen. B5/GT remain open; no integration.
+GT open; B1–B4 and B5 package/scale sub-capabilities accepted restrictedly. B5 GT gap screen selects incremental active shared scene, preserves fixed and two-body controls. Actual-PC baseline driver preregistered; hosted smoke activated (not PC evidence), actual PC pending. Next review smoke and preregister active shared successor. No integration.

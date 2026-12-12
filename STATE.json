@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-GT-gap-screen",
+  "current_task": "B5-PC-smoke-review-and-dynamic-protocol",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -684,7 +684,10 @@
     "B5-product-initial-failure-review",
     "B5-product-R01-activation",
     "B5-product-R01-runner-review",
-    "B5-product-stored-acceptance"
+    "B5-product-stored-acceptance",
+    "B5-GT-gap-screen",
+    "B5-PC-baseline-preregistration",
+    "B5-PC-baseline-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -731,16 +734,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-GT-gap-screen",
-    "deliverable": "Prepare reproducible actual-PC benchmark and discriminate minimum active community composition gaps against D003/GT; reuse accepted package and historical V06",
-    "acceptance": "Explicit target PC domain and portable reproducible benchmark; distinguish profile composition requirements from scale, justify next technical action without relaxing GT",
-    "on_acceptance": "Execute authorized free compatible validation or request actual PC execution / critical scope decision if necessary"
+    "task": "B5-PC-smoke-review-and-dynamic-protocol",
+    "deliverable": "Verify hosted benchmark orchestration and preregister minimum active shared composition successor",
+    "acceptance": "Frozen PC benchmark smoke passes or retain failure; dynamic composition protocol defines separate control projections, causal balances, persistence, heldout and cost",
+    "on_acceptance": "Implement bounded successor; actual PC baseline independently pending"
   },
   "last_change": {
-    "task": "B5-product-stored-acceptance",
-    "parent_commit": "a66baa4616b1490eef089e4532a0e2397d9301fb",
+    "task": "B5-GT-gap-screen-and-PC-baseline",
+    "parent_commit": "1619db59eeb6b849ceeea9272515f51bb2369a98",
     "log": "LOG.md",
-    "note": "Clean archive and all frozen product parity criteria passed. Combined package accepted restrictedly; PC/GT and dynamic scale gaps open."
+    "note": "Static mechanism screen; frozen benchmark and hosted smoke activated, no PC observation"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -748,7 +751,35 @@
     "execution": {
       "max_active": 3,
       "max_concurrent_cpu_jobs": 3,
-      "active": [],
+      "active": [
+        {
+          "id": "B",
+          "task": "B5-PC-smoke-review",
+          "status": "pending_runner",
+          "base": "1619db59eeb6b849ceeea9272515f51bb2369a98",
+          "depends": [
+            "B5-product-stored-acceptance"
+          ],
+          "writes": [
+            "experiments/B5/pc*",
+            "evidence/B5*"
+          ],
+          "cpu_job_cap_min": 12
+        },
+        {
+          "id": "P",
+          "task": "B5-dynamic-protocol",
+          "status": "ready",
+          "base": "1619db59eeb6b849ceeea9272515f51bb2369a98",
+          "depends": [
+            "B5-GT-gap-screen"
+          ],
+          "writes": [
+            "experiments/B5/dynamic-protocol.md"
+          ],
+          "cpu_job_cap_min": 0
+        }
+      ],
       "join": {
         "task": "B5/GT acceptance",
         "requires": [
@@ -758,10 +789,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
+        "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "No active runner; next gap screen and benchmark preparation"
+        "active_jobs": 1,
+        "condition": "Hosted public CPU smoke only, local PC pending; dynamic protocol documentary independent"
       }
     }
   },
@@ -4553,7 +4584,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_product_accepted_restricted_gt_open",
+    "status": "b5_pc_smoke_activated_dynamic_protocol_pending",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9606,7 +9637,17 @@
         "stored_time_s": 0.08,
         "stored_peak_KiB": 18072,
         "audit": "audits/B5-product.md"
-      }
+      },
+      "pc": {
+        "status": "hosted_smoke_activated_actual_pc_pending",
+        "protocol": "experiments/B5/pc-protocol.md",
+        "driver": "experiments/B5/pc_benchmark.py",
+        "instructions": "experiments/B5/PC.md",
+        "workflow": ".github/workflows/b5-pc-smoke.yml",
+        "planned_steps": 6420,
+        "base": "1619db59eeb6b849ceeea9272515f51bb2369a98"
+      },
+      "gap_screen": "evidence/B5-GT-gap-screen.md"
     }
   }
 }

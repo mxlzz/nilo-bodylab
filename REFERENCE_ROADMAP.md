@@ -101,3 +101,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5 product R01 runner review](evidence/B5-product-runner-review.md): all three cases passed, deterministic bundle and exact facade parity. Complete archive transferred; clean stored verification activated before restricted package acceptance. Actual PC and GT remain open.
 
 2026-12-12: [B5 restricted product acceptance and GT gap triage](audits/B5-product.md): clean stored parity and package verified. B5/GT remain open; next reproducible actual-PC benchmark preparation and discriminating active-community composition screen. No integration.
+
+2026-12-12: [B5 GT gap screen](evidence/B5-GT-gap-screen.md) selects incremental active shared composition over cap removal or engine rewrite. [PC baseline instructions](experiments/B5/PC.md) and protocol/driver prepared, hosted smoke activated; actual PC pending. Next smoke review and dynamic successor preregistration.

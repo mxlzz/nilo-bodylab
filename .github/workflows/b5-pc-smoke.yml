@@ -1,0 +1,28 @@
+name: B5 actual-PC baseline orchestration smoke (hosted)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-pc-smoke.yml']
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Hosted smoke only (not actual PC)
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "1619db59eeb6b849ceeea9272515f51bb2369a98:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B4 experiments/B5/scale_evaluate.py experiments/B5/scale_worker.py experiments/B5/product_evaluate.py experiments/B5/product_probe.py experiments/B5/build_bundle.py experiments/B5/build_product.py experiments/B5/archive experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
+          cd checkout
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          bash experiments/B5/run_pc_baseline.sh "$RUNNER_TEMP/pc"
+          cat "$RUNNER_TEMP/pc.archive.log"
+          echo B5_PC_HOSTED_SMOKE_ONLY=true

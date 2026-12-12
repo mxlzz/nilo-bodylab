@@ -1269,3 +1269,6 @@ All three cases passed, deterministic bundle, 1920 native steps, 3 restores, 7 n
 
 ## B5 product stored acceptance — 2026-12-12
 Clean CI48988446464/job150677239233: archive hash, three cases and exact verdict passed; .08s/18072KiB, no new native steps. Combined package accepted restrictedly. Preliminary GT objective coverage and gaps in audits/B5-product.md; next actual-PC benchmark preparation and active community composition screen. B5/GT open. Base a66baa4616b1490eef089e4532a0e2397d9301fb.
+
+## B5 GT gap screen and PC baseline — 2026-12-12
+Static comparison identified donor/ledger/growth/persistence constraints and snapshot costs. Reuse common native engine and existing physics, preserve both profiles. PC baseline protocol and driver frozen; hosted smoke activated, actual PC not measured. 6420 planned steps, no new result. See evidence/B5-GT-gap-screen.md and experiments/B5/PC.md. Base 1619db59eeb6b849ceeea9272515f51bb2369a98.
