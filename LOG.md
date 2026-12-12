@@ -1272,3 +1272,6 @@ Clean CI48988446464/job150677239233: archive hash, three cases and exact verdict
 
 ## B5 GT gap screen and PC baseline — 2026-12-12
 Static comparison identified donor/ledger/growth/persistence constraints and snapshot costs. Reuse common native engine and existing physics, preserve both profiles. PC baseline protocol and driver frozen; hosted smoke activated, actual PC not measured. 6420 planned steps, no new result. See evidence/B5-GT-gap-screen.md and experiments/B5/PC.md. Base 1619db59eeb6b849ceeea9272515f51bb2369a98.
+
+## B5 PC hosted smoke and dynamic protocol — 2026-12-12
+CI48989913101/job150681838716 passed 6420 steps, 2.29x N64, 9.42s/66904KiB; raw 10 chunks transferred. Actual PC pending. Dynamic successor protocol frozen for independent multiple growth/actuation clusters, fixed and predecessor controls, heldout shared composition, 9000 planned steps, no result. Base 64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2.

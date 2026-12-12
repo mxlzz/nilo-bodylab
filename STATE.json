@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-PC-smoke-review-and-dynamic-protocol",
+  "current_task": "B5-dynamic-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -687,7 +687,9 @@
     "B5-product-stored-acceptance",
     "B5-GT-gap-screen",
     "B5-PC-baseline-preregistration",
-    "B5-PC-baseline-implementation"
+    "B5-PC-baseline-implementation",
+    "B5-PC-smoke-review",
+    "B5-dynamic-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -734,16 +736,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-PC-smoke-review-and-dynamic-protocol",
-    "deliverable": "Verify hosted benchmark orchestration and preregister minimum active shared composition successor",
-    "acceptance": "Frozen PC benchmark smoke passes or retain failure; dynamic composition protocol defines separate control projections, causal balances, persistence, heldout and cost",
-    "on_acceptance": "Implement bounded successor; actual PC baseline independently pending"
+    "task": "B5-dynamic-implementation",
+    "deliverable": "Implement bounded multi-owner shared active successor and independent evaluator; group PC smoke archive verification with conditional coarse dynamic run",
+    "acceptance": "Frozen group D protocol, unchanged predecessors, 9000 planned native steps across both dt, no scientific acceptance before verification",
+    "on_acceptance": "Verify coarse then conditional fine and evaluate active scale need; actual PC baseline still independently pending"
   },
   "last_change": {
-    "task": "B5-GT-gap-screen-and-PC-baseline",
-    "parent_commit": "1619db59eeb6b849ceeea9272515f51bb2369a98",
+    "task": "B5-PC-smoke-review-and-dynamic-protocol",
+    "parent_commit": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
     "log": "LOG.md",
-    "note": "Static mechanism screen; frozen benchmark and hosted smoke activated, no PC observation"
+    "note": "Hosted smoke passed; raw archive transferred; new bounded successor protocol frozen before code"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -753,29 +755,29 @@
       "max_concurrent_cpu_jobs": 3,
       "active": [
         {
-          "id": "B",
-          "task": "B5-PC-smoke-review",
-          "status": "pending_runner",
-          "base": "1619db59eeb6b849ceeea9272515f51bb2369a98",
+          "id": "P",
+          "task": "B5-dynamic-implementation",
+          "status": "ready",
+          "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
           "depends": [
-            "B5-product-stored-acceptance"
+            "B5-dynamic-preregistration"
           ],
           "writes": [
-            "experiments/B5/pc*",
-            "evidence/B5*"
+            "reference",
+            "experiments/B5/dynamic*"
           ],
-          "cpu_job_cap_min": 12
+          "cpu_job_cap_min": 0
         },
         {
-          "id": "P",
-          "task": "B5-dynamic-protocol",
+          "id": "B",
+          "task": "B5-PC-smoke-stored-review",
           "status": "ready",
-          "base": "1619db59eeb6b849ceeea9272515f51bb2369a98",
+          "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
           "depends": [
-            "B5-GT-gap-screen"
+            "B5-PC-smoke-review"
           ],
           "writes": [
-            "experiments/B5/dynamic-protocol.md"
+            "evidence/B5-PC*"
           ],
           "cpu_job_cap_min": 0
         }
@@ -789,10 +791,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 12,
+        "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Hosted public CPU smoke only, local PC pending; dynamic protocol documentary independent"
+        "active_jobs": 0,
+        "condition": "Next implementation; group archived smoke readback and coarse validation after source frozen"
       }
     }
   },
@@ -4584,7 +4586,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_pc_smoke_activated_dynamic_protocol_pending",
+    "status": "b5_dynamic_preregistered",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9639,15 +9641,46 @@
         "audit": "audits/B5-product.md"
       },
       "pc": {
-        "status": "hosted_smoke_activated_actual_pc_pending",
+        "status": "hosted_smoke_pass_archive_pending_actual_pc_pending",
         "protocol": "experiments/B5/pc-protocol.md",
         "driver": "experiments/B5/pc_benchmark.py",
         "instructions": "experiments/B5/PC.md",
         "workflow": ".github/workflows/b5-pc-smoke.yml",
         "planned_steps": 6420,
-        "base": "1619db59eeb6b849ceeea9272515f51bb2369a98"
+        "base": "1619db59eeb6b849ceeea9272515f51bb2369a98",
+        "run": 48989913101,
+        "job": 150681838716,
+        "source": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
+        "verdict": {
+          "correctness_pass": true,
+          "performance_pass": true,
+          "steps": 6420,
+          "median_s": 0.43727187599999695,
+          "realtime": 2.286906739000994,
+          "plain_s": [
+            0.4353347559999996,
+            0.43727187599999695,
+            0.4471511069999998
+          ]
+        },
+        "elapsed_s": 9.42,
+        "peak_KiB": 66904,
+        "archive": {
+          "path": "experiments/B5/archive/pc-smoke",
+          "chunks": 10,
+          "members": 89,
+          "gzip_sha256": "c63e9467394b833441df806fdc377e4fff4b4a314d6f8067e9738649b26686ba",
+          "gzip_bytes": 574471,
+          "raw_bytes": 6594007
+        }
       },
-      "gap_screen": "evidence/B5-GT-gap-screen.md"
+      "gap_screen": "evidence/B5-GT-gap-screen.md",
+      "dynamic": {
+        "status": "preregistered",
+        "protocol": "experiments/B5/dynamic-protocol.md",
+        "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
+        "planned_steps": 9000
+      }
     }
   }
 }
