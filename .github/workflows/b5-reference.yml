@@ -1,0 +1,38 @@
+name: B5 reproducible package and heldout baseline
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-reference.yml']
+permissions: {}
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - name: Grouped source bundle and holdout
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "c76982b83216d3aa44ecaf2966bd852bd3753837:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/developing.py reference/community.py reference/run.py reference/run_active.py reference/run_persistent.py reference/run_diverse.py reference/run_developing.py reference/run_community.py reference/example.json reference/example_diverse.json reference/example_developing.json reference/example_community.json experiments/B4 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          timeout 300s /usr/bin/time -q -o "$RUNNER_TEMP/b5.time" -f '%e %M' python experiments/B5/evaluate.py "$RUNNER_TEMP" "$RUNNER_TEMP/b5" "$RUNNER_TEMP/stage"
+          cat "$RUNNER_TEMP/b5.time"
+          awk 'NF!=2 || $1>300 || $2>262144 {exit 1}' "$RUNNER_TEMP/b5.time"
+          timeout 120s /usr/bin/time -q -o "$RUNNER_TEMP/pack.time" -f '%e %M' python experiments/T01-K01-native/pack_evidence.py "$RUNNER_TEMP/b5" "$RUNNER_TEMP/b5.tar.gz"
+          cat "$RUNNER_TEMP/pack.time"
+          awk 'NF!=2 || $1>120 || $2>262144 {exit 1}' "$RUNNER_TEMP/pack.time"
+          echo B5_RUNNER_PASS=true

@@ -87,3 +87,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B4 coarse R03 runner review](evidence/B4-coarse-runner-review.md): all ten scenarios and exact predecessor, 5320 native steps, 15 restores and 25 negatives passed. Archive transferred; clean readback and conditional fine grouped under unchanged criteria. B4/GT remain open.
 
 2026-12-12: [B4 fine runner review](evidence/B4-fine-runner-review.md): coarse stored and fine native passed; summary refinement passed, fine archive transferred; final clean full-signature validation activated before B4 acceptance.
+
+2026-12-12: [B4 restricted acceptance](audits/B4.md), full archived signatures and refinement passed. [B5 screen](evidence/B5-component-screen.md) and [package/holdout protocol](experiments/B5/protocol.md): deterministic source bundle, heldout new composition and CLI exact restart; grouped baseline activated. Shared scale transfer, PC and GT open.

@@ -23,5 +23,5 @@ ActiveBody extends the fixed runtime without changing B1.0. `python reference/ru
 ## B3 development (accepted restrictedly)
 `python reference/run_developing.py --config reference/example_developing.json --wear --checkpoint state.json`. Local paid material incorporation at reaction boundaries when enabled; raw material is separate until transfer; fixed control and same command API. New versioned checkpoint for actual grown topology. Development and sufficient closed metabolic trap accepted in audits/B3.md under the declared restricted operations; no universal mortality or arbitrary morphology claim.
 
-## B4 community (unvalidated)
-`python reference/run_community.py --config scene.json --checkpoint state.json` accepts addressed JSON maps, step/observe/save/quit. Shared finite stock, explicit priority, native contact, separate body state, bounded developmental and impact domains. No external perturbation in multi-owner API (B3 single API retained). No accepted coexistence claim yet.
+## B4 community (accepted restrictedly)
+`python reference/run_community.py --config scene.json --checkpoint state.json` accepts addressed JSON maps, step/observe/save/quit. Shared finite stock, explicit priority, native contact, separate body state, bounded developmental and impact domains. No external perturbation in multi-owner API (B3 single API retained). Restricted coexistence accepted in audits/B4.md; maximum two bodies, one donor, narrow configuration domain. B5 package, larger shared scale and GT pending.

@@ -649,3 +649,5 @@ C3 activation fallback: explicit single B01 job, then separate C01 after review;
 [B2 restricted exit](audits/B2.md): active declarative diversity and persistence verified; D007 B3 life cycle next. T04/GT open.
 
 [B3 restricted exit](audits/B3.md): actual development, recovery and declared metabolic trap verified; D007 B4 shared scene next. T04/GT open.
+
+[B4 restricted exit](audits/B4.md): shared scene accepted within 1–2-body domain; B5 product, scale and GT open.
