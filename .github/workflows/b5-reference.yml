@@ -1,4 +1,4 @@
-name: B5 product R01 — corrected example identity
+name: B5 product stored verification
 on:
   workflow_dispatch:
   push:
@@ -8,54 +8,24 @@ permissions: {}
 jobs:
   reference:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 3
     env:
       PYTHONHASHSEED: '0'
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
     steps:
-      - name: Fresh archive validation and product composition
+      - name: Recover product archive and compare frozen evidence
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "1eb2fdf5c271ee08170acdc0a706e47e053b16b0:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "35ee2847cc1d6014e60768cd4b0d1eb94642ce47:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/developing.py reference/community.py reference/population.py reference/session.py reference/example_candidate.json experiments/B5/product-protocol.md experiments/B5/build_product.py experiments/B5/product_probe.py experiments/B5/archive/scale experiments/B4 experiments/B5/scale-protocol.md experiments/B5/scale_worker.py experiments/B5/scale_evaluate.py experiments/B5/build_bundle.py experiments/B5/readback.py experiments/B5/archive/baseline experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B4 experiments/B5/product-protocol.md experiments/B5/build_product.py experiments/B5/build_bundle.py experiments/B5/product_evaluate.py experiments/B5/product_probe.py experiments/B5/archive/baseline experiments/B5/archive/scale experiments/B1.0/verify_archive.py
           cd checkout
           python3 -VV
-          lscpu | grep -E 'Architecture:|Model name:'
-          timed() {
-            local label="$1" seconds="$2"; shift 2
-            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
-            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
-            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
-          }
-          base="$RUNNER_TEMP/base";scale="$RUNNER_TEMP/scale";stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/product"
-          timed BASE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/baseline "$base"
-          timed SCALE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/scale "$scale"
-          cp "$scale/verdict.json" "$RUNNER_TEMP/stored-verdict.json"
-          timed SCALE_STORED 300 python3 experiments/B5/scale_evaluate.py verify "$stage" "$scale" "$base"
-          cmp "$scale/verdict.json" "$RUNNER_TEMP/stored-verdict.json"
-          echo B5_SCALE_STORED_PASS=true
-          python3 - "$scale" <<'PY'
-          import json,sys,importlib.util
-          from pathlib import Path
-          def read(p):return json.loads(Path(p).read_bytes())
-          expected=read(Path(sys.argv[1])/"local/request.json")["config"]
-          assert read("reference/example_population.json")==expected,"population example != frozen local case"
-          spec=importlib.util.spec_from_file_location("b4_oracle","experiments/B4/evaluate.py")
-          m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
-          assert read("reference/example_candidate.json")==m.matrix(.001)["shared-growth-push"]["config"],"candidate example != frozen B4 case"
-          print("B5_PRODUCT_EXAMPLE_IDENTITY_PASS=true",flush=True)
-          PY
-          python3 -m venv "$RUNNER_TEMP/env"
-          source "$RUNNER_TEMP/env/bin/activate"
-          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          if ! timed PRODUCT 300 python experiments/B5/product_evaluate.py "$stage" "$out"; then
-            if [ -d "$out" ]; then timed FAILED_PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/product-failed.tar.gz"; fi
-            exit 1
-          fi
-          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/product.tar.gz"
-          echo B5_PRODUCT_RUNNER_PASS=true
+          timeout 60s python3 experiments/B1.0/verify_archive.py experiments/B5/archive/product "$RUNNER_TEMP/product"
+          timeout 60s /usr/bin/time -q -o "$RUNNER_TEMP/stored.time" -f '%e %M' python3 experiments/B5/product_readback.py "$RUNNER_TEMP/product" "$RUNNER_TEMP/stage"
+          printf 'PRODUCT_STORED_TIME='; cat "$RUNNER_TEMP/stored.time"
+          awk 'NF!=2 || $1>60 || $2>262144 {exit 1}' "$RUNNER_TEMP/stored.time"

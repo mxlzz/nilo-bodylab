@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-product-runner-review",
+  "current_task": "B5-product-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -682,7 +682,8 @@
     "B5-product-interface-activation",
     "B5-scale-stored-acceptance",
     "B5-product-initial-failure-review",
-    "B5-product-R01-activation"
+    "B5-product-R01-activation",
+    "B5-product-R01-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -728,16 +729,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-product-runner-review",
-    "deliverable": "Review R01 combined package, per-case markers and complete verdict; archive evidence and assess GT and PC benchmark.",
-    "acceptance": "Unchanged product protocol, exact example identity to frozen B4 and scale matrix, 1920 native steps, three exact restores, seven negative probes, deterministic package.",
-    "on_acceptance": "Archive product evidence and audit remaining GT/PC gaps."
+    "task": "B5-product-stored-review",
+    "deliverable": "Verify clean archive hash and full stored parity verdict, then audit GT and PC gaps",
+    "acceptance": "B1_ARCHIVE_HASH_PASS and all three B5_PRODUCT_STORED_CASE_PASS and B5_PRODUCT_STORED_PASS; 1920 recorded steps, 3 restores, 7 negative probes, exact package",
+    "on_acceptance": "Accept restricted combined package; assess GT/PC and remaining material gaps"
   },
   "last_change": {
-    "task": "B5-scale-stored-acceptance-and-product-R01",
-    "parent_commit": "1eb2fdf5c271ee08170acdc0a706e47e053b16b0",
+    "task": "B5-product-R01-runner-review",
+    "parent_commit": "35ee2847cc1d6014e60768cd4b0d1eb94642ce47",
     "log": "LOG.md",
-    "note": "Both archive hashes and exact scale re-evaluation passed. Product failed on missing second donor identity; corrected example only, added preflight and diagnostics."
+    "note": "R01 passed all frozen product criteria; full raw archive transferred; readback activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -748,20 +749,18 @@
       "active": [
         {
           "id": "B",
-          "task": "B5-product-runner-review",
+          "task": "B5-product-stored-review",
           "status": "pending_runner",
-          "base": "1eb2fdf5c271ee08170acdc0a706e47e053b16b0",
+          "base": "35ee2847cc1d6014e60768cd4b0d1eb94642ce47",
           "depends": [
-            "B5-scale-runner-review",
-            "B5-product-preregistration"
+            "B5-product-R01-runner-review"
           ],
           "writes": [
-            "reference/session.py",
-            "reference/examples",
-            "experiments/B5",
-            "evidence/B5*"
+            "evidence/B5*",
+            "STATE.json",
+            "STATUS.md"
           ],
-          "cpu_job_cap_min": 12
+          "cpu_job_cap_min": 3
         }
       ],
       "join": {
@@ -773,10 +772,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 24,
+        "aggregate_job_cap_min": 3,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Scale stored readback then conditional product parity, public standard free CPU; no actual PC claim."
+        "condition": "Public standard CPU; offline readback only; no PC or GT claim"
       }
     }
   },
@@ -4568,7 +4567,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_product_r01_activated",
+    "status": "b5_product_stored_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9423,7 +9422,7 @@
       }
     },
     "b5": {
-      "status": "product_r01_activated",
+      "status": "product_stored_activated",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -9570,7 +9569,7 @@
         "stored_peak_KiB": 36164
       },
       "product": {
-        "status": "r01_activated",
+        "status": "runner_pass_stored_pending",
         "protocol": "experiments/B5/product-protocol.md",
         "api": "reference/session.py",
         "builder": "experiments/B5/build_product.py",
@@ -9587,7 +9586,35 @@
           "dynamic_cases_prior_to_failure": "both reached past evaluator checks by control flow; no full verdict or product archive",
           "scale_stored_pass": true
         },
-        "revision": "R01 adds missing D1 id to intended frozen local case, preflight example identity and per-case markers; no backend, facade, criteria or matrix change"
+        "revision": "R01 adds missing D1 id to intended frozen local case, preflight example identity and per-case markers; no backend, facade, criteria or matrix change",
+        "run": 48988077170,
+        "job": 150676071591,
+        "source": "35ee2847cc1d6014e60768cd4b0d1eb94642ce47",
+        "verdict": {
+          "bundle_sha256": "c5faaf75b2c73703397aac1d69cbe86888ca6222f6a6d399fd5763acc5348f8d",
+          "negatives": 7,
+          "pass_all": true,
+          "profiles": 2,
+          "restores": 3,
+          "steps": 1920
+        },
+        "times_s": {
+          "baseline_hash": 0.04,
+          "scale_hash": 0.06,
+          "scale_stored": 0.34,
+          "product": 3.49,
+          "pack": 0.04
+        },
+        "peak_KiB": 65680,
+        "archive": {
+          "path": "experiments/B5/archive/product",
+          "chunks": 2,
+          "members": 57,
+          "raw_bytes": 929010,
+          "gzip_bytes": 94968,
+          "gzip_sha256": "a060001888b75990a1cfcb4fa10b2fbf3bc341a87dd9d3af95c7ee60eead8fc0"
+        },
+        "readback": "experiments/B5/product_readback.py"
       }
     }
   }

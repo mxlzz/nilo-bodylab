@@ -97,3 +97,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5 population runner review](evidence/B5-scale-review.md) passed correctness and N64 throughput. Archive transferred; [product protocol](experiments/B5/product-protocol.md) groups final readback, explicit host facade and reproducible combined package. Dynamic and population profiles remain distinct; actual PC/GT open.
 
 2026-12-12: [scale stored acceptance and product R01](evidence/B5-product-R01.md): scale archive and full verdict confirmed; product initial example config failure retained, corrected missing D1 identity and added frozen-case preflight. Product/PC/GT still open.
+
+2026-12-12: [B5 product R01 runner review](evidence/B5-product-runner-review.md): all three cases passed, deterministic bundle and exact facade parity. Complete archive transferred; clean stored verification activated before restricted package acceptance. Actual PC and GT remain open.

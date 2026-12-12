@@ -1263,3 +1263,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 - 2026-12-12 B5 group B CI48986763692/job150671925850: baseline stored passed, population correctness/performance true, 17860 steps/2 restores/13 negatives. N64 median .276426842s (3.62x), N128 .564766220s (1.77x), peak69248KiB. 18 archive chunks transferred. Group fresh scale readback and deterministic product bundle/versioned interface parity; no changes to native sources, actual PC and GT open. Parent 693b4e52c8d11ae96564328fff1bff8426f8d265.
 
 - 2026-12-12 B5 group C CI48987378193/job150673867529: both archive hashes and exact scale stored verdict passed (.47s/36164KiB), group B restricted accepted. Product failed at population/direct config validation, missing D1 id; no product verdict/archive. R01 restores intended frozen fixture identity, adds preflight and per-case diagnostics/failure archive, unchanged native code/interface/matrix/criteria. Parent 1eb2fdf5c271ee08170acdc0a706e47e053b16b0.
+
+## B5 product R01 runner review — 2026-12-12
+All three cases passed, deterministic bundle, 1920 native steps, 3 restores, 7 negatives. Full raw archive transferred from log; clean readback activated under unchanged scientific criteria. See evidence/B5-product-runner-review.md. Actual PC and GT open. Base 35ee2847cc1d6014e60768cd4b0d1eb94642ce47.
