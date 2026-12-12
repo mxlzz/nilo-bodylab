@@ -1309,3 +1309,7 @@ CI49001861781/job150720257608: coarse stored pass, scale correctness true but me
 
 ## B5-E final stored acceptance and profiling activation — 2026-12-12
 CI49002814817/job150723319973: coarse and fine stored verdicts, full refinement, active R01 correctness true/performance false verified. A/B and C correctness accepted restrictedly; GT open. Frozen N64 profiling protocol and driver activated, 4000 planned native steps, no new result. Base 54ccc97728999ddb7379d2c35e95c3a843524f6a.
+
+
+## B5-E-P profile review and B5-E-O activation — 2026-12-12
+CI49003296144/job150724880121: 4000 steps, exact checkpoints, median .925913282s on different runner; no optimization speedup claimed. Profile record 1.282s inclusive of 2.549s advance, deepcopy 1.696s overlapping. Five archive chunks transferred. Target unused internal records only; same-host paired baseline, frozen coarse/scale acceptance and source-bound candidate activated. No candidate result. Base fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a.

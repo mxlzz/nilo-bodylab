@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-profile-runner-review",
+  "current_task": "B5-lifecycle-opt-group-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -708,7 +708,9 @@
     "B5-lifecycle-fine-runner-review",
     "B5-lifecycle-final-stored-refinement",
     "B5-lifecycle-restricted-correctness-acceptance",
-    "B5-lifecycle-profile-preregistration-activation"
+    "B5-lifecycle-profile-preregistration-activation",
+    "B5-lifecycle-profile-runner-review",
+    "B5-lifecycle-opt-preregistration-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -756,16 +758,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-profile-runner-review",
-    "deliverable": "Review frozen active N64 profiling, archive raw output and identify bounded optimization if supported",
-    "acceptance": "Four exact same-host checkpoints, 4000 native steps, explicit diagnostic pass, raw profile and resource evidence; no performance acceptance",
-    "on_acceptance": "Preregister targeted optimization with unchanged C threshold and correctness regressions; actual PC and GT open"
+    "task": "B5-lifecycle-opt-group-review",
+    "deliverable": "Review profile archive, candidate coarse and paired active scale evidence",
+    "acceptance": "Exact semantic coarse signatures, native counts/negative controls and same-host normalized checkpoint equality; median <=1s and >=10% time reduction, memory <=256MiB; retain negative if failed",
+    "on_acceptance": "Fine regression and full refinement, then packaging and GT gap review; actual PC pending"
   },
   "last_change": {
-    "task": "B5-lifecycle-profile-runner-review",
-    "parent_commit": "54ccc97728999ddb7379d2c35e95c3a843524f6a",
+    "task": "B5-lifecycle-opt-group-review",
+    "parent_commit": "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a",
     "log": "LOG.md",
-    "note": "B5-E stored correctness accepted; active scale performance failure preserved, profile activated"
+    "note": "Profile passed; discarded growth records targeted without physics changes, same-run baseline and independent coarse/scale gates activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -776,11 +778,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-lifecycle-profile-runner-review",
+          "task": "B5-lifecycle-opt-group-review",
           "status": "pending_runner",
-          "base": "54ccc97728999ddb7379d2c35e95c3a843524f6a",
+          "base": "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a",
           "depends": [
-            "B5-lifecycle-final-stored-refinement"
+            "B5-lifecycle-profile-runner-review"
           ],
           "writes": [
             "experiments/B5/archive",
@@ -801,7 +803,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Frozen active profiling only, free CPU"
+        "condition": "Coarse correctness then paired active N64 benchmark, free CPU"
       }
     }
   },
@@ -9792,7 +9794,7 @@
         }
       },
       "lifecycle": {
-        "status": "correctness_accepted_restricted_performance_failed_profile_activated",
+        "status": "correctness_accepted_restricted_performance_optimization_activated",
         "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
         "protocol": "experiments/B5/lifecycle-protocol.md",
         "screen": "evidence/B5-E-gap-screen.md",
@@ -9931,12 +9933,55 @@
         },
         "audit": "audits/B5-E.md",
         "profile": {
-          "status": "activated",
+          "status": "runner_pass_archive_transferred",
           "base": "54ccc97728999ddb7379d2c35e95c3a843524f6a",
           "protocol": "experiments/B5/lifecycle-profile-protocol.md",
           "driver": "experiments/B5/lifecycle_profile.py",
           "workflow": ".github/workflows/b5-lifecycle-profile.yml",
-          "planned_steps": 4000
+          "planned_steps": 4000,
+          "run": 49003296144,
+          "job": 150724880121,
+          "source": "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a",
+          "summary": {
+            "affinity": [
+              0
+            ],
+            "archive_final_exact": true,
+            "diagnostic_pass": true,
+            "exact_same_host": true,
+            "median_s": 0.9259132820000033,
+            "plain_s": [
+              0.9258724279999981,
+              0.9259132820000033,
+              0.9314347099999978
+            ],
+            "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+            "profile_total_s": 2.78389702100001,
+            "profiled_s": 2.5510276909999945,
+            "python": "3.12.3",
+            "steps": 4000
+          },
+          "elapsed_s": 6.28,
+          "peak_KiB": 73428,
+          "pack_s": 0.07,
+          "pack_peak_KiB": 17860,
+          "archive": {
+            "path": "experiments/B5/archive/lifecycle-profile",
+            "chunks": 5,
+            "gzip_sha256": "93ed3cc2c1cd216e882aa332b55f5b1e42df332459ec06c8dac5ea09ca5ca626",
+            "gzip_bytes": 289911,
+            "raw_bytes": 2080111
+          },
+          "review": "evidence/B5-E-profile-review.md"
+        },
+        "optimization": {
+          "status": "coarse_and_paired_scale_activated",
+          "base": "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a",
+          "protocol": "experiments/B5/lifecycle-optimization-protocol.md",
+          "runtime": "reference/lifecycle_optimized.py",
+          "driver": "experiments/B5/lifecycle_opt_compare.py",
+          "workflow": ".github/workflows/b5-lifecycle-opt.yml",
+          "planned_steps": 13670
         }
       }
     }
