@@ -83,3 +83,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B4 R01 projection failure and R02](evidence/B4-R01-projection-failure.md): native modes completed, exact predecessor check failed. Static input representation correction and first-difference diagnostic; unchanged scientific matrix/criteria and frozen runtime/worker. Coarse R02 activated, B4/GT remain open.
 
 2026-12-12: [B4 R02 failure and R03](evidence/B4-R02-boundary-failure.md): first 19 predecessor rows exact; growth-step instrumentation mismatch. Correct observation boundary and add aggregate case diagnostics, no scientific relaxation. R03 coarse activated; B4/GT remain open.
+
+2026-12-12: [B4 coarse R03 runner review](evidence/B4-coarse-runner-review.md): all ten scenarios and exact predecessor, 5320 native steps, 15 restores and 25 negatives passed. Archive transferred; clean readback and conditional fine grouped under unchanged criteria. B4/GT remain open.

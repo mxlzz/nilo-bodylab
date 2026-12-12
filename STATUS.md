@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. D007 active. B1/B2/B3 accepted restrictedly. B4 initial guard failure and R01/R02 exact projection failures preserved. R02 first 19 projected steps exact; step20 growth force-array shape mismatch. R03 restores pre-rebuild instrumentation boundary, checks post-growth zero forces and aggregates case diagnostics. Original physics and acceptance unchanged. Free coarse R03 activated; no B4 acceptance or fine activation yet.
+GT open. D007 active. B1/B2/B3 accepted restrictedly. B4 R03 native coarse passed all ten scenarios, 5320 steps, 15 exact restores and 25 negatives, exact B3 projection. Lossless coarse archive transferred; fresh clean readback and conditional fine activated. B4 remains open until both resolutions archived and full cross-dt checks pass. No integration.
