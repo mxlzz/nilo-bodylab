@@ -1,4 +1,4 @@
-name: B5-E-O lifecycle — grouped coarse and paired scale
+name: B5-E-O lifecycle — stored group and conditional fine
 on:
   workflow_dispatch:
   push:
@@ -6,7 +6,7 @@ on:
     paths: ['.github/workflows/b5-lifecycle-opt.yml']
 permissions: {}
 jobs:
-  profile:
+  fine:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
@@ -15,15 +15,15 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
-      - name: Frozen correctness and paired performance
+      - name: Stored group and conditional fine regression
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "a91dbcfedfbb90ecf2d3f4b2ccc4a2ccd646387c:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference ':(exclude)reference/lifecycle_optimized.py' experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B5/lifecycle_worker.py experiments/B5/lifecycle-protocol.md experiments/B5/archive/lifecycle-scale-initial experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/lifecycle-optimization-protocol.md experiments/B5/lifecycle_opt_compare.py experiments/B5/lifecycle_evaluate.py experiments/B5/lifecycle_refinement.py experiments/B5/archive/lifecycle-profile experiments/B5/archive/lifecycle-coarse experiments/B5/archive/lifecycle-fine experiments/B5/archive/dynamic-coarse experiments/B5/archive/dynamic-fine experiments/B5/archive/scale experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B5/lifecycle_worker.py experiments/B5/lifecycle-protocol.md experiments/B5/archive/lifecycle-scale-initial experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:'
@@ -35,13 +35,21 @@ jobs:
             awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
             return "$rc"
           }
-          profile="$RUNNER_TEMP/profile-readback"; active="$RUNNER_TEMP/active"; scale="$RUNNER_TEMP/scale"; oldD="$RUNNER_TEMP/oldD"; oldC="$RUNNER_TEMP/oldC"; stage="$RUNNER_TEMP/stage"; cand="$RUNNER_TEMP/candidate"; out="$RUNNER_TEMP/opt-output"
-          timed PROFILE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-profile "$profile"
-          python3 -c 'import json,sys; x=json.load(open(sys.argv[1])); assert x["diagnostic_pass"] is True and x["exact_same_host"] is True and x["steps"]==4000 and x["median_s"]==.9259132820000033' "$profile/summary.json"
-          timed ACTIVE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-scale-initial "$active"
+          group="$RUNNER_TEMP/group"; scale="$RUNNER_TEMP/scale"; oldD="$RUNNER_TEMP/oldD"; oldF="$RUNNER_TEMP/oldF"; oldC="$RUNNER_TEMP/oldC"; originalF="$RUNNER_TEMP/originalF"; stage="$RUNNER_TEMP/stage"; cand="$RUNNER_TEMP/candidate"; out="$RUNNER_TEMP/fine"
+          timed GROUP_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-opt-group "$group"
           timed SCALE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/scale "$scale"
           timed D_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/dynamic-coarse "$oldD"
           timed C_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-coarse "$oldC"
+          timed COARSE_STORED 300 python3 experiments/B5/lifecycle_evaluate.py stored .001 "$group/coarse" "$oldD" "$scale"
+          timed COARSE_COMPARE 300 python3 experiments/B5/lifecycle_opt_compare.py coarse "$oldC" "$group/coarse"
+          timed SCALE_STORED 300 python3 experiments/B5/lifecycle_evaluate.py scale-stored .001 "$group/scale" "$oldD" "$scale"
+          cp "$group/scale/paired-verdict.json" "$RUNNER_TEMP/paired-original.json"
+          timed PAIRED_STORED 300 python3 experiments/B5/lifecycle_opt_compare.py scale "$group/baseline" "$group/scale"
+          cmp "$RUNNER_TEMP/paired-original.json" "$group/scale/paired-verdict.json"
+          python3 -c 'import json,sys; x=json.load(open(sys.argv[1])); assert x["correctness_pass"] is True and x["performance_pass"] is True and x["candidate_median_s"]==.7169223479999971' "$group/scale/paired-verdict.json"
+          echo B5_E_OPT_GROUP_STORED_PASS=true
+          timed D_FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/dynamic-fine "$oldF"
+          timed ORIGINAL_FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-fine "$originalF"
           python3 -m venv "$RUNNER_TEMP/env"
           source "$RUNNER_TEMP/env/bin/activate"
           python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
@@ -50,20 +58,16 @@ jobs:
           cp -r "$stage" "$cand"
           cp reference/lifecycle_optimized.py "$cand/reference/"
           python -c 'from pathlib import Path; import sys; p=Path(sys.argv[1]); s=p.read_text(); old="from lifecycle_population import LifecyclePopulation,legacy"; assert s.count(old)==1; p.write_text(s.replace(old,"from lifecycle_population import legacy\\nfrom lifecycle_optimized import OptimizedLifecyclePopulation as LifecyclePopulation".replace("\\n","\n")))' "$cand/experiments/B5/lifecycle_worker.py"
-          python -m compileall -q "$stage" "$cand" experiments/B5/lifecycle_opt_compare.py
-          pack() { timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/opt.tar.gz"; }
-          run_group() {
-            timed COARSE_RUN 300 python experiments/B5/lifecycle_evaluate.py run .001 "$cand" "$out/coarse" "$scale" || return $?
-            timed COARSE_VERIFY 300 python experiments/B5/lifecycle_evaluate.py verify .001 "$out/coarse" "$oldD" "$scale" || return $?
-            timed COARSE_COMPARE 300 python experiments/B5/lifecycle_opt_compare.py coarse "$oldC" "$out/coarse" || return $?
-            timed BASELINE 300 python experiments/B5/lifecycle_opt_compare.py baseline "$stage" "$active" "$out/baseline" || return $?
-            timed SCALE_RUN 300 python experiments/B5/lifecycle_evaluate.py scale-run .001 "$cand" "$out/scale" "$scale" || return $?
-            timed SCALE_VERIFY 300 python experiments/B5/lifecycle_evaluate.py scale-verify .001 "$out/scale" "$oldD" "$scale" || return $?
-            timed PAIRED 300 python experiments/B5/lifecycle_opt_compare.py scale "$out/baseline" "$out/scale" || return $?
+          python -m compileall -q "$cand" experiments/B5/lifecycle_opt_fine_compare.py
+          run_fine() {
+            timed FINE_RUN 300 python experiments/B5/lifecycle_evaluate.py run .0005 "$cand" "$out" "$scale" || return $?
+            timed FINE_VERIFY 300 python experiments/B5/lifecycle_evaluate.py verify .0005 "$out" "$oldF" "$scale" || return $?
+            timed FINE_COMPARE 300 python experiments/B5/lifecycle_opt_fine_compare.py "$originalF" "$out" || return $?
+            timed REFINEMENT 300 python experiments/B5/lifecycle_refinement.py "$group/coarse" "$out" || return $?
           }
-          rc=0; run_group || rc=$?
+          rc=0; run_fine || rc=$?
           for p in "$RUNNER_TEMP/"*.time; do cp "$p" "$out/"; done
-          pack
+          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/opt-fine.tar.gz"
           test "$rc" = 0
-          test -s "$out/scale/paired-verdict.json"
-          echo B5_E_OPT_GROUP_COMPLETE=true
+          test -s "$out/verdict.json"
+          echo B5_E_OPT_FINE_COMPLETE=true

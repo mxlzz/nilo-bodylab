@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-opt-group-review",
+  "current_task": "B5-lifecycle-opt-fine-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -710,7 +710,8 @@
     "B5-lifecycle-restricted-correctness-acceptance",
     "B5-lifecycle-profile-preregistration-activation",
     "B5-lifecycle-profile-runner-review",
-    "B5-lifecycle-opt-preregistration-activation"
+    "B5-lifecycle-opt-preregistration-activation",
+    "B5-lifecycle-opt-group-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -758,16 +759,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-opt-group-review",
-    "deliverable": "Review profile archive, candidate coarse and paired active scale evidence",
-    "acceptance": "Exact semantic coarse signatures, native counts/negative controls and same-host normalized checkpoint equality; median <=1s and >=10% time reduction, memory <=256MiB; retain negative if failed",
-    "on_acceptance": "Fine regression and full refinement, then packaging and GT gap review; actual PC pending"
+    "task": "B5-lifecycle-opt-fine-review",
+    "deliverable": "Clean group archive verification and conditional fine regression with exact original and cross-resolution semantic signatures",
+    "acceptance": "Stored group exact, paired verdict unchanged, 12340 fine steps/13 restores/27 negatives and 11 cases, exact original semantics and full refinement",
+    "on_acceptance": "Archive and clean fine readback, restricted optimization acceptance; package lifecycle and audit GT gaps; actual PC pending"
   },
   "last_change": {
-    "task": "B5-lifecycle-opt-group-review",
-    "parent_commit": "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a",
+    "task": "B5-lifecycle-opt-fine-review",
+    "parent_commit": "a91dbcfedfbb90ecf2d3f4b2ccc4a2ccd646387c",
     "log": "LOG.md",
-    "note": "Profile passed; discarded growth records targeted without physics changes, same-run baseline and independent coarse/scale gates activated"
+    "note": "Paired optimization passed 21.87% time reduction, exact states; full evidence transferred, conditional fine activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -778,11 +779,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-lifecycle-opt-group-review",
+          "task": "B5-lifecycle-opt-fine-review",
           "status": "pending_runner",
-          "base": "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a",
+          "base": "a91dbcfedfbb90ecf2d3f4b2ccc4a2ccd646387c",
           "depends": [
-            "B5-lifecycle-profile-runner-review"
+            "B5-lifecycle-opt-group-review"
           ],
           "writes": [
             "experiments/B5/archive",
@@ -803,7 +804,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Coarse correctness then paired active N64 benchmark, free CPU"
+        "condition": "Stored group before fine, one free CPU"
       }
     }
   },
@@ -9794,7 +9795,7 @@
         }
       },
       "lifecycle": {
-        "status": "correctness_accepted_restricted_performance_optimization_activated",
+        "status": "correctness_accepted_restricted_optimization_group_pass_fine_activated",
         "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
         "protocol": "experiments/B5/lifecycle-protocol.md",
         "screen": "evidence/B5-E-gap-screen.md",
@@ -9933,7 +9934,7 @@
         },
         "audit": "audits/B5-E.md",
         "profile": {
-          "status": "runner_pass_archive_transferred",
+          "status": "stored_accepted",
           "base": "54ccc97728999ddb7379d2c35e95c3a843524f6a",
           "protocol": "experiments/B5/lifecycle-profile-protocol.md",
           "driver": "experiments/B5/lifecycle_profile.py",
@@ -9972,16 +9973,73 @@
             "gzip_bytes": 289911,
             "raw_bytes": 2080111
           },
-          "review": "evidence/B5-E-profile-review.md"
+          "review": "evidence/B5-E-profile-review.md",
+          "stored_run": 49004078808,
+          "stored_job": 150727411963
         },
         "optimization": {
-          "status": "coarse_and_paired_scale_activated",
+          "status": "group_pass_fine_activated",
           "base": "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a",
           "protocol": "experiments/B5/lifecycle-optimization-protocol.md",
           "runtime": "reference/lifecycle_optimized.py",
           "driver": "experiments/B5/lifecycle_opt_compare.py",
           "workflow": ".github/workflows/b5-lifecycle-opt.yml",
-          "planned_steps": 13670
+          "planned_steps": 13670,
+          "run": 49004078808,
+          "job": 150727411963,
+          "source": "a91dbcfedfbb90ecf2d3f4b2ccc4a2ccd646387c",
+          "pair": {
+            "baseline_median_s": 0.9175785850000011,
+            "baseline_s": [
+              0.9266820899999999,
+              0.9175785850000011,
+              0.9173821030000013
+            ],
+            "candidate_median_s": 0.7169223479999971,
+            "candidate_s": [
+              0.7211474870000103,
+              0.7156085200000035,
+              0.7169223479999971
+            ],
+            "correctness_pass": true,
+            "performance_pass": true,
+            "speedup": 1.2798855936905524
+          },
+          "coarse": {
+            "steps": 6170,
+            "restores": 13,
+            "negatives": 27,
+            "cases": 11,
+            "exact_semantic_signatures": true
+          },
+          "scale": {
+            "steps": 4500,
+            "restores": 1,
+            "owners": 64,
+            "growths": 32,
+            "actions": 16
+          },
+          "baseline_steps": 3000,
+          "times_s": {
+            "coarse_run": 8.08,
+            "coarse_verify": 0.96,
+            "baseline": 3.37,
+            "scale_run": 5.26,
+            "scale_verify": 1.64,
+            "paired": 0.09,
+            "pack": 0.61
+          },
+          "peak_KiB": 93380,
+          "archive": {
+            "path": "experiments/B5/archive/lifecycle-opt-group",
+            "chunks": 57,
+            "files": 209,
+            "gzip_sha256": "5a24e7921d4b73094c64e7c0f9e96bb85b118ad95c5e9a7da6d237ba2cf682ea",
+            "gzip_bytes": 3372620,
+            "raw_bytes": 59387185
+          },
+          "review": "evidence/B5-E-opt-group-review.md",
+          "fine_planned_steps": 12340
         }
       }
     }

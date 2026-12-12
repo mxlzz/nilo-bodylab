@@ -129,3 +129,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5-E restricted correctness acceptance](audits/B5-E.md); active N64 performance failed. [Frozen profile protocol](experiments/B5/lifecycle-profile-protocol.md) activated; actual PC and GT open.
 
 2026-12-12: [B5-E profile review](evidence/B5-E-profile-review.md); variable hosted performance, unused witness construction identified. [Bounded optimization protocol](experiments/B5/lifecycle-optimization-protocol.md) with unchanged physics, grouped coarse and paired scale activated. Actual PC and GT open.
+
+2026-12-12: [B5-E-O group](evidence/B5-E-opt-group-review.md) exact coarse and paired active performance pass. Conditional fine and refinement activated; actual PC and GT open.

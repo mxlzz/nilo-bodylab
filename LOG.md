@@ -1313,3 +1313,7 @@ CI49002814817/job150723319973: coarse and fine stored verdicts, full refinement,
 
 ## B5-E-P profile review and B5-E-O activation — 2026-12-12
 CI49003296144/job150724880121: 4000 steps, exact checkpoints, median .925913282s on different runner; no optimization speedup claimed. Profile record 1.282s inclusive of 2.549s advance, deepcopy 1.696s overlapping. Five archive chunks transferred. Target unused internal records only; same-host paired baseline, frozen coarse/scale acceptance and source-bound candidate activated. No candidate result. Base fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a.
+
+
+## B5-E-O grouped runner review — 2026-12-12
+CI49004078808/job150727411963: profile stored pass, coarse 6170/13/27 exact semantics; C 4500 steps, paired 3000 baseline steps, exact state and median .917578585 -> .716922348s, 1.279886 speedup, correctness and performance pass. Peak93380KiB. 57 chunks transferred; clean group and fine regression/refinement activated under unchanged criteria. Actual PC and GT open. Base a91dbcfedfbb90ecf2d3f4b2ccc4a2ccd646387c.
