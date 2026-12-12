@@ -99,3 +99,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [scale stored acceptance and product R01](evidence/B5-product-R01.md): scale archive and full verdict confirmed; product initial example config failure retained, corrected missing D1 identity and added frozen-case preflight. Product/PC/GT still open.
 
 2026-12-12: [B5 product R01 runner review](evidence/B5-product-runner-review.md): all three cases passed, deterministic bundle and exact facade parity. Complete archive transferred; clean stored verification activated before restricted package acceptance. Actual PC and GT remain open.
+
+2026-12-12: [B5 restricted product acceptance and GT gap triage](audits/B5-product.md): clean stored parity and package verified. B5/GT remain open; next reproducible actual-PC benchmark preparation and discriminating active-community composition screen. No integration.

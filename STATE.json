@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-product-stored-review",
+  "current_task": "B5-GT-gap-screen",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -683,7 +683,8 @@
     "B5-scale-stored-acceptance",
     "B5-product-initial-failure-review",
     "B5-product-R01-activation",
-    "B5-product-R01-runner-review"
+    "B5-product-R01-runner-review",
+    "B5-product-stored-acceptance"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -724,21 +725,22 @@
     "audits/T03-final.md",
     "audits/B1.0.md",
     "audits/B1.1.md",
-    "audits/B4.md"
+    "audits/B4.md",
+    "audits/B5-product.md"
   ],
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-product-stored-review",
-    "deliverable": "Verify clean archive hash and full stored parity verdict, then audit GT and PC gaps",
-    "acceptance": "B1_ARCHIVE_HASH_PASS and all three B5_PRODUCT_STORED_CASE_PASS and B5_PRODUCT_STORED_PASS; 1920 recorded steps, 3 restores, 7 negative probes, exact package",
-    "on_acceptance": "Accept restricted combined package; assess GT/PC and remaining material gaps"
+    "task": "B5-GT-gap-screen",
+    "deliverable": "Prepare reproducible actual-PC benchmark and discriminate minimum active community composition gaps against D003/GT; reuse accepted package and historical V06",
+    "acceptance": "Explicit target PC domain and portable reproducible benchmark; distinguish profile composition requirements from scale, justify next technical action without relaxing GT",
+    "on_acceptance": "Execute authorized free compatible validation or request actual PC execution / critical scope decision if necessary"
   },
   "last_change": {
-    "task": "B5-product-R01-runner-review",
-    "parent_commit": "35ee2847cc1d6014e60768cd4b0d1eb94642ce47",
+    "task": "B5-product-stored-acceptance",
+    "parent_commit": "a66baa4616b1490eef089e4532a0e2397d9301fb",
     "log": "LOG.md",
-    "note": "R01 passed all frozen product criteria; full raw archive transferred; readback activated"
+    "note": "Clean archive and all frozen product parity criteria passed. Combined package accepted restrictedly; PC/GT and dynamic scale gaps open."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -746,23 +748,7 @@
     "execution": {
       "max_active": 3,
       "max_concurrent_cpu_jobs": 3,
-      "active": [
-        {
-          "id": "B",
-          "task": "B5-product-stored-review",
-          "status": "pending_runner",
-          "base": "35ee2847cc1d6014e60768cd4b0d1eb94642ce47",
-          "depends": [
-            "B5-product-R01-runner-review"
-          ],
-          "writes": [
-            "evidence/B5*",
-            "STATE.json",
-            "STATUS.md"
-          ],
-          "cpu_job_cap_min": 3
-        }
-      ],
+      "active": [],
       "join": {
         "task": "B5/GT acceptance",
         "requires": [
@@ -772,10 +758,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 3,
+        "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Public standard CPU; offline readback only; no PC or GT claim"
+        "active_jobs": 0,
+        "condition": "No active runner; next gap screen and benchmark preparation"
       }
     }
   },
@@ -4567,7 +4553,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_product_stored_activated",
+    "status": "b5_product_accepted_restricted_gt_open",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9422,7 +9408,7 @@
       }
     },
     "b5": {
-      "status": "product_stored_activated",
+      "status": "product_accepted_restricted_gt_open",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -9569,7 +9555,7 @@
         "stored_peak_KiB": 36164
       },
       "product": {
-        "status": "runner_pass_stored_pending",
+        "status": "accepted_restricted",
         "protocol": "experiments/B5/product-protocol.md",
         "api": "reference/session.py",
         "builder": "experiments/B5/build_product.py",
@@ -9614,7 +9600,12 @@
           "gzip_bytes": 94968,
           "gzip_sha256": "a060001888b75990a1cfcb4fa10b2fbf3bc341a87dd9d3af95c7ee60eead8fc0"
         },
-        "readback": "experiments/B5/product_readback.py"
+        "readback": "experiments/B5/product_readback.py",
+        "stored_run": 48988446464,
+        "stored_job": 150677239233,
+        "stored_time_s": 0.08,
+        "stored_peak_KiB": 18072,
+        "audit": "audits/B5-product.md"
       }
     }
   }

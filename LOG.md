@@ -1266,3 +1266,6 @@ CI 46440757130/job 141924813165, 6 trayectorias, 3 replay, 46.708165018s y 65.23
 
 ## B5 product R01 runner review — 2026-12-12
 All three cases passed, deterministic bundle, 1920 native steps, 3 restores, 7 negatives. Full raw archive transferred from log; clean readback activated under unchanged scientific criteria. See evidence/B5-product-runner-review.md. Actual PC and GT open. Base 35ee2847cc1d6014e60768cd4b0d1eb94642ce47.
+
+## B5 product stored acceptance — 2026-12-12
+Clean CI48988446464/job150677239233: archive hash, three cases and exact verdict passed; .08s/18072KiB, no new native steps. Combined package accepted restrictedly. Preliminary GT objective coverage and gaps in audits/B5-product.md; next actual-PC benchmark preparation and active community composition screen. B5/GT open. Base a66baa4616b1490eef089e4532a0e2397d9301fb.
