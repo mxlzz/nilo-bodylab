@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-fine-and-scale-R01-review",
+  "current_task": "B5-lifecycle-final-stored-refinement",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -703,7 +703,9 @@
     "B5-lifecycle-runtime-source",
     "B5-lifecycle-evaluator-activation",
     "B5-lifecycle-coarse-runner-review",
-    "B5-lifecycle-scale-initial-diagnosis"
+    "B5-lifecycle-scale-initial-diagnosis",
+    "B5-lifecycle-scale-R01-review",
+    "B5-lifecycle-fine-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -750,16 +752,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-fine-and-scale-R01-review",
-    "deliverable": "Clean coarse and initial scale archive re-evaluation then conditional fine",
-    "acceptance": "Coarse exact stored; active 4500 steps exact sample/plain/restore and separate performance; fine 12340 steps 13 restores 27 negatives",
-    "on_acceptance": "Archive fine, full refinement and performance disposition"
+    "task": "B5-lifecycle-final-stored-refinement",
+    "deliverable": "Clean archive verification, full cross-resolution signatures and repeat offline scale verdict",
+    "acceptance": "Both complete stored verdicts, exact reaction/topology/terminal/ledger signatures, scale correctness true and performance false retained; no native steps",
+    "on_acceptance": "Restricted scientific acceptance; preregister bounded active-scale profiling and optimization against same workload, actual PC and GT open"
   },
   "last_change": {
-    "task": "B5-lifecycle-coarse-pass-scale-R01-fine-activation",
-    "parent_commit": "ea544fdbfd4f27101fd141aa84a09ce1fea94d41",
+    "task": "B5-lifecycle-final-stored-refinement",
+    "parent_commit": "9966ec806dac8309d507fa89ba9d5be18e32c6bb",
     "log": "LOG.md",
-    "note": "Coarse passes, scale evaluator endpoint discrepancy, both archives retained, offline R01 and conditional fine"
+    "note": "Fine passed; active scale correctness passed, performance failed; archive and final offline gate activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -4587,7 +4589,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_lifecycle_coarse_pass_scale_R01_fine_activated",
+    "status": "b5_lifecycle_final_stored_activated_performance_gap",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9786,7 +9788,7 @@
         }
       },
       "lifecycle": {
-        "status": "coarse_pass_scale_R01_fine_activated",
+        "status": "fine_pass_scale_correctness_pass_performance_failed_final_stored_activated",
         "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
         "protocol": "experiments/B5/lifecycle-protocol.md",
         "screen": "evidence/B5-E-gap-screen.md",
@@ -9844,7 +9846,72 @@
           "capture_s": 9.03,
           "peak_KiB": 92500
         },
-        "scale_revision": "R01 analytic relay endpoint correction, no native rerun"
+        "scale_revision": "R01 analytic relay endpoint correction, no native rerun",
+        "coarse_stored": {
+          "run": 49001861781,
+          "job": 150720257608,
+          "elapsed_s": 1.58,
+          "peak_KiB": 27040
+        },
+        "scale_R01": {
+          "run": 49001861781,
+          "job": 150720257608,
+          "source": "9966ec806dac8309d507fa89ba9d5be18e32c6bb",
+          "correctness_pass": true,
+          "performance_pass": false,
+          "steps": 4500,
+          "restores": 1,
+          "owners": 64,
+          "accepted_growths": 32,
+          "accepted_pushes": 16,
+          "median_s": 1.4748194010000049,
+          "realtime": 0.6780491220294143,
+          "plain_s": [
+            1.488935283999993,
+            1.4687232140000006,
+            1.4748194010000049
+          ],
+          "build_s": [
+            0.05571487099999928,
+            0.0560703430000018,
+            0.05678365400000018
+          ],
+          "sampled_s": 2.549245632999998,
+          "initial_capture_peak_KiB": 92500,
+          "offline_s": 2.76,
+          "offline_peak_KiB": 64472
+        },
+        "fine": {
+          "run": 49001861781,
+          "job": 150720257608,
+          "source": "9966ec806dac8309d507fa89ba9d5be18e32c6bb",
+          "steps": 12340,
+          "restores": 13,
+          "negatives": 27,
+          "cases": 11,
+          "pass_all": true,
+          "elapsed_s": {
+            "capture": 17.81,
+            "verify": 2.94,
+            "pack": 0.77
+          },
+          "peak_KiB": 66480,
+          "archive": {
+            "path": "experiments/B5/archive/lifecycle-fine",
+            "chunks": 34,
+            "files": 153,
+            "raw_bytes": 68524005,
+            "gzip_bytes": 2006415,
+            "gzip_sha256": "1aa0189274933ee6201bd4d1cfe69b29b4a57aa6a8b0b9619355da47728896e0"
+          },
+          "metrics": {
+            "max_position_error": 9.325873406851315e-14,
+            "max_momentum_error": 4.440892098500626e-16,
+            "max_energy_error": 8.881784197001252e-16,
+            "max_penetration": 2.220446049250313e-16
+          }
+        },
+        "compact_refinement_exact": true
       }
     }
   }

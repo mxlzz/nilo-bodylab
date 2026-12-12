@@ -1302,3 +1302,6 @@ Independent analytical recurrence, predecessor trace projection, finite reachabi
 
 ## B5-E coarse and initial scale review — 2026-12-12
 CI49001366942/job150718657917 coarse passes 6170/13/27 and 11 cases. Active capture completed, redundant all-fixed intake50 assertion failed; relay analytical26/25 vs direct50/50. Both archives transferred. R01 corrects endpoint only, preserves raw, gates fine on clean coarse and scale correctness. Base ea544fdbfd4f27101fd141aa84a09ce1fea94d41.
+
+## B5-E fine and scale R01 review — 2026-12-12
+CI49001861781/job150720257608: coarse stored pass, scale correctness true but median 1.474819401s/1s, performance false. Fine 12340/13/27, 11 cases passed, compact signatures exact. 34 fine archive chunks transferred, final full offline refinement activated. No native rerun of scale; profile next after gate. Base 9966ec806dac8309d507fa89ba9d5be18e32c6bb.
