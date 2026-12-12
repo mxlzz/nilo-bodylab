@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-12-10",
+  "date": "2026-12-12",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
@@ -653,7 +653,9 @@
     "B4-preregistration",
     "B4-runtime-implementation",
     "B4-grouped-evaluator",
-    "B4-coarse-activation"
+    "B4-coarse-activation",
+    "B4-coarse-R01-failure-review",
+    "B4-coarse-R02-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -699,15 +701,15 @@
   "blocked_by": [],
   "next_action": {
     "task": "B4-coarse-runner-review",
-    "deliverable": "Review grouped B4 native coarse result; preserve evidence and group clean readback with conditional fine.",
+    "deliverable": "Review R02 grouped coarse result; retain both prior failures; if accepted, archive and group clean readback with conditional fine.",
     "acceptance": "5320 steps, 15 exact restores, 25 negatives, actual finite stock and addressed growth/actuation, impact and remote control, exact B3 projection.",
     "on_acceptance": "Archive coarse and group clean gate with frozen fine."
   },
   "last_change": {
-    "task": "B4-coarse-correction",
-    "parent_commit": "8e0bf7cdf2192d39c7af14ffd07d66ff9fca50b8",
+    "task": "B4-coarse-R02",
+    "parent_commit": "47678c446f2bfdc775a9657a367ed29d37026151",
     "log": "LOG.md",
-    "note": "Verified actual compare delta; advance guard to complete activation source and also freeze B4 worker/evaluator, no scientific change."
+    "note": "R01 native modes completed but exact B3 projection failed; static witness representation mismatch (-1 vs -1.0), diagnostic and exact source guard for R02; no acceptance or physical law change."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -718,18 +720,19 @@
       "active": [
         {
           "id": "B",
-          "task": "B1.0-coarse-runner-review",
+          "task": "B4-coarse-runner-review",
           "status": "pending_runner",
-          "base": "116d10d67862c1bad7abd65767d4104a4ab3088e",
+          "base": "47678c446f2bfdc775a9657a367ed29d37026151",
           "depends": [
-            "B1.0-preregistration",
-            "B1.0-reference-implementation"
+            "B4-preregistration",
+            "B4-runtime-implementation",
+            "B4-grouped-evaluator"
           ],
           "writes": [
             "reference",
-            "experiments/B1.0",
-            "results/B1.0",
-            "evidence/B1.0*"
+            "experiments/B4",
+            "results/B4",
+            "evidence/B4*"
           ],
           "cpu_job_cap_min": 12
         }
@@ -746,7 +749,7 @@
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "B1.0 two sequential dt jobs, fine after coarse acceptance."
+        "condition": "B4 R02 coarse only; fine conditional on accepted archived coarse."
       }
     }
   },
@@ -4538,7 +4541,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B4",
-    "status": "b4_coarse_r01_activated",
+    "status": "b4_coarse_r02_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -7268,7 +7271,7 @@
       "audit": "audits/B3.md"
     },
     "b4": {
-      "status": "coarse_r01_activated",
+      "status": "coarse_r02_activated",
       "base": "753a3e3db7b75808d5c193dd2844fb7c17306166",
       "screen": "evidence/B4-component-screen.md",
       "protocol": "experiments/B4/protocol.md",
@@ -7288,6 +7291,22 @@
         "stage": "frozen source guard",
         "reason": "reference/example_community.json added in activation commit; old frozen tree comparison rejected it before Python or native execution.",
         "native_steps": 0
+      },
+      "r01_failure": {
+        "run": 48841267187,
+        "job": 150181578498,
+        "source": "47678c446f2bfdc775a9657a367ed29d37026151",
+        "stage": "archive evaluator exact B3 projection",
+        "native_modes_completed": true,
+        "times_s": {"capture": 3.83, "restore": 4.70, "negative": 0.24},
+        "peak_KiB": 66408,
+        "verdict": "failed; no scientific acceptance or archive"
+      },
+      "r02": {
+        "evidence": "evidence/B4-R01-projection-failure.md",
+        "evaluator_blob": "d6ac79d4e5142de3890200d9f7bc389f23860a3a",
+        "change": "single-plastic raw x representation computed as -.5-.5; exact comparison unchanged; first-difference diagnostic added",
+        "status": "activated"
       }
     }
   }

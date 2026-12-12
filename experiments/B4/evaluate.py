@@ -19,7 +19,7 @@ def matrix(dt):
         ia=body("A",A,[0,0] if single or impact else [-.5,0],1,EA,[.5,0,0] if impact else v)
         ib=body("B",B,[.7,1 if remote else 0] if impact else [1.5 if remote else .5,0],-1,EB,[-.5,0,0] if impact else v)
         bodies=[ia] if single else [ib,ia] if reorder else [ia,ib]
-        raw=dict(id="G",owner="A",anchor="AC",position_m=[-1,0] if single else [-1.5,0],velocity=v) if grow else None
+        raw=dict(id="G",owner="A",anchor="AC",position_m=[-.5-.5,0] if single else [-1.5,0],velocity=v) if grow else None
         cfg=dict(schema=1,dt=dt,instances=bodies,donor=dict(position_m=[10,0] if impact else [.5,0] if single else [0,0],velocity=[0,0,0] if impact else v,stock_quanta=x),priority=["A"] if single else ["B","A"] if reverse else ["A","B"],development=dict(enabled=grow,raw=raw))
         return dict(mode="capture",config=cfg,wear=w,commands={str(round(.06/dt)):{"A":1}} if grow and not single else {},steps=round(end/dt),cuts=[round(k/dt) for k in cuts])
     return {"single-plastic":q(12,w=True,grow=True,single=True,end=.4,cuts=(.02,.2)),
@@ -97,7 +97,24 @@ def check_case(dt,name,q,out,base):
     with (d/"trace.jsonl").open("rb") as trace:
         for i,line in enumerate(trace,1):
             rows.append(line);row=json.loads(line);r=row["record"];z=r["physical"];cmd=q["commands"].get(str(i-1),{});gs=groups();forces=row["constraint_pre_N"];ck(len(forces)==3*len(gs),"constraint shape")
-            if f:ck(canon(projection(row))+b"\n"==f.readline(),"exact B3 projection")
+            if f:
+                actual=projection(row);expected_line=f.readline()
+                if canon(actual)+b"\n"!=expected_line:
+                    expected=json.loads(expected_line) if expected_line else None
+                    def firstdiff(a,b,path="$"):
+                        if type(a)!=type(b):return (path,repr(a)[:240],repr(b)[:240])
+                        if isinstance(a,dict):
+                            if a.keys()!=b.keys():return (path,sorted(a),sorted(b))
+                            for k in sorted(a):
+                                d=firstdiff(a[k],b[k],path+"."+k)
+                                if d:return d
+                        elif isinstance(a,list):
+                            if len(a)!=len(b):return (path,len(a),len(b))
+                            for j,(x,y) in enumerate(zip(a,b)):
+                                d=firstdiff(x,y,path+"["+str(j)+"]")
+                                if d:return d
+                        elif canon(a)!=canon(b):return (path,repr(a)[:240],repr(b)[:240])
+                    raise AssertionError("exact B3 projection at step "+str(i)+": "+repr(firstdiff(actual,expected)))
             if impact:
                 ck(all(near(forces[j],0.,1e-8) for j in range(len(forces)) if j%3!=0) and near(sum(forces[::3]),0.,1e-8),"constraint reaction")
                 peak=max(peak,max(abs(v) for v in forces))

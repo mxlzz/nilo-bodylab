@@ -1,4 +1,4 @@
-name: B4 grouped coexistence coarse R01
+name: B4 grouped coexistence coarse R02
 on:
   workflow_dispatch:
   push:
@@ -20,10 +20,11 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "8e0bf7cdf2192d39c7af14ffd07d66ff9fca50b8:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "47678c446f2bfdc775a9657a367ed29d37026151:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2 experiments/B3 experiments/B4/protocol.md experiments/B4/worker.py experiments/B4/evaluate.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2 experiments/B3 experiments/B4/protocol.md experiments/B4/worker.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
+          test "$(git -C checkout rev-parse "$GITHUB_SHA:experiments/B4/evaluate.py")" = "d6ac79d4e5142de3890200d9f7bc389f23860a3a"
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
