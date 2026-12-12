@@ -691,7 +691,9 @@
     "B5-PC-smoke-review",
     "B5-dynamic-preregistration",
     "B5-dynamic-runtime-source",
-    "B5-dynamic-evaluator-activation"
+    "B5-dynamic-evaluator-activation",
+    "B5-PC-smoke-stored-review",
+    "B5-dynamic-initial-failure-diagnosis"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -739,15 +741,15 @@
   "blocked_by": [],
   "next_action": {
     "task": "B5-dynamic-coarse-runner-review",
-    "deliverable": "Review clean PC-smoke verdict and coarse dynamic run, preserve raw result/negative and evaluate frozen criteria",
-    "acceptance": "B5_PC_HOSTED_STORED_PASS and B5_DYNAMIC_COARSE_RUNNER_PASS, 3000 steps, eight exact restores, 15 negative probes, all seven scalar/physical cases and predecessor projections",
+    "deliverable": "Review R01 actual coarse verdict, failed archive hash, explicit status propagation; preserve evidence",
+    "acceptance": "Verified complete verdict (not workflow color), all seven cases, 3000 native steps, eight restores, 15 negatives; clean archived failure",
     "on_acceptance": "Archive and group coarse stored readback with conditional fine"
   },
   "last_change": {
-    "task": "B5-dynamic-evaluator-activation",
-    "parent_commit": "3e824ed370ccb3fd4992f5724f9b59f011e1c3f8",
+    "task": "B5-dynamic-initial-failure-R01",
+    "parent_commit": "c28a1641ce507e11f08d9799fafbed3248164c09",
     "log": "LOG.md",
-    "note": "Independent evaluator and PC smoke stored verifier implemented; guarded coarse job activated, no result"
+    "note": "False green rejected; archive transferred; PC stored accepted; bounded R01 activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -760,7 +762,7 @@
           "id": "P",
           "task": "B5-dynamic-coarse-runner-review",
           "status": "pending_runner",
-          "base": "3e824ed370ccb3fd4992f5724f9b59f011e1c3f8",
+          "base": "c28a1641ce507e11f08d9799fafbed3248164c09",
           "depends": [
             "B5-dynamic-evaluator-activation"
           ],
@@ -783,7 +785,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Clean hosted smoke archive gate then conditional coarse native composition, free public CPU"
+        "condition": "R01 bounded correction, explicit status regression and archive readback then coarse validation, free standard runner"
       }
     }
   },
@@ -4575,7 +4577,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_dynamic_coarse_activated",
+    "status": "b5_dynamic_coarse_R01_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9630,7 +9632,7 @@
         "audit": "audits/B5-product.md"
       },
       "pc": {
-        "status": "hosted_smoke_pass_archive_pending_actual_pc_pending",
+        "status": "hosted_smoke_stored_accepted_actual_pc_pending",
         "protocol": "experiments/B5/pc-protocol.md",
         "driver": "experiments/B5/pc_benchmark.py",
         "instructions": "experiments/B5/PC.md",
@@ -9661,11 +9663,15 @@
           "gzip_sha256": "c63e9467394b833441df806fdc377e4fff4b4a314d6f8067e9738649b26686ba",
           "gzip_bytes": 574471,
           "raw_bytes": 6594007
-        }
+        },
+        "stored_run": 48993430533,
+        "stored_job": 150692978875,
+        "stored_time_s": 0.26,
+        "stored_peak_KiB": 27220
       },
       "gap_screen": "evidence/B5-GT-gap-screen.md",
       "dynamic": {
-        "status": "coarse_activated",
+        "status": "coarse_R01_activated",
         "protocol": "experiments/B5/dynamic-protocol.md",
         "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
         "planned_steps": 9000,
@@ -9676,7 +9682,18 @@
         "coarse_planned_steps": 3000,
         "fine_planned_steps": 6000,
         "coarse_restores": 8,
-        "coarse_negatives": 15
+        "coarse_negatives": 15,
+        "initial_failure": {
+          "run": 48993430533,
+          "job": 150692978875,
+          "source": "c28a1641ce507e11f08d9799fafbed3248164c09",
+          "github_conclusion": "success_false_green",
+          "actual_verdict": "incomplete_failed",
+          "error": "missing _build adapter; shell conditional masked child status",
+          "archive": "experiments/B5/archive/dynamic-failed-initial",
+          "gzip_sha256": "79f6a9a44489609067acb99d1e2578e8491eaab26af545ed947d8723728ae3bc"
+        },
+        "revision": "R01 adapter to unchanged legacy builder and strict status propagation"
       }
     }
   }

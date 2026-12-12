@@ -20,20 +20,26 @@ jobs:
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "3e824ed370ccb3fd4992f5724f9b59f011e1c3f8:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "c28a1641ce507e11f08d9799fafbed3248164c09:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B4 experiments/B5/dynamic-protocol.md experiments/B5/dynamic_worker.py experiments/B5/scale_evaluate.py experiments/B5/product_readback.py experiments/B5/build_product.py experiments/B5/build_bundle.py experiments/B5/archive experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference ':(exclude)reference/dynamic_population.py' experiments/B4 experiments/B5/dynamic-protocol.md experiments/B5/dynamic_worker.py experiments/B5/dynamic_evaluate.py experiments/B5/pc_smoke_readback.py experiments/B5/scale_evaluate.py experiments/B5/product_readback.py experiments/B5/build_product.py experiments/B5/build_bundle.py experiments/B5/archive ':(exclude)experiments/B5/archive/dynamic-failed-initial' experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:'
           cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
           timed() {
-            local label="$1" seconds="$2"; shift 2
-            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@"
+            local label="$1" seconds="$2" rc=0; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@" || rc=$?
             printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
-            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
           }
+          # Regression for shell conditional-context errexit masking.
+          rc=0; timed STATUS_PROBE 10 bash -c 'exit 7' || rc=$?
+          test "$rc" = 7
+          echo B5_STATUS_PROPAGATION_PASS=true
+          timed FAILED_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/dynamic-failed-initial "$RUNNER_TEMP/initial-failure"
           base="$RUNNER_TEMP/base";scale="$RUNNER_TEMP/scale";pc="$RUNNER_TEMP/pc";old4="$RUNNER_TEMP/old4";stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/dynamic"
           timed BASE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/baseline "$base"
           timed PC_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/pc-smoke "$pc"
@@ -55,4 +61,6 @@ jobs:
             exit 1
           fi
           timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/dynamic.tar.gz"
+          test -s "$out/verdict.json"
+          python -c 'import json,sys; v=json.load(open(sys.argv[1])); assert v["pass_all"] is True and v["steps"]==3000 and v["restores"]==8 and v["negatives"]==15 and len(v["cases"])==7' "$out/verdict.json"
           echo B5_DYNAMIC_COARSE_RUNNER_PASS=true

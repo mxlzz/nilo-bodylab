@@ -1281,3 +1281,6 @@ New dynamic_population.py and isolated worker, reuse fixed resource allocation/l
 
 ## B5-D evaluator and activation — 2026-12-12
 Independent scalar oracle, predecessor projection, exact restore and negative checks implemented. Group clean hosted PC smoke readback with conditional coarse run, 3000 planned steps, unchanged protocol. No result. Base 3e824ed370ccb3fd4992f5724f9b59f011e1c3f8.
+
+## B5-D initial failure and R01 — 2026-12-12
+CI48993430533/job150692978875 green status misleading: first growth failed missing _build, evaluator failed incomplete trace, conditional shell function swallowed nonzero exit. PC stored pass .26s/27220KiB independently verified. Partial archive transferred; R01 delegates existing builder, propagates status and requires explicit full verdict. Unchanged physics, matrix, evaluator, tolerances, budget. Base c28a1641ce507e11f08d9799fafbed3248164c09.

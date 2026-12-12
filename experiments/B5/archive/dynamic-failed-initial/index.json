@@ -1,0 +1,21 @@
+{
+  "chunk_bytes": 60000,
+  "chunks": 1,
+  "files": {
+    "dual-active/initial.json": {
+      "bytes": 6922,
+      "sha256": "c6c2162396d43cd90af65512ccf8e6c4014687af7dfae49b82d0fdb5fbe4f34a"
+    },
+    "dual-active/request.json": {
+      "bytes": 1277,
+      "sha256": "812fff72b26f569882503b8c513c723ee4b9afc1605dfccf88a4dddb69135730"
+    },
+    "dual-active/trace.jsonl": {
+      "bytes": 95981,
+      "sha256": "5a35ec561623d5a1830464a4d3d707b89916a7ffc9f1d9c234ac8cffc84dffd7"
+    }
+  },
+  "gzip_bytes": 4995,
+  "gzip_sha256": "79f6a9a44489609067acb99d1e2578e8491eaab26af545ed947d8723728ae3bc",
+  "raw_bytes": 104180
+}

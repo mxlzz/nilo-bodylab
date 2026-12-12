@@ -48,8 +48,10 @@ class DynamicPopulation(Population):
         self._install(self.recipe,0.)
     @property
     def step(self):return self.cursor
+    def _build(self,recipe,t):
+        return legacy.Scene._build(self,recipe,t)
     def _install(self,recipe,t):
-        self.m,self.d=legacy.Scene._build(self,recipe,t);self._index()
+        self.m,self.d=self._build(recipe,t);self._index()
     def _index(self):
         self.idx={g["key"]:i for i,g in enumerate(self.recipe)}
         self.gid={k:mj.mj_name2id(self.m,mj.mjtObj.mjOBJ_GEOM,k) for k in self.owners}
