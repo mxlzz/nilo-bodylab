@@ -1287,3 +1287,6 @@ CI48993430533/job150692978875 green status misleading: first growth failed missi
 
 ## B5-D R01 coarse review — 2026-12-12
 CI48993858160/job150694341335 actual full verdict passed: 3000 steps, 8 restores, 15 negatives, seven cases, dual independent growth and action, resource/competition controls and predecessor overlap. Capture 3.93s/66380KiB, evaluate .29s, pack .15s. Nine raw archive chunks transferred; clean stored gate and conditional fine activated with unchanged laws/matrix/criteria. Initial failure archive hash and explicit status probe passed. Base f3e52823b102145491c1ed68326d0e1928941c52.
+
+## B5-D fine runner review — 2026-12-12
+CI48998045273/job150707834902 coarse stored gate passed .32s/31736KiB; fine full verdict passed 6000 steps, 8 restores, 15 negatives, 7 cases, B4 fine overlap. Compact cross-dt fields exact. Fine capture 5.63s/66316KiB, evaluator .53s, pack .22s; 15 chunks transferred. Final stored refinement activated; no native steps needed. Base 3683ed5b09f67cedcf00bb722596cd69381256ab.

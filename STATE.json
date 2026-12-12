@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-dynamic-fine-runner-review",
+  "current_task": "B5-dynamic-final-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -694,7 +694,9 @@
     "B5-dynamic-evaluator-activation",
     "B5-PC-smoke-stored-review",
     "B5-dynamic-initial-failure-diagnosis",
-    "B5-dynamic-coarse-runner-review"
+    "B5-dynamic-coarse-runner-review",
+    "B5-dynamic-coarse-stored-review",
+    "B5-dynamic-fine-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -741,16 +743,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-dynamic-fine-runner-review",
-    "deliverable": "Verify coarse stored gate and fine full verdict; archive fine raw, then independent refinement comparison",
-    "acceptance": "Clean coarse stored verdict, fine 6000 steps, eight exact restores, 15 negatives, all seven cases and B4 fine projection, no threshold changes",
-    "on_acceptance": "Group fine stored and cross-resolution audit; then active scale/physiological gap screen"
+    "task": "B5-dynamic-final-stored-review",
+    "deliverable": "Verify fine archive and full signature cross-resolution, restricted audit; choose next functional gap",
+    "acceptance": "Clean both frozen oracle verdicts and full exact signatures, both resolutions within original tolerances; no new native advances",
+    "on_acceptance": "Accept B5-D restricted; prepare grouped active scale/physiology successor, no GT acceptance"
   },
   "last_change": {
-    "task": "B5-dynamic-coarse-review-and-fine-activation",
-    "parent_commit": "f3e52823b102145491c1ed68326d0e1928941c52",
+    "task": "B5-dynamic-fine-review-and-final-stored-activation",
+    "parent_commit": "3683ed5b09f67cedcf00bb722596cd69381256ab",
     "log": "LOG.md",
-    "note": "R01 complete coarse verdict passed, raw archive transferred; clean readback gates conditional fine"
+    "note": "Coarse stored accepted; fine full runner passed, compact signatures exact, archive transferred, full stored refinement activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -761,15 +763,15 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-dynamic-fine-runner-review",
+          "task": "B5-dynamic-final-stored-review",
           "status": "pending_runner",
-          "base": "f3e52823b102145491c1ed68326d0e1928941c52",
+          "base": "3683ed5b09f67cedcf00bb722596cd69381256ab",
           "depends": [
-            "B5-dynamic-coarse-runner-review"
+            "B5-dynamic-fine-runner-review"
           ],
           "writes": [
-            "experiments/B5/archive",
-            "evidence/B5*"
+            "evidence/B5*",
+            "audits/B5*"
           ],
           "cpu_job_cap_min": 12
         }
@@ -786,7 +788,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Clean frozen coarse stored verdict then fine conditional, free CPU"
+        "condition": "Offline final fine readback and full cross-resolution signature, free CPU, no native steps"
       }
     }
   },
@@ -4578,7 +4580,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_dynamic_coarse_pass_fine_activated",
+    "status": "b5_dynamic_fine_pass_final_stored_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9672,7 +9674,7 @@
       },
       "gap_screen": "evidence/B5-GT-gap-screen.md",
       "dynamic": {
-        "status": "coarse_pass_fine_activated",
+        "status": "fine_pass_final_stored_activated",
         "protocol": "experiments/B5/dynamic-protocol.md",
         "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
         "planned_steps": 9000,
@@ -9725,7 +9727,45 @@
             "gzip_sha256": "7ff3dbeea607f7652fbe4fe989dd1586dec9501dbe8620455a4975beb73e2e53"
           }
         },
-        "initial_failure_archive_verified": true
+        "initial_failure_archive_verified": true,
+        "coarse_stored": {
+          "run": 48998045273,
+          "job": 150707834902,
+          "elapsed_s": 0.32,
+          "peak_KiB": 31736
+        },
+        "fine": {
+          "run": 48998045273,
+          "job": 150707834902,
+          "source": "3683ed5b09f67cedcf00bb722596cd69381256ab",
+          "verdict": {
+            "pass_all": true,
+            "steps": 6000,
+            "restores": 8,
+            "negatives": 15,
+            "cases": 7,
+            "max_position_error": 5.595524044110789e-14,
+            "max_momentum_error": 2.220446049250313e-16,
+            "max_energy_error": 4.440892098500626e-16,
+            "max_penetration": 2.220446049250313e-16
+          },
+          "elapsed_s": {
+            "capture": 5.63,
+            "verify": 0.53,
+            "pack": 0.22
+          },
+          "peak_KiB": 66316,
+          "archive": {
+            "path": "experiments/B5/archive/dynamic-fine",
+            "chunks": 15,
+            "files": 95,
+            "raw_bytes": 29736602,
+            "gzip_bytes": 893338,
+            "gzip_sha256": "4a413c5e657b0994003ef247e11c836347c170863feed0a9ea7eb2bfde001750"
+          }
+        },
+        "compact_refinement_exact": true,
+        "refinement": "experiments/B5/dynamic_refinement.py"
       }
     }
   }

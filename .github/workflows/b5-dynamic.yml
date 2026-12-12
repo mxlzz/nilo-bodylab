@@ -1,4 +1,4 @@
-name: B5 dynamic composition — coarse stored gate and conditional fine
+name: B5 dynamic composition — final stored refinement
 on:
   workflow_dispatch:
   push:
@@ -6,7 +6,7 @@ on:
     paths: ['.github/workflows/b5-dynamic.yml']
 permissions: {}
 jobs:
-  fine:
+  stored:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
@@ -15,15 +15,15 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
-      - name: Frozen source, coarse readback and conditional fine capture
+      - name: Frozen source and full stored refinement
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "f3e52823b102145491c1ed68326d0e1928941c52:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "3683ed5b09f67cedcf00bb722596cd69381256ab:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B4 experiments/B5/dynamic-protocol.md experiments/B5/dynamic_worker.py experiments/B5/dynamic_evaluate.py experiments/B5/pc_smoke_readback.py experiments/B5/scale_evaluate.py experiments/B5/product_readback.py experiments/B5/build_product.py experiments/B5/build_bundle.py experiments/B5/archive ':(exclude)experiments/B5/archive/dynamic-coarse' experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B4 experiments/B5/dynamic-protocol.md experiments/B5/dynamic_worker.py experiments/B5/dynamic_evaluate.py experiments/B5/pc_smoke_readback.py experiments/B5/scale_evaluate.py experiments/B5/product_readback.py experiments/B5/build_product.py experiments/B5/build_bundle.py experiments/B5/archive ':(exclude)experiments/B5/archive/dynamic-fine' experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:'
@@ -46,21 +46,7 @@ jobs:
           timed COARSE_STORED 300 python3 experiments/B5/dynamic_evaluate.py stored .001 "$RUNNER_TEMP/coarse" "$RUNNER_TEMP/old4-coarse" "$scale"
           echo B5_DYNAMIC_COARSE_STORED_PASS=true
           timed B4_FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B4/archive/fine "$old4"
-          python3 -m venv "$RUNNER_TEMP/env"
-          source "$RUNNER_TEMP/env/bin/activate"
-          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          mkdir -p "$stage" "$out"
-          cp --parents reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/population.py reference/dynamic_population.py experiments/B5/dynamic_worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
-          python -m compileall -q "$stage" experiments/B5/dynamic_evaluate.py
-          if ! timed DYNAMIC_RUN 300 python experiments/B5/dynamic_evaluate.py run .0005 "$stage" "$out" "$scale"; then
-            if find "$out" -type f -print -quit | grep -q .; then timed FAILED_PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/failed.tar.gz"; fi
-            exit 1
-          fi
-          if ! timed DYNAMIC_VERIFY 300 python experiments/B5/dynamic_evaluate.py verify .0005 "$out" "$old4" "$scale"; then
-            timed FAILED_PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/failed.tar.gz"
-            exit 1
-          fi
-          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/dynamic.tar.gz"
-          test -s "$out/verdict.json"
-          python -c 'import json,sys; v=json.load(open(sys.argv[1])); assert v["pass_all"] is True and v["steps"]==6000 and v["restores"]==8 and v["negatives"]==15 and len(v["cases"])==7' "$out/verdict.json"
-          echo B5_DYNAMIC_FINE_RUNNER_PASS=true
+          timed FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/dynamic-fine "$RUNNER_TEMP/fine"
+          timed FINE_STORED 300 python3 experiments/B5/dynamic_evaluate.py stored .0005 "$RUNNER_TEMP/fine" "$old4" "$scale"
+          timed REFINEMENT 300 python3 experiments/B5/dynamic_refinement.py "$RUNNER_TEMP/coarse" "$RUNNER_TEMP/fine"
+          echo B5_DYNAMIC_FINAL_STORED_PASS=true
