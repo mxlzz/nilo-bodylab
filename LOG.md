@@ -1284,3 +1284,6 @@ Independent scalar oracle, predecessor projection, exact restore and negative ch
 
 ## B5-D initial failure and R01 — 2026-12-12
 CI48993430533/job150692978875 green status misleading: first growth failed missing _build, evaluator failed incomplete trace, conditional shell function swallowed nonzero exit. PC stored pass .26s/27220KiB independently verified. Partial archive transferred; R01 delegates existing builder, propagates status and requires explicit full verdict. Unchanged physics, matrix, evaluator, tolerances, budget. Base c28a1641ce507e11f08d9799fafbed3248164c09.
+
+## B5-D R01 coarse review — 2026-12-12
+CI48993858160/job150694341335 actual full verdict passed: 3000 steps, 8 restores, 15 negatives, seven cases, dual independent growth and action, resource/competition controls and predecessor overlap. Capture 3.93s/66380KiB, evaluate .29s, pack .15s. Nine raw archive chunks transferred; clean stored gate and conditional fine activated with unchanged laws/matrix/criteria. Initial failure archive hash and explicit status probe passed. Base f3e52823b102145491c1ed68326d0e1928941c52.

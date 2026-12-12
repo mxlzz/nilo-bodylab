@@ -111,3 +111,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5-D grouped activation](evidence/B5-dynamic-activation.md): independent evaluator and guarded PC smoke readback/conditional coarse native validation activated; no result yet.
 
 2026-12-12: [B5-D initial failure and R01](evidence/B5-dynamic-initial-failure.md). PC hosted archive accepted; initial dynamic capture incomplete despite green CI. Bounded adapter/status correction and same coarse matrix activated; no scientific acceptance.
+
+2026-12-12: [B5-D R01 coarse review](evidence/B5-dynamic-coarse-review.md) all seven scenarios passed. Archive transferred; clean coarse readback gates conditional fine under unchanged protocol. GT/actual PC open.

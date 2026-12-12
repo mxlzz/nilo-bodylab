@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-dynamic-coarse-runner-review",
+  "current_task": "B5-dynamic-fine-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -693,7 +693,8 @@
     "B5-dynamic-runtime-source",
     "B5-dynamic-evaluator-activation",
     "B5-PC-smoke-stored-review",
-    "B5-dynamic-initial-failure-diagnosis"
+    "B5-dynamic-initial-failure-diagnosis",
+    "B5-dynamic-coarse-runner-review"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -740,16 +741,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-dynamic-coarse-runner-review",
-    "deliverable": "Review R01 actual coarse verdict, failed archive hash, explicit status propagation; preserve evidence",
-    "acceptance": "Verified complete verdict (not workflow color), all seven cases, 3000 native steps, eight restores, 15 negatives; clean archived failure",
-    "on_acceptance": "Archive and group coarse stored readback with conditional fine"
+    "task": "B5-dynamic-fine-runner-review",
+    "deliverable": "Verify coarse stored gate and fine full verdict; archive fine raw, then independent refinement comparison",
+    "acceptance": "Clean coarse stored verdict, fine 6000 steps, eight exact restores, 15 negatives, all seven cases and B4 fine projection, no threshold changes",
+    "on_acceptance": "Group fine stored and cross-resolution audit; then active scale/physiological gap screen"
   },
   "last_change": {
-    "task": "B5-dynamic-initial-failure-R01",
-    "parent_commit": "c28a1641ce507e11f08d9799fafbed3248164c09",
+    "task": "B5-dynamic-coarse-review-and-fine-activation",
+    "parent_commit": "f3e52823b102145491c1ed68326d0e1928941c52",
     "log": "LOG.md",
-    "note": "False green rejected; archive transferred; PC stored accepted; bounded R01 activated"
+    "note": "R01 complete coarse verdict passed, raw archive transferred; clean readback gates conditional fine"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -760,11 +761,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-dynamic-coarse-runner-review",
+          "task": "B5-dynamic-fine-runner-review",
           "status": "pending_runner",
-          "base": "c28a1641ce507e11f08d9799fafbed3248164c09",
+          "base": "f3e52823b102145491c1ed68326d0e1928941c52",
           "depends": [
-            "B5-dynamic-evaluator-activation"
+            "B5-dynamic-coarse-runner-review"
           ],
           "writes": [
             "experiments/B5/archive",
@@ -785,7 +786,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "R01 bounded correction, explicit status regression and archive readback then coarse validation, free standard runner"
+        "condition": "Clean frozen coarse stored verdict then fine conditional, free CPU"
       }
     }
   },
@@ -4577,7 +4578,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_dynamic_coarse_R01_activated",
+    "status": "b5_dynamic_coarse_pass_fine_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9671,7 +9672,7 @@
       },
       "gap_screen": "evidence/B5-GT-gap-screen.md",
       "dynamic": {
-        "status": "coarse_R01_activated",
+        "status": "coarse_pass_fine_activated",
         "protocol": "experiments/B5/dynamic-protocol.md",
         "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
         "planned_steps": 9000,
@@ -9693,7 +9694,38 @@
           "archive": "experiments/B5/archive/dynamic-failed-initial",
           "gzip_sha256": "79f6a9a44489609067acb99d1e2578e8491eaab26af545ed947d8723728ae3bc"
         },
-        "revision": "R01 adapter to unchanged legacy builder and strict status propagation"
+        "revision": "R01 adapter to unchanged legacy builder and strict status propagation",
+        "coarse": {
+          "run": 48993858160,
+          "job": 150694341335,
+          "source": "f3e52823b102145491c1ed68326d0e1928941c52",
+          "verdict": {
+            "pass_all": true,
+            "steps": 3000,
+            "restores": 8,
+            "negatives": 15,
+            "cases": 7,
+            "max_position_error": 5.10702591327572e-14,
+            "max_momentum_error": 2.220446049250313e-16,
+            "max_energy_error": 4.440892098500626e-16,
+            "max_penetration": 2.220446049250313e-16
+          },
+          "elapsed_s": {
+            "capture": 3.93,
+            "verify": 0.29,
+            "pack": 0.15
+          },
+          "peak_KiB": 66380,
+          "archive": {
+            "path": "experiments/B5/archive/dynamic-coarse",
+            "chunks": 9,
+            "files": 95,
+            "raw_bytes": 15396369,
+            "gzip_bytes": 502806,
+            "gzip_sha256": "7ff3dbeea607f7652fbe4fe989dd1586dec9501dbe8620455a4975beb73e2e53"
+          }
+        },
+        "initial_failure_archive_verified": true
       }
     }
   }
