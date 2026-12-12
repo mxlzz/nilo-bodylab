@@ -1,4 +1,4 @@
-name: B4 coarse readback and conditional fine validation
+name: B4 final archive and refinement validation
 on:
   workflow_dispatch:
   push:
@@ -8,66 +8,33 @@ permissions: {}
 jobs:
   reference:
     runs-on: ubuntu-24.04
-    timeout-minutes: 17
+    timeout-minutes: 5
     env:
       PYTHONHASHSEED: '0'
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
     steps:
-      - name: Verify coarse archive before any fine native execution
-        timeout-minutes: 5
-        shell: bash
-        run: |
-          set -euo pipefail
-          git init coarse-checkout
-          git -C coarse-checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "10bdb6a0ae8d26dd8cd903bb79d4ff51230131c6:refs/heads/frozen"
-          git -C coarse-checkout checkout --detach refs/heads/input
-          test "$(git -C coarse-checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C coarse-checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2 experiments/B3 experiments/B4/protocol.md experiments/B4/worker.py experiments/B4/evaluate.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
-          cd coarse-checkout
-          root="$RUNNER_TEMP/b4-coarse-check"
-          mkdir -p "$root/baselines" "$root/persistent"
-          export root
-          timeout 300s /usr/bin/time -q -o "$RUNNER_TEMP/coarse-stored.time" -f '%e %M' bash -e -c '
-            python3 experiments/B1.0/verify_archive.py experiments/B3/archive/coarse "$root/baselines/decoded"
-            python3 experiments/B1.0/verify_archive.py experiments/B4/archive/coarse "$root/persistent/decoded"
-            python3 experiments/B4/evaluate.py readback .001 "$root/persistent/decoded" "$root/persistent/restored" "$root/baselines/decoded"
-          '
-          printf 'COARSE_STORED_TIME='; cat "$RUNNER_TEMP/coarse-stored.time"
-          awk 'NF!=2 || $1>300 || $2>262144 {exit 1}' "$RUNNER_TEMP/coarse-stored.time"
-          echo B4_COARSE_GATE_PASS=true
-      - name: Frozen grouped B4 fine validation
-        timeout-minutes: 12
+      - name: Verify both stored resolutions and frozen refinement
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "10bdb6a0ae8d26dd8cd903bb79d4ff51230131c6:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "09f783e06d035f01c41bf2e9123d2a19edde5b37:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2 experiments/B3 experiments/B4/protocol.md experiments/B4/worker.py experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py experiments/B4/evaluate.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B1.0 experiments/B1.1 experiments/B1.2 experiments/B2 experiments/B3 experiments/B4/protocol.md experiments/B4/worker.py experiments/B4/evaluate.py experiments/B4/archive/coarse experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
           cd checkout
-          python3 -VV
-          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
-          python3 -m venv "$RUNNER_TEMP/env"
-          source "$RUNNER_TEMP/env/bin/activate"
-          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/b4";dt=0.0005;resolution=fine
-          mkdir -p "$stage" "$out"
-          cp --parents reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/developing.py reference/community.py reference/run_community.py experiments/B4/worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
-          test ! -e "$stage/results"
-          test ! -e "$stage/experiments/B4/evaluate.py"
-          python -m compileall -q reference experiments/B4 "$stage"
-          python experiments/B1.0/verify_archive.py "experiments/B3/archive/$resolution" "$RUNNER_TEMP/baseline-packed"
-          timed() {
-            local label="$1" seconds="$2"; shift 2
-            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
-            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
-            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
-          }
-          for mode in capture restore negative; do
-            timed "$mode" 300 python experiments/B4/evaluate.py "$mode" "$dt" "$stage" "$out"
-          done
-          timed COMPARE 120 python experiments/B4/evaluate.py archive "$dt" "$out" "$RUNNER_TEMP/archive" "$RUNNER_TEMP/baseline-packed"
-          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$RUNNER_TEMP/archive" "$RUNNER_TEMP/b4.tar.gz"
-          echo B4_RUNNER_PASS=true
+          root="$RUNNER_TEMP/b4-final"
+          export root
+          timeout 300s /usr/bin/time -q -o "$RUNNER_TEMP/final.time" -f '%e %M' bash -e -c '
+            for res in coarse fine; do
+              mkdir -p "$root/$res/baseline" "$root/$res/b4"
+              dt=.001; if [ "$res" = fine ]; then dt=.0005; fi
+              python3 experiments/B1.0/verify_archive.py "experiments/B3/archive/$res" "$root/$res/baseline/decoded"
+              python3 experiments/B1.0/verify_archive.py "experiments/B4/archive/$res" "$root/$res/b4/decoded"
+              python3 experiments/B4/evaluate.py readback "$dt" "$root/$res/b4/decoded" "$root/$res/b4/restored" "$root/$res/baseline/decoded"
+            done
+            python3 experiments/B4/refinement.py "$root/coarse/b4/decoded" "$root/fine/b4/decoded"
+          '
+          printf 'FINAL_STORED_TIME='; cat "$RUNNER_TEMP/final.time"
+          awk 'NF!=2 || $1>300 || $2>262144 {exit 1}' "$RUNNER_TEMP/final.time"

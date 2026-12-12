@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B4-coarse-stored-fine-runner-review",
+  "current_task": "B4-final-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -660,7 +660,10 @@
     "B4-coarse-R03-activation",
     "B4-coarse-runner-review",
     "B4-coarse-archive-transfer",
-    "B4-coarse-stored-fine-activation"
+    "B4-coarse-stored-fine-activation",
+    "B4-coarse-stored-fine-runner-review",
+    "B4-fine-archive-transfer",
+    "B4-final-stored-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -705,16 +708,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B4-coarse-stored-fine-runner-review",
-    "deliverable": "Review clean coarse stored verdict and conditional grouped fine result; archive fine and verify full cross-resolution signatures before B4 exit.",
-    "acceptance": "Clean coarse exact archive and verdict; fine 10640 steps, 15 exact restores, 25 negatives, all original B4 criteria; final clean readback and cross-dt signatures still required.",
-    "on_acceptance": "Archive fine and activate final clean verification and cross-dt comparison."
+    "task": "B4-final-stored-review",
+    "deliverable": "Review both fresh archive readbacks and full cross-dt signatures; audit restricted B4 acceptance and proceed to B5 if passed.",
+    "acceptance": "Four archive hash passes, two B4_STORED_PASS and B4_REFINEMENT_PASS, all frozen signatures and ledgers and impact differences within tolerances.",
+    "on_acceptance": "Audit restricted B4 and open B5 product/generalization/PC and GT review."
   },
   "last_change": {
-    "task": "B4-coarse-stored-fine-activation",
-    "parent_commit": "10bdb6a0ae8d26dd8cd903bb79d4ff51230131c6",
+    "task": "B4-final-stored-activation",
+    "parent_commit": "09f783e06d035f01c41bf2e9123d2a19edde5b37",
     "log": "LOG.md",
-    "note": "R03 all native coarse criteria passed; lossless archive transferred, clean readback gates conditional fine, unchanged source and protocol."
+    "note": "Coarse stored and fine native all passed; summary comparison within original thresholds; fine archived, final readback and full signature check pending."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -725,9 +728,9 @@
       "active": [
         {
           "id": "B",
-          "task": "B4-coarse-stored-fine-runner-review",
+          "task": "B4-final-stored-review",
           "status": "pending_runner",
-          "base": "10bdb6a0ae8d26dd8cd903bb79d4ff51230131c6",
+          "base": "09f783e06d035f01c41bf2e9123d2a19edde5b37",
           "depends": [
             "B4-preregistration",
             "B4-runtime-implementation",
@@ -739,7 +742,7 @@
             "results/B4",
             "evidence/B4*"
           ],
-          "cpu_job_cap_min": 17
+          "cpu_job_cap_min": 5
         }
       ],
       "join": {
@@ -754,7 +757,7 @@
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "B4 coarse stored gate (5min) then fine (12min), sequential, public free standard CPU; final readback separately."
+        "condition": "B4 final clean readback and refinement only; 5min public standard free CPU, no native steps."
       }
     }
   },
@@ -4546,7 +4549,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B4",
-    "status": "b4_coarse_stored_fine_activated",
+    "status": "b4_final_stored_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -7276,7 +7279,7 @@
       "audit": "audits/B3.md"
     },
     "b4": {
-      "status": "coarse_stored_fine_activated",
+      "status": "final_stored_activated",
       "base": "753a3e3db7b75808d5c193dd2844fb7c17306166",
       "screen": "evidence/B4-component-screen.md",
       "protocol": "experiments/B4/protocol.md",
@@ -8346,7 +8349,1038 @@
           "gzip_sha256": "6c3ed453daa0baf2ffe77c8b075fd5072639a82800e8297e9546110dbbc86907",
           "raw_bytes": 15952478
         },
-        "stored_status": "pending"
+        "stored_status": "passed",
+        "stored_run": 48977885761,
+        "stored_job": 150643483945
+      },
+      "fine": {
+        "run": 48977885761,
+        "job": 150643483945,
+        "source": "09f783e06d035f01c41bf2e9123d2a19edde5b37",
+        "verdict": {
+          "cases": {
+            "impact": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 5,
+                  "convert": 0,
+                  "intake": 0,
+                  "repair": 0
+                },
+                "B": {
+                  "basal": 9,
+                  "convert": 0,
+                  "intake": 0,
+                  "repair": 0
+                }
+              },
+              "first_force": 0.2,
+              "growth": [],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 2,
+                "B": 3
+              },
+              "max_energy_residual": 0,
+              "max_momentum_residual": 9.992007221626409e-16,
+              "max_penetration": 0.0069372066905570295,
+              "mechanical_deficit": 0.5900913297877487,
+              "peak_force": 117.60435571687921,
+              "restores": 3,
+              "steps": 3200,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 0,
+                    "Q": 5,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 0,
+                    "Q": 9,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 0,
+                  "x": 0,
+                  "z": 0
+                }
+              },
+              "velocity": {
+                "A": -0.17710513684152815,
+                "B": -0.04859657543898118,
+                "donor": 0
+              }
+            },
+            "plentiful": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 6,
+                  "convert": 6,
+                  "intake": 6,
+                  "repair": 0
+                },
+                "B": {
+                  "basal": 5,
+                  "convert": 3,
+                  "intake": 4,
+                  "repair": 0
+                }
+              },
+              "first_force": null,
+              "growth": [],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 2,
+                "B": 3
+              },
+              "max_energy_residual": 2.220446049250313e-16,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "max_penetration": 1.4432899320127035e-15,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 1,
+              "steps": 360,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 12,
+                    "Q": 18,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 4,
+                    "Q": 12,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BP": {
+                        "fuel": 1,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 2,
+                  "x": 2,
+                  "z": 10
+                }
+              },
+              "velocity": {
+                "A": 0.09999999999998321,
+                "B": 0.10000000000002784,
+                "donor": 0.0999999999999517
+              }
+            },
+            "remote-impact": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 5,
+                  "convert": 0,
+                  "intake": 0,
+                  "repair": 0
+                },
+                "B": {
+                  "basal": 9,
+                  "convert": 0,
+                  "intake": 0,
+                  "repair": 0
+                }
+              },
+              "first_force": null,
+              "growth": [],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 2,
+                "B": 3
+              },
+              "max_energy_residual": 0,
+              "max_momentum_residual": 0,
+              "max_penetration": 0,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 1,
+              "steps": 1800,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 0,
+                    "Q": 5,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 0,
+                    "Q": 9,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 0,
+                  "x": 0,
+                  "z": 0
+                }
+              },
+              "velocity": {
+                "A": 0.5,
+                "B": -0.5,
+                "donor": 0
+              }
+            },
+            "remote-resource": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 6,
+                  "convert": 3,
+                  "intake": 3,
+                  "repair": 0
+                },
+                "B": {
+                  "basal": 0,
+                  "convert": 0,
+                  "intake": 0,
+                  "repair": 0
+                }
+              },
+              "first_force": null,
+              "growth": [],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 2,
+                "B": 3
+              },
+              "max_energy_residual": 5.551115123125783e-17,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "max_penetration": 0,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 1,
+              "steps": 360,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 3,
+                    "Q": 12,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 0,
+                    "Q": 0,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 0,
+                  "x": 0,
+                  "z": 3
+                }
+              },
+              "velocity": {
+                "A": 0.09999999999998321,
+                "B": 0.1,
+                "donor": 0.10000000000003435
+              }
+            },
+            "reordered": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 6,
+                  "convert": 2,
+                  "intake": 2,
+                  "repair": 0
+                },
+                "B": {
+                  "basal": 3,
+                  "convert": 1,
+                  "intake": 1,
+                  "repair": 0
+                }
+              },
+              "first_force": null,
+              "growth": [],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 2,
+                "B": 3
+              },
+              "max_energy_residual": 1.1102230246251565e-16,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "max_penetration": 1.4432899320127035e-15,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 1,
+              "steps": 360,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 0,
+                    "Q": 10,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 0,
+                    "Q": 5,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 0,
+                  "x": 0,
+                  "z": 3
+                }
+              },
+              "velocity": {
+                "A": 0.09999999999998321,
+                "B": 0.10000000000002784,
+                "donor": 0.0999999999999517
+              }
+            },
+            "reverse-priority": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 3,
+                  "convert": 1,
+                  "intake": 1,
+                  "repair": 0
+                },
+                "B": {
+                  "basal": 5,
+                  "convert": 2,
+                  "intake": 2,
+                  "repair": 0
+                }
+              },
+              "first_force": null,
+              "growth": [],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 2,
+                "B": 3
+              },
+              "max_energy_residual": 1.1102230246251565e-16,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "max_penetration": 1.4432899320127035e-15,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 1,
+              "steps": 360,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 0,
+                    "Q": 5,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 1,
+                    "Q": 9,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 0,
+                  "x": 0,
+                  "z": 3
+                }
+              },
+              "velocity": {
+                "A": 0.09999999999998321,
+                "B": 0.10000000000002784,
+                "donor": 0.0999999999999517
+              }
+            },
+            "scarce": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 6,
+                  "convert": 2,
+                  "intake": 2,
+                  "repair": 0
+                },
+                "B": {
+                  "basal": 3,
+                  "convert": 1,
+                  "intake": 1,
+                  "repair": 0
+                }
+              },
+              "first_force": null,
+              "growth": [],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 2,
+                "B": 3
+              },
+              "max_energy_residual": 1.1102230246251565e-16,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "max_penetration": 1.4432899320127035e-15,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 1,
+              "steps": 360,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 0,
+                    "Q": 10,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 0,
+                    "Q": 5,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 0,
+                  "x": 0,
+                  "z": 3
+                }
+              },
+              "velocity": {
+                "A": 0.09999999999998321,
+                "B": 0.10000000000002784,
+                "donor": 0.0999999999999517
+              }
+            },
+            "shared-growth-push": {
+              "actions": [
+                [
+                  "A",
+                  "accepted"
+                ]
+              ],
+              "counts": {
+                "A": {
+                  "basal": 10,
+                  "convert": 3,
+                  "intake": 3,
+                  "repair": 0
+                },
+                "B": {
+                  "basal": 4,
+                  "convert": 0,
+                  "intake": 0,
+                  "repair": 0
+                }
+              },
+              "first_force": null,
+              "growth": [
+                [
+                  1,
+                  true,
+                  null
+                ]
+              ],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0.018333333333333333,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 1
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 3,
+                "B": 3
+              },
+              "max_energy_residual": 3.774758283725532e-15,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "max_penetration": 3.1086244689504383e-15,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 3,
+              "steps": 1520,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 0,
+                    "Q": 18,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "G": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 0,
+                    "Q": 4,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 2,
+                        "waste": 0
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 9,
+                  "x": 9,
+                  "z": 3
+                }
+              },
+              "velocity": {
+                "A": 0.06666666666666515,
+                "B": 0.1,
+                "donor": 0.2000000000000204
+              }
+            },
+            "single-plastic": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 10,
+                  "convert": 4,
+                  "intake": 4,
+                  "repair": 4
+                }
+              },
+              "first_force": null,
+              "growth": [
+                [
+                  1,
+                  true,
+                  null
+                ]
+              ],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 3
+              },
+              "max_energy_residual": 2.220446049250313e-16,
+              "max_momentum_residual": 0,
+              "max_penetration": 6.661338147750939e-16,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 2,
+              "steps": 1960,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 0,
+                    "Q": 24,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 4
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 4
+                      },
+                      "G": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 8,
+                  "x": 8,
+                  "z": 4
+                }
+              },
+              "velocity": {
+                "A": 0.09999999999995811,
+                "donor": 0.10000000000012761
+              }
+            },
+            "wear-scarce": {
+              "actions": [],
+              "counts": {
+                "A": {
+                  "basal": 2,
+                  "convert": 2,
+                  "intake": 2,
+                  "repair": 4
+                },
+                "B": {
+                  "basal": 1,
+                  "convert": 1,
+                  "intake": 1,
+                  "repair": 2
+                }
+              },
+              "first_force": null,
+              "growth": [],
+              "ledger": {
+                "A": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                },
+                "B": {
+                  "actuator_heat_J": 0,
+                  "external_impulse_Ns": 0,
+                  "external_work_J": 0,
+                  "paid": 0
+                }
+              },
+              "mass": {
+                "A": 2,
+                "B": 3
+              },
+              "max_energy_residual": 1.1102230246251565e-16,
+              "max_momentum_residual": 1.1102230246251565e-16,
+              "max_penetration": 1.4432899320127035e-15,
+              "mechanical_deficit": 0,
+              "peak_force": 0,
+              "restores": 1,
+              "steps": 360,
+              "terminal": {
+                "states": {
+                  "A": {
+                    "E": 0,
+                    "Q": 10,
+                    "nodes": {
+                      "AC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 0,
+                        "waste": 2
+                      },
+                      "AP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 0,
+                        "waste": 2
+                      }
+                    }
+                  },
+                  "B": {
+                    "E": 0,
+                    "Q": 5,
+                    "nodes": {
+                      "BC": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 1,
+                        "waste": 1
+                      },
+                      "BP": {
+                        "fuel": 0,
+                        "integrity": 2,
+                        "precursor": 1,
+                        "waste": 1
+                      },
+                      "BR": {
+                        "fuel": 0,
+                        "integrity": 0,
+                        "precursor": 0,
+                        "waste": 0
+                      }
+                    }
+                  }
+                },
+                "stock": {
+                  "d": 0,
+                  "x": 0,
+                  "z": 3
+                }
+              },
+              "velocity": {
+                "A": 0.09999999999998321,
+                "B": 0.10000000000002784,
+                "donor": 0.0999999999999517
+              }
+            }
+          },
+          "dt": 0.0005,
+          "negative_count": 25,
+          "pass_all": true,
+          "restores": 15,
+          "steps": 10640
+        },
+        "times_s": {
+          "coarse_stored": 0.82,
+          "capture": 11.91,
+          "restore": 13.74,
+          "negative": 0.31,
+          "COMPARE": 1.18,
+          "PACK": 0.4
+        },
+        "peak_KiB": 66192,
+        "archive": {
+          "path": "experiments/B4/archive/fine/",
+          "chunks": 19,
+          "members": 113,
+          "gzip_bytes": 1091207,
+          "gzip_sha256": "badd79f01938f942947de360522ce2ac9c8c8255046f79a91e0660273e1a9a0c",
+          "raw_bytes": 31131748
+        },
+        "stored_status": "pending",
+        "summary_cross_dt": {
+          "max_impact_velocity_delta": 0.0033766143188696807,
+          "impact_loss_delta": 0.0008488451566277533,
+          "terminal_counts_growth_actions_mass_exact": true,
+          "full_signature_pending": true
+        }
       }
     }
   }
