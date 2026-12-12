@@ -91,3 +91,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B4 restricted acceptance](audits/B4.md), full archived signatures and refinement passed. [B5 screen](evidence/B5-component-screen.md) and [package/holdout protocol](experiments/B5/protocol.md): deterministic source bundle, heldout new composition and CLI exact restart; grouped baseline activated. Shared scale transfer, PC and GT open.
 
 2026-12-12: [B5 baseline runner review](evidence/B5-baseline-review.md) passed package and heldout both dt; archive committed. [B5 scale protocol](experiments/B5/scale-protocol.md) preregisters shared multi-donor resource profile, independent oracle and N64 performance threshold; implement and group archive readback with conditional scale. B4 profile retained, GT open.
+
+2026-12-12: B5 scale runtime, isolated worker and scalar evaluator implemented; clean baseline readback and grouped conditional scale activated. Current population profile fixed and co-moving, not equivalent to B4 growth/actuation/impact. No result yet.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-scale-implementation-and-readback",
+  "current_task": "B5-scale-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -671,7 +671,10 @@
     "B5-package-holdout-activation",
     "B5-package-holdout-review",
     "B5-baseline-archive-transfer",
-    "B5-scale-preregistration"
+    "B5-scale-preregistration",
+    "B5-scale-runtime",
+    "B5-scale-grouped-evaluator",
+    "B5-scale-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -717,16 +720,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-scale-implementation-and-readback",
-    "deliverable": "Implement generalized fixed resource population profile, independent scale evaluator and grouped clean baseline readback + conditional scale execution; preserve B4 capabilities and no default switch.",
-    "acceptance": "Frozen scale protocol, same native build and physiological rules, local access, deterministic replay, strict checkpoints, historical N64 target tested separately, actual PC/GT pending.",
-    "on_acceptance": "Review scale evidence, address measured bottlenecks and compose supported product profiles."
+    "task": "B5-scale-runner-review",
+    "deliverable": "Review clean group A archive and conditional population run, correctness separately from N64 throughput, preserve negative results and archive evidence.",
+    "acceptance": "Group A stored pass; 17860 actual native steps, two exact restores, 13 zero-step negative controls, local recurrence/physical balance and exact B5 overlap, single-CPU N64 median <=1s and <=256MiB.",
+    "on_acceptance": "Archive and clean readback scale, assess composition and actual PC/GT gaps."
   },
   "last_change": {
-    "task": "B5-baseline-review-and-scale-preregistration",
-    "parent_commit": "8823f92e39a24d33c12cc5fc3f056633922db20d",
+    "task": "B5-scale-activation",
+    "parent_commit": "751e55f5f165ef439efa156d423092f1941b6857",
     "log": "LOG.md",
-    "note": "Clean package/holdout native run passed; archive transferred. Reuse V06 geometry and single-scene baseline, preregister generalized multi-donor resource profile before implementation. No change to accepted sources."
+    "note": "Complementary population profile, shared native scene and geometry-based donor access, independent scalar oracle, frozen B4 unchanged. Clean baseline gate then grouped scale activated."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -737,12 +740,13 @@
       "active": [
         {
           "id": "B",
-          "task": "B5-scale-implementation-and-readback",
-          "status": "ready",
-          "base": "8823f92e39a24d33c12cc5fc3f056633922db20d",
+          "task": "B5-scale-runner-review",
+          "status": "pending_runner",
+          "base": "751e55f5f165ef439efa156d423092f1941b6857",
           "depends": [
-            "B5-package-holdout-review",
-            "B5-scale-preregistration"
+            "B5-scale-preregistration",
+            "B5-scale-runtime",
+            "B5-scale-grouped-evaluator"
           ],
           "writes": [
             "reference/population.py",
@@ -764,8 +768,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "Grouped readback then scale; no paid resources, no workflow yet; existing historical 64-body performance target unchanged."
+        "active_jobs": 1,
+        "condition": "B5 clean baseline archive gate then population scale; free standard single logical CPU, no paid resources."
       }
     }
   },
@@ -4557,7 +4561,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_baseline_stored_scale_preregistered",
+    "status": "b5_scale_runner_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9412,7 +9416,7 @@
       }
     },
     "b5": {
-      "status": "baseline_stored_scale_preregistered",
+      "status": "scale_runner_activated",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -9444,9 +9448,17 @@
       },
       "scale": {
         "protocol": "experiments/B5/scale-protocol.md",
-        "status": "preregistered",
+        "status": "activated",
         "runtime": "reference/population.py",
-        "target": "N64 resource median >=1x simulated second per wall second, <=256MiB, one CPU thread; actual PC pending"
+        "target": "N64 resource median >=1x simulated second per wall second, <=256MiB, one CPU thread; actual PC pending",
+        "base": "751e55f5f165ef439efa156d423092f1941b6857",
+        "runtime_blob": "94534954cd369dd87d56c3bce4946be25991f9ad",
+        "worker": "experiments/B5/scale_worker.py",
+        "evaluator": "experiments/B5/scale_evaluate.py",
+        "workflow": ".github/workflows/b5-reference.yml",
+        "planned_steps": 17860,
+        "negatives": 13,
+        "restores": 2
       }
     }
   }
