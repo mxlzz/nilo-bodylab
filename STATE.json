@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-package-holdout-review",
+  "current_task": "B5-scale-implementation-and-readback",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -668,7 +668,10 @@
     "B4-restricted-acceptance",
     "B5-component-screen",
     "B5-package-holdout-preregistration",
-    "B5-package-holdout-activation"
+    "B5-package-holdout-activation",
+    "B5-package-holdout-review",
+    "B5-baseline-archive-transfer",
+    "B5-scale-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -714,16 +717,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-package-holdout-review",
-    "deliverable": "Review grouped reproducible source package, both held-out oracle runs and public CLI restore; archive evidence, then address shared scale using historical V06 and product GT gaps.",
-    "acceptance": "Deterministic package with exact sources, fresh pinned install, heldout B4 scalar oracle, exact restore and CLI equality, cross-dt signatures, cost within caps.",
-    "on_acceptance": "Consolidate package evidence and preregister generalized shared scene/PC benchmark without relaxing GT."
+    "task": "B5-scale-implementation-and-readback",
+    "deliverable": "Implement generalized fixed resource population profile, independent scale evaluator and grouped clean baseline readback + conditional scale execution; preserve B4 capabilities and no default switch.",
+    "acceptance": "Frozen scale protocol, same native build and physiological rules, local access, deterministic replay, strict checkpoints, historical N64 target tested separately, actual PC/GT pending.",
+    "on_acceptance": "Review scale evidence, address measured bottlenecks and compose supported product profiles."
   },
   "last_change": {
-    "task": "B4-exit-and-B5-package-holdout-activation",
-    "parent_commit": "c76982b83216d3aa44ecaf2966bd852bd3753837",
+    "task": "B5-baseline-review-and-scale-preregistration",
+    "parent_commit": "8823f92e39a24d33c12cc5fc3f056633922db20d",
     "log": "LOG.md",
-    "note": "B4 final readback and full refinement passed; B5 baseline package and heldout comparison grouped, no physics source changes; current 2-body limit and 64-body historical target explicitly open."
+    "note": "Clean package/holdout native run passed; archive transferred. Reuse V06 geometry and single-scene baseline, preregister generalized multi-donor resource profile before implementation. No change to accepted sources."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -734,14 +737,15 @@
       "active": [
         {
           "id": "B",
-          "task": "B5-package-holdout-review",
-          "status": "pending_runner",
-          "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
+          "task": "B5-scale-implementation-and-readback",
+          "status": "ready",
+          "base": "8823f92e39a24d33c12cc5fc3f056633922db20d",
           "depends": [
-            "B4-restricted-acceptance",
-            "B5-package-holdout-preregistration"
+            "B5-package-holdout-review",
+            "B5-scale-preregistration"
           ],
           "writes": [
+            "reference/population.py",
             "experiments/B5",
             "evidence/B5*",
             "results/B5"
@@ -760,8 +764,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "B5 grouped package and holdout only; public standard free CPU; scale and actual PC remain open."
+        "active_jobs": 0,
+        "condition": "Grouped readback then scale; no paid resources, no workflow yet; existing historical 64-body performance target unchanged."
       }
     }
   },
@@ -4553,7 +4557,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_package_holdout_activated",
+    "status": "b5_baseline_stored_scale_preregistered",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9408,7 +9412,7 @@
       }
     },
     "b5": {
-      "status": "package_holdout_activated",
+      "status": "baseline_stored_scale_preregistered",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -9416,7 +9420,34 @@
       "evaluator": "experiments/B5/evaluate.py",
       "workflow": ".github/workflows/b5-reference.yml",
       "planned_steps": 1920,
-      "scale_target": "64-body shared resource >=1x real-time historical provisional target; current runtime cap 2; actual PC verification and GT open"
+      "scale_target": "64-body shared resource >=1x real-time historical provisional target; current runtime cap 2; actual PC verification and GT open",
+      "baseline": {
+        "run": 48983384423,
+        "job": 150661192410,
+        "source": "8823f92e39a24d33c12cc5fc3f056633922db20d",
+        "pass_all": true,
+        "steps": 1920,
+        "elapsed_s": 3.73,
+        "peak_KiB": 65484,
+        "pack_s": 0.07,
+        "pack_peak_KiB": 18856,
+        "archive": {
+          "path": "experiments/B5/archive/baseline",
+          "chunks": 4,
+          "members": 38,
+          "raw_bytes": 4655300,
+          "gzip_bytes": 207056,
+          "gzip_sha256": "578436f2f70268355cfc1f8e8b9c4116f14d487143e963d38dba2f4b8c93ec46"
+        },
+        "bundle_sha256": "159b8bc81144694d6800f11bfc1f4b78cbb5a806f65697c3d9d81aefde53f6d0",
+        "stored_status": "pending"
+      },
+      "scale": {
+        "protocol": "experiments/B5/scale-protocol.md",
+        "status": "preregistered",
+        "runtime": "reference/population.py",
+        "target": "N64 resource median >=1x simulated second per wall second, <=256MiB, one CPU thread; actual PC pending"
+      }
     }
   }
 }

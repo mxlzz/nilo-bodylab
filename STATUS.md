@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. D007 active, B1–B4 accepted restrictedly; B4 final clean archive/refinement verified. B5 minimal reproducible package and held-out configuration/CLI exact restart activated, 1920 planned native steps; no B5 result. Current runtime capped at two bodies; historical V06 scaling not transferred. Shared scale, actual PC, final candidate and GT audit pending. No integration.
+GT open; D007 B1–B4 accepted restrictedly. B5 group A package/heldout native passed 1920 steps; archive transferred, clean readback pending. B5 group B shared multi-donor scale protocol frozen; implementation and grouped readback + conditional scale next. Current runtime still capped at two bodies; actual PC and final GT open. No integration.
