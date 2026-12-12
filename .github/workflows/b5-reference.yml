@@ -1,4 +1,4 @@
-name: B5 stored baseline and conditional population scale
+name: B5 scale archive and conditional product
 on:
   workflow_dispatch:
   push:
@@ -14,43 +14,34 @@ jobs:
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
     steps:
-      - name: Clean baseline readback and conditional scale
+      - name: Fresh archive validation and product composition
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "751e55f5f165ef439efa156d423092f1941b6857:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "693b4e52c8d11ae96564328fff1bff8426f8d265:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/developing.py reference/community.py reference/run_community.py experiments/B4 experiments/B5/protocol.md experiments/B5/scale-protocol.md experiments/B5/build_bundle.py experiments/B5/evaluate.py experiments/B5/readback.py experiments/B5/archive/baseline experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
-          test "$(git -C checkout rev-parse "$GITHUB_SHA:reference/population.py")" = "94534954cd369dd87d56c3bce4946be25991f9ad"
-          test "$(git -C checkout rev-parse "$GITHUB_SHA:experiments/B5/scale_worker.py")" = "975edc427f6b8a526d8ec09d166d98b0f00057aa"
-          test "$(git -C checkout rev-parse "$GITHUB_SHA:experiments/B5/scale_evaluate.py")" = "f7628b6ac604d21b0e9f68b1f4b5eecb74c0aabb"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/developing.py reference/community.py reference/population.py experiments/B4 experiments/B5/scale-protocol.md experiments/B5/scale_worker.py experiments/B5/scale_evaluate.py experiments/B5/build_bundle.py experiments/B5/readback.py experiments/B5/archive/baseline experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/U3-C01 experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
-          lscpu | grep -E 'Architecture:|Model name:|Vendor ID:'
-          grep MemTotal /proc/meminfo
-          cpu=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          lscpu | grep -E 'Architecture:|Model name:'
           timed() {
             local label="$1" seconds="$2"; shift 2
-            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@"
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' "$@"
             printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
             awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
           }
-          base="$RUNNER_TEMP/baseline-decoded";stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/scale"
-          export base stage out
-          timed BASELINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/baseline "$base"
-          timed BASELINE_READBACK 300 python3 experiments/B5/readback.py "$base" "$RUNNER_TEMP/baseline-package"
-          echo B5_BASELINE_GATE_PASS=true
+          base="$RUNNER_TEMP/base";scale="$RUNNER_TEMP/scale";stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/product"
+          timed BASE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/baseline "$base"
+          timed SCALE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/scale "$scale"
+          cp "$scale/verdict.json" "$RUNNER_TEMP/stored-verdict.json"
+          timed SCALE_STORED 300 python3 experiments/B5/scale_evaluate.py verify "$stage" "$scale" "$base"
+          cmp "$scale/verdict.json" "$RUNNER_TEMP/stored-verdict.json"
+          echo B5_SCALE_STORED_PASS=true
           python3 -m venv "$RUNNER_TEMP/env"
           source "$RUNNER_TEMP/env/bin/activate"
           python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          mkdir -p "$stage" "$out"
-          cp --parents reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/population.py experiments/B5/scale_worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
-          test ! -e "$stage/results"
-          test ! -e "$stage/experiments/B5/scale_evaluate.py"
-          python -m compileall -q "$stage" experiments/B5/scale_evaluate.py
-          timed SCALE_RUN 300 python experiments/B5/scale_evaluate.py run "$stage" "$out" "$base"
-          timed SCALE_VERIFY 300 python experiments/B5/scale_evaluate.py verify "$stage" "$out" "$base"
-          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/scale.tar.gz"
-          echo B5_SCALE_RUNNER_PASS=true
+          timed PRODUCT 300 python experiments/B5/product_evaluate.py "$stage" "$out"
+          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/product.tar.gz"
+          echo B5_PRODUCT_RUNNER_PASS=true

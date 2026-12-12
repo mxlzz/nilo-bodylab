@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-scale-runner-review",
+  "current_task": "B5-product-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -674,7 +674,12 @@
     "B5-scale-preregistration",
     "B5-scale-runtime",
     "B5-scale-grouped-evaluator",
-    "B5-scale-activation"
+    "B5-scale-activation",
+    "B5-baseline-stored-acceptance",
+    "B5-scale-runner-review",
+    "B5-scale-archive-transfer",
+    "B5-product-preregistration",
+    "B5-product-interface-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -720,16 +725,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-scale-runner-review",
-    "deliverable": "Review clean group A archive and conditional population run, correctness separately from N64 throughput, preserve negative results and archive evidence.",
-    "acceptance": "Group A stored pass; 17860 actual native steps, two exact restores, 13 zero-step negative controls, local recurrence/physical balance and exact B5 overlap, single-CPU N64 median <=1s and <=256MiB.",
-    "on_acceptance": "Archive and clean readback scale, assess composition and actual PC/GT gaps."
+    "task": "B5-product-runner-review",
+    "deliverable": "Review fresh scale archive and identical verdict, deterministic combined product package, versioned host interface parity and fresh-process restore; then audit GT and actual PC execution needs.",
+    "acceptance": "Both archives clean, scale re-evaluation exact, two-dt active candidate and 3-body resource parity and exact restore, scope explicit, no new scientific laws.",
+    "on_acceptance": "Archive product evidence, assess PC execution and GT gaps without premature BodyLab 1.0 acceptance."
   },
   "last_change": {
-    "task": "B5-scale-activation",
-    "parent_commit": "751e55f5f165ef439efa156d423092f1941b6857",
+    "task": "B5-scale-review-and-product-activation",
+    "parent_commit": "693b4e52c8d11ae96564328fff1bff8426f8d265",
     "log": "LOG.md",
-    "note": "Complementary population profile, shared native scene and geometry-based donor access, independent scalar oracle, frozen B4 unchanged. Clean baseline gate then grouped scale activated."
+    "note": "Scale correctness and N64 performance pass; archive transferred. Group clean scale readback with explicit profile interface and product package. No dynamics source modification."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -740,19 +745,18 @@
       "active": [
         {
           "id": "B",
-          "task": "B5-scale-runner-review",
+          "task": "B5-product-runner-review",
           "status": "pending_runner",
-          "base": "751e55f5f165ef439efa156d423092f1941b6857",
+          "base": "693b4e52c8d11ae96564328fff1bff8426f8d265",
           "depends": [
-            "B5-scale-preregistration",
-            "B5-scale-runtime",
-            "B5-scale-grouped-evaluator"
+            "B5-scale-runner-review",
+            "B5-product-preregistration"
           ],
           "writes": [
-            "reference/population.py",
+            "reference/session.py",
+            "reference/examples",
             "experiments/B5",
-            "evidence/B5*",
-            "results/B5"
+            "evidence/B5*"
           ],
           "cpu_job_cap_min": 12
         }
@@ -769,7 +773,7 @@
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "B5 clean baseline archive gate then population scale; free standard single logical CPU, no paid resources."
+        "condition": "Scale stored readback then conditional product parity, public standard free CPU; no actual PC claim."
       }
     }
   },
@@ -4561,7 +4565,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_scale_runner_activated",
+    "status": "b5_scale_stored_product_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9416,7 +9420,7 @@
       }
     },
     "b5": {
-      "status": "scale_runner_activated",
+      "status": "scale_stored_product_activated",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -9444,11 +9448,12 @@
           "gzip_sha256": "578436f2f70268355cfc1f8e8b9c4116f14d487143e963d38dba2f4b8c93ec46"
         },
         "bundle_sha256": "159b8bc81144694d6800f11bfc1f4b78cbb5a806f65697c3d9d81aefde53f6d0",
-        "stored_status": "pending"
+        "stored_status": "passed",
+        "stored_run": 48986763692
       },
       "scale": {
         "protocol": "experiments/B5/scale-protocol.md",
-        "status": "activated",
+        "status": "native_pass",
         "runtime": "reference/population.py",
         "target": "N64 resource median >=1x simulated second per wall second, <=256MiB, one CPU thread; actual PC pending",
         "base": "751e55f5f165ef439efa156d423092f1941b6857",
@@ -9458,7 +9463,113 @@
         "workflow": ".github/workflows/b5-reference.yml",
         "planned_steps": 17860,
         "negatives": 13,
-        "restores": 2
+        "restores": 2,
+        "run": 48986763692,
+        "job": 150671925850,
+        "source": "693b4e52c8d11ae96564328fff1bff8426f8d265",
+        "verdict": {
+          "correctness_pass": true,
+          "negatives": 13,
+          "performance": {
+            "scale-128": {
+              "build_s": [
+                0.03187884999999824,
+                0.03108357300000364,
+                0.03145339299999961
+              ],
+              "max_s": 0.5658398850000026,
+              "median_s": 0.5647662200000028,
+              "min_s": 0.5614281940000012,
+              "realtime": 1.7706441436954128,
+              "sampled_s": 1.034546026000001,
+              "samples_s": [
+                0.5614281940000012,
+                0.5658398850000026,
+                0.5647662200000028
+              ]
+            },
+            "scale-16": {
+              "build_s": [
+                0.004426707000000363,
+                0.004496439999996937,
+                0.004542389000000924
+              ],
+              "max_s": 0.07354466400000348,
+              "median_s": 0.07200869300000079,
+              "min_s": 0.07105868800000081,
+              "realtime": 13.887212200893426,
+              "sampled_s": 0.14072289199999943,
+              "samples_s": [
+                0.07105868800000081,
+                0.07354466400000348,
+                0.07200869300000079
+              ]
+            },
+            "scale-2": {
+              "build_s": [
+                0.0022624360000023103,
+                0.0021354190000053563,
+                0.0021062650000018834
+              ],
+              "max_s": 0.013525244000000214,
+              "median_s": 0.01336670900000314,
+              "min_s": 0.0132970169999993,
+              "realtime": 74.8127306429552,
+              "sampled_s": 0.034464413999998555,
+              "samples_s": [
+                0.013525244000000214,
+                0.01336670900000314,
+                0.0132970169999993
+              ]
+            },
+            "scale-64": {
+              "build_s": [
+                0.013626092999999173,
+                0.013812228999995568,
+                0.013590600999997093
+              ],
+              "max_s": 0.2767729229999958,
+              "median_s": 0.27642684199999934,
+              "min_s": 0.27408236400000163,
+              "realtime": 3.617593692294189,
+              "sampled_s": 0.5189636679999978,
+              "samples_s": [
+                0.27642684199999934,
+                0.27408236400000163,
+                0.2767729229999958
+              ]
+            }
+          },
+          "performance_pass": true,
+          "restores": 2,
+          "steps": 17860
+        },
+        "times_s": {
+          "baseline_hash": 0.05,
+          "baseline_readback": 0.2,
+          "run": 8.99,
+          "verify": 0.43,
+          "pack": 0.23
+        },
+        "peak_KiB": 69248,
+        "archive": {
+          "path": "experiments/B5/archive/scale",
+          "chunks": 18,
+          "members": 118,
+          "raw_bytes": 14092652,
+          "gzip_bytes": 1071475,
+          "gzip_sha256": "5869d10d589ca0b5142631e9a9d776cda1d8e4e41bc5758a0c8f6fd223805493"
+        },
+        "stored_status": "pending"
+      },
+      "product": {
+        "status": "activated",
+        "protocol": "experiments/B5/product-protocol.md",
+        "api": "reference/session.py",
+        "builder": "experiments/B5/build_product.py",
+        "probe": "experiments/B5/product_probe.py",
+        "planned_steps": 1920,
+        "base": "693b4e52c8d11ae96564328fff1bff8426f8d265"
       }
     }
   }
