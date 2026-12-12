@@ -1275,3 +1275,6 @@ Static comparison identified donor/ledger/growth/persistence constraints and sna
 
 ## B5 PC hosted smoke and dynamic protocol — 2026-12-12
 CI48989913101/job150681838716 passed 6420 steps, 2.29x N64, 9.42s/66904KiB; raw 10 chunks transferred. Actual PC pending. Dynamic successor protocol frozen for independent multiple growth/actuation clusters, fixed and predecessor controls, heldout shared composition, 9000 planned steps, no result. Base 64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2.
+
+## B5-D runtime source — 2026-12-12
+New dynamic_population.py and isolated worker, reuse fixed resource allocation/local observations, native material projection and paid impulse. Preserve frozen profiles. No native run; independent evaluator next. Base 7e326503040b4a81ab025a5a9254d3129466fbad.

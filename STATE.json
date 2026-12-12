@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-dynamic-implementation",
+  "current_task": "B5-dynamic-evaluator-activation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -689,7 +689,8 @@
     "B5-PC-baseline-preregistration",
     "B5-PC-baseline-implementation",
     "B5-PC-smoke-review",
-    "B5-dynamic-preregistration"
+    "B5-dynamic-preregistration",
+    "B5-dynamic-runtime-source"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -736,16 +737,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-dynamic-implementation",
-    "deliverable": "Implement bounded multi-owner shared active successor and independent evaluator; group PC smoke archive verification with conditional coarse dynamic run",
-    "acceptance": "Frozen group D protocol, unchanged predecessors, 9000 planned native steps across both dt, no scientific acceptance before verification",
-    "on_acceptance": "Verify coarse then conditional fine and evaluate active scale need; actual PC baseline still independently pending"
+    "task": "B5-dynamic-evaluator-activation",
+    "deliverable": "Independent scalar oracle, predecessor projection, archive readback and guarded coarse run",
+    "acceptance": "Frozen group D matrix and thresholds, 3000 planned coarse steps, 15 negatives, eight restores, same-host exact suffix and PC-smoke archive verification; no result before execution",
+    "on_acceptance": "Archive and review coarse then conditional fine"
   },
   "last_change": {
-    "task": "B5-PC-smoke-review-and-dynamic-protocol",
-    "parent_commit": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
+    "task": "B5-dynamic-runtime-source",
+    "parent_commit": "7e326503040b4a81ab025a5a9254d3129466fbad",
     "log": "LOG.md",
-    "note": "Hosted smoke passed; raw archive transferred; new bounded successor protocol frozen before code"
+    "note": "New runtime and isolated worker only; previous sources unchanged; no execution"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -756,9 +757,9 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-dynamic-implementation",
+          "task": "B5-dynamic-evaluator-activation",
           "status": "ready",
-          "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
+          "base": "7e326503040b4a81ab025a5a9254d3129466fbad",
           "depends": [
             "B5-dynamic-preregistration"
           ],
@@ -4586,7 +4587,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_dynamic_preregistered",
+    "status": "b5_dynamic_runtime_implemented",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9676,10 +9677,12 @@
       },
       "gap_screen": "evidence/B5-GT-gap-screen.md",
       "dynamic": {
-        "status": "preregistered",
+        "status": "runtime_implemented",
         "protocol": "experiments/B5/dynamic-protocol.md",
         "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
-        "planned_steps": 9000
+        "planned_steps": 9000,
+        "runtime": "reference/dynamic_population.py",
+        "worker": "experiments/B5/dynamic_worker.py"
       }
     }
   }

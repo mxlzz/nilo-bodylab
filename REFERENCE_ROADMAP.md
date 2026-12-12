@@ -105,3 +105,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5 GT gap screen](evidence/B5-GT-gap-screen.md) selects incremental active shared composition over cap removal or engine rewrite. [PC baseline instructions](experiments/B5/PC.md) and protocol/driver prepared, hosted smoke activated; actual PC pending. Next smoke review and dynamic successor preregistration.
 
 2026-12-12: [hosted PC baseline smoke](evidence/B5-PC-smoke-review.md) passed; actual PC pending. [Group D protocol](experiments/B5/dynamic-protocol.md) frozen before code, bounded common-scene active composition and controls. Next successor implementation and grouped smoke readback/coarse validation.
+
+2026-12-12: [B5-D successor source](evidence/B5-dynamic-source.md) and isolated worker implemented, prior profiles unchanged. Independent evaluator and grouped smoke readback/coarse runner next; no native result.
