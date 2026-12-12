@@ -119,3 +119,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5-D restricted acceptance](audits/B5-dynamic.md), full stored refinement PASS. [B5-E gap screen](evidence/B5-E-gap-screen.md) and [grouped lifecycle/active scale protocol](experiments/B5/lifecycle-protocol.md) frozen: repeated paid local incorporation, shared wear/repair/closure and N64 measured active workload. Next runtime/evaluator; GT and actual PC open.
 
 2026-12-12: [B5-E runtime source](evidence/B5-E-runtime-source.md) implemented on accepted B5-D, evaluator/worker and grouped validation next. No native result.
+
+2026-12-12: [B5-E evaluator activation](evidence/B5-E-evaluator-activation.md), grouped coarse correctness and conditional active scale, no result yet.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-evaluator-activation",
+  "current_task": "B5-lifecycle-coarse-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -700,7 +700,8 @@
     "B5-dynamic-final-stored-review",
     "B5-dynamic-restricted-acceptance",
     "B5-lifecycle-gap-screen-preregistration",
-    "B5-lifecycle-runtime-source"
+    "B5-lifecycle-runtime-source",
+    "B5-lifecycle-evaluator-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -747,16 +748,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-evaluator-activation",
-    "deliverable": "Isolated successor worker and independent wear/chain/scale oracle, grouped coarse activation",
-    "acceptance": "Frozen A/B/C criteria; predecessor projection, repeated material transfer, wear/repair/trap and measured active workload; no result before execution",
-    "on_acceptance": "Evaluate and archive coarse and conditional scale"
+    "task": "B5-lifecycle-coarse-runner-review",
+    "deliverable": "Review complete A/B coarse and conditional C native verdicts, preserve archives and separate performance",
+    "acceptance": "6170 A/B coarse steps, 13 restores, 27 negatives, all 11 cases; conditional C 4500 steps and independent speed verdict",
+    "on_acceptance": "Archive and gate fine A/B; profile if performance fails"
   },
   "last_change": {
-    "task": "B5-lifecycle-runtime-source",
-    "parent_commit": "82c652685bd1679afe6161817c42064ce82635cd",
+    "task": "B5-lifecycle-evaluator-activation",
+    "parent_commit": "133f74da6bc4ad0db7b9779889924b76b0db7982",
     "log": "LOG.md",
-    "note": "Versioned subclass with inherited native growth, local sensing and wear; source only"
+    "note": "Independent oracle and worker, conditional A/B/C coarse activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -764,7 +765,22 @@
     "execution": {
       "max_active": 3,
       "max_concurrent_cpu_jobs": 3,
-      "active": [],
+      "active": [
+        {
+          "id": "P",
+          "task": "B5-lifecycle-coarse-runner-review",
+          "status": "pending_runner",
+          "base": "133f74da6bc4ad0db7b9779889924b76b0db7982",
+          "depends": [
+            "B5-lifecycle-evaluator-activation"
+          ],
+          "writes": [
+            "experiments/B5/archive",
+            "evidence/B5*"
+          ],
+          "cpu_job_cap_min": 12
+        }
+      ],
       "join": {
         "task": "B5/GT acceptance",
         "requires": [
@@ -774,10 +790,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
+        "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "B5-E preregistered; no active runner"
+        "active_jobs": 1,
+        "condition": "A/B coarse then C conditional, free single-CPU runner"
       }
     }
   },
@@ -4569,7 +4585,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_lifecycle_runtime_implemented",
+    "status": "b5_lifecycle_coarse_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9768,7 +9784,7 @@
         }
       },
       "lifecycle": {
-        "status": "runtime_implemented",
+        "status": "coarse_activated",
         "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
         "protocol": "experiments/B5/lifecycle-protocol.md",
         "screen": "evidence/B5-E-gap-screen.md",
@@ -9779,7 +9795,14 @@
           "median_s_max": 1,
           "peak_KiB_max": 262144
         },
-        "runtime": "reference/lifecycle_population.py"
+        "runtime": "reference/lifecycle_population.py",
+        "worker": "experiments/B5/lifecycle_worker.py",
+        "evaluator": "experiments/B5/lifecycle_evaluate.py",
+        "workflow": ".github/workflows/b5-lifecycle.yml",
+        "coarse_steps": 6170,
+        "fine_steps": 12340,
+        "scale_steps": 4500,
+        "negatives_per_resolution": 27
       }
     }
   }

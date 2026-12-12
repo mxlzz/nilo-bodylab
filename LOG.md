@@ -1296,3 +1296,6 @@ CI48999406888/job150712273966 final both stored verdicts and full exact cross-re
 
 ## B5-E lifecycle runtime source — 2026-12-12
 New versioned subclass reuses B5-D growth/observation/native/checkpoint and Population wear chemistry, adds ordered raw chain and inventory/ownership validation. Static source only, independent evaluator/worker next. No measured scale or new native result. Base 82c652685bd1679afe6161817c42064ce82635cd.
+
+## B5-E grouped activation — 2026-12-12
+Independent analytical recurrence, predecessor trace projection, finite reachability, isolated worker, sampled/plain active benchmark. Coarse 6170 steps then conditional 4500 active steps; unchanged protocol, no result yet. Base 133f74da6bc4ad0db7b9779889924b76b0db7982.
