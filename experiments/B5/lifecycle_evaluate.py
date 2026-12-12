@@ -258,7 +258,14 @@ def check_case(dt,name,q,out,oldD,scale):
             else:ck(len(history)==2 and trap_rounds["A"]<trap_rounds["B"],"fixed contrast")
         elif name=="life-push":ck(len(history)==4 and paid["A"]==paid["B"]==1 and not any(trap(a) for a in states),"two growths then two pushes")
         else:ck(len(history)==2 and states["B"]["E"]==0 and not trap("B") and reachability["B"]["positive_reserve"] and reachability["C"]["positive_reserve"],"temporary deprivation")
-    if sparse:ck(len(history)==32 and sum(paid.values())==16 and all(counts[a][0]==50 for a in states if int(a[1:])>=16),"active scale endpoint")
+    if sparse:
+        ck(len(history)==32 and sum(paid.values())==16,"active scale growth/action endpoint")
+        # Direct path processes every round; relay alternates after initial fill.
+        for a in states:
+            if int(a[1:])>=16:
+                relay=any(role=="relay" for role in roles[a].values())
+                ck(counts[a]==([26,25,50] if relay else [50,50,50]),"fixed intake/convert/basal endpoint "+a)
+                ck(len(members[a])==(3 if relay else 2) and stocks["D"+a[1:]]["x"]==(74 if relay else 50),"fixed mass/stock endpoint "+a)
     final=load(d/"final.json");checkpoint(final,q["steps"],r);result=load(d/"result.json");ck(result["steps"]==q["steps"] and result["loader_steps"]==0 and len(result["affinity"])==1,"native capture count/affinity")
     total=q["steps"]
     for cut in q["cuts"]:

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-coarse-runner-review",
+  "current_task": "B5-lifecycle-fine-and-scale-R01-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -701,7 +701,9 @@
     "B5-dynamic-restricted-acceptance",
     "B5-lifecycle-gap-screen-preregistration",
     "B5-lifecycle-runtime-source",
-    "B5-lifecycle-evaluator-activation"
+    "B5-lifecycle-evaluator-activation",
+    "B5-lifecycle-coarse-runner-review",
+    "B5-lifecycle-scale-initial-diagnosis"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -748,16 +750,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-coarse-runner-review",
-    "deliverable": "Review complete A/B coarse and conditional C native verdicts, preserve archives and separate performance",
-    "acceptance": "6170 A/B coarse steps, 13 restores, 27 negatives, all 11 cases; conditional C 4500 steps and independent speed verdict",
-    "on_acceptance": "Archive and gate fine A/B; profile if performance fails"
+    "task": "B5-lifecycle-fine-and-scale-R01-review",
+    "deliverable": "Clean coarse and initial scale archive re-evaluation then conditional fine",
+    "acceptance": "Coarse exact stored; active 4500 steps exact sample/plain/restore and separate performance; fine 12340 steps 13 restores 27 negatives",
+    "on_acceptance": "Archive fine, full refinement and performance disposition"
   },
   "last_change": {
-    "task": "B5-lifecycle-evaluator-activation",
-    "parent_commit": "133f74da6bc4ad0db7b9779889924b76b0db7982",
+    "task": "B5-lifecycle-coarse-pass-scale-R01-fine-activation",
+    "parent_commit": "ea544fdbfd4f27101fd141aa84a09ce1fea94d41",
     "log": "LOG.md",
-    "note": "Independent oracle and worker, conditional A/B/C coarse activated"
+    "note": "Coarse passes, scale evaluator endpoint discrepancy, both archives retained, offline R01 and conditional fine"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -768,11 +770,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-lifecycle-coarse-runner-review",
+          "task": "B5-lifecycle-fine-and-scale-R01-review",
           "status": "pending_runner",
-          "base": "133f74da6bc4ad0db7b9779889924b76b0db7982",
+          "base": "ea544fdbfd4f27101fd141aa84a09ce1fea94d41",
           "depends": [
-            "B5-lifecycle-evaluator-activation"
+            "B5-lifecycle-coarse-runner-review"
           ],
           "writes": [
             "experiments/B5/archive",
@@ -793,7 +795,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "A/B coarse then C conditional, free single-CPU runner"
+        "condition": "Stored coarse and active R01 then conditional fine; free CPU"
       }
     }
   },
@@ -4585,7 +4587,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_lifecycle_coarse_activated",
+    "status": "b5_lifecycle_coarse_pass_scale_R01_fine_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9784,7 +9786,7 @@
         }
       },
       "lifecycle": {
-        "status": "coarse_activated",
+        "status": "coarse_pass_scale_R01_fine_activated",
         "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
         "protocol": "experiments/B5/lifecycle-protocol.md",
         "screen": "evidence/B5-E-gap-screen.md",
@@ -9802,7 +9804,47 @@
         "coarse_steps": 6170,
         "fine_steps": 12340,
         "scale_steps": 4500,
-        "negatives_per_resolution": 27
+        "negatives_per_resolution": 27,
+        "coarse": {
+          "run": 49001366942,
+          "job": 150718657917,
+          "source": "ea544fdbfd4f27101fd141aa84a09ce1fea94d41",
+          "steps": 6170,
+          "restores": 13,
+          "negatives": 27,
+          "cases": 11,
+          "metrics": {
+            "max_position_error": 8.482103908136196e-14,
+            "max_momentum_error": 4.440892098500626e-16,
+            "max_energy_error": 8.881784197001252e-16,
+            "max_penetration": 2.220446049250313e-16
+          },
+          "archive": {
+            "path": "experiments/B5/archive/lifecycle-coarse",
+            "chunks": 19,
+            "files": 153,
+            "raw_bytes": 35380887,
+            "gzip_bytes": 1122805,
+            "gzip_sha256": "64d5b3b913a3f2338d1d6ebb54e64cff8c3696ea3eca5a57045774143c30a4eb"
+          }
+        },
+        "scale_initial": {
+          "run": 49001366942,
+          "job": 150718657917,
+          "source": "ea544fdbfd4f27101fd141aa84a09ce1fea94d41",
+          "verdict": "incomplete_evaluator_endpoint_failure",
+          "archive": {
+            "path": "experiments/B5/archive/lifecycle-scale-initial",
+            "chunks": 36,
+            "files": 27,
+            "raw_bytes": 22275900,
+            "gzip_bytes": 2119857,
+            "gzip_sha256": "d6aac5895b51af3ce2794e6e355fd3c1ebce0a878ea63cae49cfe41bcbf36b89"
+          },
+          "capture_s": 9.03,
+          "peak_KiB": 92500
+        },
+        "scale_revision": "R01 analytic relay endpoint correction, no native rerun"
       }
     }
   }

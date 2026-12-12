@@ -121,3 +121,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5-E runtime source](evidence/B5-E-runtime-source.md) implemented on accepted B5-D, evaluator/worker and grouped validation next. No native result.
 
 2026-12-12: [B5-E evaluator activation](evidence/B5-E-evaluator-activation.md), grouped coarse correctness and conditional active scale, no result yet.
+
+2026-12-12: [B5-E coarse and initial scale review](evidence/B5-E-coarse-and-scale-initial-review.md), coarse passed, active evaluator failed endpoint; R01 offline and conditional fine activated. No scale acceptance.

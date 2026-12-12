@@ -1299,3 +1299,6 @@ New versioned subclass reuses B5-D growth/observation/native/checkpoint and Popu
 
 ## B5-E grouped activation — 2026-12-12
 Independent analytical recurrence, predecessor trace projection, finite reachability, isolated worker, sampled/plain active benchmark. Coarse 6170 steps then conditional 4500 active steps; unchanged protocol, no result yet. Base 133f74da6bc4ad0db7b9779889924b76b0db7982.
+
+## B5-E coarse and initial scale review — 2026-12-12
+CI49001366942/job150718657917 coarse passes 6170/13/27 and 11 cases. Active capture completed, redundant all-fixed intake50 assertion failed; relay analytical26/25 vs direct50/50. Both archives transferred. R01 corrects endpoint only, preserves raw, gates fine on clean coarse and scale correctness. Base ea544fdbfd4f27101fd141aa84a09ce1fea94d41.

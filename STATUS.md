@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-D restricted accepted. B5-E independent oracle and worker implemented; coarse 11-case validation and conditional N64 active benchmark activated. No native verdict yet. Actual PC pending; no integration.
+GT open. B5-E coarse 11/11, 6170 native steps, 13 restores, 27 negatives passed. Active scale capture completed but redundant evaluator endpoint failed; both archives transferred, offline R01 and conditional fine activated. No scale verdict. Actual PC pending.

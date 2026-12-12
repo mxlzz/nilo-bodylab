@@ -1,0 +1,621 @@
+{
+  "chunk_bytes": 60000,
+  "chunks": 19,
+  "files": {
+    "chain-negative/request.json": {
+      "bytes": 9369,
+      "sha256": "a4447bbfa263e79c76c650008f2e8e0280204c58159cbcedff5c32be4b41b7ab"
+    },
+    "chain-negative/result.json": {
+      "bytes": 507,
+      "sha256": "0cae8aa200de342dea91de0687bb4dc41cfab3fea9a41ef50ee201a00883cbeb"
+    },
+    "chain-negative/variants.json": {
+      "bytes": 44942,
+      "sha256": "de546102a59260b8d45272323bdb6968b6e64c3d0dbcb14171578131502f9c88"
+    },
+    "community-overlap-restore-80/final.json": {
+      "bytes": 5123,
+      "sha256": "74b8dff95fe0958f829977e71acc93bf3287a1bdf443a0d571b0f34e7b8a3f2c"
+    },
+    "community-overlap-restore-80/initial.json": {
+      "bytes": 5137,
+      "sha256": "a7f7f5e96d38e0f2ebba97e365e0282d4b8c744d2fb5319ceef24268cbabd5f1"
+    },
+    "community-overlap-restore-80/readback.json": {
+      "bytes": 5137,
+      "sha256": "a7f7f5e96d38e0f2ebba97e365e0282d4b8c744d2fb5319ceef24268cbabd5f1"
+    },
+    "community-overlap-restore-80/request.json": {
+      "bytes": 6031,
+      "sha256": "7a21aa474cfc48bde7feb4977c711592023864ca4f2ab118aaeac601d6a84cd7"
+    },
+    "community-overlap-restore-80/result.json": {
+      "bytes": 169,
+      "sha256": "1080c0143440e1819915cb2ae16071317aa8d74b819e8156468abf34cc7483fa"
+    },
+    "community-overlap-restore-80/trace.jsonl": {
+      "bytes": 521849,
+      "sha256": "67314173978140e2407257578ae18d2fe78eec8a9f22c9602f58bb43f3ce59d1"
+    },
+    "community-overlap/cut-80.json": {
+      "bytes": 5137,
+      "sha256": "a7f7f5e96d38e0f2ebba97e365e0282d4b8c744d2fb5319ceef24268cbabd5f1"
+    },
+    "community-overlap/final.json": {
+      "bytes": 5123,
+      "sha256": "74b8dff95fe0958f829977e71acc93bf3287a1bdf443a0d571b0f34e7b8a3f2c"
+    },
+    "community-overlap/initial.json": {
+      "bytes": 5012,
+      "sha256": "447fdee6d0829dcb5b1078da6d941b3a8fad6ea4de39b82767821c8e76ea4087"
+    },
+    "community-overlap/request.json": {
+      "bytes": 872,
+      "sha256": "b252009793063bf59f587cc916453f2c38f73788e1d2581f94e932768d85440b"
+    },
+    "community-overlap/result.json": {
+      "bytes": 168,
+      "sha256": "c6b5352330b7e6d07441d5e598503e665947da540b99d0a896bfed54c6134716"
+    },
+    "community-overlap/trace.jsonl": {
+      "bytes": 791640,
+      "sha256": "e65a368bb1b39a0c2faa4352ceb17f9a42b74afe7ab6d73f611ba55800fa3721"
+    },
+    "dual-active-restore-40/final.json": {
+      "bytes": 7055,
+      "sha256": "3ab63e46c0280fd36c8663cf122bfda7b2045ae7d7e5a4bb942f1d29413bcc90"
+    },
+    "dual-active-restore-40/initial.json": {
+      "bytes": 6928,
+      "sha256": "6c69697090833452d21641a815bda6919967d47b7769dcae33aedc1fba0318c9"
+    },
+    "dual-active-restore-40/readback.json": {
+      "bytes": 6928,
+      "sha256": "6c69697090833452d21641a815bda6919967d47b7769dcae33aedc1fba0318c9"
+    },
+    "dual-active-restore-40/request.json": {
+      "bytes": 8240,
+      "sha256": "bcb338c094b8371c5d18c31a0d123ccf6bae27280b70eaef2a090a82302f695b"
+    },
+    "dual-active-restore-40/result.json": {
+      "bytes": 168,
+      "sha256": "368d12b742eca04abd45aff764fa7e3685f943e12ca4b5b2e03b3ec05ffabe10"
+    },
+    "dual-active-restore-40/trace.jsonl": {
+      "bytes": 1000407,
+      "sha256": "7026b22be8f0741fb9a829fcf418794dcb4a3a64de658b7d505eb04981cba96b"
+    },
+    "dual-active-restore-80/final.json": {
+      "bytes": 7055,
+      "sha256": "3ab63e46c0280fd36c8663cf122bfda7b2045ae7d7e5a4bb942f1d29413bcc90"
+    },
+    "dual-active-restore-80/initial.json": {
+      "bytes": 7002,
+      "sha256": "98dae30e366c8238a107a3695ab16e8112854d4ac0227d9cbcf8c1be748b8e8b"
+    },
+    "dual-active-restore-80/readback.json": {
+      "bytes": 7002,
+      "sha256": "98dae30e366c8238a107a3695ab16e8112854d4ac0227d9cbcf8c1be748b8e8b"
+    },
+    "dual-active-restore-80/request.json": {
+      "bytes": 8314,
+      "sha256": "1575620744f41fdb90e7a5b8cdfd7620177cfdaab38d8e55bb46c35981c63afb"
+    },
+    "dual-active-restore-80/result.json": {
+      "bytes": 167,
+      "sha256": "ccdb0887b5b1f31466ee91e3319e8b1a85a428b277569fddcff6e1f8726c33fb"
+    },
+    "dual-active-restore-80/trace.jsonl": {
+      "bytes": 797575,
+      "sha256": "813c106ff55f794b1b91c22b107287af40140216975f17cf10c72ff9398475fc"
+    },
+    "dual-active/cut-40.json": {
+      "bytes": 6928,
+      "sha256": "6c69697090833452d21641a815bda6919967d47b7769dcae33aedc1fba0318c9"
+    },
+    "dual-active/cut-80.json": {
+      "bytes": 7002,
+      "sha256": "98dae30e366c8238a107a3695ab16e8112854d4ac0227d9cbcf8c1be748b8e8b"
+    },
+    "dual-active/final.json": {
+      "bytes": 7055,
+      "sha256": "3ab63e46c0280fd36c8663cf122bfda7b2045ae7d7e5a4bb942f1d29413bcc90"
+    },
+    "dual-active/initial.json": {
+      "bytes": 7017,
+      "sha256": "ebb0f1ec2980554ec5adac01b72bd7ec6fb643e914092e49cbeb151fa3bc2961"
+    },
+    "dual-active/request.json": {
+      "bytes": 1290,
+      "sha256": "28fd3d8cda5c7f4c72df86e82bd96b47029b49bbc6bb2ba364880438305c08af"
+    },
+    "dual-active/result.json": {
+      "bytes": 169,
+      "sha256": "a8bddc1a65be624d168bde585fc78f36163209f12e6dc15ec3485d9cf88fdbf0"
+    },
+    "dual-active/trace.jsonl": {
+      "bytes": 1220663,
+      "sha256": "94909cdcf9b07048a0e1c55e5e856bd7956c23e37549c589377bd6ca6fa9e1e4"
+    },
+    "dual-neutral-restore-80/final.json": {
+      "bytes": 6950,
+      "sha256": "b32f64bb3ff20e1d29b297b38a7c368794bf21c1d04efebf2ed60063881e28e1"
+    },
+    "dual-neutral-restore-80/initial.json": {
+      "bytes": 6915,
+      "sha256": "e72426451a48598cf9673a4ff540479b02e8534d320e932c6e542da04298b541"
+    },
+    "dual-neutral-restore-80/readback.json": {
+      "bytes": 6915,
+      "sha256": "e72426451a48598cf9673a4ff540479b02e8534d320e932c6e542da04298b541"
+    },
+    "dual-neutral-restore-80/request.json": {
+      "bytes": 8199,
+      "sha256": "29f98f025ffd29b32f86df39bc8115ae73599e0361e03621ccaddfcfd0b8de30"
+    },
+    "dual-neutral-restore-80/result.json": {
+      "bytes": 169,
+      "sha256": "f14322bb11341e10d2a92d0a2a4e0a303024e04e5006b0a2d990d95a159b8b8a"
+    },
+    "dual-neutral-restore-80/trace.jsonl": {
+      "bytes": 801999,
+      "sha256": "c3585568c942c6248dc355df34b9732e6a8a9c0eabd161ccfd7cdbe21227a9b7"
+    },
+    "dual-neutral/cut-80.json": {
+      "bytes": 6915,
+      "sha256": "e72426451a48598cf9673a4ff540479b02e8534d320e932c6e542da04298b541"
+    },
+    "dual-neutral/final.json": {
+      "bytes": 6950,
+      "sha256": "b32f64bb3ff20e1d29b297b38a7c368794bf21c1d04efebf2ed60063881e28e1"
+    },
+    "dual-neutral/initial.json": {
+      "bytes": 7017,
+      "sha256": "ebb0f1ec2980554ec5adac01b72bd7ec6fb643e914092e49cbeb151fa3bc2961"
+    },
+    "dual-neutral/request.json": {
+      "bytes": 1262,
+      "sha256": "3f2d2cdfca0afb3b556b97a143c080170e8d22239904ed760192bb6dc932e07d"
+    },
+    "dual-neutral/result.json": {
+      "bytes": 168,
+      "sha256": "1d030b114f23746f6aa252e5d851f60af38e540c559983b9705c42076aa50462"
+    },
+    "dual-neutral/trace.jsonl": {
+      "bytes": 1222036,
+      "sha256": "d4c9fea6f4c4ab5740f56cb24ae24ec6d60d327ce021aa526d1f7b6af86d8658"
+    },
+    "fixed-neutral-restore-80/final.json": {
+      "bytes": 7214,
+      "sha256": "fc002bbf795e2d6c3eadb5e3a96d8460fe336d4a12a2f9b4e36dffd358fec2d9"
+    },
+    "fixed-neutral-restore-80/initial.json": {
+      "bytes": 7130,
+      "sha256": "b5461340cd3d4a2d5af3c0ea93f08f6a17899e9072ee520b03420ddf1ade1a2d"
+    },
+    "fixed-neutral-restore-80/readback.json": {
+      "bytes": 7130,
+      "sha256": "b5461340cd3d4a2d5af3c0ea93f08f6a17899e9072ee520b03420ddf1ade1a2d"
+    },
+    "fixed-neutral-restore-80/request.json": {
+      "bytes": 8416,
+      "sha256": "287f7038e14c8a60d4eb6ebc69c9854d674722f91ce9bf112db53ba93d9f7f61"
+    },
+    "fixed-neutral-restore-80/result.json": {
+      "bytes": 167,
+      "sha256": "83dc50916cf7f84f5fcab1ce0322723c2b3392c367796b80c9a81da044100dba"
+    },
+    "fixed-neutral-restore-80/trace.jsonl": {
+      "bytes": 833270,
+      "sha256": "751b464127409f271977a55395a55726240b4999dd37a3355db9a5babdaa604c"
+    },
+    "fixed-neutral/cut-80.json": {
+      "bytes": 7130,
+      "sha256": "b5461340cd3d4a2d5af3c0ea93f08f6a17899e9072ee520b03420ddf1ade1a2d"
+    },
+    "fixed-neutral/final.json": {
+      "bytes": 7214,
+      "sha256": "fc002bbf795e2d6c3eadb5e3a96d8460fe336d4a12a2f9b4e36dffd358fec2d9"
+    },
+    "fixed-neutral/initial.json": {
+      "bytes": 7019,
+      "sha256": "e956f208e7051290445bd9f67325b94d4db89c66939d4d13cf4b1ce230fd93d6"
+    },
+    "fixed-neutral/request.json": {
+      "bytes": 1264,
+      "sha256": "5244aa52a13639227be2947ca7ed3b6598869df71088d1f7dde92d8771ec4fe2"
+    },
+    "fixed-neutral/result.json": {
+      "bytes": 169,
+      "sha256": "55baf7ff23534366de282ef9a85d34989eba32c91e7244630724c795be29a52c"
+    },
+    "fixed-neutral/trace.jsonl": {
+      "bytes": 1246143,
+      "sha256": "e1121fb0794b9543e6ee6c8d7bd3236610f7ca962dd53a7f168712ceca56b84f"
+    },
+    "heldout-shared-restore-80/final.json": {
+      "bytes": 8199,
+      "sha256": "8c66526d216b82dd57397a40a7df3b2e53fda23e89aeb4e46f7d631edf9162f7"
+    },
+    "heldout-shared-restore-80/initial.json": {
+      "bytes": 8085,
+      "sha256": "62d6255aa21b395d9cd3962b13525a94fe35907beb1e3170b3870299a7801a15"
+    },
+    "heldout-shared-restore-80/readback.json": {
+      "bytes": 8085,
+      "sha256": "62d6255aa21b395d9cd3962b13525a94fe35907beb1e3170b3870299a7801a15"
+    },
+    "heldout-shared-restore-80/request.json": {
+      "bytes": 9689,
+      "sha256": "3d461514f4a0ebfc7e9d6667bcbbbdbb079a87c40cbf08daa56cf3ec4fd8efae"
+    },
+    "heldout-shared-restore-80/result.json": {
+      "bytes": 167,
+      "sha256": "e5c94325ca7e2fdee331ff2375d7d3adefd64a1ab2aaee85d3aec3cf591063f0"
+    },
+    "heldout-shared-restore-80/trace.jsonl": {
+      "bytes": 976654,
+      "sha256": "128c6fa3a33a989e9d4110d9b57a72d920b745a7ce909dc018c97dba4c08a187"
+    },
+    "heldout-shared/cut-80.json": {
+      "bytes": 8085,
+      "sha256": "62d6255aa21b395d9cd3962b13525a94fe35907beb1e3170b3870299a7801a15"
+    },
+    "heldout-shared/final.json": {
+      "bytes": 8199,
+      "sha256": "8c66526d216b82dd57397a40a7df3b2e53fda23e89aeb4e46f7d631edf9162f7"
+    },
+    "heldout-shared/initial.json": {
+      "bytes": 8162,
+      "sha256": "eb79da724fe3f3f6d95970f047f5581770d653ae7358833e2d00d4eb13917c59"
+    },
+    "heldout-shared/request.json": {
+      "bytes": 1582,
+      "sha256": "0262bc016900f254418581ae754c7a78f8141d5d6ac421804f3a7f163ca20128"
+    },
+    "heldout-shared/result.json": {
+      "bytes": 167,
+      "sha256": "b2136831fc16a313a353fb14b1490e8a0e28f0459759154445d7866c78b50172"
+    },
+    "heldout-shared/trace.jsonl": {
+      "bytes": 1487324,
+      "sha256": "10dc558c8b21d451ea81be4cf563266aceb6a3d69f1ccb2a79bfad69d4ef27af"
+    },
+    "life-deprived-restore-100/final.json": {
+      "bytes": 8454,
+      "sha256": "9645e25ffd536c8ce79a80f0f40de0abce3c5be4ae73663406f6b4464a2973a9"
+    },
+    "life-deprived-restore-100/initial.json": {
+      "bytes": 8416,
+      "sha256": "e4ce0a50842f0082945508ab0e8e9dc8823f258dd542aaaf004c542b97384362"
+    },
+    "life-deprived-restore-100/readback.json": {
+      "bytes": 8416,
+      "sha256": "e4ce0a50842f0082945508ab0e8e9dc8823f258dd542aaaf004c542b97384362"
+    },
+    "life-deprived-restore-100/request.json": {
+      "bytes": 9960,
+      "sha256": "fda2071c26f6d206aa4e0b128095719209ccdc2872f9c46be5ed5b08936757f3"
+    },
+    "life-deprived-restore-100/result.json": {
+      "bytes": 167,
+      "sha256": "10073d8fd9d52ae0a9a1609379fc3a0b288d36ab775ee636ff7cd936776243c5"
+    },
+    "life-deprived-restore-100/trace.jsonl": {
+      "bytes": 2049785,
+      "sha256": "51f0704e5ab14df7d805ccd438fa20b3aaa072cb34fdff476f9b0b81d148f8d4"
+    },
+    "life-deprived/cut-100.json": {
+      "bytes": 8416,
+      "sha256": "e4ce0a50842f0082945508ab0e8e9dc8823f258dd542aaaf004c542b97384362"
+    },
+    "life-deprived/final.json": {
+      "bytes": 8454,
+      "sha256": "9645e25ffd536c8ce79a80f0f40de0abce3c5be4ae73663406f6b4464a2973a9"
+    },
+    "life-deprived/initial.json": {
+      "bytes": 8590,
+      "sha256": "9b8a8d945b60446822ea46cd82348bf181affb70d5cfdfadf8ef87f884c218a7"
+    },
+    "life-deprived/request.json": {
+      "bytes": 1521,
+      "sha256": "fc4419a8bbb85b74c4f2082e24f7f0a246f1ed871b927069051b1aa13424e214"
+    },
+    "life-deprived/result.json": {
+      "bytes": 168,
+      "sha256": "76d0010ae7aefe9e23353839b89ab215e8cf43ed043dda16e34f01ca371949ac"
+    },
+    "life-deprived/trace.jsonl": {
+      "bytes": 2762615,
+      "sha256": "bdd190c328139b71f9a0ec82f571dfb773ead57860be6f8e46daa4dea6a9fcea"
+    },
+    "life-fixed-restore-100/final.json": {
+      "bytes": 8455,
+      "sha256": "9543c5e35876ce70cdb074d8578d6afdd55783834dc56c50cfe9158f73bb677e"
+    },
+    "life-fixed-restore-100/initial.json": {
+      "bytes": 8418,
+      "sha256": "91eddb69e0568ea91ddc7c1660462613672484de00f0a8efe64f10a39f63922d"
+    },
+    "life-fixed-restore-100/readback.json": {
+      "bytes": 8418,
+      "sha256": "91eddb69e0568ea91ddc7c1660462613672484de00f0a8efe64f10a39f63922d"
+    },
+    "life-fixed-restore-100/request.json": {
+      "bytes": 9964,
+      "sha256": "db83f0517711f471b1b75c32aa57b5168a38d85623b600c80d18cb70cfb8bb0d"
+    },
+    "life-fixed-restore-100/result.json": {
+      "bytes": 169,
+      "sha256": "0423d8b335c839d6874aebbc8228189091a32efa8db1889600637762e58ecea3"
+    },
+    "life-fixed-restore-100/trace.jsonl": {
+      "bytes": 1881284,
+      "sha256": "0187417de2d3aad83355acbb5366a53d6e54d7dbc1e28fb82c7c55b74389423f"
+    },
+    "life-fixed/cut-100.json": {
+      "bytes": 8418,
+      "sha256": "91eddb69e0568ea91ddc7c1660462613672484de00f0a8efe64f10a39f63922d"
+    },
+    "life-fixed/final.json": {
+      "bytes": 8455,
+      "sha256": "9543c5e35876ce70cdb074d8578d6afdd55783834dc56c50cfe9158f73bb677e"
+    },
+    "life-fixed/initial.json": {
+      "bytes": 8594,
+      "sha256": "360c2d058523cd88c2a3bddb59b2e59954ebf860cc638ed445ef46f52096ea56"
+    },
+    "life-fixed/request.json": {
+      "bytes": 1523,
+      "sha256": "7bd86e83bbedf0dc8b53e6100ea4db14cccd4de8fa4d5a660ceb7f38439c7b06"
+    },
+    "life-fixed/result.json": {
+      "bytes": 166,
+      "sha256": "f19bc015f4f1e534faf5efe28336068693a6e3db2a922478d3edd08a2181d355"
+    },
+    "life-fixed/trace.jsonl": {
+      "bytes": 2539003,
+      "sha256": "f07e3e60a01d128f2a83b5a878c545a3ada1282213d95d7136c9c723513a83eb"
+    },
+    "life-push-restore-100/final.json": {
+      "bytes": 8162,
+      "sha256": "93bea3f4115094871c90e800bdb7684023abfb71216ad3c528c58ce31c26a37d"
+    },
+    "life-push-restore-100/initial.json": {
+      "bytes": 8133,
+      "sha256": "1a9cf426ef6a7a8ab357eac3149e6642e3a8e010719ecf7cd3befb61d75c5418"
+    },
+    "life-push-restore-100/readback.json": {
+      "bytes": 8133,
+      "sha256": "1a9cf426ef6a7a8ab357eac3149e6642e3a8e010719ecf7cd3befb61d75c5418"
+    },
+    "life-push-restore-100/request.json": {
+      "bytes": 9703,
+      "sha256": "615c202c0dd054f62f8ce8c0f5492782881051b7941300d447c1fa25f16a1a26"
+    },
+    "life-push-restore-100/result.json": {
+      "bytes": 159,
+      "sha256": "6cc804a649a307bbcf151243d908575b9a883574660005610eef34f700d1834d"
+    },
+    "life-push-restore-100/trace.jsonl": {
+      "bytes": 1732079,
+      "sha256": "51d2733c3e27be158ad8482ebda2a3f67cc7a9ab2418a3f54f2ad12b92059145"
+    },
+    "life-push/cut-100.json": {
+      "bytes": 8133,
+      "sha256": "1a9cf426ef6a7a8ab357eac3149e6642e3a8e010719ecf7cd3befb61d75c5418"
+    },
+    "life-push/final.json": {
+      "bytes": 8162,
+      "sha256": "93bea3f4115094871c90e800bdb7684023abfb71216ad3c528c58ce31c26a37d"
+    },
+    "life-push/initial.json": {
+      "bytes": 8593,
+      "sha256": "6e79d10ccf361b3ca749cb1a146f2f9f8a24f6547e5c6908b3dea29e00916998"
+    },
+    "life-push/request.json": {
+      "bytes": 1547,
+      "sha256": "538ba93c4e67558b97bca8569c21811a1521ce154d5ce4a4daa443a604c5c00a"
+    },
+    "life-push/result.json": {
+      "bytes": 166,
+      "sha256": "be26e8bb73125ff0475a3cc304df60e91d8710e4a61f3fbc6b5d28fa2e016ade"
+    },
+    "life-push/trace.jsonl": {
+      "bytes": 2383776,
+      "sha256": "1f0a42a93ca93d047bdcb71505d9d5711386f922dc0afda0de1bfc6e24b25862"
+    },
+    "life-wear-restore-100/final.json": {
+      "bytes": 7894,
+      "sha256": "60e968102eb0a0ae145af7331e68858f507ab7a037922347e7c87b0d29ce2c91"
+    },
+    "life-wear-restore-100/initial.json": {
+      "bytes": 7857,
+      "sha256": "e1a0fc223dda1dcaa49fb9b7a6b3d5d6c5922885d9c9320eed9983e9e6590be8"
+    },
+    "life-wear-restore-100/readback.json": {
+      "bytes": 7857,
+      "sha256": "e1a0fc223dda1dcaa49fb9b7a6b3d5d6c5922885d9c9320eed9983e9e6590be8"
+    },
+    "life-wear-restore-100/request.json": {
+      "bytes": 9404,
+      "sha256": "07ae894caa7a8105c9d951a9cf7e3258bc05658d6f6bbda7aaf48df0e6bc7213"
+    },
+    "life-wear-restore-100/result.json": {
+      "bytes": 169,
+      "sha256": "da56bade95720fb9d82af0d1924bbc73554fc25da52d05b174a7adc7e9d1f3a7"
+    },
+    "life-wear-restore-100/trace.jsonl": {
+      "bytes": 1711897,
+      "sha256": "2546669ad477379a552a149fa18af3cb72cc01e7a8c92d864ad1cf56107b307b"
+    },
+    "life-wear-restore-30/final.json": {
+      "bytes": 7894,
+      "sha256": "60e968102eb0a0ae145af7331e68858f507ab7a037922347e7c87b0d29ce2c91"
+    },
+    "life-wear-restore-30/initial.json": {
+      "bytes": 8666,
+      "sha256": "5792ce285a443e04a0f73392fb0411673d849789ad18b48957311228a7f40a5d"
+    },
+    "life-wear-restore-30/readback.json": {
+      "bytes": 8666,
+      "sha256": "5792ce285a443e04a0f73392fb0411673d849789ad18b48957311228a7f40a5d"
+    },
+    "life-wear-restore-30/request.json": {
+      "bytes": 10212,
+      "sha256": "fcdf2b886dff3d8e1cdb685da1fc9c753b166b9f46f45b77fc869324e077c0b0"
+    },
+    "life-wear-restore-30/result.json": {
+      "bytes": 166,
+      "sha256": "dc49bb7ca8c11845970daa101f20bcc443079554517911e758609ee855ae0341"
+    },
+    "life-wear-restore-30/trace.jsonl": {
+      "bytes": 2138379,
+      "sha256": "7e3a955d274da7502bfd61c6e5222cb2c31541dc8ca4f563e7fd38bc13e9c0bf"
+    },
+    "life-wear/cut-100.json": {
+      "bytes": 7857,
+      "sha256": "e1a0fc223dda1dcaa49fb9b7a6b3d5d6c5922885d9c9320eed9983e9e6590be8"
+    },
+    "life-wear/cut-30.json": {
+      "bytes": 8666,
+      "sha256": "5792ce285a443e04a0f73392fb0411673d849789ad18b48957311228a7f40a5d"
+    },
+    "life-wear/final.json": {
+      "bytes": 7894,
+      "sha256": "60e968102eb0a0ae145af7331e68858f507ab7a037922347e7c87b0d29ce2c91"
+    },
+    "life-wear/initial.json": {
+      "bytes": 8592,
+      "sha256": "3fed6592be95dd009933add2f556a1e0880beaf94bf1346347c10807ae7d42e2"
+    },
+    "life-wear/request.json": {
+      "bytes": 1524,
+      "sha256": "7199309b3917c2cddd44069b5e91604f1ad1766ad18ea7998622fec01fbcec7a"
+    },
+    "life-wear/result.json": {
+      "bytes": 168,
+      "sha256": "ecc6eb26d9743b432732d688f66a8bea79c3dd9db7eacf1bcf67f65aa0cef1f0"
+    },
+    "life-wear/trace.jsonl": {
+      "bytes": 2354903,
+      "sha256": "2df136527dfcd9f3d97fce9597858b572973c4775f0baee82df57aeb53699b0a"
+    },
+    "negative/request.json": {
+      "bytes": 8249,
+      "sha256": "fa699fccd77dffaa95af160d7f492c3dc1f5408abfbaafaf91a618306e13b1ab"
+    },
+    "negative/result.json": {
+      "bytes": 538,
+      "sha256": "be8b8ec5b716b304baa4c603a9cf5603848ed82354acd6dd2fc18d88e23179c8"
+    },
+    "negative/variants.json": {
+      "bytes": 57895,
+      "sha256": "26f19be663013bb4f34e342d97798857af3ef5858c59c5bb0ab1bce2078bf9f0"
+    },
+    "population-overlap-restore-80/final.json": {
+      "bytes": 6182,
+      "sha256": "49ed4215539d1ed22f8acdf89be4ac9bc23298a95c2abde59a06e6901f8d1ecc"
+    },
+    "population-overlap-restore-80/initial.json": {
+      "bytes": 6086,
+      "sha256": "641b5ba73e6a299f906de8dac80236037ead648f33e1d5e4aeb1436fbf3c0746"
+    },
+    "population-overlap-restore-80/readback.json": {
+      "bytes": 6086,
+      "sha256": "641b5ba73e6a299f906de8dac80236037ead648f33e1d5e4aeb1436fbf3c0746"
+    },
+    "population-overlap-restore-80/request.json": {
+      "bytes": 7178,
+      "sha256": "e44251dacbe9a49663b5365bbb038f7310fc2a73e901a2a1f0e90d23946ee0fe"
+    },
+    "population-overlap-restore-80/result.json": {
+      "bytes": 168,
+      "sha256": "08449c5307ebf4664c1d9ffc8e49b489b20a1cf513e0988cfb6bcbce42ee5c0a"
+    },
+    "population-overlap-restore-80/trace.jsonl": {
+      "bytes": 694281,
+      "sha256": "e0f9d546f0049bd6bab8f340429859904e8645d969e32c93bf014d6abe86c5e6"
+    },
+    "population-overlap/cut-80.json": {
+      "bytes": 6086,
+      "sha256": "641b5ba73e6a299f906de8dac80236037ead648f33e1d5e4aeb1436fbf3c0746"
+    },
+    "population-overlap/final.json": {
+      "bytes": 6182,
+      "sha256": "49ed4215539d1ed22f8acdf89be4ac9bc23298a95c2abde59a06e6901f8d1ecc"
+    },
+    "population-overlap/initial.json": {
+      "bytes": 5983,
+      "sha256": "4316bf7d3d1f277d60fec54247383d4bd03bc28f0bf75f5496a06309d68f57e1"
+    },
+    "population-overlap/request.json": {
+      "bytes": 1070,
+      "sha256": "0a7de24830694c53af583959b3efbf1136f95fbef6890f269818e8f11713792d"
+    },
+    "population-overlap/result.json": {
+      "bytes": 168,
+      "sha256": "b844d1014a473ecfa04ba45d6e03952b4d4c7c4fe7b7805ee229d4e03331985e"
+    },
+    "population-overlap/trace.jsonl": {
+      "bytes": 1038793,
+      "sha256": "8da83aae0c600e9cfb6a4c0e863391f3b98392489dfc6e1a36f896d06eaba54d"
+    },
+    "resource-limited-restore-80/final.json": {
+      "bytes": 7175,
+      "sha256": "44973f8ca34f4e7653e86281edff1c9881ad2b172defdb5daf9ef3942a7e5fad"
+    },
+    "resource-limited-restore-80/initial.json": {
+      "bytes": 7163,
+      "sha256": "1b47d6a299434dc434027cd64b64dad28105d7ae9d61143a83551bd87fa6b71a"
+    },
+    "resource-limited-restore-80/readback.json": {
+      "bytes": 7163,
+      "sha256": "1b47d6a299434dc434027cd64b64dad28105d7ae9d61143a83551bd87fa6b71a"
+    },
+    "resource-limited-restore-80/request.json": {
+      "bytes": 8471,
+      "sha256": "c5b49a50398cab4a9a08eb721330630557decc4cc3e91bc41d935f8fbece4dac"
+    },
+    "resource-limited-restore-80/result.json": {
+      "bytes": 167,
+      "sha256": "cac4f1a71b9744d16638c68a65f145dd6dbf38bdbfc0b48b9104018ff81351f7"
+    },
+    "resource-limited-restore-80/trace.jsonl": {
+      "bytes": 892942,
+      "sha256": "c8b710549f198d1dec48aadb9b89b0b8c352552b548363b54b890665b30c07d7"
+    },
+    "resource-limited/cut-80.json": {
+      "bytes": 7163,
+      "sha256": "1b47d6a299434dc434027cd64b64dad28105d7ae9d61143a83551bd87fa6b71a"
+    },
+    "resource-limited/final.json": {
+      "bytes": 7175,
+      "sha256": "44973f8ca34f4e7653e86281edff1c9881ad2b172defdb5daf9ef3942a7e5fad"
+    },
+    "resource-limited/initial.json": {
+      "bytes": 7014,
+      "sha256": "433187c87469417db8a458ccd0a79f0eb1330595378f0682c96a3998e759212a"
+    },
+    "resource-limited/request.json": {
+      "bytes": 1286,
+      "sha256": "b1ff1cd8d1c04b11e3bfe7689a2d04b9a65f10921861ba2503daba0dae206188"
+    },
+    "resource-limited/result.json": {
+      "bytes": 167,
+      "sha256": "d129f5299af84ed10a890ce1eccc7c32fd6f4507332a422494d36477c902c55b"
+    },
+    "resource-limited/trace.jsonl": {
+      "bytes": 1350033,
+      "sha256": "c41631a0e19c4fc3f7e18828cacbebd7bdf37423dd9f5a266ef7cbdda4445255"
+    },
+    "verdict.json": {
+      "bytes": 151443,
+      "sha256": "bb89e45e0a5d81eb164a21513bd60ffa399684cb96296af87ad0762c868d08de"
+    }
+  },
+  "gzip_bytes": 1122805,
+  "gzip_sha256": "64d5b3b913a3f2338d1d6ebb54e64cff8c3696ea3eca5a57045774143c30a4eb",
+  "raw_bytes": 35380887
+}
