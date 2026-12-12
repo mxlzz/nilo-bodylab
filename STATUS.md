@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open; B1–B4 and B5 package/scale accepted restrictedly. Hosted PC archive accepted; actual PC pending. B5-D coarse stored accepted, fine seven scenarios, 6000 steps, 8 restores, 15 negatives passed; compact cross-dt signature exact. Fine raw archive transferred; full stored refinement gate activated. No wider domain or integration acceptance.
+GT open. B5-D accepted restrictedly after both stored verdicts and full refinement; 9000 steps, 16 exact restores, 30 negatives. B5-E grouped shared physiology, repeated local growth and active N64 benchmark preregistered. No implementation or new run yet. Actual PC pending, no integration.

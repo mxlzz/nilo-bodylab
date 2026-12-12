@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-dynamic-final-stored-review",
+  "current_task": "B5-lifecycle-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -696,7 +696,10 @@
     "B5-dynamic-initial-failure-diagnosis",
     "B5-dynamic-coarse-runner-review",
     "B5-dynamic-coarse-stored-review",
-    "B5-dynamic-fine-runner-review"
+    "B5-dynamic-fine-runner-review",
+    "B5-dynamic-final-stored-review",
+    "B5-dynamic-restricted-acceptance",
+    "B5-lifecycle-gap-screen-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -743,16 +746,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-dynamic-final-stored-review",
-    "deliverable": "Verify fine archive and full signature cross-resolution, restricted audit; choose next functional gap",
-    "acceptance": "Clean both frozen oracle verdicts and full exact signatures, both resolutions within original tolerances; no new native advances",
-    "on_acceptance": "Accept B5-D restricted; prepare grouped active scale/physiology successor, no GT acceptance"
+    "task": "B5-lifecycle-implementation",
+    "deliverable": "Versioned cumulative shared physiology runtime, independent evaluator and grouped coarse validation",
+    "acceptance": "Frozen B5-E protocol, exact B5-D projections and new wear/chain/scale controls; native correctness before scale, no GT acceptance",
+    "on_acceptance": "Archive and evaluate coarse, conditional fine and active performance"
   },
   "last_change": {
-    "task": "B5-dynamic-fine-review-and-final-stored-activation",
-    "parent_commit": "3683ed5b09f67cedcf00bb722596cd69381256ab",
+    "task": "B5-dynamic-accept-and-lifecycle-preregister",
+    "parent_commit": "01f75949703b8cf8f9291e382fa8d12196b295ae",
     "log": "LOG.md",
-    "note": "Coarse stored accepted; fine full runner passed, compact signatures exact, archive transferred, full stored refinement activated"
+    "note": "Full stored refinement passes. B5-E selected and preregistered, no new native steps"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -760,22 +763,7 @@
     "execution": {
       "max_active": 3,
       "max_concurrent_cpu_jobs": 3,
-      "active": [
-        {
-          "id": "P",
-          "task": "B5-dynamic-final-stored-review",
-          "status": "pending_runner",
-          "base": "3683ed5b09f67cedcf00bb722596cd69381256ab",
-          "depends": [
-            "B5-dynamic-fine-runner-review"
-          ],
-          "writes": [
-            "evidence/B5*",
-            "audits/B5*"
-          ],
-          "cpu_job_cap_min": 12
-        }
-      ],
+      "active": [],
       "join": {
         "task": "B5/GT acceptance",
         "requires": [
@@ -785,10 +773,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 12,
+        "aggregate_job_cap_min": 0,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Offline final fine readback and full cross-resolution signature, free CPU, no native steps"
+        "active_jobs": 0,
+        "condition": "B5-E preregistered; no active runner"
       }
     }
   },
@@ -4580,7 +4568,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_dynamic_fine_pass_final_stored_activated",
+    "status": "b5_dynamic_accepted_lifecycle_preregistered",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9674,7 +9662,7 @@
       },
       "gap_screen": "evidence/B5-GT-gap-screen.md",
       "dynamic": {
-        "status": "fine_pass_final_stored_activated",
+        "status": "accepted_restricted",
         "protocol": "experiments/B5/dynamic-protocol.md",
         "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
         "planned_steps": 9000,
@@ -9765,7 +9753,31 @@
           }
         },
         "compact_refinement_exact": true,
-        "refinement": "experiments/B5/dynamic_refinement.py"
+        "refinement": "experiments/B5/dynamic_refinement.py",
+        "final_stored": {
+          "run": 48999406888,
+          "job": 150712273966,
+          "source": "01f75949703b8cf8f9291e382fa8d12196b295ae",
+          "steps": 9000,
+          "restores": 16,
+          "negatives": 30,
+          "cases": 7,
+          "exact_full_signatures": true,
+          "native_steps_in_readback": 0
+        }
+      },
+      "lifecycle": {
+        "status": "preregistered",
+        "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
+        "protocol": "experiments/B5/lifecycle-protocol.md",
+        "screen": "evidence/B5-E-gap-screen.md",
+        "planned_steps": 23010,
+        "scale_target": {
+          "owners": 64,
+          "developing": 16,
+          "median_s_max": 1,
+          "peak_KiB_max": 262144
+        }
       }
     }
   }

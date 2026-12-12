@@ -1290,3 +1290,6 @@ CI48993858160/job150694341335 actual full verdict passed: 3000 steps, 8 restores
 
 ## B5-D fine runner review — 2026-12-12
 CI48998045273/job150707834902 coarse stored gate passed .32s/31736KiB; fine full verdict passed 6000 steps, 8 restores, 15 negatives, 7 cases, B4 fine overlap. Compact cross-dt fields exact. Fine capture 5.63s/66316KiB, evaluator .53s, pack .22s; 15 chunks transferred. Final stored refinement activated; no native steps needed. Base 3683ed5b09f67cedcf00bb722596cd69381256ab.
+
+## B5-D restricted acceptance and B5-E preregistration — 2026-12-12
+CI48999406888/job150712273966 final both stored verdicts and full exact cross-resolution signatures pass, zero native steps in readback. Accept restricted active scene, 9000 steps, 16 restores, 30 negatives; GT open. Screen G2/B3/B5, reuse wear/repair and native projection; defer ungrounded thermal/hydric coupling. Freeze B5-E repeated local growth, shared life cycle and N64 mixed active performance; no new run. Base 01f75949703b8cf8f9291e382fa8d12196b295ae.
