@@ -1278,3 +1278,6 @@ CI48989913101/job150681838716 passed 6420 steps, 2.29x N64, 9.42s/66904KiB; raw 
 
 ## B5-D runtime source — 2026-12-12
 New dynamic_population.py and isolated worker, reuse fixed resource allocation/local observations, native material projection and paid impulse. Preserve frozen profiles. No native run; independent evaluator next. Base 7e326503040b4a81ab025a5a9254d3129466fbad.
+
+## B5-D evaluator and activation — 2026-12-12
+Independent scalar oracle, predecessor projection, exact restore and negative checks implemented. Group clean hosted PC smoke readback with conditional coarse run, 3000 planned steps, unchanged protocol. No result. Base 3e824ed370ccb3fd4992f5724f9b59f011e1c3f8.

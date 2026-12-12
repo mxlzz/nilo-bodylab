@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-dynamic-evaluator-activation",
+  "current_task": "B5-dynamic-coarse-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -690,7 +690,8 @@
     "B5-PC-baseline-implementation",
     "B5-PC-smoke-review",
     "B5-dynamic-preregistration",
-    "B5-dynamic-runtime-source"
+    "B5-dynamic-runtime-source",
+    "B5-dynamic-evaluator-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -737,16 +738,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-dynamic-evaluator-activation",
-    "deliverable": "Independent scalar oracle, predecessor projection, archive readback and guarded coarse run",
-    "acceptance": "Frozen group D matrix and thresholds, 3000 planned coarse steps, 15 negatives, eight restores, same-host exact suffix and PC-smoke archive verification; no result before execution",
-    "on_acceptance": "Archive and review coarse then conditional fine"
+    "task": "B5-dynamic-coarse-runner-review",
+    "deliverable": "Review clean PC-smoke verdict and coarse dynamic run, preserve raw result/negative and evaluate frozen criteria",
+    "acceptance": "B5_PC_HOSTED_STORED_PASS and B5_DYNAMIC_COARSE_RUNNER_PASS, 3000 steps, eight exact restores, 15 negative probes, all seven scalar/physical cases and predecessor projections",
+    "on_acceptance": "Archive and group coarse stored readback with conditional fine"
   },
   "last_change": {
-    "task": "B5-dynamic-runtime-source",
-    "parent_commit": "7e326503040b4a81ab025a5a9254d3129466fbad",
+    "task": "B5-dynamic-evaluator-activation",
+    "parent_commit": "3e824ed370ccb3fd4992f5724f9b59f011e1c3f8",
     "log": "LOG.md",
-    "note": "New runtime and isolated worker only; previous sources unchanged; no execution"
+    "note": "Independent evaluator and PC smoke stored verifier implemented; guarded coarse job activated, no result"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -757,30 +758,17 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-dynamic-evaluator-activation",
-          "status": "ready",
-          "base": "7e326503040b4a81ab025a5a9254d3129466fbad",
+          "task": "B5-dynamic-coarse-runner-review",
+          "status": "pending_runner",
+          "base": "3e824ed370ccb3fd4992f5724f9b59f011e1c3f8",
           "depends": [
-            "B5-dynamic-preregistration"
+            "B5-dynamic-evaluator-activation"
           ],
           "writes": [
-            "reference",
-            "experiments/B5/dynamic*"
+            "experiments/B5/archive",
+            "evidence/B5*"
           ],
-          "cpu_job_cap_min": 0
-        },
-        {
-          "id": "B",
-          "task": "B5-PC-smoke-stored-review",
-          "status": "ready",
-          "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
-          "depends": [
-            "B5-PC-smoke-review"
-          ],
-          "writes": [
-            "evidence/B5-PC*"
-          ],
-          "cpu_job_cap_min": 0
+          "cpu_job_cap_min": 12
         }
       ],
       "join": {
@@ -792,10 +780,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 0,
+        "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "Next implementation; group archived smoke readback and coarse validation after source frozen"
+        "active_jobs": 1,
+        "condition": "Clean hosted smoke archive gate then conditional coarse native composition, free public CPU"
       }
     }
   },
@@ -4587,7 +4575,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_dynamic_runtime_implemented",
+    "status": "b5_dynamic_coarse_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9677,12 +9665,18 @@
       },
       "gap_screen": "evidence/B5-GT-gap-screen.md",
       "dynamic": {
-        "status": "runtime_implemented",
+        "status": "coarse_activated",
         "protocol": "experiments/B5/dynamic-protocol.md",
         "base": "64cfc624fb6dab2a3faa28c9d9e0536179cf6bc2",
         "planned_steps": 9000,
         "runtime": "reference/dynamic_population.py",
-        "worker": "experiments/B5/dynamic_worker.py"
+        "worker": "experiments/B5/dynamic_worker.py",
+        "evaluator": "experiments/B5/dynamic_evaluate.py",
+        "workflow": ".github/workflows/b5-dynamic.yml",
+        "coarse_planned_steps": 3000,
+        "fine_planned_steps": 6000,
+        "coarse_restores": 8,
+        "coarse_negatives": 15
       }
     }
   }

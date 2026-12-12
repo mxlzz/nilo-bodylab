@@ -107,3 +107,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [hosted PC baseline smoke](evidence/B5-PC-smoke-review.md) passed; actual PC pending. [Group D protocol](experiments/B5/dynamic-protocol.md) frozen before code, bounded common-scene active composition and controls. Next successor implementation and grouped smoke readback/coarse validation.
 
 2026-12-12: [B5-D successor source](evidence/B5-dynamic-source.md) and isolated worker implemented, prior profiles unchanged. Independent evaluator and grouped smoke readback/coarse runner next; no native result.
+
+2026-12-12: [B5-D grouped activation](evidence/B5-dynamic-activation.md): independent evaluator and guarded PC smoke readback/conditional coarse native validation activated; no result yet.

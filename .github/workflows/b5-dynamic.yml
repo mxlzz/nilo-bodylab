@@ -1,0 +1,58 @@
+name: B5 dynamic composition — coarse and PC smoke readback
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-dynamic.yml']
+permissions: {}
+jobs:
+  coarse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Frozen source, archived PC smoke and conditional dynamic capture
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "3e824ed370ccb3fd4992f5724f9b59f011e1c3f8:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B4 experiments/B5/dynamic-protocol.md experiments/B5/dynamic_worker.py experiments/B5/scale_evaluate.py experiments/B5/product_readback.py experiments/B5/build_product.py experiments/B5/build_bundle.py experiments/B5/archive experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:'
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2"; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@"
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time"
+          }
+          base="$RUNNER_TEMP/base";scale="$RUNNER_TEMP/scale";pc="$RUNNER_TEMP/pc";old4="$RUNNER_TEMP/old4";stage="$RUNNER_TEMP/stage";out="$RUNNER_TEMP/dynamic"
+          timed BASE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/baseline "$base"
+          timed PC_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/pc-smoke "$pc"
+          timed PC_STORED 300 python3 experiments/B5/pc_smoke_readback.py "$pc" "$base" "$RUNNER_TEMP/pc-stage"
+          timed SCALE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/scale "$scale"
+          timed B4_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B4/archive/coarse "$old4"
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          mkdir -p "$stage" "$out"
+          cp --parents reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/population.py reference/dynamic_population.py experiments/B5/dynamic_worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
+          python -m compileall -q "$stage" experiments/B5/dynamic_evaluate.py
+          if ! timed DYNAMIC_RUN 300 python experiments/B5/dynamic_evaluate.py run .001 "$stage" "$out" "$scale"; then
+            if find "$out" -type f -print -quit | grep -q .; then timed FAILED_PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/failed.tar.gz"; fi
+            exit 1
+          fi
+          if ! timed DYNAMIC_VERIFY 300 python experiments/B5/dynamic_evaluate.py verify .001 "$out" "$old4" "$scale"; then
+            timed FAILED_PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/failed.tar.gz"
+            exit 1
+          fi
+          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/dynamic.tar.gz"
+          echo B5_DYNAMIC_COARSE_RUNNER_PASS=true
