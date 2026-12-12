@@ -124,6 +124,8 @@ class Community:
         else:s.advance();post=s.snap()
         self.action_status={k:reason if k==a else None for k in self.signs}
         if a is not None:event=dict(owner=a,kind="push",reason=reason,pre=pre,post=post,reserve_pre=reserve,reserve_post=s.states[a]["E"],force_N=force,work_J=work)
+        # Boundary forces belong to the completed mechanical step, before any growth rebuild (B3 contract).
+        boundary_force=s.d.qfrc_applied.tolist();boundary_cartesian=s.d.xfrc_applied.tolist()
         ph=None;growth=None
         if s.step%round(.02/s.dt)==0:
             before=dict(states=copy.deepcopy(s.states),stock=copy.deepcopy(s.stock));events=s.react();ph=dict(pre=before,events=events,post=dict(states=copy.deepcopy(s.states),stock=copy.deepcopy(s.stock)))
@@ -132,8 +134,9 @@ class Community:
                 a=raw["owner"];z=s.snap();req=dict(enabled=True,owner=a,anchor=raw["anchor"],raw=raw["id"])
                 if math.dist(legacy.point(z,s.idx[a],raw["anchor"]),legacy.point(z,s.idx["raw:"+raw["id"]],raw["id"]))>1e-8:growth=dict(request=req,accepted=False,reason="relative-speed",pre=s.record(),post=s.record())
                 else:growth=s.grow(req)
+        need(not any(s.d.qfrc_applied) and not any(s.d.xfrc_applied.flat),"unsettled post-growth force")
         public=self._public()
-        if self._instrument is not None:self._instrument(dict(record=s.record(),public=public,physiology=ph,action=event,growth=growth,ledger=self._ledger(),constraint_pre_N=constraint,boundary_force_N=s.d.qfrc_applied.tolist(),boundary_cartesian_N=s.d.xfrc_applied.tolist()))
+        if self._instrument is not None:self._instrument(dict(record=s.record(),public=public,physiology=ph,action=event,growth=growth,ledger=self._ledger(),constraint_pre_N=constraint,boundary_force_N=boundary_force,boundary_cartesian_N=boundary_cartesian))
         return public
     def _validate(self):
         s=self._scene;c=self._native_config;r=s.record();z=r["physical"];initial=initial_recipe(c);check_recipe(self._config,c,r)

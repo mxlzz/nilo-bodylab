@@ -137,7 +137,7 @@ def check_case(dt,name,q,out,base):
                 for v in members(k):pos[v][0]+=vel[k]*dt
             if impact and (i*dt<=.19+1e-12 or name=="remote-impact"):
                 ck(all(vec(z["pos"][j],[initialpos[j][0]+initialvel[k]*i*dt,initialpos[j][1]],1e-8) for k in gs for j in members(k)),"free flight")
-            ck(r["step"]==i and all(v==0 for v in row["boundary_force_N"]) and all(v==0 for g in row["boundary_cartesian_N"] for v in g),"settled boundary")
+            ck(r["step"]==i and len(row["boundary_force_N"])==3*len(gs) and len(row["boundary_cartesian_N"])==len(gs)+1 and all(len(g)==6 for g in row["boundary_cartesian_N"]) and all(v==0 for v in row["boundary_force_N"]) and all(v==0 for g in row["boundary_cartesian_N"] for v in g),"settled pre-growth boundary")
             ph=row["physiology"];ge=row["growth"]
             if i%period==0:
                 ck(ph is not None and ph["pre"]==chemistry() and [ev["owner"] for ev in ph["events"]]==cfg["priority"],"reaction pre/order")
@@ -216,7 +216,17 @@ def check_case(dt,name,q,out,base):
         ck((rs/"trace.jsonl").read_bytes()==b"".join(rows[cut:]),"exact suffix");ck(load(rs/"result.json")==dict(steps=n-cut,cursor=n,loader_steps=0),"restore count");count+=n-cut
     return dict(steps=count,restores=len(q["cuts"]),terminal=copy.deepcopy(chemistry()),signature=sig,growth=growthsig,actions=actions,counts=counts,ledger=ledger(),mass={a:len(ids[a]) for a in ids},velocity={k:vel[k] for k in groups()},mechanical_deficit=K0-K if impact else 0.,peak_force=peak,first_force=onset,max_penetration=maxpen,max_energy_residual=maxE,max_momentum_residual=maxP)
 def verify(dt,out,base):
-    cases={name:check_case(dt,name,q,out,base) for name,q in matrix(dt).items()}
+    cases={};failures={}
+    for name,q in matrix(dt).items():
+        try:
+            cases[name]=check_case(dt,name,q,out,base)
+            print("B4_CASE_PASS="+name,flush=True)
+        except Exception as exc:
+            import traceback
+            failures[name]=repr(exc)
+            print("B4_CASE_FAILURE="+name+" "+repr(exc),flush=True)
+            traceback.print_exc()
+    ck(not failures,"failed cases: "+repr(failures))
     ck(cases["scarce"]["counts"]!=cases["reverse-priority"]["counts"],"priority contrast")
     ck((out/"scarce/trace.jsonl").read_bytes()==(out/"reordered/trace.jsonl").read_bytes(),"canonical ordering")
     ck(cases["scarce"]==cases["reordered"],"reordered verdict")

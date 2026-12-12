@@ -655,7 +655,9 @@
     "B4-grouped-evaluator",
     "B4-coarse-activation",
     "B4-coarse-R01-failure-review",
-    "B4-coarse-R02-activation"
+    "B4-coarse-R02-activation",
+    "B4-coarse-R02-failure-review",
+    "B4-coarse-R03-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -701,15 +703,15 @@
   "blocked_by": [],
   "next_action": {
     "task": "B4-coarse-runner-review",
-    "deliverable": "Review R02 grouped coarse result; retain both prior failures; if accepted, archive and group clean readback with conditional fine.",
+    "deliverable": "Review R03 grouped coarse result and all case diagnostics; if accepted, archive and group clean readback with conditional fine.",
     "acceptance": "5320 steps, 15 exact restores, 25 negatives, actual finite stock and addressed growth/actuation, impact and remote control, exact B3 projection.",
     "on_acceptance": "Archive coarse and group clean gate with frozen fine."
   },
   "last_change": {
-    "task": "B4-coarse-R02",
-    "parent_commit": "47678c446f2bfdc775a9657a367ed29d37026151",
+    "task": "B4-coarse-R03",
+    "parent_commit": "8c90c869e5a86765589060a460216ffa87575d2c",
     "log": "LOG.md",
-    "note": "R01 native modes completed but exact B3 projection failed; static witness representation mismatch (-1 vs -1.0), diagnostic and exact source guard for R02; no acceptance or physical law change."
+    "note": "R02 exact projection first differed at growth step 20 in boundary_cartesian_N shape; record pre-rebuild force boundary, check post-rebuild zero forces, strengthen boundary shape checks and aggregate case diagnostics. No physical law or acceptance relaxation."
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -722,7 +724,7 @@
           "id": "B",
           "task": "B4-coarse-runner-review",
           "status": "pending_runner",
-          "base": "47678c446f2bfdc775a9657a367ed29d37026151",
+          "base": "8c90c869e5a86765589060a460216ffa87575d2c",
           "depends": [
             "B4-preregistration",
             "B4-runtime-implementation",
@@ -749,7 +751,7 @@
         "aggregate_job_cap_min": 24,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "B4 R02 coarse only; fine conditional on accepted archived coarse."
+        "condition": "B4 R03 coarse only; fine conditional on accepted archived coarse."
       }
     }
   },
@@ -4541,7 +4543,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B4",
-    "status": "b4_coarse_r02_activated",
+    "status": "b4_coarse_r03_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -7271,7 +7273,7 @@
       "audit": "audits/B3.md"
     },
     "b4": {
-      "status": "coarse_r02_activated",
+      "status": "coarse_r03_activated",
       "base": "753a3e3db7b75808d5c193dd2844fb7c17306166",
       "screen": "evidence/B4-component-screen.md",
       "protocol": "experiments/B4/protocol.md",
@@ -7306,6 +7308,19 @@
         "evidence": "evidence/B4-R01-projection-failure.md",
         "evaluator_blob": "d6ac79d4e5142de3890200d9f7bc389f23860a3a",
         "change": "single-plastic raw x representation computed as -.5-.5; exact comparison unchanged; first-difference diagnostic added",
+        "status": "failed",
+        "run": 48970805292,
+        "job": 150620936226,
+        "source": "8c90c869e5a86765589060a460216ffa87575d2c",
+        "native_modes_completed": true,
+        "times_s": {"capture": 4.98, "restore": 6.26, "negative": 0.25},
+        "peak_KiB": 66492,
+        "failure": "exact B3 projection at step 20: $.boundary_cartesian_N length 3 vs 4; no final verdict/archive"
+      },
+      "r03": {
+        "evidence": "evidence/B4-R02-boundary-failure.md",
+        "runtime_blob": "9421131158cbe999c95e5e3860cc898dedd2ed60",
+        "evaluator_blob": "e6698263213dc55e818cf45eb1b3e931ed6a0a6c",
         "status": "activated"
       }
     }

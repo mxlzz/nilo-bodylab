@@ -81,3 +81,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-11: B4 initial preflight rejected added example file; source guard corrected, no native result, frozen grouped validation reactivated.
 
 2026-12-12: [B4 R01 projection failure and R02](evidence/B4-R01-projection-failure.md): native modes completed, exact predecessor check failed. Static input representation correction and first-difference diagnostic; unchanged scientific matrix/criteria and frozen runtime/worker. Coarse R02 activated, B4/GT remain open.
+
+2026-12-12: [B4 R02 failure and R03](evidence/B4-R02-boundary-failure.md): first 19 predecessor rows exact; growth-step instrumentation mismatch. Correct observation boundary and add aggregate case diagnostics, no scientific relaxation. R03 coarse activated; B4/GT remain open.
