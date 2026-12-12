@@ -125,3 +125,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5-E coarse and initial scale review](evidence/B5-E-coarse-and-scale-initial-review.md), coarse passed, active evaluator failed endpoint; R01 offline and conditional fine activated. No scale acceptance.
 
 2026-12-12: [B5-E fine and scale R01 review](evidence/B5-E-fine-and-scale-R01-review.md): coarse stored/fine and active N64 correctness passed; performance failed (0.678x real time). Fine archive transferred, full stored refinement activated; next bounded profiling, no change to threshold. Actual PC/GT open.
+
+2026-12-12: [B5-E restricted correctness acceptance](audits/B5-E.md); active N64 performance failed. [Frozen profile protocol](experiments/B5/lifecycle-profile-protocol.md) activated; actual PC and GT open.

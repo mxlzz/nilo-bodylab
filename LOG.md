@@ -1305,3 +1305,7 @@ CI49001366942/job150718657917 coarse passes 6170/13/27 and 11 cases. Active capt
 
 ## B5-E fine and scale R01 review — 2026-12-12
 CI49001861781/job150720257608: coarse stored pass, scale correctness true but median 1.474819401s/1s, performance false. Fine 12340/13/27, 11 cases passed, compact signatures exact. 34 fine archive chunks transferred, final full offline refinement activated. No native rerun of scale; profile next after gate. Base 9966ec806dac8309d507fa89ba9d5be18e32c6bb.
+
+
+## B5-E final stored acceptance and profiling activation — 2026-12-12
+CI49002814817/job150723319973: coarse and fine stored verdicts, full refinement, active R01 correctness true/performance false verified. A/B and C correctness accepted restrictedly; GT open. Frozen N64 profiling protocol and driver activated, 4000 planned native steps, no new result. Base 54ccc97728999ddb7379d2c35e95c3a843524f6a.

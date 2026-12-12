@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-E coarse stored and fine all 11 scenarios passed; active N64 correctness PASS (32 attachments, 16 pushes), performance FAIL (1.475s per simulated second). Fine archive transferred; final offline readback activated. Actual PC pending.
+GT open. B5-E final stored correctness accepted restrictedly (11 cases both resolutions, 26 restores, 54 negatives); active N64 performance FAIL (1.475s/s). Frozen active profiling activated; no result yet. Actual PC pending.

@@ -1,0 +1,52 @@
+name: B5-E-P lifecycle — frozen active scale profile
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-lifecycle-profile.yml']
+permissions: {}
+jobs:
+  profile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Frozen active workload diagnosis
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "54ccc97728999ddb7379d2c35e95c3a843524f6a:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B5/lifecycle_worker.py experiments/B5/lifecycle-protocol.md experiments/B5/archive/lifecycle-scale-initial experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:'
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2" rc=0; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@" || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          archived="$RUNNER_TEMP/archived"; stage="$RUNNER_TEMP/stage"; out="$RUNNER_TEMP/profile"
+          timed ACTIVE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-scale-initial "$archived"
+          python3 -m venv "$RUNNER_TEMP/env"
+          source "$RUNNER_TEMP/env/bin/activate"
+          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
+          mkdir -p "$stage"
+          cp --parents reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/population.py reference/dynamic_population.py reference/lifecycle_population.py experiments/B5/lifecycle_worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
+          python -m compileall -q "$stage" experiments/B5/lifecycle_profile.py
+          if ! timed PROFILE 300 python experiments/B5/lifecycle_profile.py "$stage" "$archived" "$out"; then
+            if test -d "$out" && find "$out" -type f -print -quit | grep -q .; then timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/failed-profile.tar.gz"; fi
+            exit 1
+          fi
+          cp "$RUNNER_TEMP/PROFILE.time" "$out/"
+          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/profile.tar.gz"
+          echo B5_E_PROFILE_PASS=true

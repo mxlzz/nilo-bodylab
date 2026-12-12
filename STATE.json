@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-final-stored-refinement",
+  "current_task": "B5-lifecycle-profile-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -705,7 +705,10 @@
     "B5-lifecycle-coarse-runner-review",
     "B5-lifecycle-scale-initial-diagnosis",
     "B5-lifecycle-scale-R01-review",
-    "B5-lifecycle-fine-runner-review"
+    "B5-lifecycle-fine-runner-review",
+    "B5-lifecycle-final-stored-refinement",
+    "B5-lifecycle-restricted-correctness-acceptance",
+    "B5-lifecycle-profile-preregistration-activation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -747,21 +750,22 @@
     "audits/B1.0.md",
     "audits/B1.1.md",
     "audits/B4.md",
-    "audits/B5-product.md"
+    "audits/B5-product.md",
+    "audits/B5-E.md"
   ],
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-final-stored-refinement",
-    "deliverable": "Clean archive verification, full cross-resolution signatures and repeat offline scale verdict",
-    "acceptance": "Both complete stored verdicts, exact reaction/topology/terminal/ledger signatures, scale correctness true and performance false retained; no native steps",
-    "on_acceptance": "Restricted scientific acceptance; preregister bounded active-scale profiling and optimization against same workload, actual PC and GT open"
+    "task": "B5-lifecycle-profile-runner-review",
+    "deliverable": "Review frozen active N64 profiling, archive raw output and identify bounded optimization if supported",
+    "acceptance": "Four exact same-host checkpoints, 4000 native steps, explicit diagnostic pass, raw profile and resource evidence; no performance acceptance",
+    "on_acceptance": "Preregister targeted optimization with unchanged C threshold and correctness regressions; actual PC and GT open"
   },
   "last_change": {
-    "task": "B5-lifecycle-final-stored-refinement",
-    "parent_commit": "9966ec806dac8309d507fa89ba9d5be18e32c6bb",
+    "task": "B5-lifecycle-profile-runner-review",
+    "parent_commit": "54ccc97728999ddb7379d2c35e95c3a843524f6a",
     "log": "LOG.md",
-    "note": "Fine passed; active scale correctness passed, performance failed; archive and final offline gate activated"
+    "note": "B5-E stored correctness accepted; active scale performance failure preserved, profile activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -772,11 +776,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-lifecycle-fine-and-scale-R01-review",
+          "task": "B5-lifecycle-profile-runner-review",
           "status": "pending_runner",
-          "base": "ea544fdbfd4f27101fd141aa84a09ce1fea94d41",
+          "base": "54ccc97728999ddb7379d2c35e95c3a843524f6a",
           "depends": [
-            "B5-lifecycle-coarse-runner-review"
+            "B5-lifecycle-final-stored-refinement"
           ],
           "writes": [
             "experiments/B5/archive",
@@ -797,7 +801,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Stored coarse and active R01 then conditional fine; free CPU"
+        "condition": "Frozen active profiling only, free CPU"
       }
     }
   },
@@ -9788,7 +9792,7 @@
         }
       },
       "lifecycle": {
-        "status": "fine_pass_scale_correctness_pass_performance_failed_final_stored_activated",
+        "status": "correctness_accepted_restricted_performance_failed_profile_activated",
         "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
         "protocol": "experiments/B5/lifecycle-protocol.md",
         "screen": "evidence/B5-E-gap-screen.md",
@@ -9911,7 +9915,29 @@
             "max_penetration": 2.220446049250313e-16
           }
         },
-        "compact_refinement_exact": true
+        "compact_refinement_exact": true,
+        "final_stored": {
+          "run": 49002814817,
+          "job": 150723319973,
+          "source": "54ccc97728999ddb7379d2c35e95c3a843524f6a",
+          "coarse_steps": 6170,
+          "fine_steps": 12340,
+          "restores": 26,
+          "negatives": 54,
+          "exact_full_signatures": true,
+          "scale_correctness_pass": true,
+          "scale_performance_pass": false,
+          "native_steps_in_readback": 0
+        },
+        "audit": "audits/B5-E.md",
+        "profile": {
+          "status": "activated",
+          "base": "54ccc97728999ddb7379d2c35e95c3a843524f6a",
+          "protocol": "experiments/B5/lifecycle-profile-protocol.md",
+          "driver": "experiments/B5/lifecycle_profile.py",
+          "workflow": ".github/workflows/b5-lifecycle-profile.yml",
+          "planned_steps": 4000
+        }
       }
     }
   }
