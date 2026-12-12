@@ -1317,3 +1317,7 @@ CI49003296144/job150724880121: 4000 steps, exact checkpoints, median .925913282s
 
 ## B5-E-O grouped runner review — 2026-12-12
 CI49004078808/job150727411963: profile stored pass, coarse 6170/13/27 exact semantics; C 4500 steps, paired 3000 baseline steps, exact state and median .917578585 -> .716922348s, 1.279886 speedup, correctness and performance pass. Peak93380KiB. 57 chunks transferred; clean group and fine regression/refinement activated under unchanged criteria. Actual PC and GT open. Base a91dbcfedfbb90ecf2d3f4b2ccc4a2ccd646387c.
+
+
+## B5-E-O fine runner review — 2026-12-12
+CI49022244215/job150786394651: stored group and paired verdict exact, fine 12340/13/27, 11 cases, full original equivalence and refinement passed. 34 chunks transferred; final offline verification activated. See evidence/B5-E-opt-fine-review.md. Base 0e69d489b8996573117f795bab402dcc274ef6a0.

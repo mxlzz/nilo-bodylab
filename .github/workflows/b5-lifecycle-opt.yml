@@ -1,4 +1,4 @@
-name: B5-E-O lifecycle — stored group and conditional fine
+name: B5-E-O lifecycle — final stored verification
 on:
   workflow_dispatch:
   push:
@@ -6,7 +6,7 @@ on:
     paths: ['.github/workflows/b5-lifecycle-opt.yml']
 permissions: {}
 jobs:
-  fine:
+  stored:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     env:
@@ -15,15 +15,15 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
-      - name: Stored group and conditional fine regression
+      - name: Final offline archive verification
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "a91dbcfedfbb90ecf2d3f4b2ccc4a2ccd646387c:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "0e69d489b8996573117f795bab402dcc274ef6a0:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/lifecycle-optimization-protocol.md experiments/B5/lifecycle_opt_compare.py experiments/B5/lifecycle_evaluate.py experiments/B5/lifecycle_refinement.py experiments/B5/archive/lifecycle-profile experiments/B5/archive/lifecycle-coarse experiments/B5/archive/lifecycle-fine experiments/B5/archive/dynamic-coarse experiments/B5/archive/dynamic-fine experiments/B5/archive/scale experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B5/lifecycle_worker.py experiments/B5/lifecycle-protocol.md experiments/B5/archive/lifecycle-scale-initial experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/lifecycle-optimization-protocol.md experiments/B5/lifecycle_opt_compare.py experiments/B5/lifecycle_opt_fine_compare.py experiments/B5/archive/lifecycle-opt-group experiments/B5/lifecycle_evaluate.py experiments/B5/lifecycle_refinement.py experiments/B5/archive/lifecycle-profile experiments/B5/archive/lifecycle-coarse experiments/B5/archive/lifecycle-fine experiments/B5/archive/dynamic-coarse experiments/B5/archive/dynamic-fine experiments/B5/archive/scale experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B5/lifecycle_worker.py experiments/B5/lifecycle-protocol.md experiments/B5/archive/lifecycle-scale-initial experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:'
@@ -50,24 +50,8 @@ jobs:
           echo B5_E_OPT_GROUP_STORED_PASS=true
           timed D_FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/dynamic-fine "$oldF"
           timed ORIGINAL_FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-fine "$originalF"
-          python3 -m venv "$RUNNER_TEMP/env"
-          source "$RUNNER_TEMP/env/bin/activate"
-          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          mkdir -p "$stage" "$out"
-          cp --parents reference/body.py reference/active.py reference/persistent.py reference/diverse.py reference/population.py reference/dynamic_population.py reference/lifecycle_population.py experiments/B5/lifecycle_worker.py experiments/T01-C01/runtime.py experiments/T01-C01/run.py experiments/T01-C01/config.json experiments/V01-A01a/run.py experiments/V01-A01a/controller.py experiments/D01-A01/run.py experiments/G07-A01/compiler.py "$stage"
-          cp -r "$stage" "$cand"
-          cp reference/lifecycle_optimized.py "$cand/reference/"
-          python -c 'from pathlib import Path; import sys; p=Path(sys.argv[1]); s=p.read_text(); old="from lifecycle_population import LifecyclePopulation,legacy"; assert s.count(old)==1; p.write_text(s.replace(old,"from lifecycle_population import legacy\\nfrom lifecycle_optimized import OptimizedLifecyclePopulation as LifecyclePopulation".replace("\\n","\n")))' "$cand/experiments/B5/lifecycle_worker.py"
-          python -m compileall -q "$cand" experiments/B5/lifecycle_opt_fine_compare.py
-          run_fine() {
-            timed FINE_RUN 300 python experiments/B5/lifecycle_evaluate.py run .0005 "$cand" "$out" "$scale" || return $?
-            timed FINE_VERIFY 300 python experiments/B5/lifecycle_evaluate.py verify .0005 "$out" "$oldF" "$scale" || return $?
-            timed FINE_COMPARE 300 python experiments/B5/lifecycle_opt_fine_compare.py "$originalF" "$out" || return $?
-            timed REFINEMENT 300 python experiments/B5/lifecycle_refinement.py "$group/coarse" "$out" || return $?
-          }
-          rc=0; run_fine || rc=$?
-          for p in "$RUNNER_TEMP/"*.time; do cp "$p" "$out/"; done
-          timed PACK 120 python experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/opt-fine.tar.gz"
-          test "$rc" = 0
-          test -s "$out/verdict.json"
-          echo B5_E_OPT_FINE_COMPLETE=true
+          timed FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-opt-fine "$out"
+          timed FINE_STORED 300 python3 experiments/B5/lifecycle_evaluate.py stored .0005 "$out" "$oldF" "$scale"
+          timed FINE_COMPARE 300 python3 experiments/B5/lifecycle_opt_fine_compare.py "$originalF" "$out"
+          timed REFINEMENT 300 python3 experiments/B5/lifecycle_refinement.py "$group/coarse" "$out"
+          echo B5_E_OPT_FINAL_STORED_PASS=true

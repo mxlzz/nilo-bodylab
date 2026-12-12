@@ -131,3 +131,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-12: [B5-E profile review](evidence/B5-E-profile-review.md); variable hosted performance, unused witness construction identified. [Bounded optimization protocol](experiments/B5/lifecycle-optimization-protocol.md) with unchanged physics, grouped coarse and paired scale activated. Actual PC and GT open.
 
 2026-12-12: [B5-E-O group](evidence/B5-E-opt-group-review.md) exact coarse and paired active performance pass. Conditional fine and refinement activated; actual PC and GT open.
+
+2026-12-12: [B5-E-O fine review](evidence/B5-E-opt-fine-review.md): clean group and fine regression passed, full signatures exact. Fine archive transferred; final offline verification activated. Product and actual PC/GT open.

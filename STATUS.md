@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-E-O grouped coarse and active scale PASS; paired .918s -> .717s (21.9% time reduction, 1.395x real-time), equivalent states. Archive transferred, clean group readback and conditional fine activated. Actual PC pending.
+GT open. B5-E-O clean group and fine native PASS (12340 steps, 13 restores, 27 negatives, exact original and cross-dt signatures). Fine archive transferred; final offline readback activated. Actual PC pending.
