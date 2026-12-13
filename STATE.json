@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-C-cumulative-composition-fine-archive",
+  "current_task": "B5-C-cumulative-composition-final-stored-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,33 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-repeatable-situated-actuation-fine-review",
     "B5-repeatable-situated-actuation-fine-archive",
     "B5-repeatable-situated-actuation-final-stored-review",
     "B5-C-cumulative-composition-preregistration",
     "B5-C-cumulative-composition-implementation",
     "B5-C-cumulative-composition-coarse-review",
     "B5-C-cumulative-composition-coarse-archive",
-    "B5-C-cumulative-composition-fine-review"
+    "B5-C-cumulative-composition-fine-review",
+    "B5-C-cumulative-composition-fine-archive"
   ],
   "next_action": {
-    "task": "B5-C-cumulative-composition-fine-archive",
-    "deliverable": "Persist fine artifact and verify both permanent archives with exact paired refinement",
-    "acceptance": "Fine relay original ZIP/gzip hashes/manifest, stored verdict and refinement exact; contiguous indexed chunks committed, final clean repository verification; zero native repeat",
+    "task": "B5-C-cumulative-composition-final-stored-review",
+    "deliverable": "Final permanent stored acceptance and bounded candidate transfer review",
+    "acceptance": "Clean repository both hashes, exact frozen verdicts and paired refinement; no native steps; restricted acceptance only; assess packaging and GT gaps",
     "read": [
-      "evidence/B5-C-fine-review.md",
-      ".github/workflows/b5-composition-fine-relay.yml",
-      "experiments/B5/composition_fine_archive.py",
-      "experiments/B5/composition-protocol.md"
+      "evidence/B5-C-fine-archive-review.md",
+      ".github/workflows/b5-composition-stored.yml",
+      "experiments/B5/composition-protocol.md",
+      "audits/B5-F.md",
+      "evidence/GT-capability-gap-triage.md"
     ],
-    "on_acceptance": "Restricted composition acceptance and assess candidate transfer"
+    "on_acceptance": "Record B5-C restricted acceptance and select next candidate product capability within mandate"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_c_composition_both_native_pass_fine_archive_pending",
+    "status": "b5_c_composition_both_archives_committed_final_stored_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -253,7 +254,7 @@
         "final_stored_peak_KiB": 34552
       },
       "composition": {
-        "status": "fine_native_and_refinement_pass_relay_pending",
+        "status": "both_archives_committed_final_stored_pending",
         "evidence": "evidence/B5-R-composition-gap.md",
         "depends": [
           "audits/B5-R.md",
@@ -322,7 +323,20 @@
             "return_gap_m": 2.220446049250313e-16,
             "velocity_m_s": 0
           }
-        }
+        },
+        "fine_archive": {
+          "path": "experiments/B5/archive/composition-fine",
+          "commit": "ea5567fc6421ab9015ca1f3a585e8a63017d3ce8",
+          "chunks": 40,
+          "gzip_bytes": 1909600,
+          "gzip_sha256": "efe06c9d78f0fc5b78bfa373b73e9cbc2ce10a8484050b926853e4d381f8c0e0",
+          "files": 121,
+          "raw_bytes": 64746235
+        },
+        "fine_relay_run": 49135428475,
+        "fine_relay_job": 151147976310,
+        "fine_archive_review": "evidence/B5-C-fine-archive-review.md",
+        "final_stored_workflow": ".github/workflows/b5-composition-stored.yml"
       }
     }
   },
@@ -335,13 +349,12 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-C-cumulative-composition-fine-archive",
-          "status": "fine_relay_pending",
+          "task": "B5-C-cumulative-composition-final-stored-review",
+          "status": "final_stored_pending",
           "depends": [
-            "B5-C-cumulative-composition-fine-review"
+            "B5-C-cumulative-composition-fine-archive"
           ],
           "writes": [
-            "experiments/B5/archive/",
             "evidence/",
             "STATE.json",
             "LOG.md"
@@ -358,7 +371,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Read-only original artifact relay and stored evaluation; no native steps"
+        "condition": "Final clean repository readback, zero native steps"
       }
     }
   },
@@ -372,13 +385,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-C-cumulative-composition-fine-review",
-    "parent_commit": "772885a30f8405f0508487369a7b505360bce450",
+    "task": "B5-C-cumulative-composition-fine-archive",
+    "parent_commit": "ea5567fc6421ab9015ca1f3a585e8a63017d3ce8",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-C-fine-review.md",
-      ".github/workflows/b5-composition-fine-relay.yml",
-      "experiments/B5/composition_fine_archive.py"
+      "evidence/B5-C-fine-archive-review.md",
+      ".github/workflows/b5-composition-stored.yml",
+      "experiments/B5/archive/composition-fine/index.json"
     ]
   }
 }
