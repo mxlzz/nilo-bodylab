@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-product-implementation",
+  "current_task": "B5-lifecycle-product-runner-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -715,7 +715,8 @@
     "B5-lifecycle-opt-fine-review",
     "B5-lifecycle-opt-group-stored",
     "B5-lifecycle-opt-final-stored-review",
-    "B5-lifecycle-product-preregistration"
+    "B5-lifecycle-product-preregistration",
+    "B5-lifecycle-product-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -764,16 +765,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-product-implementation",
-    "deliverable": "Versioned lifecycle facade and deterministic source bundle, clean extracted parity/restart against frozen optimized runtime; retain older profiles",
-    "acceptance": "Frozen protocol, exact facade/direct and restart traces, source/manifest checks, zero-step negatives; no new physics",
-    "on_acceptance": "Update actual-PC driver for accepted lifecycle profile and audit GT gaps"
+    "task": "B5-lifecycle-product-runner-review",
+    "deliverable": "Review clean extracted B5-F runner; archive full parity witnesses, inspect failures if any",
+    "acceptance": "All three preregistered cases exact direct/facade/restore, 3200 steps, 24 negatives, deterministic package and pinned dependencies",
+    "on_acceptance": "Archive and clean readback, then actual-PC driver update and GT gap audit"
   },
   "last_change": {
-    "task": "B5-lifecycle-product-implementation",
-    "parent_commit": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
+    "task": "B5-lifecycle-product-runner-review",
+    "parent_commit": "564ff0392b8ebf4c098acb1835af0399742e1563",
     "log": "LOG.md",
-    "note": "Final clean optimized archive verification PASS; package successor preregistered; GT/actual PC open"
+    "note": "B5-F explicit lifecycle facade and package probe/runner implemented and activated; no result yet"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -784,16 +785,15 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-lifecycle-product-implementation",
-          "status": "ready",
-          "base": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
+          "task": "B5-lifecycle-product-runner-review",
+          "status": "pending_runner",
+          "base": "564ff0392b8ebf4c098acb1835af0399742e1563",
           "depends": [
-            "B5-lifecycle-opt-final-stored-review"
+            "B5-lifecycle-product-implementation"
           ],
           "writes": [
-            "reference/",
-            "experiments/B5/",
             "evidence/B5*",
+            "experiments/B5/archive/lifecycle-product",
             "STATE.json"
           ],
           "cpu_job_cap_min": 12
@@ -810,8 +810,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 0,
-        "condition": "Package parity only after implementation and static checks"
+        "active_jobs": 1,
+        "condition": "Clean extracted package parity, one free CPU, no new physical conditions"
       }
     }
   },
@@ -4603,7 +4603,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_lifecycle_product_preregistered",
+    "status": "b5_lifecycle_product_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9458,7 +9458,7 @@
       }
     },
     "b5": {
-      "status": "lifecycle_optimized_accepted_product_preregistered",
+      "status": "lifecycle_product_activated",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -10105,11 +10105,17 @@
         }
       },
       "lifecycle_product": {
-        "status": "preregistered",
+        "status": "activated",
         "protocol": "experiments/B5/lifecycle-product-protocol.md",
         "base": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
         "planned_native_steps": 3200,
-        "actual_pc": "pending"
+        "actual_pc": "pending",
+        "api": "reference/session_lifecycle.py",
+        "builder": "experiments/B5/build_lifecycle_product.py",
+        "probe": "experiments/B5/lifecycle_product_probe.py",
+        "evaluator": "experiments/B5/lifecycle_product_evaluate.py",
+        "workflow": ".github/workflows/b5-lifecycle-product.yml",
+        "implementation_base": "564ff0392b8ebf4c098acb1835af0399742e1563"
       }
     }
   }

@@ -1325,3 +1325,7 @@ CI49022244215/job150786394651: stored group and paired verdict exact, fine 12340
 
 ## B5-E-O final stored acceptance and B5-F preregistration — 2026-12-13
 CI49025331415/job150796410584 completed final clean stored verification: hashes, coarse and fine original equivalence, paired verdict and full refinement PASS; zero new native steps, peak recorded 64272KiB. Restricted optimization accepted, paired 1.27988559x speedup, 64 mixed active owners. Historical performance failure retained. Reuse existing bundle and host API pattern; freeze B5-F lifecycle packaging/parity matrix 3200 steps, no new physics/dependencies. Actual PC and GT open. Base bba6bece85f7d5d454652a144bc3c562c72df5ab.
+
+
+## B5-F lifecycle package activation — 2026-12-13
+Explicit lifecycle Session/2 facade, deterministic extended allowlist, frozen example, isolated direct/facade/restore probe and independent package evaluator added. Earlier profiles and runtime sources unchanged. Clean extraction and parity grouped with archive hash checks, 3200 planned steps, 24 zero-step negatives, one free CPU and existing dependency pins. Static review only; no native result. Base 564ff0392b8ebf4c098acb1835af0399742e1563.

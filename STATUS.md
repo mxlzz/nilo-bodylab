@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-E-O restricted optimization accepted after clean stored verification, N64 mixed workload 1.39x real time on hosted CPU; exact coarse/fine and paired state comparisons. B5-F lifecycle package preregistered; implementation next. Actual PC pending.
+GT open. B5-E-O restricted optimization accepted. B5-F explicit lifecycle package and clean extracted parity runner activated; 3200 planned native steps, no product result yet. Actual PC pending.
