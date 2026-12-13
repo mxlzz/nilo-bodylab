@@ -143,3 +143,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-13: [B5-F restricted product acceptance](audits/B5-F.md), final stored parity and package verified. Actual-PC lifecycle driver and hosted smoke activated under frozen protocol; 7700 planned steps. No actual PC or GT claim.
 
 2026-12-13: [Hosted lifecycle PC smoke review](evidence/B5-PC-lifecycle-smoke-review.md) PASS; full archive transferred, final offline verification activated. [GT preliminary triage](evidence/GT-capability-gap-triage.md) identifies repeatable situated actuation/contact renewal as priority for mechanism screen. Actual PC/GT open; no new physics experiment yet.
+
+2026-12-13: [Hosted lifecycle final stored acceptance](evidence/B5-PC-lifecycle-smoke-stored-review.md), exact frozen active/product/aggregate PASS, zero native steps; actual PC and GT open. Next bounded mechanism screen for repeatable situated paid actuation/contact renewal; no new physics protocol yet.

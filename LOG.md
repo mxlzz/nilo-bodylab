@@ -1341,3 +1341,7 @@ CI49116022191/job151086356314 clean package hashes and exact stored verdict PASS
 
 ## B5 actual-PC lifecycle hosted smoke review and GT triage — 2026-12-13
 CI49116500661/job151087867843, 7700 native steps, correctness/performance true, median .724761213s, 10.85s/93108KiB. 38 contiguous archive chunks transferred; clean stored active/product/aggregate verification activated. Documentary GT triage prioritizes repeatable situated actuation/contact renewal over further optimization or speculative physiology. Actual PC remains unmeasured, GT open. Base c8a33999a4557596792bba6bfa610e5204cfd0a4.
+
+
+## B5 final hosted smoke acceptance and operational migration — 2026-12-13
+CI49118837175/job151095221038: archive hashes, exact package, active/product/aggregate stored verdict PASS, zero native steps. Actual PC and GT open. [Final review](evidence/B5-PC-lifecycle-smoke-stored-review.md). User authorized context optimization; exact STATE v1 preserved at operations/archive/2026-12-13/STATE-v1.json; v2 compact, selective rules and project bootstrap revised. [Migration audit](evidence/operational-context-2026-12-13.md). Resume repeatable situated actuation/contact renewal screen per existing GT triage. Base 87adaa7ca3ce2adc93acef1d514623fe62dc98db.
