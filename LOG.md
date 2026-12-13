@@ -1353,3 +1353,7 @@ Static [screen](evidence/B5-repeatable-actuation-screen.md) identifies coupled o
 
 ## B5-R repeatable situated actuation preregistration — 2026-12-13
 Frozen experiments/B5/repeatable-actuation-protocol.md: three paid impulses with two bounded, explicitly ledgered external return waveforms, independent discrete scalar oracle, two resolutions, reserved mass/orientation, no-return/no-command/reserve controls, predecessor and restart comparisons, 2637 planned native steps. Numerical near-contact, not impact or autonomous return; no code or execution yet. GT/actual PC open. Base bfeccf51e9e74b61b08c93220192b44147313496.
+
+
+## B5-R implementation and coarse activation — 2026-12-13
+Versioned RepeatablePopulation reuses lifecycle builder and reaction with separate bounded external impulse interface, cumulative ledger/history, exact checkpoint binding, isolated capture and independent scalar evaluator. Frozen 879-step coarse group, predecessor and fresh-process restores, negative probes; workflow preserves traces including failures. No source changes to prior profiles or preregistration. Static source review only; no native result yet. Base 9599a5edd93690fa7fb49b7a9b760d70d70137a1.

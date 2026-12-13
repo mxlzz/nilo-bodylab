@@ -1,0 +1,74 @@
+name: B5-R — bounded repeatable actuation coarse
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-repeatable.yml']
+permissions: {}
+jobs:
+  coarse:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Frozen native capture and independent evaluation
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "9599a5edd93690fa7fb49b7a9b760d70d70137a1:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/B5/repeatable-actuation-protocol.md reference ':!reference/repeatable_population.py'
+          cd checkout
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:'
+          python3 -m venv "$RUNNER_TEMP/venv"
+          py="$RUNNER_TEMP/venv/bin/python"
+          "$py" -m pip install --require-hashes -r experiments/U3-C01/requirements.txt
+          "$py" -m pip freeze
+          stage="$RUNNER_TEMP/stage"; out="$RUNNER_TEMP/b5r"
+          mkdir -p "$stage/experiments/B5" "$out"
+          cp -r reference "$stage/"
+          for d in T01-C01 V01-A01a D01-A01 G07-A01; do
+            mkdir -p "$stage/experiments/$d"
+            cp experiments/"$d"/*.py "$stage/experiments/$d/"
+          done
+          cp experiments/T01-C01/config.json "$stage/experiments/T01-C01/"
+          cp experiments/B5/repeatable_worker.py "$stage/experiments/B5/"
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2" rc=0; shift 2
+            (ulimit -v 262144; timeout "${seconds}s" /usr/bin/time -q -o "$out/$label.time" -f '%e %M' taskset -c "$cpu" "$@") || rc=$?
+            printf '%s_TIME=' "$label"; cat "$out/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$out/$label.time" || return 1
+            return "$rc"
+          }
+          "$py" -m py_compile reference/repeatable_population.py experiments/B5/repeatable_worker.py experiments/B5/repeatable_evaluate.py
+          echo "$GITHUB_SHA" > "$out/source.txt"
+          timed CAPTURE 300 "$py" experiments/B5/repeatable_evaluate.py capture .001 "$out" "$stage"
+          timed EVALUATE 300 "$py" experiments/B5/repeatable_evaluate.py stored .001 "$out"
+      - name: Archive evidence, including failures
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/b5r"
+          test -d "$out"
+          cd "$out"
+          find . -type f -print0 | sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/b5r-manifest.sha256"
+          cp "$RUNNER_TEMP/b5r-manifest.sha256" manifest.sha256
+          timeout 120 tar -czf "$RUNNER_TEMP/b5r.tar.gz" .
+          sha256sum "$RUNNER_TEMP/b5r.tar.gz"
+      - name: Preserve lossless native evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b5r-coarse-evidence
+          path: ${{ runner.temp }}/b5r.tar.gz
+          if-no-files-found: error
+          retention-days: 30
