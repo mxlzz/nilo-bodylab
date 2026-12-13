@@ -1424,3 +1424,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-I R02 coarse PASS, 2259 native steps, seven restores, 15 negatives; force-bearing collision after growth and paid actions. R01 exact archive committed. Fine and refinement workflow activated.
 
 - 2026-12-13: B5-I fine/refinement PASS, run49160353545; 6777 total successful steps, 14 restores, 30 negatives. Coarse archive committed. Grouped fine relay and stored evaluation activated; D007 alignment review prioritizes diversity/viability rather than additional axial fixtures.
+
+- 2026-12-13: B5-I grouped relay PASS run49160549586, both stored criteria and refinement reproduced, zero native steps. Fine archive committed in 45 chunks and final permanent readback activated. B5-G reuse screen selects graph-driven diversity and viability, not further axial collision experiments.

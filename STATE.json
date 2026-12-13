@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-I-final-archive-and-diversity-screen",
+  "current_task": "B5-G-generalization-protocol-and-B5-I-final-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,23 +42,23 @@
     "B5-I-force-bearing-interaction-screen"
   ],
   "next_action": {
-    "task": "B5-I-final-archive-and-diversity-screen",
-    "deliverable": "Persist fine relay, verify permanent archive, and screen reusable diverse morphology and integral viability successor",
-    "acceptance": "Original coarse/fine hashes and stored parity, exact refinement; select minimal cumulative held-out generalization based on B2/B3 evidence without new native work before frozen protocol",
+    "task": "B5-G-generalization-protocol-and-B5-I-final-review",
+    "deliverable": "Verify permanent B5-I readback, accept restricted interaction and freeze grouped diverse/viability transfer protocol",
+    "acceptance": "Both permanent archive hashes and stored evaluators/refinement pass; frozen successor uses graph/role laws and B3 reachability controls with held-out configuration, no new native execution before freeze",
     "read": [
-      "evidence/B5-I-fine-and-alignment-review.md",
-      ".github/workflows/b5-interaction-relay.yml",
-      "audits/B2.md",
-      "audits/B3.md",
-      "REFERENCE_ROADMAP.md"
+      "evidence/B5-I-diversity-transfer-screen.md",
+      ".github/workflows/b5-interaction-stored.yml",
+      "reference/diverse.py",
+      "experiments/B3/evaluate.py",
+      "experiments/B2/protocol.md"
     ],
-    "on_acceptance": "Accept restricted B5-I, freeze and implement grouped successor"
+    "on_acceptance": "Implement cumulative generalization successor and grouped validation"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_i_refinement_pass_permanent_archive_pending",
+    "status": "b5_i_fine_archive_committed_generalization_selected",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -387,7 +387,7 @@
         "final_stored_peak_KiB": 89440
       },
       "interaction": {
-        "status": "refinement_pass_archive_pending",
+        "status": "fine_archive_committed_final_stored_pending",
         "protocol": "experiments/B5/interaction-protocol.md",
         "base": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
         "planned_steps": 6777,
@@ -467,7 +467,23 @@
           "exchange_delta": 0.00000599054524430976
         },
         "alignment_review": "evidence/B5-I-fine-and-alignment-review.md",
-        "relay_workflow": ".github/workflows/b5-interaction-relay.yml"
+        "relay_workflow": ".github/workflows/b5-interaction-relay.yml",
+        "fine_archive": {
+          "path": "experiments/B5/archive/interaction-fine",
+          "chunks": 45,
+          "gzip_bytes": 1062876,
+          "gzip_sha256": "d2145ba2a0f8fbe9744cb2f7a6004a7f911fc54b37c45d36b21c9296ace07762",
+          "files": 79,
+          "raw_bytes": 32614806
+        },
+        "relay_run": 49160549586,
+        "relay_job": 151228164113,
+        "stored_workflow": ".github/workflows/b5-interaction-stored.yml"
+      },
+      "generalization": {
+        "status": "selected_screened",
+        "screen": "evidence/B5-I-diversity-transfer-screen.md",
+        "base": "8033f75a4bfb5eb86fa9e892bfad19feaaf3be29"
       }
     }
   },
@@ -480,11 +496,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-I-final-archive-and-diversity-screen",
-          "status": "relay_pending",
+          "task": "B5-G-generalization-protocol-and-B5-I-final-review",
+          "status": "stored_pending",
           "writes": [
-            "experiments/B5/archive/",
-            "evidence/",
+            "audits/",
+            "experiments/B5/",
             "STATE.json",
             "LOG.md"
           ]
@@ -500,7 +516,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Archive and stored evaluator only; zero native steps; diversity design can be screened independently"
+        "condition": "Zero-native permanent verification; generalization protocol independently"
       }
     }
   },
@@ -514,12 +530,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-I-fine-and-alignment-review",
-    "parent_commit": "1e729d94a67fd8ab5ce2afd656f9aca76a692397",
+    "task": "B5-I-final-archive-and-diversity-screen",
+    "parent_commit": "8033f75a4bfb5eb86fa9e892bfad19feaaf3be29",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-I-fine-and-alignment-review.md",
-      "experiments/B5/archive/interaction-coarse/index.json"
+      "evidence/B5-I-diversity-transfer-screen.md",
+      "experiments/B5/archive/interaction-fine/index.json"
     ]
   }
 }
