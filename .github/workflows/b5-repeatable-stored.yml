@@ -1,0 +1,42 @@
+name: B5-R — final permanent stored verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-repeatable-stored.yml']
+permissions: {}
+jobs:
+  stored:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify both permanent archives and exact frozen verdicts without native execution
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "3651b82ecfa65b1c249abe7bc74e77c2f153c1cb:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/repeatable-actuation-protocol.md experiments/B5/repeatable_worker.py experiments/B5/repeatable_evaluate.py experiments/B5/repeatable_refinement.py experiments/B5/repeatable_archive.py
+          cd checkout
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2" rc=0; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@" || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          coarse="$RUNNER_TEMP/coarse"; fine="$RUNNER_TEMP/fine"
+          timed COARSE_HASH 120 python3 experiments/B5/repeatable_archive.py stored experiments/B5/archive/repeatable-coarse "$coarse"
+          timed FINE_HASH 120 python3 experiments/B5/repeatable_fine_archive.py stored experiments/B5/archive/repeatable-fine "$fine"
+          cp "$coarse/verdict.json" "$RUNNER_TEMP/coarse-original.json"
+          cp "$fine/verdict.json" "$RUNNER_TEMP/fine-original.json"
+          timed COARSE_STORED 120 python3 experiments/B5/repeatable_evaluate.py stored .001 "$coarse"
+          timed FINE_STORED 120 python3 experiments/B5/repeatable_evaluate.py stored .0005 "$fine"
+          cmp "$coarse/verdict.json" "$RUNNER_TEMP/coarse-original.json"
+          cmp "$fine/verdict.json" "$RUNNER_TEMP/fine-original.json"
+          timed REFINEMENT 120 python3 experiments/B5/repeatable_refinement.py "$coarse" "$fine" "$RUNNER_TEMP/refinement.json"
+          cmp "$fine/refinement.json" "$RUNNER_TEMP/refinement.json"
+          echo B5_R_FINAL_REPOSITORY_PASS=true

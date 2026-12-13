@@ -1369,3 +1369,7 @@ CI49129446303/job151128832047 exact archive and stored verdict PASS; zero native
 
 ## B5-R fine native and paired refinement review — 2026-12-13
 CI49131444462/job151135221717 clean coarse repository gate PASS; fine 1758 native steps, five restores, 20 negatives, 3.77s/66704KiB. Both resolutions PASS (2637 steps), exact discrete signatures, max position delta 1.3322676295501878e-15m, zero velocity/ledger/gap difference. Fine artifact relay and offline stored refinement activated without native rerun. Restricted acceptance pending permanent stored evidence. See evidence/B5-R-fine-review.md. Base 3651b82ecfa65b1c249abe7bc74e77c2f153c1cb.
+
+
+## B5-R fine archive relay and final stored activation — 2026-12-13
+CI49131690422/job151136018158 PASS, exact both verdicts and paired refinement; 68 fine files, 6602905 raw bytes. Fine archive 19 chunks indexed at ff7c604b3a5378b9da55345b48ac024b45061ea3; final clean repository verification activated, zero native rerun. See evidence/B5-R-fine-archive-review.md.
