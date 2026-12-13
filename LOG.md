@@ -1389,3 +1389,7 @@ Versioned composition successor reuses lifecycle native scene and reaction with 
 
 ## B5-C coarse native review and evidence relay — 2026-12-13
 CI49133680990/job151142431341 PASS, 4055 steps, 9 restores, 35 negatives; 9.14s/69460KiB. C both organisms attach twice and act three times with finite wear/repair; all controls and predecessor comparisons pass. Original artifact read-only relay and stored evaluator activation; no new native steps. See evidence/B5-C-coarse-review.md. Base f5290d62fb9b9d6dfc94085c74ad08c5aed5aee2.
+
+
+## B5-C coarse evidence relay and fine activation — 2026-12-13
+CI49133926309/job151143212296 PASS, exact stored verdict, 117 files/32746928 bytes. Original gzip 21 indexed chunks committed at ca23dfeff293d4b37a9bc07e61358e539264fdd9; clean repository hash/verdict gates fine 8110 steps and paired refinement, unchanged criteria. See evidence/B5-C-coarse-archive-review.md.

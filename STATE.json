@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-C-cumulative-composition-coarse-archive",
+  "current_task": "B5-C-cumulative-composition-fine-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-repeatable-situated-actuation-coarse-review",
     "B5-repeatable-situated-actuation-coarse-archive",
     "B5-repeatable-situated-actuation-fine-review",
     "B5-repeatable-situated-actuation-fine-archive",
     "B5-repeatable-situated-actuation-final-stored-review",
     "B5-C-cumulative-composition-preregistration",
     "B5-C-cumulative-composition-implementation",
-    "B5-C-cumulative-composition-coarse-review"
+    "B5-C-cumulative-composition-coarse-review",
+    "B5-C-cumulative-composition-coarse-archive"
   ],
   "next_action": {
-    "task": "B5-C-cumulative-composition-coarse-archive",
-    "deliverable": "Persist original B5-C coarse archive and verify clean stored readback before fine",
-    "acceptance": "Relay success, original ZIP/gzip and manifest verified, byte-identical stored verdict; contiguous indexed chunks permanently committed; fine conditional on clean repository verification",
+    "task": "B5-C-cumulative-composition-fine-review",
+    "deliverable": "Review clean coarse repository gate, fine native result and paired refinement; preserve original evidence",
+    "acceptance": "Both coarse hash and exact verdict gate; 8110 fine steps, nine restores, 35 negatives, all frozen criteria and paired comparison; preserve fine evidence or STOP",
     "read": [
-      "evidence/B5-C-coarse-review.md",
-      ".github/workflows/b5-composition-relay.yml",
-      "experiments/B5/composition_archive.py",
+      "evidence/B5-C-coarse-archive-review.md",
+      ".github/workflows/b5-composition-fine.yml",
+      "experiments/B5/composition_refinement.py",
       "experiments/B5/composition-protocol.md"
     ],
-    "on_acceptance": "Activate frozen fine group conditional on clean coarse archive check"
+    "on_acceptance": "Persist fine evidence, clean final stored verification before restricted acceptance"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_c_composition_coarse_native_pass_archive_pending",
+    "status": "b5_c_composition_coarse_archive_committed_fine_activated",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -253,7 +253,7 @@
         "final_stored_peak_KiB": 34552
       },
       "composition": {
-        "status": "coarse_native_pass_relay_pending",
+        "status": "coarse_archive_committed_fine_workflow_pending",
         "evidence": "evidence/B5-R-composition-gap.md",
         "depends": [
           "audits/B5-R.md",
@@ -284,7 +284,21 @@
         "coarse_restores": 9,
         "coarse_review": "evidence/B5-C-coarse-review.md",
         "coarse_relay": ".github/workflows/b5-composition-relay.yml",
-        "archive_script": "experiments/B5/composition_archive.py"
+        "archive_script": "experiments/B5/composition_archive.py",
+        "coarse_archive": {
+          "path": "experiments/B5/archive/composition-coarse",
+          "commit": "ca23dfeff293d4b37a9bc07e61358e539264fdd9",
+          "chunks": 21,
+          "gzip_bytes": 1006551,
+          "gzip_sha256": "670434a8bfbb00f82631b948d27dc1896c7b537720fe3bccd5d25076563229b6",
+          "files": 117,
+          "raw_bytes": 32746928
+        },
+        "coarse_relay_run": 49133926309,
+        "coarse_relay_job": 151143212296,
+        "coarse_archive_review": "evidence/B5-C-coarse-archive-review.md",
+        "fine_workflow": ".github/workflows/b5-composition-fine.yml",
+        "refinement": "experiments/B5/composition_refinement.py"
       }
     }
   },
@@ -297,10 +311,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-C-cumulative-composition-coarse-archive",
-          "status": "relay_pending",
+          "task": "B5-C-cumulative-composition-fine-review",
+          "status": "fine_workflow_pending",
           "depends": [
-            "B5-C-cumulative-composition-coarse-review"
+            "B5-C-cumulative-composition-coarse-archive"
           ],
           "writes": [
             "experiments/B5/archive/",
@@ -320,7 +334,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Read-only same-repository artifact relay, no new native steps, fine gated by durable coarse readback"
+        "condition": "Clean permanent coarse gate, then fine and paired refinement; frozen caps, one free runner"
       }
     }
   },
@@ -334,13 +348,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-C-cumulative-composition-coarse-review",
-    "parent_commit": "f5290d62fb9b9d6dfc94085c74ad08c5aed5aee2",
+    "task": "B5-C-cumulative-composition-coarse-archive",
+    "parent_commit": "ca23dfeff293d4b37a9bc07e61358e539264fdd9",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-C-coarse-review.md",
-      ".github/workflows/b5-composition-relay.yml",
-      "experiments/B5/composition_archive.py"
+      "evidence/B5-C-coarse-archive-review.md",
+      "experiments/B5/archive/composition-coarse/index.json",
+      ".github/workflows/b5-composition-fine.yml"
     ]
   }
 }
