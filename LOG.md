@@ -1414,3 +1414,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-CP relay PASS, run 49154138390; original archive committed in five indexed chunks, permanent readback activated. Local verification assertion corrected in evidence/B5-CP-permanent-archive-review.md.
 
 - 2026-12-13: B5-CP final permanent readback PASS, run 49155037256; restricted Session/3 package accepted, zero new native steps. Next B5-I force-bearing interaction screen; GT/actual PC open.
+
+- 2026-12-13: B5-I bounded growth/paid-actuation-driven rear collision transfer preregistered; no environmental pulses in impact cases, three contrasts plus inherited P, 6777 planned steps. No new native execution.

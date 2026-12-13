@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-I-force-bearing-interaction-screen",
+  "current_task": "B5-I-interaction-implementation-and-validation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,34 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-C-cumulative-composition-implementation",
     "B5-C-cumulative-composition-coarse-review",
     "B5-C-cumulative-composition-coarse-archive",
     "B5-C-cumulative-composition-fine-review",
     "B5-C-cumulative-composition-fine-archive",
     "B5-C-cumulative-composition-final-stored-review",
     "B5-C-candidate-package-transfer-screen",
-    "B5-CP-final-stored-review"
+    "B5-CP-final-stored-review",
+    "B5-I-force-bearing-interaction-screen"
   ],
   "next_action": {
-    "task": "B5-I-force-bearing-interaction-screen",
-    "deliverable": "Select bounded native force-bearing interaction successor and freeze discriminating protocol",
-    "acceptance": "Compare B4 contact implementation and B5-C invariants, establish feasible domain and reference, specify dissipation, momentum, local commands, restart and negative controls; no physics implementation before contract",
+    "task": "B5-I-interaction-implementation-and-validation",
+    "deliverable": "Implement bounded interaction successor and grouped native coarse validation",
+    "acceptance": "Frozen B5-I matrix and invariants, coarse before fine, preserve failures",
     "read": [
-      "audits/B4.md",
-      "audits/B5-CP.md",
-      "reference/community.py",
+      "experiments/B5/interaction-protocol.md",
       "reference/composition_population.py",
-      "reference/dynamic_population.py",
-      "experiments/B5/composition-protocol.md"
+      "reference/lifecycle_population.py",
+      "experiments/B4/evaluate.py"
     ],
-    "on_acceptance": "Implement and run grouped physical interaction experiment"
+    "on_acceptance": "Verify coarse and execute fine, preserve permanent evidence"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_cp_restricted_accepted_interaction_screen",
+    "status": "b5_i_interaction_contract_frozen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -386,6 +384,12 @@
         "final_stored_native_steps": 0,
         "final_stored_active_s": 0.83,
         "final_stored_peak_KiB": 89440
+      },
+      "interaction": {
+        "status": "preregistered",
+        "protocol": "experiments/B5/interaction-protocol.md",
+        "base": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
+        "planned_steps": 6777
       }
     }
   },
@@ -398,14 +402,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-I-force-bearing-interaction-screen",
+          "task": "B5-I-interaction-implementation-and-validation",
           "status": "ready",
-          "depends": [
-            "B5-CP-final-stored-review"
-          ],
           "writes": [
-            "evidence/",
-            "experiments/",
+            "reference/",
+            "experiments/B5/",
             "STATE.json",
             "LOG.md"
           ]
@@ -421,7 +422,7 @@
       },
       "batch_budget": {
         "active_jobs": 0,
-        "condition": "Discriminating contact transfer screen before native execution"
+        "condition": "One free single-affinity runner after implementation"
       }
     }
   },
@@ -435,11 +436,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-CP-final-stored-review",
-    "parent_commit": "9eb2d20dab2abefc15f2acd0a5f79642599c1438",
+    "task": "B5-I-force-bearing-interaction-screen",
+    "parent_commit": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-CP.md"
+      "experiments/B5/interaction-protocol.md"
     ]
   }
 }
