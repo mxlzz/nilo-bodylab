@@ -1,0 +1,39 @@
+name: B5-A final permanent scientific verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-acquisition-stored.yml']
+permissions: {}
+jobs:
+  relay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Recover original archive and emit verified chunks
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "4fb40aa400562a305a6213fb47b4c3f23759b434:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/acquisition-protocol.md experiments/B5/acquisition_evaluate.py experiments/B5/acquisition_worker.py experiments/B5/acquisition_r01_archive.py
+          cd checkout
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" rc=0; shift
+            (ulimit -v 262144; timeout 120s /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@") || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk 'NF!=2 || $1>120 || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          out="$RUNNER_TEMP/acquisition"
+          timed PRODUCT python3 -B experiments/B5/acquisition_r02_archive.py stored experiments/B5/archive/acquisition "$out"
+          cp "$out/coarse/verdict.json" "$RUNNER_TEMP/coarse-verdict.json"
+          cp "$out/fine/verdict.json" "$RUNNER_TEMP/fine-verdict.json"
+          timed COARSE python3 -B experiments/B5/acquisition_evaluate.py stored .001 "$out/coarse"
+          timed FINE python3 -B experiments/B5/acquisition_evaluate.py stored .0005 "$out/fine"
+          cmp "$out/coarse/verdict.json" "$RUNNER_TEMP/coarse-verdict.json"
+          cmp "$out/fine/verdict.json" "$RUNNER_TEMP/fine-verdict.json"
+          timed REFINE python3 -B experiments/B5/acquisition_evaluate.py refine "$out/coarse" "$out/fine"
