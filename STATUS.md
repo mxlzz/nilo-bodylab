@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-G graph-driven runtime, evaluator, worker and grouped CI committed; native validation pending. GT and actual PC open.
+B5-G R01 eight coarse cases PASS, aggregate negative harness failure; R02 reuses exact coarse evidence, corrects zero-native probes, then conditional fine. GT and actual PC open.

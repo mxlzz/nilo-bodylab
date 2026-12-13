@@ -20,7 +20,7 @@ def main(q,out):
     legacy.mj.mj_step=counted
     cls=GeneralPopulation
     if mode=="negative":
-        cp=q["checkpoint"];k=cp["payload"]["record"]["step"];s=cls.restore(cfg,cp,k,wear);reasons={}
+        cp=q["checkpoint"];k=cp["payload"]["record"]["step"];early=q["early_checkpoint"];s=cls.restore(cfg,early,early["payload"]["record"]["step"],wear);reasons={}
         def probe(name,fn):
             before=canon(s.checkpoint())
             try:fn()
@@ -30,6 +30,7 @@ def main(q,out):
             raise AssertionError("accepted negative "+name)
         for name,c,e in [("owner",{"X":1},{}),("value",{"Lumen":True},{}),("multiple",{"Lumen":1,"Vale":1},{}),("environment",{},{"East":.01})]:
             probe(name,lambda c=c,e=e:s.advance(c,e))
+        s=cls.restore(cfg,cp,k,wear)
         bad=copy.deepcopy(cfg);bad["instances"][1]["origin_m"]=bad["instances"][0]["origin_m"]
         probe("overlap",lambda:cls(bad,wear))
         def invalid(name,mut):

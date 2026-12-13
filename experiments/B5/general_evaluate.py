@@ -243,7 +243,7 @@ def execute(dt,stage,out):
         p=out/name;call(q,p)
         for cut in q["cuts"]:call(dict(q,mode="restore",cut=cut,checkpoint=load(p/("cut-"+str(cut)+".json"))),out/(name+"-restore-"+str(cut)))
         print("B5_G_CAPTURE="+name,flush=True)
-    call(dict(m["H"],mode="negative",checkpoint=load(out/"H/final.json")),out/"negative")
+    call(dict(m["H"],mode="negative",checkpoint=load(out/"H/final.json"),early_checkpoint=load(out/"H"/("cut-"+str(round(.03/dt))+".json"))),out/"negative")
 def evaluate(dt,out):
     summary={};steps=0
     for name,q in matrix(dt).items():
@@ -280,12 +280,17 @@ def evaluate(dt,out):
             first=next(i+1 for i,rr in enumerate(o.reactions) if rr[0][3]);ck(first==(1 if name=="D" else 2),"relay latency")
         if name=="V":ck(any(rr[0][4] for rr in o.reactions) and any(rr[0][3] for rr in o.reactions),"recovery")
         summary[name]=z;print("B5_G_CASE_PASS="+name,flush=True)
-    neg=load(out/"negative/negatives.json");ck(neg["steps"]==0 and len(neg["reasons"])==20,"negative count")
+    neg=load(out/"negative/negatives.json")
+    expected={"COM","anchor","config","cursor","digest","environment","exchange","extra-port","force-history","graph","material","multiple","namespace","nonfinite-vector","overlap","owner","paid","source","stock","transport","value"}
+    ck(neg["steps"]==0 and set(neg["reasons"])==expected,"negative identities")
+    for k,v in {"owner":"command","value":"command","multiple":"multiple positive","environment":"impact environment forbidden"}.items():ck(neg["reasons"][k]==v,("negative cause",k,neg["reasons"][k]))
     ck(steps==round(5230*.001/dt),"total steps")
-    verdict=dict(pass_all=True,steps=steps,restores=10,negative_count=20,cases=summary);put(out/"verdict.json",verdict)
-    print("B5_G_VERDICT="+canon(dict(pass_all=True,steps=steps,restores=10,negative_count=20,impact={k:summary["H"][k] for k in ("exchange","first_force","peak_force","max_pen","end_force","active_restore")},trap={n:summary[n]["trap_at"] for n in summary})).decode(),flush=True)
+    verdict=dict(pass_all=True,steps=steps,restores=10,negative_count=21,cases=summary);put(out/"verdict.json",verdict)
+    print("B5_G_VERDICT="+canon(dict(pass_all=True,steps=steps,restores=10,negative_count=21,impact={k:summary["H"][k] for k in ("exchange","first_force","peak_force","max_pen","end_force","active_restore")},trap={n:summary[n]["trap_at"] for n in summary})).decode(),flush=True)
 if __name__=="__main__":
     mode=sys.argv[1];dt=float(sys.argv[2]);out=Path(sys.argv[3])
     if mode=="capture":execute(dt,Path(sys.argv[4]),out)
     elif mode=="stored":evaluate(dt,out)
+    elif mode=="negative":
+        q=matrix(dt)["H"];stage=Path(sys.argv[4]);subprocess.run([sys.executable,"-B",str(stage/"experiments/B5/general_worker.py"),str(out/"negative")],input=canon(dict(q,mode="negative",checkpoint=load(out/"H/final.json"),early_checkpoint=load(out/"H"/("cut-"+str(round(.03/dt))+".json")))),cwd=stage,timeout=300,check=True)
     else:raise ValueError(mode)

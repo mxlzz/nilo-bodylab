@@ -43,20 +43,20 @@
   ],
   "next_action": {
     "task": "B5-G-grouped-validation-review",
-    "deliverable": "Review grouped native validation and predecessor stored regressions; preserve failures or accepted evidence",
-    "acceptance": "Frozen B5-G criteria, 15690 steps and 20 restores, graph/viability/holdout evidence",
+    "deliverable": "Review R02 corrected coarse negative gate and conditional fine, preserve original and new evidence",
+    "acceptance": "Original hash, exact 21 negative identities and intended reasons, all frozen coarse and fine criteria, refinement; no duplicate coarse native steps",
     "read": [
-      "experiments/B5/generalization-protocol.md",
+      "evidence/B5-G-R01-failure.md",
       ".github/workflows/b5-generalization.yml",
-      "reference/general_population.py"
+      "experiments/B5/generalization-protocol.md"
     ],
-    "on_acceptance": "Archive and permanently verify generalized candidate"
+    "on_acceptance": "Permanently archive and verify generalized candidate"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_g_implementation_ci_pending",
+    "status": "b5_g_r01_harness_failure_r02_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -485,7 +485,7 @@
         "final_stored_native_steps": 0
       },
       "generalization": {
-        "status": "implemented_ci_pending",
+        "status": "r02_stored_coarse_and_fine_pending",
         "screen": "evidence/B5-I-diversity-transfer-screen.md",
         "base": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
         "protocol": "experiments/B5/generalization-protocol.md",
@@ -495,7 +495,25 @@
         "worker": "experiments/B5/general_worker.py",
         "evaluator": "experiments/B5/general_evaluate.py",
         "workflow": ".github/workflows/b5-generalization.yml",
-        "implementation_parent": "a397fa9556ed8badfc098a84b0606e95439067b5"
+        "implementation_parent": "a397fa9556ed8badfc098a84b0606e95439067b5",
+        "r01": {
+          "run": 49162253028,
+          "job": 151233635586,
+          "source": "29ecdc72cecf4a3833159f2ed4c283033af1ffdb",
+          "artifact": 16696865164,
+          "zip_sha256": "9357597eb422d4b80cd40e3ba7699a2f34874da933cd62ebbc8db6d8d82c7662",
+          "gzip_sha256": "85d784909566ce21ef15574715abaa403fd333500426675360f31cfd9ab4e988",
+          "gzip_bytes": 872373,
+          "files": 117,
+          "raw_bytes": 27846269,
+          "steps": 5230,
+          "case_pass": 8,
+          "restores": 10,
+          "negative_count": 21,
+          "valid_negative_count": 17,
+          "review": "evidence/B5-G-R01-failure.md"
+        },
+        "r02_parent": "29ecdc72cecf4a3833159f2ed4c283033af1ffdb"
       }
     }
   },
@@ -527,7 +545,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Stored predecessor regressions, coarse then conditional fine"
+        "condition": "Stored coarse+zero-step negative correction then conditional fine 10460 native steps"
       }
     }
   },
@@ -541,12 +559,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-G-implementation",
-    "parent_commit": "a397fa9556ed8badfc098a84b0606e95439067b5",
+    "task": "B5-G-R01-harness-correction",
+    "parent_commit": "29ecdc72cecf4a3833159f2ed4c283033af1ffdb",
     "log": "LOG.md",
     "evidence": [
-      "reference/general_population.py",
-      ".github/workflows/b5-generalization.yml"
+      "evidence/B5-G-R01-failure.md",
+      "experiments/B5/general_worker.py",
+      "experiments/B5/general_evaluate.py"
     ]
   }
 }

@@ -1,10 +1,12 @@
-name: B5-G graph-driven lifecycle coarse and conditional fine
+name: B5-G R02 original coarse readback and conditional fine
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths: ['.github/workflows/b5-generalization.yml']
-permissions: {}
+permissions:
+  actions: read
+  contents: read
 jobs:
   grouped:
     runs-on: ubuntu-24.04
@@ -15,7 +17,9 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
-      - name: Frozen predecessor readback and new grouped experiment
+      - name: Recover original coarse, correct negatives, validate fine
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -24,6 +28,8 @@ jobs:
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
           git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference ':!reference/general_population.py' experiments/B5/generalization-protocol.md experiments/B5/interaction_evaluate.py experiments/B5/interaction_refinement.py
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "29ecdc72cecf4a3833159f2ed4c283033af1ffdb"
+          git -C checkout diff --quiet "29ecdc72cecf4a3833159f2ed4c283033af1ffdb" "$GITHUB_SHA" -- reference experiments/B5/generalization-protocol.md experiments/B5/general_refinement.py
           cd checkout
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:'
@@ -58,8 +64,13 @@ jobs:
           timed EVAL_COARSE 120 python3 -B experiments/B5/interaction_evaluate.py stored .001 "$RUNNER_TEMP/coarse" "$RUNNER_TEMP/prior-coarse"
           timed EVAL_FINE 120 python3 -B experiments/B5/interaction_evaluate.py stored .0005 "$RUNNER_TEMP/fine" "$RUNNER_TEMP/prior-fine"
           timed REFINE 120 python3 -B experiments/B5/interaction_refinement.py "$RUNNER_TEMP/coarse" "$RUNNER_TEMP/fine"
-          coarse="$out/coarse"; fine="$out/fine"; mkdir "$coarse" "$fine"
-          timed COARSE_CAPTURE 300 "$py" experiments/B5/general_evaluate.py capture .001 "$coarse" "$stage"
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/mxlzz/nilo-bodylab/actions/artifacts/16696865164/zip -o "$RUNNER_TEMP/r01.zip"
+          timed R01_RECOVER 120 python3 experiments/B5/general_r01_archive.py recover "$RUNNER_TEMP/r01.zip" "$RUNNER_TEMP/general-r01"
+          cp "$RUNNER_TEMP/general-r01/original.tar.gz" "$out/r01-original.tar.gz"
+          coarse="$out/coarse"; fine="$out/fine"; mkdir "$fine"
+          cp -a "$RUNNER_TEMP/general-r01/coarse" "$coarse"
+          mv "$coarse/negative" "$out/r01-negative"
+          timed COARSE_NEGATIVE 300 "$py" experiments/B5/general_evaluate.py negative .001 "$coarse" "$stage"
           timed COARSE_EVAL 300 "$py" experiments/B5/general_evaluate.py stored .001 "$coarse"
           timed FINE_CAPTURE 300 "$py" experiments/B5/general_evaluate.py capture .0005 "$fine" "$stage"
           timed FINE_EVAL 300 "$py" experiments/B5/general_evaluate.py stored .0005 "$fine"
