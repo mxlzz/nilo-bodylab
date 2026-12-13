@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-CP-package-implementation-and-validation",
+  "current_task": "B5-CP-package-validation-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,24 +42,21 @@
     "B5-C-candidate-package-transfer-screen"
   ],
   "next_action": {
-    "task": "B5-CP-package-implementation-and-validation",
-    "deliverable": "Implement thin Session/3, deterministic bundle v4 and frozen transfer evaluator; run native validation",
-    "acceptance": "All B5-CP frozen criteria, 3720 steps and six restores, archived semantic parity and unchanged B5-F bytes",
+    "task": "B5-CP-package-validation-review",
+    "deliverable": "Review grouped package CI and preserve evidence; accept only after permanent readback",
+    "acceptance": "Frozen B5-CP criteria, 3720 steps, six restores, prior package byte identity; review failure if any",
     "read": [
       "experiments/B5/composition-product-protocol.md",
-      "reference/session_lifecycle.py",
-      "reference/composition_population.py",
-      "experiments/B5/build_lifecycle_product.py",
-      "experiments/B5/lifecycle_product_probe.py",
-      "experiments/B5/lifecycle_product_evaluate.py"
+      ".github/workflows/b5-composition-product.yml",
+      "evidence/B5-CP-alignment-review.md"
     ],
-    "on_acceptance": "Preserve evidence and accept restricted cumulative package after permanent readback"
+    "on_acceptance": "Archive and permanently verify candidate, then select physical interaction gap"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_cp_package_contract_frozen",
+    "status": "b5_cp_package_implementation_ci_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -348,10 +345,12 @@
         "final_stored_peak_KiB": 89444
       },
       "composition_product": {
-        "status": "preregistered",
+        "status": "implemented_ci_pending",
         "protocol": "experiments/B5/composition-product-protocol.md",
         "base": "d081a415168d08cc9ed6808284a87637e37021f0",
-        "planned_steps": 3720
+        "planned_steps": 3720,
+        "workflow": ".github/workflows/b5-composition-product.yml",
+        "implementation_parent": "5571dc5889c8adf76998738c3fdc50210773da46"
       }
     }
   },
@@ -364,14 +363,13 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-CP-package-implementation-and-validation",
-          "status": "ready",
+          "task": "B5-CP-package-validation-review",
+          "status": "ci_pending",
           "depends": [
-            "B5-C-candidate-package-transfer-screen"
+            "B5-CP-package-implementation-and-validation"
           ],
           "writes": [
-            "reference/",
-            "experiments/B5/",
+            "evidence/",
             "STATE.json",
             "LOG.md"
           ]
@@ -386,8 +384,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 0,
-        "condition": "One free single-affinity runner after implementation"
+        "active_jobs": 1,
+        "condition": "Single grouped runner"
       }
     }
   },
@@ -401,11 +399,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-C-candidate-package-transfer-screen",
-    "parent_commit": "d081a415168d08cc9ed6808284a87637e37021f0",
+    "task": "B5-CP-package-implementation",
+    "parent_commit": "5571dc5889c8adf76998738c3fdc50210773da46",
     "log": "LOG.md",
     "evidence": [
-      "experiments/B5/composition-product-protocol.md"
+      "evidence/B5-CP-alignment-review.md",
+      ".github/workflows/b5-composition-product.yml"
     ]
   }
 }

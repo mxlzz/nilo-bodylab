@@ -1406,3 +1406,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-C final permanent stored acceptance PASS; run 49135798105/job 151149141379; both hashes, exact verdicts and paired refinement; zero native steps. See audits/B5-C.md. Next: cumulative candidate package transfer screen; GT and actual PC open.
 
 - 2026-12-13: B5-CP package transfer selected; reuse B5-F source packer, explicit Session/3, frozen six-case parity protocol, 3720 planned native steps. No new physics or GT claim. See experiments/B5/composition-product-protocol.md.
+
+- 2026-12-13: alignment review and B5-CP implementation grouped with package validation workflow. No new physics. See evidence/B5-CP-alignment-review.md. CI pending.
