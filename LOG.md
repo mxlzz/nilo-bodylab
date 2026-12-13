@@ -1444,3 +1444,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-GP grouped Session/4 product CI run49169131103 PASS, 10440 native steps, 12 restores, 210 negatives; prior bundle hashes and archived parity pass. Exact evidence relay and zero-native stored readback activated; permanent acceptance pending. GT/actual PC open.
 
 - 2026-12-13: B5-GP exact archive relay run49172621688 PASS; 259 files, 11 original chunks, exact bundle rebuild and stored parity/negative reasons, zero native steps. Permanent archive committed and final clean readback activated. GT/actual PC open.
+
+- 2026-12-13: B5-GP final permanent run49174307388 PASS, zero-native exact product/source archive and stored parity. Session/4 restricted accepted. B5-A body-paid bidirectional local acquisition selected after static comparative screen; no new native steps or scope change. Freeze protocol next; GT/actual PC open.

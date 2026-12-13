@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-GP-final-review-and-functional-gap-selection",
+  "current_task": "B5-A-acquisition-feasibility-and-frozen-protocol",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,34 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-C-candidate-package-transfer-screen",
     "B5-CP-final-stored-review",
     "B5-I-force-bearing-interaction-screen",
     "B5-G-generalization-protocol-and-B5-I-final-review",
     "B5-G-final-review-and-consolidated-product-protocol",
     "B5-GP-consolidated-session4-implementation-and-validation",
     "B5-GP-grouped-product-run-review",
-    "B5-GP-permanent-archive-and-stored-verification"
+    "B5-GP-permanent-archive-and-stored-verification",
+    "B5-GP-final-review-and-functional-gap-selection"
   ],
   "next_action": {
-    "task": "B5-GP-final-review-and-functional-gap-selection",
-    "deliverable": "Accept restricted Session/4 after clean permanent readback; select sustained situated resource acquisition and viability gap from prior evidence",
-    "acceptance": "Exact archive and stored parity pass with zero native steps; select discriminating functional advance grounded in prior mechanisms and GT limits",
+    "task": "B5-A-acquisition-feasibility-and-frozen-protocol",
+    "deliverable": "Derive exact valid matrix and freeze acquisition contract before code, with independent energy/material recurrence and controls",
+    "acceptance": "Native-compatible local signed actuation hypothesis, repeated intake without donor impulse, finite stock, matched controls, preserved predecessor, prospective tolerances/resources/STOP",
     "read": [
-      ".github/workflows/b5-general-product-stored.yml",
-      "evidence/B5-GP-archive-review.md",
-      "evidence/B5-G-product-transfer-screen.md",
-      "audits/B5-G.md"
+      "evidence/B5-GP-acquisition-screen.md",
+      "experiments/B5/repeatable-actuation-protocol.md",
+      "experiments/B5/generalization-protocol.md",
+      "reference/general_population.py",
+      "reference/population.py",
+      "experiments/V01-A01a/run.py"
     ],
-    "on_acceptance": "Freeze next functional capability protocol before implementation"
+    "on_acceptance": "Implement bounded additive successor and grouped coarse/conditional fine validation"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_gp_archive_committed_stored_pending",
+    "status": "b5_gp_accepted_acquisition_selected",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -77,9 +79,10 @@
       "B5-C",
       "B5-CP",
       "B5-I",
-      "B5-G"
+      "B5-G",
+      "B5-GP"
     ],
-    "latest_product_audit": "audits/B5-G.md",
+    "latest_product_audit": "audits/B5-GP.md",
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "b5": {
       "pc_lifecycle": {
@@ -565,7 +568,7 @@
         "final_stored_peak_KiB": 115304
       },
       "general_product": {
-        "status": "archive_committed_stored_pending",
+        "status": "restricted_accepted",
         "screen": "evidence/B5-G-product-transfer-screen.md",
         "base": "2238436207886e0b2529902fec5d3821ef8d14f1",
         "planned_steps": 10440,
@@ -606,7 +609,20 @@
           "raw_bytes": 3316465
         },
         "archive_review": "evidence/B5-GP-archive-review.md",
-        "stored_workflow": ".github/workflows/b5-general-product-stored.yml"
+        "stored_workflow": ".github/workflows/b5-general-product-stored.yml",
+        "audit": "audits/B5-GP.md",
+        "final_stored_run": 49174307388,
+        "final_stored_job": 151272145785,
+        "final_stored_source": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
+        "final_stored_native_steps": 0,
+        "final_stored_active_s": 0.95,
+        "final_stored_peak_KiB": 115232
+      },
+      "acquisition": {
+        "status": "selected_screened",
+        "screen": "evidence/B5-GP-acquisition-screen.md",
+        "base": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
+        "selected": "bounded body-paid local bidirectional impulse acquisition; analytical screening only; no donor pulses"
       }
     }
   },
@@ -619,12 +635,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-GP-final-review-and-functional-gap-selection",
-          "status": "stored_pending",
+          "task": "B5-A-acquisition-feasibility-and-frozen-protocol",
+          "status": "screened",
           "writes": [
-            "reference/",
             "experiments/B5/",
-            ".github/workflows/",
+            "reference/",
             "STATE.json",
             "LOG.md"
           ]
@@ -639,8 +654,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "Zero-native permanent readback; next capability selection"
+        "active_jobs": 0,
+        "condition": "Freeze feasibility contract before native run"
       }
     }
   },
@@ -654,13 +669,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-GP-permanent-archive-and-stored-verification",
-    "parent_commit": "6d1aff8357bafa277aa69fe1ba323418bdb8fad4",
+    "task": "B5-GP-final-review-and-functional-gap-selection",
+    "parent_commit": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-GP-archive-review.md",
-      "experiments/B5/archive/general-product/index.json",
-      ".github/workflows/b5-general-product-stored.yml"
+      "audits/B5-GP.md",
+      "evidence/B5-GP-acquisition-screen.md"
     ]
   }
 }
