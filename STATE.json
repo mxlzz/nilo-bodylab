@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-I-interaction-implementation-and-validation",
+  "current_task": "B5-I-coarse-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,22 +42,21 @@
     "B5-I-force-bearing-interaction-screen"
   ],
   "next_action": {
-    "task": "B5-I-interaction-implementation-and-validation",
-    "deliverable": "Implement bounded interaction successor and grouped native coarse validation",
-    "acceptance": "Frozen B5-I matrix and invariants, coarse before fine, preserve failures",
+    "task": "B5-I-coarse-review",
+    "deliverable": "Review coarse native interaction validation; preserve failures or advance to fine",
+    "acceptance": "2259 steps, frozen criteria and exact restores; no acceptance on failure",
     "read": [
       "experiments/B5/interaction-protocol.md",
-      "reference/composition_population.py",
-      "reference/lifecycle_population.py",
-      "experiments/B4/evaluate.py"
+      ".github/workflows/b5-interaction.yml",
+      "reference/interaction_population.py"
     ],
-    "on_acceptance": "Verify coarse and execute fine, preserve permanent evidence"
+    "on_acceptance": "Preserve coarse original and execute fine after required verification"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_i_interaction_contract_frozen",
+    "status": "b5_i_coarse_implementation_ci_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -386,10 +385,15 @@
         "final_stored_peak_KiB": 89440
       },
       "interaction": {
-        "status": "preregistered",
+        "status": "coarse_ci_pending",
         "protocol": "experiments/B5/interaction-protocol.md",
         "base": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
-        "planned_steps": 6777
+        "planned_steps": 6777,
+        "runtime": "reference/interaction_population.py",
+        "worker": "experiments/B5/interaction_worker.py",
+        "evaluator": "experiments/B5/interaction_evaluate.py",
+        "workflow": ".github/workflows/b5-interaction.yml",
+        "implementation_parent": "e1760418e7338eedb4c354a35c9ecc28037eb7c8"
       }
     }
   },
@@ -402,11 +406,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-I-interaction-implementation-and-validation",
-          "status": "ready",
+          "task": "B5-I-coarse-review",
+          "status": "ci_pending",
           "writes": [
-            "reference/",
-            "experiments/B5/",
+            "evidence/",
             "STATE.json",
             "LOG.md"
           ]
@@ -421,8 +424,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 0,
-        "condition": "One free single-affinity runner after implementation"
+        "active_jobs": 1,
+        "condition": "One coarse runner"
       }
     }
   },
@@ -436,11 +439,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-I-force-bearing-interaction-screen",
-    "parent_commit": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
+    "task": "B5-I-interaction-implementation",
+    "parent_commit": "e1760418e7338eedb4c354a35c9ecc28037eb7c8",
     "log": "LOG.md",
     "evidence": [
-      "experiments/B5/interaction-protocol.md"
+      "reference/interaction_population.py",
+      ".github/workflows/b5-interaction.yml"
     ]
   }
 }
