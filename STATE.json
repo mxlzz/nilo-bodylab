@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-G-final-review-and-consolidated-product-protocol",
+  "current_task": "B5-GP-consolidated-session4-implementation-and-validation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,34 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-C-cumulative-composition-coarse-archive",
     "B5-C-cumulative-composition-fine-review",
     "B5-C-cumulative-composition-fine-archive",
     "B5-C-cumulative-composition-final-stored-review",
     "B5-C-candidate-package-transfer-screen",
     "B5-CP-final-stored-review",
     "B5-I-force-bearing-interaction-screen",
-    "B5-G-generalization-protocol-and-B5-I-final-review"
+    "B5-G-generalization-protocol-and-B5-I-final-review",
+    "B5-G-final-review-and-consolidated-product-protocol"
   ],
   "next_action": {
-    "task": "B5-G-final-review-and-consolidated-product-protocol",
-    "deliverable": "Review permanent B5-G readback, accept restricted generalization and freeze consolidated Session/4 package transfer",
-    "acceptance": "Exact permanent hashes and stored scientific parity; package protocol grounded in actual dependencies and archived matrix, retain all previous API/source bytes",
+    "task": "B5-GP-consolidated-session4-implementation-and-validation",
+    "deliverable": "Implement additive Session/4 bundle, grouped isolated probe/evaluator and activate one frozen product CI",
+    "acceptance": "B5-GP frozen protocol; exact old package hashes, 10440 native steps, 12 restores, archive parity and negative controls",
     "read": [
-      "evidence/B5-G-product-transfer-screen.md",
-      ".github/workflows/b5-generalization-stored.yml",
+      "experiments/B5/general-product-protocol.md",
+      "experiments/B5/build_composition_product.py",
+      "experiments/B5/composition_product_probe.py",
+      "experiments/B5/composition_product_evaluate.py",
       "reference/session_composition.py",
-      "experiments/B5/composition-product-protocol.md"
+      ".github/workflows/b5-composition-product.yml"
     ],
-    "on_acceptance": "Implement deterministic consolidated bundle and grouped product validation"
+    "on_acceptance": "Review product run and archive permanent evidence"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_g_archive_committed_product_selected",
+    "status": "b5_gp_protocol_frozen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -76,9 +78,10 @@
       "B5-R",
       "B5-C",
       "B5-CP",
-      "B5-I"
+      "B5-I",
+      "B5-G"
     ],
-    "latest_product_audit": "audits/B5-CP.md",
+    "latest_product_audit": "audits/B5-G.md",
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "b5": {
       "pc_lifecycle": {
@@ -486,7 +489,7 @@
         "final_stored_native_steps": 0
       },
       "generalization": {
-        "status": "archive_committed_final_stored_pending",
+        "status": "restricted_accepted",
         "screen": "evidence/B5-I-diversity-transfer-screen.md",
         "base": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
         "protocol": "experiments/B5/generalization-protocol.md",
@@ -554,14 +557,23 @@
         },
         "relay_run": 49163697365,
         "relay_job": 151238232685,
-        "stored_workflow": ".github/workflows/b5-generalization-stored.yml"
+        "stored_workflow": ".github/workflows/b5-generalization-stored.yml",
+        "audit": "audits/B5-G.md",
+        "final_stored_run": 49165312651,
+        "final_stored_job": 151243363432,
+        "final_stored_source": "b96bc2d3308b73bf6800abe2d3d98e73a4b74589",
+        "final_stored_native_steps": 0,
+        "final_stored_active_s": 4.01,
+        "final_stored_peak_KiB": 115304
       },
       "general_product": {
-        "status": "selected_screened",
+        "status": "protocol_frozen",
         "screen": "evidence/B5-G-product-transfer-screen.md",
         "base": "2238436207886e0b2529902fec5d3821ef8d14f1",
         "planned_steps": 10440,
-        "planned_restores": 12
+        "planned_restores": 12,
+        "protocol": "experiments/B5/general-product-protocol.md",
+        "protocol_base": "b96bc2d3308b73bf6800abe2d3d98e73a4b74589"
       }
     }
   },
@@ -574,11 +586,12 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-G-final-review-and-consolidated-product-protocol",
-          "status": "stored_pending",
+          "task": "B5-GP-consolidated-session4-implementation-and-validation",
+          "status": "protocol_frozen",
           "writes": [
-            "audits/",
+            "reference/",
             "experiments/B5/",
+            ".github/workflows/",
             "STATE.json",
             "LOG.md"
           ]
@@ -593,8 +606,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "Zero-native final readback; package protocol independently"
+        "active_jobs": 0,
+        "condition": "One grouped free runner after implementation; 10440 steps frozen"
       }
     }
   },
@@ -608,12 +621,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-G-permanent-archive-and-product-transfer",
-    "parent_commit": "2238436207886e0b2529902fec5d3821ef8d14f1",
+    "task": "B5-G-final-review-and-consolidated-product-protocol",
+    "parent_commit": "b96bc2d3308b73bf6800abe2d3d98e73a4b74589",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-G-product-transfer-screen.md",
-      "experiments/B5/archive/generalization/index.json"
+      "audits/B5-G.md",
+      "experiments/B5/general-product-protocol.md"
     ]
   }
 }

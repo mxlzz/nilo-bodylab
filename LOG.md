@@ -1436,3 +1436,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-G R02 native and refinement PASS, 15690 steps/20 restores/42 negatives. Original and corrected archives verified locally; 103 coarse nonnegative files unchanged. Exact permanent relay activated; next consolidated product transfer.
 
 - 2026-12-13: B5-G relay run49163697365 PASS, original archive and both stored criteria/refinement reproduced, zero native steps. Permanent 56 chunks committed, final verification activated. Session/4 consolidated product selected, actual PC and GT still open.
+
+- 2026-12-13: B5-G final permanent readback run49165312651 PASS, exact archive and both stored evaluators/refinement; zero new native steps. Restricted generalization accepted; Session/4 B5-GP protocol frozen for 10440 native steps and 12 restores, implementation next. GT/actual PC open.
