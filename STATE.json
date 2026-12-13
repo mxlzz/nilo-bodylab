@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-A-R01-grouped-run-review",
+  "current_task": "B5-A-R02-grouped-run-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,23 +42,23 @@
     "B5-A-additive-implementation-and-grouped-validation"
   ],
   "next_action": {
-    "task": "B5-A-R01-grouped-run-review",
-    "deliverable": "Review typed sensor correction and original failure preservation; evaluate grouped coarse/conditional fine run",
-    "acceptance": "Original failure ZIP/gzip preserved, unchanged protocol and evaluator, all frozen B5-A scientific/negative/refinement criteria before permanent readback",
+    "task": "B5-A-R02-grouped-run-review",
+    "deliverable": "Verify exact R01 coarse recovery, corrected zero-step negatives, frozen independent oracle and conditional fine",
+    "acceptance": "All original coarse capture files unchanged; 6932 archived coarse steps, 13864 fine steps, 18 restores, 40 negatives and refinement; retain both failures before permanent readback",
     "read": [
       "experiments/B5/acquisition-protocol.md",
-      "reference/acquisition_population.py",
       "experiments/B5/acquisition_evaluate.py",
       ".github/workflows/b5-acquisition.yml",
-      "evidence/B5-A-initial-failure.md"
+      "evidence/B5-A-R01-failure.md",
+      "experiments/B5/acquisition_r01_archive.py"
     ],
-    "on_acceptance": "Archive exact original evidence and verify permanent readback"
+    "on_acceptance": "Archive and verify exact permanent evidence"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_a_r01_ci_pending",
+    "status": "b5_a_r02_ci_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -618,7 +618,7 @@
         "final_stored_peak_KiB": 115232
       },
       "acquisition": {
-        "status": "r01_technical_correction_ci_pending",
+        "status": "r02_negative_harness_correction_ci_pending",
         "screen": "evidence/B5-GP-acquisition-screen.md",
         "base": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
         "selected": "bounded body-paid local bidirectional impulse acquisition; analytical screening only; no donor pulses",
@@ -643,7 +643,19 @@
           "classification": "serialization TypeError before first completed case",
           "review": "evidence/B5-A-initial-failure.md"
         },
-        "r01_parent": "d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c"
+        "r01_parent": "d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c",
+        "r01_failure": {
+          "run": 49177619270,
+          "job": 151282671602,
+          "source": "88c81e97241caf00072518627a6ae6108467f2a0",
+          "artifact": 16703091136,
+          "zip_bytes": 844141,
+          "zip_sha256": "b56e47c84d1b49d1b67d1d2857fb401110f393e027a7fad2db18c152efdde965",
+          "gzip_sha256": "4d26bca695012690eb82b12aaa5ae382a381feb50cb723a9640ed16fa868c041",
+          "classification": "negative test selected terminal cursor; all coarse captures completed",
+          "review": "evidence/B5-A-R01-failure.md"
+        },
+        "r02_parent": "88c81e97241caf00072518627a6ae6108467f2a0"
       }
     }
   },
@@ -656,7 +668,7 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-A-R01-grouped-run-review",
+          "task": "B5-A-R02-grouped-run-review",
           "status": "ci_pending",
           "writes": [
             "reference/",
@@ -677,7 +689,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "D004 technical correction only; frozen grouped rerun"
+        "condition": "No coarse native rerun; corrected negatives then conditional fine"
       }
     }
   },
@@ -691,12 +703,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-A-grouped-run-review",
-    "parent_commit": "d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c",
+    "task": "B5-A-R01-grouped-run-review",
+    "parent_commit": "88c81e97241caf00072518627a6ae6108467f2a0",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-A-initial-failure.md",
-      "reference/acquisition_population.py",
+      "evidence/B5-A-R01-failure.md",
+      "experiments/B5/acquisition_evaluate.py",
       ".github/workflows/b5-acquisition.yml"
     ]
   }

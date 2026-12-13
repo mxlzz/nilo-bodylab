@@ -1452,3 +1452,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-A additive bounded signed port interaction and replay implementation, isolated worker and scalar oracle committed; grouped coarse/conditional fine CI activated. Frozen endpoint recurrence independently checked pre-native, unchanged protocol and predecessors. No native acceptance yet.
 
 - 2026-12-13: B5-A initial run49177378301 failed before first completed case due to numpy.bool_ capture serialization; original artifact/hash recorded. R01 casts sensor result to Python bool only, verifies original failure ZIP/gzip and unchanged scientific contract before grouped rerun. No scientific conclusion from failure.
+
+- 2026-12-13: B5-A R01 all coarse captures complete, negative harness failed horizon vs intended command; original artifact/hash preserved. R02 recovers exact coarse, selects existing .045 cut for negative controls, then stored evaluator and conditional fine. No runtime or scientific criteria changes; no acceptance yet.

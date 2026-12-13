@@ -1,3 +1,3 @@
 # BodyLab status
 
-Session/4 restricted accepted. B5-A initial capture failed on new sensor serialization; original artifact retained, one-line typed boolean correction R01 activated with unchanged frozen protocol. No scientific acceptance. GT/actual PC open.
+B5-A R01 completed all coarse captures; negative harness selected terminal cursor and failed before evaluation. R02 preserves original archive, uses pre-horizon checkpoint and avoids coarse native rerun. GT/actual PC open.

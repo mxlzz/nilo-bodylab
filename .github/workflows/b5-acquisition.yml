@@ -1,4 +1,4 @@
-name: B5-A R01 typed sensor correction and grouped validation
+name: B5-A R02 preserved coarse evaluation and conditional fine
 on:
   workflow_dispatch:
   push:
@@ -16,7 +16,7 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
-      - name: Preserve original failure and validate unchanged scientific matrix
+      - name: Recover exact R01 coarse and execute corrected negative controls
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -53,18 +53,18 @@ jobs:
           }
           "$py" -m py_compile reference/acquisition_population.py experiments/B5/acquisition_worker.py experiments/B5/acquisition_evaluate.py
           echo "$GITHUB_SHA" > "$out/source.txt"
-          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/mxlzz/nilo-bodylab/actions/artifacts/16701903526/zip -o "$out/original-failure.zip"
-          echo '5b993d484619f728b2cec95a9f9a9ac5afd19374473dcba0d460bbd32710358f  '"$out/original-failure.zip" | sha256sum -c -
-          "$py" -c 'import hashlib,zipfile,sys; z=zipfile.ZipFile(sys.argv[1]); assert z.namelist()==["b5a.tar.gz"]; assert hashlib.sha256(z.read("b5a.tar.gz")).hexdigest()=="86e37f7db15774c0a9686e949d3377091522c0353140808e59c74da91e4ea3b0"' "$out/original-failure.zip"
-          git -C . fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c"
-          git diff --quiet "d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c" "$GITHUB_SHA" -- experiments/B5/acquisition_worker.py experiments/B5/acquisition_evaluate.py experiments/B5/acquisition-protocol.md
-          "$py" -c 'import subprocess,pathlib; p="reference/acquisition_population.py"; a=subprocess.check_output(["git","show","d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c:"+p]).decode(); b=pathlib.Path(p).read_text(); assert b==a.replace("capture=self._range(a) and max(map(abs,self.d.qfrc_constraint),default=0)<=1e-8","capture=bool(self._range(a) and max(map(abs,self.d.qfrc_constraint),default=0)<=1e-8)")'
-          echo B5_A_R01_ORIGINAL_PRESERVED=true
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/mxlzz/nilo-bodylab/actions/artifacts/16703091136/zip -o "$RUNNER_TEMP/r01.zip"
+          timed R01_RECOVER 120 "$py" -B experiments/B5/acquisition_r01_archive.py recover "$RUNNER_TEMP/r01.zip" "$RUNNER_TEMP/r01"
+          cp "$RUNNER_TEMP/r01/original.tar.gz" "$out/r01-original.tar.gz"
+          git fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "88c81e97241caf00072518627a6ae6108467f2a0"
+          git diff --quiet "88c81e97241caf00072518627a6ae6108467f2a0" "$GITHUB_SHA" -- reference experiments/B5/acquisition-protocol.md experiments/B5/acquisition_worker.py
           python3 -VV > "$out/python.txt"
           "$py" -m pip freeze > "$out/dependencies.txt"
           lscpu > "$out/cpu.txt"
-          coarse="$out/coarse"; fine="$out/fine"; mkdir "$coarse" "$fine"
-          timed COARSE_CAPTURE 300 "$py" -B experiments/B5/acquisition_evaluate.py capture .001 "$coarse" "$stage"
+          coarse="$out/coarse"; fine="$out/fine"; mkdir "$fine"
+          cp -a "$RUNNER_TEMP/r01/coarse" "$coarse"
+          mv "$coarse/negative" "$out/r01-negative"
+          timed COARSE_NEGATIVE 300 "$py" -B experiments/B5/acquisition_evaluate.py negative .001 "$coarse" "$stage"
           timed COARSE_EVAL 300 "$py" -B experiments/B5/acquisition_evaluate.py stored .001 "$coarse"
           timed FINE_CAPTURE 300 "$py" -B experiments/B5/acquisition_evaluate.py capture .0005 "$fine" "$stage"
           timed FINE_EVAL 300 "$py" -B experiments/B5/acquisition_evaluate.py stored .0005 "$fine"

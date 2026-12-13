@@ -144,7 +144,10 @@ def capture(dt,out,stage):
         p=out/n;call(q,p)
         for k in q["cuts"]:call(dict(q,mode="restore",cut=k,checkpoint=load(p/f"cut-{k}.json")),out/f"{n}-restore-{k}")
         print("B5_A_CAPTURE="+n,flush=True)
-    call(dict(matrix(dt)["A"],mode="negative",checkpoint=load(out/"A/final.json")),out/"negative")
+    negative(dt,out,stage)
+def negative(dt,out,stage):
+    q=dict(matrix(dt)["A"],mode="negative",checkpoint=load(out/"A"/f"cut-{round(.045/dt)}.json"))
+    subprocess.run([sys.executable,"-B",str(stage/"experiments/B5/acquisition_worker.py"),str(out/"negative")],input=canon(q),cwd=stage,timeout=300,check=True)
 
 EXPECTED={"A":[12,0,44,12,12,12,20,0],"H":[6,1,41,12,11,10,20,0],"E":[0,0,5,3,0,0,5,0],"N":[0,11,12,1,1,1,10,0],"Z":[24,0,44,0,12,12,20,0],"F":[0,12,8,0,0,0,8,0],"R":[16,0,44,0,12,12,20,0],"M":[21,0,44,3,12,12,20,0],"W":[0,8,25,3,4,4,13,4]}
 def evaluate(dt,out):
@@ -202,5 +205,6 @@ if __name__=="__main__":
     mode=sys.argv[1]
     if mode=="refine":refine(*map(Path,sys.argv[2:]))
     elif mode=="capture":capture(float(sys.argv[2]),Path(sys.argv[3]),Path(sys.argv[4]))
+    elif mode=="negative":negative(float(sys.argv[2]),Path(sys.argv[3]),Path(sys.argv[4]))
     elif mode=="stored":evaluate(float(sys.argv[2]),Path(sys.argv[3]))
     else:raise ValueError(mode)
