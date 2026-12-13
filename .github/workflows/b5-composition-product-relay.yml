@@ -1,0 +1,25 @@
+name: B5-CP permanent evidence relay
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-composition-product-relay.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  relay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Recover original archive and emit verified chunks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --depth 1 https://github.com/mxlzz/nilo-bodylab.git checkout
+          cd checkout
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/mxlzz/nilo-bodylab/actions/artifacts/16691931767/zip -o "$RUNNER_TEMP/original.zip"
+          timeout 120 python3 experiments/B5/composition_product_archive.py relay "$RUNNER_TEMP/original.zip" "$RUNNER_TEMP/recovered"

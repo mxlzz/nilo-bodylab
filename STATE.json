@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-CP-package-validation-review",
+  "current_task": "B5-CP-permanent-archive-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,21 +42,21 @@
     "B5-C-candidate-package-transfer-screen"
   ],
   "next_action": {
-    "task": "B5-CP-package-validation-review",
-    "deliverable": "Review grouped package CI and preserve evidence; accept only after permanent readback",
-    "acceptance": "Frozen B5-CP criteria, 3720 steps, six restores, prior package byte identity; review failure if any",
+    "task": "B5-CP-permanent-archive-review",
+    "deliverable": "Commit verified original relay chunks and permanent readback",
+    "acceptance": "Exact original ZIP/gzip, manifest, bundle and parity evidence; no native rerun",
     "read": [
-      "experiments/B5/composition-product-protocol.md",
-      ".github/workflows/b5-composition-product.yml",
-      "evidence/B5-CP-alignment-review.md"
+      "evidence/B5-CP-runner-review.md",
+      "experiments/B5/composition_product_archive.py",
+      ".github/workflows/b5-composition-product-relay.yml"
     ],
-    "on_acceptance": "Archive and permanently verify candidate, then select physical interaction gap"
+    "on_acceptance": "Accept restricted cumulative package and proceed to force-bearing interaction screen"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_cp_package_implementation_ci_pending",
+    "status": "b5_cp_native_pass_archive_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -345,12 +345,25 @@
         "final_stored_peak_KiB": 89444
       },
       "composition_product": {
-        "status": "implemented_ci_pending",
+        "status": "native_pass_archive_pending",
         "protocol": "experiments/B5/composition-product-protocol.md",
         "base": "d081a415168d08cc9ed6808284a87637e37021f0",
         "planned_steps": 3720,
         "workflow": ".github/workflows/b5-composition-product.yml",
-        "implementation_parent": "5571dc5889c8adf76998738c3fdc50210773da46"
+        "implementation_parent": "5571dc5889c8adf76998738c3fdc50210773da46",
+        "run": 49151374154,
+        "job": 151198803715,
+        "source": "8d491fa1f479d3d582e4a906c8dfc3fcf3fa4b4e",
+        "artifact": 16691931767,
+        "zip_sha256": "7bdf7024bc81385f924f8e8a5d62226907a529853d18d43a0b9a38995e5a8206",
+        "gzip_sha256": "55eb9703bfa28bbfffc9acbb5a0699179c0af10cb573e21c0cc0f1321f6ec904",
+        "bundle_sha256": "63273c80d65f7ad6085a93347f8d71fb632497b9e95d846eebf4e387177f8d71",
+        "native_steps": 3720,
+        "restores": 6,
+        "negatives": 72,
+        "elapsed_s": 9.18,
+        "peak_KiB": 67980,
+        "review": "evidence/B5-CP-runner-review.md"
       }
     }
   },
@@ -363,12 +376,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-CP-package-validation-review",
-          "status": "ci_pending",
-          "depends": [
-            "B5-CP-package-implementation-and-validation"
-          ],
+          "task": "B5-CP-permanent-archive-review",
+          "status": "relay_pending",
           "writes": [
+            "experiments/B5/archive/",
             "evidence/",
             "STATE.json",
             "LOG.md"
@@ -385,7 +396,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Single grouped runner"
+        "condition": "Archive only; zero native steps"
       }
     }
   },
@@ -399,12 +410,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-CP-package-implementation",
-    "parent_commit": "5571dc5889c8adf76998738c3fdc50210773da46",
+    "task": "B5-CP-package-validation-review",
+    "parent_commit": "8d491fa1f479d3d582e4a906c8dfc3fcf3fa4b4e",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-CP-alignment-review.md",
-      ".github/workflows/b5-composition-product.yml"
+      "evidence/B5-CP-runner-review.md"
     ]
   }
 }

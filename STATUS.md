@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open; actual PC pending. B5-CP cumulative candidate implemented; grouped package validation CI pending.
+B5-CP native validation PASS; original artifact locally hash verified; permanent archive pending. GT open; actual PC pending.
