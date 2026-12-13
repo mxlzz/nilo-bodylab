@@ -1,0 +1,44 @@
+name: B5-G exact archive relay and stored science
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-generalization-relay.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  relay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Verify original grouped archive and stored science
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "e6aad86c280b3ca81b38eae291934148ece0e595:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/general_worker.py experiments/B5/general_evaluate.py experiments/B5/general_refinement.py experiments/B5/generalization-protocol.md
+          cd checkout
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2" rc=0; shift 2
+            (ulimit -v 262144; timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@") || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/mxlzz/nilo-bodylab/actions/artifacts/16696044456/zip -o "$RUNNER_TEMP/general.zip"
+          timed ARCHIVE 120 python3 experiments/B5/general_r02_archive.py relay "$RUNNER_TEMP/general.zip" "$RUNNER_TEMP/general"
+          timed EVAL_COARSE 120 python3 -B experiments/B5/general_evaluate.py stored .001 "$RUNNER_TEMP/general/coarse"
+          timed EVAL_FINE 120 python3 -B experiments/B5/general_evaluate.py stored .0005 "$RUNNER_TEMP/general/fine"
+          timed REFINE 120 python3 -B experiments/B5/general_refinement.py "$RUNNER_TEMP/general/coarse" "$RUNNER_TEMP/general/fine"

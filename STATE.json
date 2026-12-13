@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-G-grouped-validation-review",
+  "current_task": "B5-G-permanent-archive-and-product-transfer",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,21 +42,22 @@
     "B5-G-generalization-protocol-and-B5-I-final-review"
   ],
   "next_action": {
-    "task": "B5-G-grouped-validation-review",
-    "deliverable": "Review R02 corrected coarse negative gate and conditional fine, preserve original and new evidence",
-    "acceptance": "Original hash, exact 21 negative identities and intended reasons, all frozen coarse and fine criteria, refinement; no duplicate coarse native steps",
+    "task": "B5-G-permanent-archive-and-product-transfer",
+    "deliverable": "Persist exact grouped archive and verify stored results; prepare consolidated executable product transfer and GT gap assessment",
+    "acceptance": "Original R01 and R02 evidence intact; stored coarse/fine and refinement pass; bounded profile packaging plan with explicit compatibility and actual PC gate",
     "read": [
-      "evidence/B5-G-R01-failure.md",
-      ".github/workflows/b5-generalization.yml",
-      "experiments/B5/generalization-protocol.md"
+      "evidence/B5-G-R02-review.md",
+      ".github/workflows/b5-generalization-relay.yml",
+      "audits/B5-CP.md",
+      "evidence/GT-capability-gap-triage.md"
     ],
-    "on_acceptance": "Permanently archive and verify generalized candidate"
+    "on_acceptance": "Accept restricted B5-G after permanent readback; implement consolidated reference product"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_g_r01_harness_failure_r02_pending",
+    "status": "b5_g_native_refinement_pass_archive_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -485,7 +486,7 @@
         "final_stored_native_steps": 0
       },
       "generalization": {
-        "status": "r02_stored_coarse_and_fine_pending",
+        "status": "native_refinement_pass_archive_pending",
         "screen": "evidence/B5-I-diversity-transfer-screen.md",
         "base": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
         "protocol": "experiments/B5/generalization-protocol.md",
@@ -513,7 +514,36 @@
           "valid_negative_count": 17,
           "review": "evidence/B5-G-R01-failure.md"
         },
-        "r02_parent": "29ecdc72cecf4a3833159f2ed4c283033af1ffdb"
+        "r02_parent": "29ecdc72cecf4a3833159f2ed4c283033af1ffdb",
+        "review": "evidence/B5-G-R02-review.md",
+        "r02": {
+          "run": 49162769676,
+          "job": 151235298493,
+          "source": "e6aad86c280b3ca81b38eae291934148ece0e595",
+          "artifact": 16696044456,
+          "zip_sha256": "95cb79609f9e2fcba48c5d5d5feaac968642f6f43c2b737ccdfde0858b317d4d",
+          "gzip_sha256": "47105c3c6fcb4aa3e166e55bbbc562c2fd39a22959adcf9c808948c5d37245c8",
+          "gzip_bytes": 3321627,
+          "files": 231,
+          "raw_bytes": 84077918,
+          "steps": 15690,
+          "restores": 20,
+          "negatives": 42,
+          "original_coarse_identical_files": 103,
+          "refinement": {
+            "max_velocity_delta": 0.0002833687492569126,
+            "exchange_delta": 0.000005528344357625184
+          },
+          "trap_at": {
+            "D": 0.32,
+            "R": 0.32,
+            "G": 0.26,
+            "X": 0.32
+          },
+          "fine_capture_s": 22.7,
+          "fine_capture_KiB": 71728
+        },
+        "relay_workflow": ".github/workflows/b5-generalization-relay.yml"
       }
     }
   },
@@ -526,9 +556,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-G-grouped-validation-review",
-          "status": "ci_pending",
+          "task": "B5-G-permanent-archive-and-product-transfer",
+          "status": "relay_pending",
           "writes": [
+            "experiments/B5/archive/",
             "evidence/",
             "STATE.json",
             "LOG.md"
@@ -545,7 +576,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Stored coarse+zero-step negative correction then conditional fine 10460 native steps"
+        "condition": "Zero-native archive verification; consolidated product design independent"
       }
     }
   },
@@ -559,13 +590,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-G-R01-harness-correction",
-    "parent_commit": "29ecdc72cecf4a3833159f2ed4c283033af1ffdb",
+    "task": "B5-G-R02-native-review",
+    "parent_commit": "e6aad86c280b3ca81b38eae291934148ece0e595",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-G-R01-failure.md",
-      "experiments/B5/general_worker.py",
-      "experiments/B5/general_evaluate.py"
+      "evidence/B5-G-R02-review.md",
+      ".github/workflows/b5-generalization-relay.yml"
     ]
   }
 }

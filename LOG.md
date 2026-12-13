@@ -1432,3 +1432,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-G graph-driven successor and independent oracle implemented, grouped stored predecessor/coarse/conditional fine workflow activated. No native acceptance yet; previous sources unchanged.
 
 - 2026-12-13: B5-G R01 all eight coarse cases PASS, 5230 steps/10 restores; aggregate negative harness failure (21 vs 20, four horizon-masked). Original manifest verified locally. R02 preserves original archive and corrects zero-native controls before fine, no physics or frozen criteria changes.
+
+- 2026-12-13: B5-G R02 native and refinement PASS, 15690 steps/20 restores/42 negatives. Original and corrected archives verified locally; 103 coarse nonnegative files unchanged. Exact permanent relay activated; next consolidated product transfer.
