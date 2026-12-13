@@ -1333,3 +1333,7 @@ Explicit lifecycle Session/2 facade, deterministic extended allowlist, frozen ex
 
 ## B5-F runner review and actual-PC successor protocol — 2026-12-13
 CI49115850788/job151085816757 all three cases passed, 3200 steps, 3 restores, 24 negatives; product 3.63s/69452KiB. Full 2-chunk archive transferred, offline verifier and exact package identity check activated. Freeze active actual-PC successor 7700 steps, existing N64 and package parity only, no new physics. GT and actual PC open. Base 247dd8e8dda868b985fa47d6d2c00513bdf734d5.
+
+
+## B5-F final acceptance and PC lifecycle smoke activation — 2026-12-13
+CI49116022191/job151086356314 clean package hashes and exact stored verdict PASS, .02s/16996KiB, zero native steps. Accept restricted product. Reuse frozen active N64 and package parity, implement actual-PC driver with exact package identity and isolated worker substitution, 7700 planned steps, hosted smoke only. Actual PC/GT open. Base cb8cab6043a11915ea5007e705e85ed1e543853d.

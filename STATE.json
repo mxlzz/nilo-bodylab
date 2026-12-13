@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-product-stored-review",
+  "current_task": "B5-PC-lifecycle-smoke-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -718,7 +718,9 @@
     "B5-lifecycle-product-preregistration",
     "B5-lifecycle-product-implementation",
     "B5-lifecycle-product-runner-review",
-    "B5-PC-lifecycle-preregistration"
+    "B5-PC-lifecycle-preregistration",
+    "B5-lifecycle-product-stored-review",
+    "B5-PC-lifecycle-implementation"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -762,21 +764,22 @@
     "audits/B4.md",
     "audits/B5-product.md",
     "audits/B5-E.md",
-    "audits/B5-E-O.md"
+    "audits/B5-E-O.md",
+    "audits/B5-F.md"
   ],
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-product-stored-review",
-    "deliverable": "Clean archive hash, deterministic package and exact offline parity verdict; then PC lifecycle benchmark implementation",
-    "acceptance": "Stored all three cases exact, source and bundle hashes pass, zero native steps",
-    "on_acceptance": "Accept B5-F restricted product; implement frozen active-PC benchmark, audit GT gaps"
+    "task": "B5-PC-lifecycle-smoke-review",
+    "deliverable": "Hosted smoke of actual-PC driver, archive and inspect exact scale/product verdict and performance",
+    "acceptance": "7700 native steps, exact package parity and N64 correctness, separate performance and resource verdict, no actual PC claim",
+    "on_acceptance": "Prepare actual-PC handoff and GT gap audit; continue independent scientific gap review"
   },
   "last_change": {
-    "task": "B5-lifecycle-product-stored-review",
-    "parent_commit": "247dd8e8dda868b985fa47d6d2c00513bdf734d5",
+    "task": "B5-PC-lifecycle-smoke-review",
+    "parent_commit": "cb8cab6043a11915ea5007e705e85ed1e543853d",
     "log": "LOG.md",
-    "note": "B5-F runner PASS; complete archive transferred, clean verification activated; actual-PC successor protocol frozen"
+    "note": "B5-F clean stored PASS accepted; actual-PC successor driver and hosted smoke activated"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -787,17 +790,18 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-lifecycle-product-stored-review",
+          "task": "B5-PC-lifecycle-smoke-review",
           "status": "pending_runner",
-          "base": "247dd8e8dda868b985fa47d6d2c00513bdf734d5",
+          "base": "cb8cab6043a11915ea5007e705e85ed1e543853d",
           "depends": [
-            "B5-lifecycle-product-runner-review"
+            "B5-PC-lifecycle-implementation"
           ],
           "writes": [
             "evidence/B5*",
+            "experiments/B5/archive/pc-lifecycle-smoke",
             "STATE.json"
           ],
-          "cpu_job_cap_min": 12
+          "cpu_job_cap_min": 15
         }
       ],
       "join": {
@@ -809,10 +813,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 12,
+        "aggregate_job_cap_min": 15,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Offline product readback only; no native execution"
+        "condition": "One free CPU, benchmark <=600s plus pack <=120s and setup"
       }
     }
   },
@@ -4604,7 +4608,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_lifecycle_product_stored_activated",
+    "status": "b5_pc_lifecycle_smoke_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9459,7 +9463,7 @@
       }
     },
     "b5": {
-      "status": "lifecycle_product_runner_pass",
+      "status": "lifecycle_product_accepted_pc_smoke_activated",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -10106,7 +10110,7 @@
         }
       },
       "lifecycle_product": {
-        "status": "runner_pass_stored_activated",
+        "status": "accepted_restricted",
         "protocol": "experiments/B5/lifecycle-product-protocol.md",
         "base": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
         "planned_native_steps": 3200,
@@ -10172,14 +10176,25 @@
           "raw_bytes": 1515398
         },
         "review": "evidence/B5-F-runner-review.md",
-        "readback": "experiments/B5/lifecycle_product_readback.py"
+        "readback": "experiments/B5/lifecycle_product_readback.py",
+        "stored_run": 49116022191,
+        "stored_job": 151086356314,
+        "stored_source": "cb8cab6043a11915ea5007e705e85ed1e543853d",
+        "stored_time_s": 0.02,
+        "stored_peak_KiB": 16996,
+        "audit": "audits/B5-F.md"
       },
       "pc_lifecycle": {
-        "status": "preregistered_pending_product_stored",
+        "status": "hosted_smoke_activated_actual_pc_pending",
         "protocol": "experiments/B5/pc-lifecycle-protocol.md",
         "planned_steps": 7700,
         "actual_pc": "pending",
-        "bundle_sha256": "23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5"
+        "bundle_sha256": "23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5",
+        "driver": "experiments/B5/pc_lifecycle_benchmark.py",
+        "script": "experiments/B5/run_pc_lifecycle.sh",
+        "instructions": "experiments/B5/PC-lifecycle.md",
+        "workflow": ".github/workflows/b5-pc-lifecycle-smoke.yml",
+        "implementation_base": "cb8cab6043a11915ea5007e705e85ed1e543853d"
       }
     }
   }

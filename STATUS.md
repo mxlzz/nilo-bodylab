@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-F clean extracted package runner PASS (3200 steps, 3 restores, 24 negatives); full archive transferred, final offline verification activated. Active actual-PC protocol frozen; actual PC pending.
+GT open. B5-F lifecycle package accepted restrictedly, clean archived parity exact. Active actual-PC benchmark implemented; hosted smoke activated, 7700 planned steps. Actual PC not measured.
