@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-C-cumulative-composition-final-stored-review",
+  "current_task": "B5-C-candidate-package-transfer-screen",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,33 +32,33 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-repeatable-situated-actuation-fine-archive",
     "B5-repeatable-situated-actuation-final-stored-review",
     "B5-C-cumulative-composition-preregistration",
     "B5-C-cumulative-composition-implementation",
     "B5-C-cumulative-composition-coarse-review",
     "B5-C-cumulative-composition-coarse-archive",
     "B5-C-cumulative-composition-fine-review",
-    "B5-C-cumulative-composition-fine-archive"
+    "B5-C-cumulative-composition-fine-archive",
+    "B5-C-cumulative-composition-final-stored-review"
   ],
   "next_action": {
-    "task": "B5-C-cumulative-composition-final-stored-review",
-    "deliverable": "Final permanent stored acceptance and bounded candidate transfer review",
-    "acceptance": "Clean repository both hashes, exact frozen verdicts and paired refinement; no native steps; restricted acceptance only; assess packaging and GT gaps",
+    "task": "B5-C-candidate-package-transfer-screen",
+    "deliverable": "Bounded candidate package transfer screen and prospective contract if feasible",
+    "acceptance": "Compare existing B5-F package/interface with B5-C runtime, identify material compatibility and GT gaps; choose minimal reusable transfer and freeze acceptance before implementation",
     "read": [
-      "evidence/B5-C-fine-archive-review.md",
-      ".github/workflows/b5-composition-stored.yml",
-      "experiments/B5/composition-protocol.md",
+      "audits/B5-C.md",
       "audits/B5-F.md",
-      "evidence/GT-capability-gap-triage.md"
+      "evidence/GT-capability-gap-triage.md",
+      "experiments/B5/composition-protocol.md",
+      "decisions/D007.md"
     ],
-    "on_acceptance": "Record B5-C restricted acceptance and select next candidate product capability within mandate"
+    "on_acceptance": "Implement and validate cumulative executable candidate within frozen contract"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_c_composition_both_archives_committed_final_stored_pending",
+    "status": "b5_c_restricted_accepted_candidate_transfer_screen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -74,9 +74,10 @@
       "B5-E restricted correctness",
       "B5-E-O",
       "B5-F",
-      "B5-R"
+      "B5-R",
+      "B5-C"
     ],
-    "latest_product_audit": "audits/B5-F.md",
+    "latest_product_audit": "audits/B5-C.md",
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "b5": {
       "pc_lifecycle": {
@@ -254,7 +255,7 @@
         "final_stored_peak_KiB": 34552
       },
       "composition": {
-        "status": "both_archives_committed_final_stored_pending",
+        "status": "restricted_accepted",
         "evidence": "evidence/B5-R-composition-gap.md",
         "depends": [
           "audits/B5-R.md",
@@ -336,7 +337,14 @@
         "fine_relay_run": 49135428475,
         "fine_relay_job": 151147976310,
         "fine_archive_review": "evidence/B5-C-fine-archive-review.md",
-        "final_stored_workflow": ".github/workflows/b5-composition-stored.yml"
+        "final_stored_workflow": ".github/workflows/b5-composition-stored.yml",
+        "audit": "audits/B5-C.md",
+        "final_stored_run": 49135798105,
+        "final_stored_job": 151149141379,
+        "final_stored_source": "94c2e48815d41baec4f4942ce47459eb7568c14f",
+        "final_stored_native_steps": 0,
+        "final_stored_active_s": 5.51,
+        "final_stored_peak_KiB": 89444
       }
     }
   },
@@ -349,13 +357,14 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-C-cumulative-composition-final-stored-review",
-          "status": "final_stored_pending",
+          "task": "B5-C-candidate-package-transfer-screen",
+          "status": "ready",
           "depends": [
-            "B5-C-cumulative-composition-fine-archive"
+            "B5-C-cumulative-composition-final-stored-review"
           ],
           "writes": [
             "evidence/",
+            "experiments/B5/",
             "STATE.json",
             "LOG.md"
           ]
@@ -370,8 +379,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "Final clean repository readback, zero native steps"
+        "active_jobs": 0,
+        "condition": "Documentary screen before prospective contract"
       }
     }
   },
@@ -385,13 +394,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-C-cumulative-composition-fine-archive",
-    "parent_commit": "ea5567fc6421ab9015ca1f3a585e8a63017d3ce8",
+    "task": "B5-C-cumulative-composition-final-stored-review",
+    "parent_commit": "94c2e48815d41baec4f4942ce47459eb7568c14f",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-C-fine-archive-review.md",
-      ".github/workflows/b5-composition-stored.yml",
-      "experiments/B5/archive/composition-fine/index.json"
+      "audits/B5-C.md"
     ]
   }
 }

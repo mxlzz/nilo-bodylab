@@ -1401,3 +1401,6 @@ CI49134655008/job151145495663 PASS, clean coarse gate then fine8110 steps, nine 
 
 ## B5-C fine archive relay and final stored activation — 2026-12-13
 CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine files, 64746235 raw bytes. Fine archive 40 chunks indexed at ea5567fc6421ab9015ca1f3a585e8a63017d3ce8; final clean repository verification activated, zero native rerun. See evidence/B5-C-fine-archive-review.md.
+
+
+- 2026-12-13: B5-C final permanent stored acceptance PASS; run 49135798105/job 151149141379; both hashes, exact verdicts and paired refinement; zero native steps. See audits/B5-C.md. Next: cumulative candidate package transfer screen; GT and actual PC open.
