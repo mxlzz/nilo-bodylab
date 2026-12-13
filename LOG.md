@@ -1450,3 +1450,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-A analytic feasibility and grouped protocol frozen before native implementation. Nine successor/two predecessor trajectories per dt, 20796 planned steps and 18 restores; body-paid signed local impulse, no donor commands, matched wear and deprivation controls. No native execution or acceptance yet. GT/actual PC open.
 
 - 2026-12-13: B5-A additive bounded signed port interaction and replay implementation, isolated worker and scalar oracle committed; grouped coarse/conditional fine CI activated. Frozen endpoint recurrence independently checked pre-native, unchanged protocol and predecessors. No native acceptance yet.
+
+- 2026-12-13: B5-A initial run49177378301 failed before first completed case due to numpy.bool_ capture serialization; original artifact/hash recorded. R01 casts sensor result to Python bool only, verifies original failure ZIP/gzip and unchanged scientific contract before grouped rerun. No scientific conclusion from failure.

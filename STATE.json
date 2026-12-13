@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-A-grouped-run-review",
+  "current_task": "B5-A-R01-grouped-run-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,14 +42,15 @@
     "B5-A-additive-implementation-and-grouped-validation"
   ],
   "next_action": {
-    "task": "B5-A-grouped-run-review",
-    "deliverable": "Review grouped CI and frozen causal controls, archive original evidence or preserve failure",
-    "acceptance": "All frozen B5-A criteria, 20796 steps and 18 restores, both dt, unchanged predecessor; permanent readback before acceptance",
+    "task": "B5-A-R01-grouped-run-review",
+    "deliverable": "Review typed sensor correction and original failure preservation; evaluate grouped coarse/conditional fine run",
+    "acceptance": "Original failure ZIP/gzip preserved, unchanged protocol and evaluator, all frozen B5-A scientific/negative/refinement criteria before permanent readback",
     "read": [
       "experiments/B5/acquisition-protocol.md",
       "reference/acquisition_population.py",
       "experiments/B5/acquisition_evaluate.py",
-      ".github/workflows/b5-acquisition.yml"
+      ".github/workflows/b5-acquisition.yml",
+      "evidence/B5-A-initial-failure.md"
     ],
     "on_acceptance": "Archive exact original evidence and verify permanent readback"
   },
@@ -57,7 +58,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_a_implemented_ci_pending",
+    "status": "b5_a_r01_ci_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -617,7 +618,7 @@
         "final_stored_peak_KiB": 115232
       },
       "acquisition": {
-        "status": "implemented_ci_pending",
+        "status": "r01_technical_correction_ci_pending",
         "screen": "evidence/B5-GP-acquisition-screen.md",
         "base": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
         "selected": "bounded body-paid local bidirectional impulse acquisition; analytical screening only; no donor pulses",
@@ -630,7 +631,19 @@
         "worker": "experiments/B5/acquisition_worker.py",
         "evaluator": "experiments/B5/acquisition_evaluate.py",
         "workflow": ".github/workflows/b5-acquisition.yml",
-        "implementation_parent": "f35ba4a2e8028584b9e0e8d006cc196cce181cff"
+        "implementation_parent": "f35ba4a2e8028584b9e0e8d006cc196cce181cff",
+        "initial_failure": {
+          "run": 49177378301,
+          "job": 151281918118,
+          "source": "d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c",
+          "artifact": 16701903526,
+          "zip_bytes": 4536,
+          "zip_sha256": "5b993d484619f728b2cec95a9f9a9ac5afd19374473dcba0d460bbd32710358f",
+          "gzip_sha256": "86e37f7db15774c0a9686e949d3377091522c0353140808e59c74da91e4ea3b0",
+          "classification": "serialization TypeError before first completed case",
+          "review": "evidence/B5-A-initial-failure.md"
+        },
+        "r01_parent": "d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c"
       }
     }
   },
@@ -643,7 +656,7 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-A-grouped-run-review",
+          "task": "B5-A-R01-grouped-run-review",
           "status": "ci_pending",
           "writes": [
             "reference/",
@@ -664,7 +677,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Grouped coarse then conditional fine"
+        "condition": "D004 technical correction only; frozen grouped rerun"
       }
     }
   },
@@ -678,13 +691,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-A-additive-implementation-and-grouped-validation",
-    "parent_commit": "f35ba4a2e8028584b9e0e8d006cc196cce181cff",
+    "task": "B5-A-grouped-run-review",
+    "parent_commit": "d0dc2f4ffd09dbe260ee240b7cab42b8021a5d1c",
     "log": "LOG.md",
     "evidence": [
-      "experiments/B5/acquisition-protocol.md",
+      "evidence/B5-A-initial-failure.md",
       "reference/acquisition_population.py",
-      "experiments/B5/acquisition_evaluate.py",
       ".github/workflows/b5-acquisition.yml"
     ]
   }

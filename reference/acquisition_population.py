@@ -21,7 +21,7 @@ class AcquisitionPopulation(GeneralPopulation):
         gaps=v.gap(self.m,self.d,p,k)
         return bool(abs(delta[1])<=1e-8 and self.signs[a]*delta[0]>=0 and all(-1e-12<=x<=.002 for x in gaps.values()))
     def _observation(self,a,touching):
-        return dict(super()._observation(a,touching),capture=self._range(a) and max(map(abs,self.d.qfrc_constraint),default=0)<=1e-8)
+        return dict(super()._observation(a,touching),capture=bool(self._range(a) and max(map(abs,self.d.qfrc_constraint),default=0)<=1e-8))
     def advance(self,commands=None,environment=None):
         commands={} if commands is None else commands;environment={} if environment is None else environment
         need(self.cursor<round(.40/self.dt),"horizon")
