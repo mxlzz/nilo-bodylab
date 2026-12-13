@@ -1361,3 +1361,7 @@ Versioned RepeatablePopulation reuses lifecycle builder and reaction with separa
 
 ## B5-R coarse native review and evidence relay — 2026-12-13
 CI49128989835/job151127366224 PASS: 879 steps, 5 exact restores, 20 negatives, 4.23s/66200KiB. P and H three accepted pushes, two numerical renewals; no-return and reserve controls passed. Downloaded artifact verified ZIP/gzip and 63 manifest digests. Read-only same-repo relay and offline stored evaluation activated, no new native steps. Durable archive/fine pending. See evidence/B5-R-coarse-review.md. Base f44a1e6b524967fe577f71b6f6968d2700ad981e.
+
+
+## B5-R coarse evidence relay and fine activation — 2026-12-13
+CI49129446303/job151128832047 exact archive and stored verdict PASS; zero native steps. Commit 12 contiguous chunks and index for original gzip; clean reconstruction gates fine 1758 native steps and paired refinement, unchanged criteria. See evidence/B5-R-coarse-archive-review.md. Base 22e669834a2927aa5df14539506b5720d77733ee.
