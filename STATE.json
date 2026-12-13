@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-G-permanent-archive-and-product-transfer",
+  "current_task": "B5-G-final-review-and-consolidated-product-protocol",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,22 +42,22 @@
     "B5-G-generalization-protocol-and-B5-I-final-review"
   ],
   "next_action": {
-    "task": "B5-G-permanent-archive-and-product-transfer",
-    "deliverable": "Persist exact grouped archive and verify stored results; prepare consolidated executable product transfer and GT gap assessment",
-    "acceptance": "Original R01 and R02 evidence intact; stored coarse/fine and refinement pass; bounded profile packaging plan with explicit compatibility and actual PC gate",
+    "task": "B5-G-final-review-and-consolidated-product-protocol",
+    "deliverable": "Review permanent B5-G readback, accept restricted generalization and freeze consolidated Session/4 package transfer",
+    "acceptance": "Exact permanent hashes and stored scientific parity; package protocol grounded in actual dependencies and archived matrix, retain all previous API/source bytes",
     "read": [
-      "evidence/B5-G-R02-review.md",
-      ".github/workflows/b5-generalization-relay.yml",
-      "audits/B5-CP.md",
-      "evidence/GT-capability-gap-triage.md"
+      "evidence/B5-G-product-transfer-screen.md",
+      ".github/workflows/b5-generalization-stored.yml",
+      "reference/session_composition.py",
+      "experiments/B5/composition-product-protocol.md"
     ],
-    "on_acceptance": "Accept restricted B5-G after permanent readback; implement consolidated reference product"
+    "on_acceptance": "Implement deterministic consolidated bundle and grouped product validation"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_g_native_refinement_pass_archive_pending",
+    "status": "b5_g_archive_committed_product_selected",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -486,7 +486,7 @@
         "final_stored_native_steps": 0
       },
       "generalization": {
-        "status": "native_refinement_pass_archive_pending",
+        "status": "archive_committed_final_stored_pending",
         "screen": "evidence/B5-I-diversity-transfer-screen.md",
         "base": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
         "protocol": "experiments/B5/generalization-protocol.md",
@@ -543,7 +543,25 @@
           "fine_capture_s": 22.7,
           "fine_capture_KiB": 71728
         },
-        "relay_workflow": ".github/workflows/b5-generalization-relay.yml"
+        "relay_workflow": ".github/workflows/b5-generalization-relay.yml",
+        "archive": {
+          "path": "experiments/B5/archive/generalization",
+          "chunks": 56,
+          "gzip_bytes": 3321627,
+          "gzip_sha256": "47105c3c6fcb4aa3e166e55bbbc562c2fd39a22959adcf9c808948c5d37245c8",
+          "files": 231,
+          "raw_bytes": 84077918
+        },
+        "relay_run": 49163697365,
+        "relay_job": 151238232685,
+        "stored_workflow": ".github/workflows/b5-generalization-stored.yml"
+      },
+      "general_product": {
+        "status": "selected_screened",
+        "screen": "evidence/B5-G-product-transfer-screen.md",
+        "base": "2238436207886e0b2529902fec5d3821ef8d14f1",
+        "planned_steps": 10440,
+        "planned_restores": 12
       }
     }
   },
@@ -556,11 +574,11 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-G-permanent-archive-and-product-transfer",
-          "status": "relay_pending",
+          "task": "B5-G-final-review-and-consolidated-product-protocol",
+          "status": "stored_pending",
           "writes": [
-            "experiments/B5/archive/",
-            "evidence/",
+            "audits/",
+            "experiments/B5/",
             "STATE.json",
             "LOG.md"
           ]
@@ -576,7 +594,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Zero-native archive verification; consolidated product design independent"
+        "condition": "Zero-native final readback; package protocol independently"
       }
     }
   },
@@ -590,12 +608,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-G-R02-native-review",
-    "parent_commit": "e6aad86c280b3ca81b38eae291934148ece0e595",
+    "task": "B5-G-permanent-archive-and-product-transfer",
+    "parent_commit": "2238436207886e0b2529902fec5d3821ef8d14f1",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-G-R02-review.md",
-      ".github/workflows/b5-generalization-relay.yml"
+      "evidence/B5-G-product-transfer-screen.md",
+      "experiments/B5/archive/generalization/index.json"
     ]
   }
 }
