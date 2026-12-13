@@ -1448,3 +1448,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-GP final permanent run49174307388 PASS, zero-native exact product/source archive and stored parity. Session/4 restricted accepted. B5-A body-paid bidirectional local acquisition selected after static comparative screen; no new native steps or scope change. Freeze protocol next; GT/actual PC open.
 
 - 2026-12-13: B5-A analytic feasibility and grouped protocol frozen before native implementation. Nine successor/two predecessor trajectories per dt, 20796 planned steps and 18 restores; body-paid signed local impulse, no donor commands, matched wear and deprivation controls. No native execution or acceptance yet. GT/actual PC open.
+
+- 2026-12-13: B5-A additive bounded signed port interaction and replay implementation, isolated worker and scalar oracle committed; grouped coarse/conditional fine CI activated. Frozen endpoint recurrence independently checked pre-native, unchanged protocol and predecessors. No native acceptance yet.
