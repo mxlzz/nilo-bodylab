@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-G-implementation-and-grouped-validation",
+  "current_task": "B5-G-grouped-validation-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,23 +42,21 @@
     "B5-G-generalization-protocol-and-B5-I-final-review"
   ],
   "next_action": {
-    "task": "B5-G-implementation-and-grouped-validation",
-    "deliverable": "Implement graph/role-driven cumulative successor, scalar evaluator, worker and grouped coarse/conditional fine workflow",
-    "acceptance": "Frozen B5-G criteria, predecessor stored regressions, 15690 planned native steps and 20 restores across both resolutions",
+    "task": "B5-G-grouped-validation-review",
+    "deliverable": "Review grouped native validation and predecessor stored regressions; preserve failures or accepted evidence",
+    "acceptance": "Frozen B5-G criteria, 15690 steps and 20 restores, graph/viability/holdout evidence",
     "read": [
       "experiments/B5/generalization-protocol.md",
-      "reference/interaction_population.py",
-      "reference/diverse.py",
-      "reference/population.py",
-      "experiments/B3/evaluate.py"
+      ".github/workflows/b5-generalization.yml",
+      "reference/general_population.py"
     ],
-    "on_acceptance": "Preserve full evidence and review held-out results"
+    "on_acceptance": "Archive and permanently verify generalized candidate"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_g_contract_frozen",
+    "status": "b5_g_implementation_ci_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -487,12 +485,17 @@
         "final_stored_native_steps": 0
       },
       "generalization": {
-        "status": "preregistered",
+        "status": "implemented_ci_pending",
         "screen": "evidence/B5-I-diversity-transfer-screen.md",
         "base": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
         "protocol": "experiments/B5/generalization-protocol.md",
         "planned_steps": 15690,
-        "planned_restores": 20
+        "planned_restores": 20,
+        "runtime": "reference/general_population.py",
+        "worker": "experiments/B5/general_worker.py",
+        "evaluator": "experiments/B5/general_evaluate.py",
+        "workflow": ".github/workflows/b5-generalization.yml",
+        "implementation_parent": "a397fa9556ed8badfc098a84b0606e95439067b5"
       }
     }
   },
@@ -505,11 +508,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-G-implementation-and-grouped-validation",
-          "status": "ready",
+          "task": "B5-G-grouped-validation-review",
+          "status": "ci_pending",
           "writes": [
-            "reference/",
-            "experiments/B5/",
+            "evidence/",
             "STATE.json",
             "LOG.md"
           ]
@@ -524,8 +526,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 0,
-        "condition": "One grouped runner after implementation, coarse gate then fine"
+        "active_jobs": 1,
+        "condition": "Stored predecessor regressions, coarse then conditional fine"
       }
     }
   },
@@ -539,12 +541,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-G-generalization-protocol-and-B5-I-final-review",
-    "parent_commit": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
+    "task": "B5-G-implementation",
+    "parent_commit": "a397fa9556ed8badfc098a84b0606e95439067b5",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-I.md",
-      "experiments/B5/generalization-protocol.md"
+      "reference/general_population.py",
+      ".github/workflows/b5-generalization.yml"
     ]
   }
 }

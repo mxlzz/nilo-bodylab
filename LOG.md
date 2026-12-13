@@ -1428,3 +1428,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-I grouped relay PASS run49160549586, both stored criteria and refinement reproduced, zero native steps. Fine archive committed in 45 chunks and final permanent readback activated. B5-G reuse screen selects graph-driven diversity and viability, not further axial collision experiments.
 
 - 2026-12-13: B5-I final permanent stored PASS run49161564740; restricted interaction accepted. B5-G grouped graph-driven diversity/viability protocol frozen, eight new cases, 15690 planned steps, 20 restores, immutable P/I regression via stored evaluator. No new native execution.
+
+- 2026-12-13: B5-G graph-driven successor and independent oracle implemented, grouped stored predecessor/coarse/conditional fine workflow activated. No native acceptance yet; previous sources unchanged.
