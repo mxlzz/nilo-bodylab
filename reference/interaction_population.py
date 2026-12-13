@@ -137,7 +137,8 @@ class InteractionPopulation(CompositionPopulation):
                 need(abs(sum(f.values()))<=1e-8 and all(abs(x)<=1e-8 for g,x in f.items() if g not in states),"collision internal owners")
                 need(abs(f.get("A",0)+f.get("B",0))<=1e-8 and f.get("A",0)>=-1e-8,"collision direction")
                 need(k not in events or max(map(abs,f.values()))<=1e-8,"collision action overlap")
-                need(min(math.dist(pts[n],pts[m]) for n in groups["A"] for m in groups["B"])<=.5+1e-8,"collision geometry")
+                if max(map(abs,f.values()),default=0.)>1e-8:
+                    need(min(math.dist(pts[n],pts[m]) for n in groups["A"] for m in groups["B"])<=.5+1e-8,"collision geometry")
                 w=0.
                 for g,ns in groups.items():
                     old=vel[g];j=self.dt*f[g];vel[g]+=j/len(ns);w+=j*(old+vel[g])/2

@@ -1,10 +1,12 @@
-name: B5-I — bounded force-bearing interaction coarse
+name: B5-I R02 — bounded force-bearing interaction coarse
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths: ['.github/workflows/b5-interaction.yml']
-permissions: {}
+permissions:
+  actions: read
+  contents: read
 jobs:
   coarse:
     runs-on: ubuntu-24.04
@@ -16,6 +18,8 @@ jobs:
       MKL_NUM_THREADS: '1'
     steps:
       - name: Frozen native capture and independent evaluation
+        env:
+          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
@@ -25,6 +29,8 @@ jobs:
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
           git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/B5/interaction-protocol.md reference ':!reference/interaction_population.py'
           cd checkout
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/mxlzz/nilo-bodylab/actions/artifacts/16694297353/zip -o "$RUNNER_TEMP/r01.zip"
+          timeout 120 python3 experiments/B5/interaction_r01_archive.py relay "$RUNNER_TEMP/r01.zip" "$RUNNER_TEMP/r01"
           python3 -VV
           lscpu | grep -E 'Architecture:|Model name:'
           python3 -m venv "$RUNNER_TEMP/venv"

@@ -43,20 +43,20 @@
   ],
   "next_action": {
     "task": "B5-I-coarse-review",
-    "deliverable": "Review coarse native interaction validation; preserve failures or advance to fine",
-    "acceptance": "2259 steps, frozen criteria and exact restores; no acceptance on failure",
+    "deliverable": "Review R02 corrective run and permanently preserve R01 relay chunks",
+    "acceptance": "Original R01 evidence retained, R02 frozen coarse criteria or classified failure; fine only after acceptance",
     "read": [
-      "experiments/B5/interaction-protocol.md",
+      "evidence/B5-I-R01-failure.md",
       ".github/workflows/b5-interaction.yml",
-      "reference/interaction_population.py"
+      "experiments/B5/interaction-protocol.md"
     ],
-    "on_acceptance": "Preserve coarse original and execute fine after required verification"
+    "on_acceptance": "Preserve coarse evidence and execute fine"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_i_coarse_implementation_ci_pending",
+    "status": "b5_i_r02_corrective_coarse_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -385,7 +385,7 @@
         "final_stored_peak_KiB": 89440
       },
       "interaction": {
-        "status": "coarse_ci_pending",
+        "status": "r02_coarse_pending",
         "protocol": "experiments/B5/interaction-protocol.md",
         "base": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
         "planned_steps": 6777,
@@ -393,7 +393,19 @@
         "worker": "experiments/B5/interaction_worker.py",
         "evaluator": "experiments/B5/interaction_evaluate.py",
         "workflow": ".github/workflows/b5-interaction.yml",
-        "implementation_parent": "e1760418e7338eedb4c354a35c9ecc28037eb7c8"
+        "implementation_parent": "e1760418e7338eedb4c354a35c9ecc28037eb7c8",
+        "r01": {
+          "run": 49157141409,
+          "job": 151217215730,
+          "source": "a1876d958e0147d8bb2edd19411159fb169db0e3",
+          "artifact": 16694297353,
+          "zip_sha256": "bbd1e6716f24dda9b39ba52905409a36340fa2d11521f1021008ef99dcb7cf72",
+          "gzip_sha256": "4c8245f772ef50b4951f9d789982b6a070e4a43440cce00495143a87c96e78ea",
+          "native_steps": 30,
+          "max_constraint_N": 9.964328531261798e-12,
+          "review": "evidence/B5-I-R01-failure.md"
+        },
+        "r02_parent": "a1876d958e0147d8bb2edd19411159fb169db0e3"
       }
     }
   },
@@ -439,12 +451,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-I-interaction-implementation",
-    "parent_commit": "e1760418e7338eedb4c354a35c9ecc28037eb7c8",
+    "task": "B5-I-R01-corrective-retry",
+    "parent_commit": "a1876d958e0147d8bb2edd19411159fb169db0e3",
     "log": "LOG.md",
     "evidence": [
-      "reference/interaction_population.py",
-      ".github/workflows/b5-interaction.yml"
+      "evidence/B5-I-R01-failure.md",
+      "reference/interaction_population.py"
     ]
   }
 }
