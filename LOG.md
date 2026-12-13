@@ -1337,3 +1337,7 @@ CI49115850788/job151085816757 all three cases passed, 3200 steps, 3 restores, 24
 
 ## B5-F final acceptance and PC lifecycle smoke activation — 2026-12-13
 CI49116022191/job151086356314 clean package hashes and exact stored verdict PASS, .02s/16996KiB, zero native steps. Accept restricted product. Reuse frozen active N64 and package parity, implement actual-PC driver with exact package identity and isolated worker substitution, 7700 planned steps, hosted smoke only. Actual PC/GT open. Base cb8cab6043a11915ea5007e705e85ed1e543853d.
+
+
+## B5 actual-PC lifecycle hosted smoke review and GT triage — 2026-12-13
+CI49116500661/job151087867843, 7700 native steps, correctness/performance true, median .724761213s, 10.85s/93108KiB. 38 contiguous archive chunks transferred; clean stored active/product/aggregate verification activated. Documentary GT triage prioritizes repeatable situated actuation/contact renewal over further optimization or speculative physiology. Actual PC remains unmeasured, GT open. Base c8a33999a4557596792bba6bfa610e5204cfd0a4.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-PC-lifecycle-smoke-review",
+  "current_task": "B5-PC-lifecycle-smoke-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -720,7 +720,9 @@
     "B5-lifecycle-product-runner-review",
     "B5-PC-lifecycle-preregistration",
     "B5-lifecycle-product-stored-review",
-    "B5-PC-lifecycle-implementation"
+    "B5-PC-lifecycle-implementation",
+    "B5-PC-lifecycle-smoke-review",
+    "B5-GT-capability-gap-triage"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -770,16 +772,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-PC-lifecycle-smoke-review",
-    "deliverable": "Hosted smoke of actual-PC driver, archive and inspect exact scale/product verdict and performance",
-    "acceptance": "7700 native steps, exact package parity and N64 correctness, separate performance and resource verdict, no actual PC claim",
-    "on_acceptance": "Prepare actual-PC handoff and GT gap audit; continue independent scientific gap review"
+    "task": "B5-PC-lifecycle-smoke-stored-review",
+    "deliverable": "Clean stored smoke archive, exact frozen N64 and package verdicts, environment and resource record",
+    "acceptance": "All offline checks pass, zero native steps; no actual PC claim",
+    "on_acceptance": "Provide exact actual-PC handoff; screen reusable mechanisms for repeatable physically situated motion and contact renewal, independently of PC execution"
   },
   "last_change": {
-    "task": "B5-PC-lifecycle-smoke-review",
-    "parent_commit": "cb8cab6043a11915ea5007e705e85ed1e543853d",
+    "task": "B5-PC-lifecycle-smoke-stored-review",
+    "parent_commit": "c8a33999a4557596792bba6bfa610e5204cfd0a4",
     "log": "LOG.md",
-    "note": "B5-F clean stored PASS accepted; actual-PC successor driver and hosted smoke activated"
+    "note": "PC hosted smoke correctness/performance PASS, complete archive transferred; GT documentary gap triage completed"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -790,18 +792,17 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-PC-lifecycle-smoke-review",
+          "task": "B5-PC-lifecycle-smoke-stored-review",
           "status": "pending_runner",
-          "base": "cb8cab6043a11915ea5007e705e85ed1e543853d",
+          "base": "c8a33999a4557596792bba6bfa610e5204cfd0a4",
           "depends": [
-            "B5-PC-lifecycle-implementation"
+            "B5-PC-lifecycle-smoke-review"
           ],
           "writes": [
             "evidence/B5*",
-            "experiments/B5/archive/pc-lifecycle-smoke",
             "STATE.json"
           ],
-          "cpu_job_cap_min": 15
+          "cpu_job_cap_min": 12
         }
       ],
       "join": {
@@ -813,10 +814,10 @@
         ]
       },
       "batch_budget": {
-        "aggregate_job_cap_min": 15,
+        "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "One free CPU, benchmark <=600s plus pack <=120s and setup"
+        "condition": "Offline verification only, no native execution"
       }
     }
   },
@@ -4608,7 +4609,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_pc_lifecycle_smoke_activated",
+    "status": "b5_pc_lifecycle_smoke_stored_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9463,7 +9464,7 @@
       }
     },
     "b5": {
-      "status": "lifecycle_product_accepted_pc_smoke_activated",
+      "status": "pc_lifecycle_smoke_runner_pass_gt_triage",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -10185,7 +10186,7 @@
         "audit": "audits/B5-F.md"
       },
       "pc_lifecycle": {
-        "status": "hosted_smoke_activated_actual_pc_pending",
+        "status": "hosted_smoke_runner_pass_stored_activated_actual_pc_pending",
         "protocol": "experiments/B5/pc-lifecycle-protocol.md",
         "planned_steps": 7700,
         "actual_pc": "pending",
@@ -10194,7 +10195,84 @@
         "script": "experiments/B5/run_pc_lifecycle.sh",
         "instructions": "experiments/B5/PC-lifecycle.md",
         "workflow": ".github/workflows/b5-pc-lifecycle-smoke.yml",
-        "implementation_base": "cb8cab6043a11915ea5007e705e85ed1e543853d"
+        "implementation_base": "cb8cab6043a11915ea5007e705e85ed1e543853d",
+        "run": 49116500661,
+        "job": 151087867843,
+        "source": "c8a33999a4557596792bba6bfa610e5204cfd0a4",
+        "verdict": {
+          "build_s": [
+            0.036939704000005236,
+            0.03655592900000215,
+            0.03829857899999922
+          ],
+          "correctness_pass": true,
+          "median_s": 0.7247612129999936,
+          "performance_pass": true,
+          "plain_s": [
+            0.7179209969999931,
+            0.7247612129999936,
+            0.7286006340000029
+          ],
+          "product": {
+            "bundle_sha256": "23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5",
+            "cases": {
+              "push-coarse": {
+                "actions": 2,
+                "dt": 0.001,
+                "growths": 4,
+                "negatives": 8,
+                "restores": 1,
+                "steps": 800,
+                "wear": false
+              },
+              "wear-coarse": {
+                "actions": 0,
+                "dt": 0.001,
+                "growths": 4,
+                "negatives": 8,
+                "restores": 1,
+                "steps": 800,
+                "wear": true
+              },
+              "wear-fine": {
+                "actions": 0,
+                "dt": 0.0005,
+                "growths": 4,
+                "negatives": 8,
+                "restores": 1,
+                "steps": 1600,
+                "wear": true
+              }
+            },
+            "negatives": 24,
+            "pass_all": true,
+            "restores": 3,
+            "steps": 3200
+          },
+          "realtime": 1.379764786060659,
+          "scale_steps": 4500,
+          "steps": 7700
+        },
+        "elapsed_s": 10.85,
+        "peak_KiB": 93108,
+        "archive": {
+          "path": "experiments/B5/archive/pc-lifecycle-smoke",
+          "chunks": 38,
+          "files": 94,
+          "gzip_sha256": "82509dfde0ad4ae70ef3b0c7b6a722a8079dac25b1c52960080ebab4aaa259e0",
+          "gzip_bytes": 2255431,
+          "raw_bytes": 24693274
+        },
+        "review": "evidence/B5-PC-lifecycle-smoke-review.md",
+        "readback": "experiments/B5/pc_lifecycle_readback.py"
+      },
+      "gt_gap_triage": {
+        "status": "documentary_preliminary",
+        "evidence": "evidence/GT-capability-gap-triage.md",
+        "base": "c8a33999a4557596792bba6bfa610e5204cfd0a4",
+        "priority": "repeated situated actuation and contact renewal; examine previous native impact and body mechanics before selecting bounded successor",
+        "actual_pc": "pending",
+        "gt": "open"
       }
     }
   }

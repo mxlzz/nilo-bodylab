@@ -1,4 +1,4 @@
-name: B5 actual-PC lifecycle — hosted smoke
+name: B5 actual-PC lifecycle — hosted smoke stored verification
 on:
   workflow_dispatch:
   push:
@@ -6,26 +6,40 @@ on:
     paths: ['.github/workflows/b5-pc-lifecycle-smoke.yml']
 permissions: {}
 jobs:
-  smoke:
+  stored:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 12
     steps:
-      - name: Run frozen lifecycle benchmark on hosted CPU only
+      - name: Reconstruct and verify hosted smoke without native execution
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "cb8cab6043a11915ea5007e705e85ed1e543853d:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "c8a33999a4557596792bba6bfa610e5204cfd0a4:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/archive experiments/B5/build_lifecycle_product.py experiments/B5/build_product.py experiments/B5/build_bundle.py experiments/B5/lifecycle_evaluate.py experiments/B5/dynamic_evaluate.py experiments/B5/scale_evaluate.py experiments/B5/lifecycle_worker.py experiments/B5/lifecycle_product_evaluate.py experiments/B5/lifecycle_product_probe.py experiments/B5/pc-lifecycle-protocol.md experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/archive/lifecycle-opt-group experiments/B5/archive/lifecycle-opt-fine experiments/B5/archive/dynamic-coarse experiments/B5/archive/scale experiments/B5/build_lifecycle_product.py experiments/B5/build_product.py experiments/B5/build_bundle.py experiments/B5/lifecycle_evaluate.py experiments/B5/dynamic_evaluate.py experiments/B5/scale_evaluate.py experiments/B5/lifecycle_product_readback.py experiments/B5/pc_lifecycle_benchmark.py experiments/B5/run_pc_lifecycle.sh experiments/B5/pc-lifecycle-protocol.md experiments/B1.0/verify_archive.py
           cd checkout
-          python3 -m venv "$RUNNER_TEMP/venv"
-          source "$RUNNER_TEMP/venv/bin/activate"
-          python -m pip install --require-hashes --only-binary=:all: --no-deps -r experiments/U3-C01/requirements.txt
-          out="$RUNNER_TEMP/pc-lifecycle"
-          rc=0
-          bash experiments/B5/run_pc_lifecycle.sh "$out" || rc=$?
-          if test -f "$out.archive.log"; then cat "$out.archive.log"; fi
-          test "$rc" = 0
-          echo B5_PC_LIFECYCLE_HOSTED_SMOKE_PASS=true
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2" rc=0; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@" || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          group="$RUNNER_TEMP/group"; fine="$RUNNER_TEMP/fine"; oldD="$RUNNER_TEMP/oldD"; oldscale="$RUNNER_TEMP/oldscale"; out="$RUNNER_TEMP/smoke"; stage="$RUNNER_TEMP/stage"
+          timed GROUP_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-opt-group "$group"
+          timed FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-opt-fine "$fine"
+          timed D_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/dynamic-coarse "$oldD"
+          timed SCALE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/scale "$oldscale"
+          timed SMOKE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/pc-lifecycle-smoke "$out"
+          python3 -B experiments/B5/build_lifecycle_product.py build "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$out/product/bundle.zip" "$RUNNER_TEMP/rebuilt.zip"
+          echo '23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5  '"$out/product/bundle.zip" | sha256sum -c -
+          python3 -m zipfile -e "$out/product/bundle.zip" "$stage"
+          python3 -B experiments/B5/build_lifecycle_product.py verify "$stage"
+          timed ACTIVE_STORED 300 python3 experiments/B5/lifecycle_evaluate.py scale-stored .001 "$out/scale" "$oldD" "$oldscale"
+          timed PRODUCT_STORED 300 python3 -B experiments/B5/lifecycle_product_readback.py "$stage" "$group" "$fine" "$out/product"
+          timed AGGREGATE_STORED 300 python3 experiments/B5/pc_lifecycle_readback.py "$out" "c8a33999a4557596792bba6bfa610e5204cfd0a4"
+          echo B5_PC_LIFECYCLE_HOSTED_FINAL_STORED_PASS=true

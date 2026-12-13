@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-F lifecycle package accepted restrictedly, clean archived parity exact. Active actual-PC benchmark implemented; hosted smoke activated, 7700 planned steps. Actual PC not measured.
+GT open. B5-F package accepted; hosted active N64 PC benchmark smoke PASS (1.38x, 93108 KiB, 7700 steps). Full archive transferred, final offline verification activated. Actual PC pending. Preliminary GT triage identifies repeatable situated actuation/contact renewal as priority gap.
