@@ -1,0 +1,77 @@
+name: B5-GP consolidated Session/4 package
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-general-product.yml']
+permissions: {}
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Build and validate frozen consolidated package
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "63e45e148a064c291b43d97b937fe7ffa9b2308d:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference ':!reference/session_general.py' ':!reference/GENERAL.md' experiments/B5/general-product-protocol.md experiments/B5/build_bundle.py experiments/B5/build_product.py experiments/B5/build_lifecycle_product.py experiments/B5/build_composition_product.py experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01
+          cd checkout
+          out="$RUNNER_TEMP/b5gp"; stage="$RUNNER_TEMP/stage"; mkdir "$out"
+          echo "$GITHUB_SHA" > "$out/source.txt"
+          python3 -VV | tee "$out/python.txt"
+          python3 -m venv "$RUNNER_TEMP/venv"
+          py="$RUNNER_TEMP/venv/bin/python"
+          "$py" -m pip install --require-hashes -r experiments/U3-C01/requirements.txt
+          "$py" -m pip freeze > "$out/dependencies.txt"
+          lscpu > "$out/cpu.txt"
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2" rc=0; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$out/$label.time" -f '%e %M' taskset -c "$cpu" "$@" || rc=$?
+            cat "$out/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$out/$label.time" || return 1
+            return "$rc"
+          }
+          timed OLD 120 "$py" -B experiments/B5/build_lifecycle_product.py build "$RUNNER_TEMP/old.zip"
+          echo '23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5  '"$RUNNER_TEMP/old.zip" | sha256sum -c -
+          timed PREVIOUS 120 "$py" -B experiments/B5/build_composition_product.py build "$RUNNER_TEMP/previous.zip"
+          echo '63273c80d65f7ad6085a93347f8d71fb632497b9e95d846eebf4e387177f8d71  '"$RUNNER_TEMP/previous.zip" | sha256sum -c -
+          timed BUILD 120 "$py" -B experiments/B5/build_general_product.py build "$out/bundle.zip"
+          timed REBUILD 120 "$py" -B experiments/B5/build_general_product.py build "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$out/bundle.zip" "$RUNNER_TEMP/rebuilt.zip"
+          "$py" -m zipfile -e "$out/bundle.zip" "$stage"
+          timed VERIFY 120 "$py" -B experiments/B5/build_general_product.py verify "$stage"
+          "$py" -c 'import sys,zipfile; a,b=map(zipfile.ZipFile,sys.argv[1:]); assert set(b.namelist())-set(a.namelist())=={"reference/interaction_population.py","reference/general_population.py","reference/session_general.py","reference/GENERAL.md"}; assert all(a.read(n)==b.read(n) for n in a.namelist() if n!="MANIFEST.json")' "$RUNNER_TEMP/previous.zip" "$out/bundle.zip"
+          g="$RUNNER_TEMP/general"; i="$RUNNER_TEMP/interaction"; c="$RUNNER_TEMP/composition"
+          timed GENERAL 120 "$py" -B experiments/B5/general_r02_archive.py stored experiments/B5/archive/generalization "$g"
+          timed INTERACTION 120 "$py" -B experiments/B5/interaction_coarse_archive.py stored experiments/B5/archive/interaction-coarse "$i"
+          timed COMPOSITION 120 "$py" -B experiments/B5/composition_archive.py stored experiments/B5/archive/composition-coarse "$c"
+          cp experiments/B5/archive/generalization/index.json "$out/general-index.json"
+          cp experiments/B5/archive/interaction-coarse/index.json "$out/interaction-index.json"
+          cp experiments/B5/archive/composition-coarse/index.json "$out/composition-index.json"
+          timed CAPTURE_EVALUATE 300 "$py" -B experiments/B5/general_product_evaluate.py "$stage" "$g" "$i" "$c" "$out"
+      - name: Preserve evidence including failures
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/b5gp"
+          find . -type f -print0 | sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/b5gp-manifest.sha256"
+          cp "$RUNNER_TEMP/b5gp-manifest.sha256" manifest.sha256
+          timeout 120 tar -czf "$RUNNER_TEMP/b5gp.tar.gz" .
+          sha256sum "$RUNNER_TEMP/b5gp.tar.gz"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b5gp-evidence
+          path: ${{ runner.temp }}/b5gp.tar.gz
+          retention-days: 30

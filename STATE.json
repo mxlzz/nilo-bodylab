@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-GP-consolidated-session4-implementation-and-validation",
+  "current_task": "B5-GP-grouped-product-run-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,34 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-C-cumulative-composition-fine-review",
     "B5-C-cumulative-composition-fine-archive",
     "B5-C-cumulative-composition-final-stored-review",
     "B5-C-candidate-package-transfer-screen",
     "B5-CP-final-stored-review",
     "B5-I-force-bearing-interaction-screen",
     "B5-G-generalization-protocol-and-B5-I-final-review",
-    "B5-G-final-review-and-consolidated-product-protocol"
+    "B5-G-final-review-and-consolidated-product-protocol",
+    "B5-GP-consolidated-session4-implementation-and-validation"
   ],
   "next_action": {
-    "task": "B5-GP-consolidated-session4-implementation-and-validation",
-    "deliverable": "Implement additive Session/4 bundle, grouped isolated probe/evaluator and activate one frozen product CI",
-    "acceptance": "B5-GP frozen protocol; exact old package hashes, 10440 native steps, 12 restores, archive parity and negative controls",
+    "task": "B5-GP-grouped-product-run-review",
+    "deliverable": "Review grouped Session/4 CI, exact bundle and archived projection; preserve failure or verified evidence",
+    "acceptance": "Frozen 10440 native steps, 12 restores and all membership, archived parity and negative criteria; permanent readback before acceptance",
     "read": [
-      "experiments/B5/general-product-protocol.md",
-      "experiments/B5/build_composition_product.py",
-      "experiments/B5/composition_product_probe.py",
-      "experiments/B5/composition_product_evaluate.py",
-      "reference/session_composition.py",
-      ".github/workflows/b5-composition-product.yml"
+      ".github/workflows/b5-general-product.yml",
+      "experiments/B5/general_product_probe.py",
+      "experiments/B5/general_product_evaluate.py",
+      "experiments/B5/general-product-protocol.md"
     ],
-    "on_acceptance": "Review product run and archive permanent evidence"
+    "on_acceptance": "Archive grouped product evidence and verify permanent readback"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_gp_protocol_frozen",
+    "status": "b5_gp_implemented_ci_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -567,13 +565,19 @@
         "final_stored_peak_KiB": 115304
       },
       "general_product": {
-        "status": "protocol_frozen",
+        "status": "implemented_ci_pending",
         "screen": "evidence/B5-G-product-transfer-screen.md",
         "base": "2238436207886e0b2529902fec5d3821ef8d14f1",
         "planned_steps": 10440,
         "planned_restores": 12,
         "protocol": "experiments/B5/general-product-protocol.md",
-        "protocol_base": "b96bc2d3308b73bf6800abe2d3d98e73a4b74589"
+        "protocol_base": "b96bc2d3308b73bf6800abe2d3d98e73a4b74589",
+        "implementation_parent": "63e45e148a064c291b43d97b937fe7ffa9b2308d",
+        "workflow": ".github/workflows/b5-general-product.yml",
+        "builder": "experiments/B5/build_general_product.py",
+        "facade": "reference/session_general.py",
+        "probe": "experiments/B5/general_product_probe.py",
+        "evaluator": "experiments/B5/general_product_evaluate.py"
       }
     }
   },
@@ -586,8 +590,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-GP-consolidated-session4-implementation-and-validation",
-          "status": "protocol_frozen",
+          "task": "B5-GP-grouped-product-run-review",
+          "status": "ci_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -606,8 +610,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 0,
-        "condition": "One grouped free runner after implementation; 10440 steps frozen"
+        "active_jobs": 1,
+        "condition": "One free standard runner; frozen grouped matrix"
       }
     }
   },
@@ -621,12 +625,14 @@
     }
   ],
   "last_change": {
-    "task": "B5-G-final-review-and-consolidated-product-protocol",
-    "parent_commit": "b96bc2d3308b73bf6800abe2d3d98e73a4b74589",
+    "task": "B5-GP-consolidated-session4-implementation-and-validation",
+    "parent_commit": "63e45e148a064c291b43d97b937fe7ffa9b2308d",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-G.md",
-      "experiments/B5/general-product-protocol.md"
+      "experiments/B5/general-product-protocol.md",
+      ".github/workflows/b5-general-product.yml",
+      "reference/session_general.py",
+      "experiments/B5/general_product_evaluate.py"
     ]
   }
 }
