@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-repeatable-situated-actuation-coarse-review",
+  "current_task": "B5-repeatable-situated-actuation-coarse-archive",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,31 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-lifecycle-product-stored-review",
     "B5-PC-lifecycle-implementation",
     "B5-PC-lifecycle-smoke-review",
     "B5-GT-capability-gap-triage",
     "B5-PC-lifecycle-smoke-stored-review",
     "B5-repeatable-situated-actuation-screen",
     "B5-repeatable-situated-actuation-preregistration",
-    "B5-repeatable-situated-actuation-implementation"
+    "B5-repeatable-situated-actuation-implementation",
+    "B5-repeatable-situated-actuation-coarse-review"
   ],
   "next_action": {
-    "task": "B5-repeatable-situated-actuation-coarse-review",
-    "deliverable": "Inspect native coarse CI and preserve raw archive; independent evaluation and STOP review",
-    "acceptance": "Verify source and run conclusion, native steps, frozen controls, exact restores and negatives; retain failure; only proceed to fine after verified stored coarse acceptance",
+    "task": "B5-repeatable-situated-actuation-coarse-archive",
+    "deliverable": "Transfer verified coarse artifact chunks from relay logs into repository; verify exact stored readback before fine",
+    "acceptance": "Relay CI successful, contiguous indexed chunks, exact archive hashes, no native rerun; commit all chunks and index; activate clean repository stored verification",
     "read": [
-      "experiments/B5/repeatable-actuation-protocol.md",
-      ".github/workflows/b5-repeatable.yml",
-      "experiments/B5/repeatable_evaluate.py"
+      "evidence/B5-R-coarse-review.md",
+      ".github/workflows/b5-repeatable-relay.yml",
+      "experiments/B5/repeatable_archive.py",
+      "experiments/B5/repeatable-actuation-protocol.md"
     ],
-    "on_acceptance": "Persist raw archive and independent stored review; activate fine only if coarse passes"
+    "on_acceptance": "After repository stored verification, activate frozen fine group"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_repeatable_actuation_coarse_activated",
+    "status": "b5_repeatable_actuation_coarse_pass_archive_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -173,17 +174,29 @@
         "gt": "open"
       },
       "repeatable_actuation": {
-        "status": "implementation_committed_coarse_pending",
+        "status": "coarse_native_pass_artifact_verified_relay_pending",
         "evidence": "evidence/B5-repeatable-actuation-screen.md",
         "selected": "bounded native axial recontact with explicitly ledgered environmental perturbation; freeze before implementation",
-        "native_steps": 0,
+        "native_steps": 879,
         "protocol": "experiments/B5/repeatable-actuation-protocol.md",
         "planned_steps": 2637,
         "workflow": ".github/workflows/b5-repeatable.yml",
         "runtime": "reference/repeatable_population.py",
         "worker": "experiments/B5/repeatable_worker.py",
         "evaluator": "experiments/B5/repeatable_evaluate.py",
-        "implementation_parent": "9599a5edd93690fa7fb49b7a9b760d70d70137a1"
+        "implementation_parent": "9599a5edd93690fa7fb49b7a9b760d70d70137a1",
+        "coarse_run": 49128989835,
+        "coarse_job": 151127366224,
+        "coarse_source": "f44a1e6b524967fe577f71b6f6968d2700ad981e",
+        "coarse_artifact": 16681474426,
+        "coarse_zip_sha256": "e1680dc9f026a1778f6ee75dc37f49ea35000f12577974ce6d000a0ac3b2ab03",
+        "coarse_gzip_sha256": "9b6d19c2c755b73cebd5f6f89a054f2c01b95a477a7192c077826df16b37f07c",
+        "coarse_review": "evidence/B5-R-coarse-review.md",
+        "coarse_relay": ".github/workflows/b5-repeatable-relay.yml",
+        "coarse_elapsed_s": 4.23,
+        "coarse_peak_KiB": 66200,
+        "coarse_negative_count": 20,
+        "coarse_restores": 5
       }
     }
   },
@@ -196,10 +209,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-repeatable-situated-actuation-coarse-review",
-          "status": "coarse_workflow_pending",
+          "task": "B5-repeatable-situated-actuation-coarse-archive",
+          "status": "relay_pending",
           "depends": [
-            "B5-repeatable-situated-actuation-preregistration"
+            "B5-repeatable-situated-actuation-coarse-review"
           ],
           "writes": [
             "experiments/B5/archive/",
@@ -219,7 +232,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Coarse workflow activated; verify actual runner status; no fine before coarse stored acceptance"
+        "condition": "Read-only artifact relay; zero native steps; fine gated by durable archive and stored verification"
       }
     }
   },
@@ -233,12 +246,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-repeatable-situated-actuation-implementation",
-    "parent_commit": "9599a5edd93690fa7fb49b7a9b760d70d70137a1",
+    "task": "B5-repeatable-situated-actuation-coarse-review",
+    "parent_commit": "f44a1e6b524967fe577f71b6f6968d2700ad981e",
     "log": "LOG.md",
     "evidence": [
-      "experiments/B5/repeatable-actuation-protocol.md",
-      ".github/workflows/b5-repeatable.yml"
+      "evidence/B5-R-coarse-review.md",
+      ".github/workflows/b5-repeatable-relay.yml",
+      "experiments/B5/repeatable_archive.py"
     ]
   }
 }

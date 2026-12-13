@@ -1357,3 +1357,7 @@ Frozen experiments/B5/repeatable-actuation-protocol.md: three paid impulses with
 
 ## B5-R implementation and coarse activation — 2026-12-13
 Versioned RepeatablePopulation reuses lifecycle builder and reaction with separate bounded external impulse interface, cumulative ledger/history, exact checkpoint binding, isolated capture and independent scalar evaluator. Frozen 879-step coarse group, predecessor and fresh-process restores, negative probes; workflow preserves traces including failures. No source changes to prior profiles or preregistration. Static source review only; no native result yet. Base 9599a5edd93690fa7fb49b7a9b760d70d70137a1.
+
+
+## B5-R coarse native review and evidence relay — 2026-12-13
+CI49128989835/job151127366224 PASS: 879 steps, 5 exact restores, 20 negatives, 4.23s/66200KiB. P and H three accepted pushes, two numerical renewals; no-return and reserve controls passed. Downloaded artifact verified ZIP/gzip and 63 manifest digests. Read-only same-repo relay and offline stored evaluation activated, no new native steps. Durable archive/fine pending. See evidence/B5-R-coarse-review.md. Base f44a1e6b524967fe577f71b6f6968d2700ad981e.
