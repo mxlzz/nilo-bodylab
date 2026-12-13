@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-G-generalization-protocol-and-B5-I-final-review",
+  "current_task": "B5-G-implementation-and-grouped-validation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,33 +32,33 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-C-cumulative-composition-coarse-review",
     "B5-C-cumulative-composition-coarse-archive",
     "B5-C-cumulative-composition-fine-review",
     "B5-C-cumulative-composition-fine-archive",
     "B5-C-cumulative-composition-final-stored-review",
     "B5-C-candidate-package-transfer-screen",
     "B5-CP-final-stored-review",
-    "B5-I-force-bearing-interaction-screen"
+    "B5-I-force-bearing-interaction-screen",
+    "B5-G-generalization-protocol-and-B5-I-final-review"
   ],
   "next_action": {
-    "task": "B5-G-generalization-protocol-and-B5-I-final-review",
-    "deliverable": "Verify permanent B5-I readback, accept restricted interaction and freeze grouped diverse/viability transfer protocol",
-    "acceptance": "Both permanent archive hashes and stored evaluators/refinement pass; frozen successor uses graph/role laws and B3 reachability controls with held-out configuration, no new native execution before freeze",
+    "task": "B5-G-implementation-and-grouped-validation",
+    "deliverable": "Implement graph/role-driven cumulative successor, scalar evaluator, worker and grouped coarse/conditional fine workflow",
+    "acceptance": "Frozen B5-G criteria, predecessor stored regressions, 15690 planned native steps and 20 restores across both resolutions",
     "read": [
-      "evidence/B5-I-diversity-transfer-screen.md",
-      ".github/workflows/b5-interaction-stored.yml",
+      "experiments/B5/generalization-protocol.md",
+      "reference/interaction_population.py",
       "reference/diverse.py",
-      "experiments/B3/evaluate.py",
-      "experiments/B2/protocol.md"
+      "reference/population.py",
+      "experiments/B3/evaluate.py"
     ],
-    "on_acceptance": "Implement cumulative generalization successor and grouped validation"
+    "on_acceptance": "Preserve full evidence and review held-out results"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_i_fine_archive_committed_generalization_selected",
+    "status": "b5_g_contract_frozen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -76,7 +76,8 @@
       "B5-F",
       "B5-R",
       "B5-C",
-      "B5-CP"
+      "B5-CP",
+      "B5-I"
     ],
     "latest_product_audit": "audits/B5-CP.md",
     "legacy_archive": "T01–T04 retained; T04/GT open",
@@ -387,7 +388,7 @@
         "final_stored_peak_KiB": 89440
       },
       "interaction": {
-        "status": "fine_archive_committed_final_stored_pending",
+        "status": "restricted_accepted",
         "protocol": "experiments/B5/interaction-protocol.md",
         "base": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
         "planned_steps": 6777,
@@ -478,12 +479,20 @@
         },
         "relay_run": 49160549586,
         "relay_job": 151228164113,
-        "stored_workflow": ".github/workflows/b5-interaction-stored.yml"
+        "stored_workflow": ".github/workflows/b5-interaction-stored.yml",
+        "audit": "audits/B5-I.md",
+        "final_stored_run": 49161564740,
+        "final_stored_job": 151231450700,
+        "final_stored_source": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
+        "final_stored_native_steps": 0
       },
       "generalization": {
-        "status": "selected_screened",
+        "status": "preregistered",
         "screen": "evidence/B5-I-diversity-transfer-screen.md",
-        "base": "8033f75a4bfb5eb86fa9e892bfad19feaaf3be29"
+        "base": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
+        "protocol": "experiments/B5/generalization-protocol.md",
+        "planned_steps": 15690,
+        "planned_restores": 20
       }
     }
   },
@@ -496,10 +505,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-G-generalization-protocol-and-B5-I-final-review",
-          "status": "stored_pending",
+          "task": "B5-G-implementation-and-grouped-validation",
+          "status": "ready",
           "writes": [
-            "audits/",
+            "reference/",
             "experiments/B5/",
             "STATE.json",
             "LOG.md"
@@ -515,8 +524,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "Zero-native permanent verification; generalization protocol independently"
+        "active_jobs": 0,
+        "condition": "One grouped runner after implementation, coarse gate then fine"
       }
     }
   },
@@ -530,12 +539,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-I-final-archive-and-diversity-screen",
-    "parent_commit": "8033f75a4bfb5eb86fa9e892bfad19feaaf3be29",
+    "task": "B5-G-generalization-protocol-and-B5-I-final-review",
+    "parent_commit": "75d4b9240d8cf8cfedb445b23252d4fbfac60e51",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-I-diversity-transfer-screen.md",
-      "experiments/B5/archive/interaction-fine/index.json"
+      "audits/B5-I.md",
+      "experiments/B5/generalization-protocol.md"
     ]
   }
 }

@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-I all native and stored checks PASS; both permanent archives committed, final clean readback pending. B5-G selected: graph-driven structural/functional diversity and metabolic viability transfer. GT and actual PC open.
+B5-I restricted interaction accepted after permanent clean readback; B5-G graph-driven diversity/viability protocol frozen. Implementation next. GT and actual PC open.
