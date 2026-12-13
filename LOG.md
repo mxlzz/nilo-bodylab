@@ -1381,3 +1381,7 @@ CI49132370898/job151138217240 PASS: both permanent archives, exact stored verdic
 
 ## B5-C cumulative composition preregistration — 2026-12-13
 Static compatibility check: reuse lifecycle growth/reaction/scene and B5-R cumulative actuation and environmental work; E8 initial reserve supports two paid growths and repairs before three actions. Freeze five successor and four overlap predecessor trajectories, nine fresh-process restores per dt, 12165 planned native steps, shared-stock contrast and distinct morphology, exact phase/ledger controls and STOP. No active collision/locomotion or package transfer. No implementation or native run. See experiments/B5/composition-protocol.md. Base bb190e3a15f9d83a6f658d8399180113f2c5a381.
+
+
+## B5-C common runtime and coarse activation — 2026-12-13
+Versioned composition successor reuses lifecycle native scene and reaction with cumulative action and separately attributed environmental ledger; deterministic accepted-history checkpoint validation, isolated worker, standard-library scalar/integer oracle, exact overlap/restart checks and 35 negative probes. Grouped 4055-step coarse workflow with compile preflight and failure archive activated under frozen protocol. Static source review only; no native result yet. No prior profile changes. Base 740c7c81ab85c64452d4af671f9221b38ab1c195.
