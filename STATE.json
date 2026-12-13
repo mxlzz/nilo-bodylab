@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "project": "BodyLab",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-opt-final-stored-review",
+  "current_task": "B5-lifecycle-product-implementation",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -713,7 +713,9 @@
     "B5-lifecycle-opt-preregistration-activation",
     "B5-lifecycle-opt-group-review",
     "B5-lifecycle-opt-fine-review",
-    "B5-lifecycle-opt-group-stored"
+    "B5-lifecycle-opt-group-stored",
+    "B5-lifecycle-opt-final-stored-review",
+    "B5-lifecycle-product-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -756,21 +758,22 @@
     "audits/B1.1.md",
     "audits/B4.md",
     "audits/B5-product.md",
-    "audits/B5-E.md"
+    "audits/B5-E.md",
+    "audits/B5-E-O.md"
   ],
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-opt-final-stored-review",
-    "deliverable": "Clean archived fine hash, exact stored verdict and original fine/cross-dt full signatures",
-    "acceptance": "All offline comparisons pass with zero native steps and unchanged caps",
-    "on_acceptance": "Restricted optimization acceptance; package lifecycle and audit GT gaps; actual PC pending"
+    "task": "B5-lifecycle-product-implementation",
+    "deliverable": "Versioned lifecycle facade and deterministic source bundle, clean extracted parity/restart against frozen optimized runtime; retain older profiles",
+    "acceptance": "Frozen protocol, exact facade/direct and restart traces, source/manifest checks, zero-step negatives; no new physics",
+    "on_acceptance": "Update actual-PC driver for accepted lifecycle profile and audit GT gaps"
   },
   "last_change": {
-    "task": "B5-lifecycle-opt-final-stored-review",
-    "parent_commit": "0e69d489b8996573117f795bab402dcc274ef6a0",
+    "task": "B5-lifecycle-product-implementation",
+    "parent_commit": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
     "log": "LOG.md",
-    "note": "Group stored and fine regression passed; full raw fine archive transferred; final readback activated"
+    "note": "Final clean optimized archive verification PASS; package successor preregistered; GT/actual PC open"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -781,13 +784,15 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-lifecycle-opt-final-stored-review",
-          "status": "pending_runner",
-          "base": "0e69d489b8996573117f795bab402dcc274ef6a0",
+          "task": "B5-lifecycle-product-implementation",
+          "status": "ready",
+          "base": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
           "depends": [
-            "B5-lifecycle-opt-fine-review"
+            "B5-lifecycle-opt-final-stored-review"
           ],
           "writes": [
+            "reference/",
+            "experiments/B5/",
             "evidence/B5*",
             "STATE.json"
           ],
@@ -805,8 +810,8 @@
       "batch_budget": {
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
-        "active_jobs": 1,
-        "condition": "Final offline readback only, one free CPU; zero native steps"
+        "active_jobs": 0,
+        "condition": "Package parity only after implementation and static checks"
       }
     }
   },
@@ -4598,7 +4603,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_lifecycle_opt_final_stored_activated",
+    "status": "b5_lifecycle_product_preregistered",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9453,7 +9458,7 @@
       }
     },
     "b5": {
-      "status": "product_accepted_restricted_gt_open",
+      "status": "lifecycle_optimized_accepted_product_preregistered",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -9797,7 +9802,7 @@
         }
       },
       "lifecycle": {
-        "status": "correctness_accepted_restricted_optimization_fine_runner_pass",
+        "status": "correctness_and_optimized_hosted_performance_accepted_restricted",
         "base": "01f75949703b8cf8f9291e382fa8d12196b295ae",
         "protocol": "experiments/B5/lifecycle-protocol.md",
         "screen": "evidence/B5-E-gap-screen.md",
@@ -9980,7 +9985,7 @@
           "stored_job": 150727411963
         },
         "optimization": {
-          "status": "fine_runner_pass_final_stored_activated",
+          "status": "accepted_restricted",
           "base": "fc42e2ddd0f58781e63c0f3e9b7afe7570e3c14a",
           "protocol": "experiments/B5/lifecycle-optimization-protocol.md",
           "runtime": "reference/lifecycle_optimized.py",
@@ -10072,8 +10077,39 @@
               "gzip_sha256": "dbc470459a477518ec425e474283bb6c53dc1a8cdc5c5ed7119f6ee15bbfaf8c"
             },
             "review": "evidence/B5-E-opt-fine-review.md"
+          },
+          "final_stored": {
+            "run": 49025331415,
+            "job": 150796410584,
+            "source": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
+            "group_hash_pass": true,
+            "coarse_exact": true,
+            "scale_and_paired_exact": true,
+            "fine_hash_pass": true,
+            "fine_exact": true,
+            "full_refinement": true,
+            "pass_all": true,
+            "native_steps": 0,
+            "readback_times_s": {
+              "group_hash": 0.17,
+              "coarse": 0.98,
+              "scale": 1.64,
+              "paired": 0.09,
+              "fine_hash": 0.15,
+              "fine": 1.78,
+              "refinement": 0.04
+            },
+            "peak_observed_KiB": 64272,
+            "audit": "audits/B5-E-O.md"
           }
         }
+      },
+      "lifecycle_product": {
+        "status": "preregistered",
+        "protocol": "experiments/B5/lifecycle-product-protocol.md",
+        "base": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
+        "planned_native_steps": 3200,
+        "actual_pc": "pending"
       }
     }
   }

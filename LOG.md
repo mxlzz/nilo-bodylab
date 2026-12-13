@@ -1321,3 +1321,7 @@ CI49004078808/job150727411963: profile stored pass, coarse 6170/13/27 exact sema
 
 ## B5-E-O fine runner review — 2026-12-12
 CI49022244215/job150786394651: stored group and paired verdict exact, fine 12340/13/27, 11 cases, full original equivalence and refinement passed. 34 chunks transferred; final offline verification activated. See evidence/B5-E-opt-fine-review.md. Base 0e69d489b8996573117f795bab402dcc274ef6a0.
+
+
+## B5-E-O final stored acceptance and B5-F preregistration — 2026-12-13
+CI49025331415/job150796410584 completed final clean stored verification: hashes, coarse and fine original equivalence, paired verdict and full refinement PASS; zero new native steps, peak recorded 64272KiB. Restricted optimization accepted, paired 1.27988559x speedup, 64 mixed active owners. Historical performance failure retained. Reuse existing bundle and host API pattern; freeze B5-F lifecycle packaging/parity matrix 3200 steps, no new physics/dependencies. Actual PC and GT open. Base bba6bece85f7d5d454652a144bc3c562c72df5ab.

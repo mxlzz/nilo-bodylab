@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-E-O clean group and fine native PASS (12340 steps, 13 restores, 27 negatives, exact original and cross-dt signatures). Fine archive transferred; final offline readback activated. Actual PC pending.
+GT open. B5-E-O restricted optimization accepted after clean stored verification, N64 mixed workload 1.39x real time on hosted CPU; exact coarse/fine and paired state comparisons. B5-F lifecycle package preregistered; implementation next. Actual PC pending.
