@@ -1385,3 +1385,7 @@ Static compatibility check: reuse lifecycle growth/reaction/scene and B5-R cumul
 
 ## B5-C common runtime and coarse activation — 2026-12-13
 Versioned composition successor reuses lifecycle native scene and reaction with cumulative action and separately attributed environmental ledger; deterministic accepted-history checkpoint validation, isolated worker, standard-library scalar/integer oracle, exact overlap/restart checks and 35 negative probes. Grouped 4055-step coarse workflow with compile preflight and failure archive activated under frozen protocol. Static source review only; no native result yet. No prior profile changes. Base 740c7c81ab85c64452d4af671f9221b38ab1c195.
+
+
+## B5-C coarse native review and evidence relay — 2026-12-13
+CI49133680990/job151142431341 PASS, 4055 steps, 9 restores, 35 negatives; 9.14s/69460KiB. C both organisms attach twice and act three times with finite wear/repair; all controls and predecessor comparisons pass. Original artifact read-only relay and stored evaluator activation; no new native steps. See evidence/B5-C-coarse-review.md. Base f5290d62fb9b9d6dfc94085c74ad08c5aed5aee2.
