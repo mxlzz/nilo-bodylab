@@ -1345,3 +1345,7 @@ CI49116500661/job151087867843, 7700 native steps, correctness/performance true, 
 
 ## B5 final hosted smoke acceptance and operational migration — 2026-12-13
 CI49118837175/job151095221038: archive hashes, exact package, active/product/aggregate stored verdict PASS, zero native steps. Actual PC and GT open. [Final review](evidence/B5-PC-lifecycle-smoke-stored-review.md). User authorized context optimization; exact STATE v1 preserved at operations/archive/2026-12-13/STATE-v1.json; v2 compact, selective rules and project bootstrap revised. [Migration audit](evidence/operational-context-2026-12-13.md). Resume repeatable situated actuation/contact renewal screen per existing GT triage. Base 87adaa7ca3ce2adc93acef1d514623fe62dc98db.
+
+
+## B5 repeatable situated actuation screen — 2026-12-13
+Static [screen](evidence/B5-repeatable-actuation-screen.md) identifies coupled one-shot runtime/checkpoint/energy/contact guards; free separation cannot renew contact. Select bounded native axial successor with explicit finite environment return and independent analytic reference; freeze contract before code, no native step or transfer claim. Actual PC and GT open. Base dc770bae1479f0203d78c9b766fd986176aaddd6.

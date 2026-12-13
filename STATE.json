@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-repeatable-situated-actuation-screen",
+  "current_task": "B5-repeatable-situated-actuation-preregistration",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -37,30 +37,30 @@
     "B5-PC-lifecycle-implementation",
     "B5-PC-lifecycle-smoke-review",
     "B5-GT-capability-gap-triage",
-    "B5-PC-lifecycle-smoke-stored-review"
+    "B5-PC-lifecycle-smoke-stored-review",
+    "B5-repeatable-situated-actuation-screen"
   ],
   "next_action": {
-    "task": "B5-repeatable-situated-actuation-screen",
-    "deliverable": "Bounded screen of reusable repeatable paid situated actuation/contact renewal mechanisms; choose minimum justified successor or retain limitation",
-    "acceptance": "Compare native B1/B4 and lifecycle physical mechanisms, baseline, external alternatives as needed; explain causal feasibility, costs, conserved quantities, contact renewal, no-command and insufficient-reserve controls, holdouts and limits; no implementation or experiment before preregistration",
+    "task": "B5-repeatable-situated-actuation-preregistration",
+    "deliverable": "Frozen bounded repeatable situated actuation/contact renewal feasibility protocol; exact conditions, controls and independent reference",
+    "acceptance": "Prospective physical return conditions, contact/constraint and work accounting, finite environment perturbation, no command/no return/insufficient reserve and reserved alternate mass/orientation, checkpoint and dt refinement, numeric tolerances justified from reference and prior evidence, free CPU cap, STOP; no execution before freeze",
     "read": [
-      "evidence/GT-capability-gap-triage.md",
-      "evidence/B5-PC-lifecycle-smoke-stored-review.md",
-      "audits/B1.1.md",
+      "evidence/B5-repeatable-actuation-screen.md",
+      "experiments/B1.1/protocol.md",
       "audits/B4.md",
-      "audits/B5-F.md",
+      "experiments/B5/lifecycle-protocol.md",
       "reference/active.py",
-      "reference/community.py",
+      "reference/lifecycle_population.py",
       "reference/dynamic_population.py",
-      "reference/lifecycle_optimized.py"
+      "experiments/T01-C01/runtime.py"
     ],
-    "on_acceptance": "Preregister bounded successor if justified; otherwise document negative and select next GT gap under D007. Actual PC pending independently."
+    "on_acceptance": "Implement versioned bounded successor and independent evaluator if feasible; otherwise document negative/reassess. Actual PC remains independently pending."
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_hosted_pc_stored_accepted_gt_actuation_screen",
+    "status": "b5_repeatable_actuation_screen_complete_preregistration_next",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -175,6 +175,12 @@
         "priority": "repeated situated actuation and contact renewal; examine previous native impact and body mechanics before selecting bounded successor",
         "actual_pc": "pending",
         "gt": "open"
+      },
+      "repeatable_actuation": {
+        "status": "screened_documentary",
+        "evidence": "evidence/B5-repeatable-actuation-screen.md",
+        "selected": "bounded native axial recontact with explicitly ledgered environmental perturbation; freeze before implementation",
+        "native_steps": 0
       }
     }
   },
@@ -187,12 +193,13 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-repeatable-situated-actuation-screen",
-          "status": "ready_documentary",
+          "task": "B5-repeatable-situated-actuation-preregistration",
+          "status": "ready_preregistration",
           "depends": [
-            "B5-PC-lifecycle-smoke-stored-review"
+            "B5-repeatable-situated-actuation-screen"
           ],
           "writes": [
+            "experiments/B5/",
             "evidence/",
             "STATE.json",
             "LOG.md"
@@ -223,12 +230,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-PC-lifecycle-smoke-stored-review and operational compacting",
-    "parent_commit": "87adaa7ca3ce2adc93acef1d514623fe62dc98db",
+    "task": "B5-repeatable-situated-actuation-screen",
+    "parent_commit": "dc770bae1479f0203d78c9b766fd986176aaddd6",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-PC-lifecycle-smoke-stored-review.md",
-      "evidence/operational-context-2026-12-13.md"
+      "evidence/B5-repeatable-actuation-screen.md"
     ]
   }
 }

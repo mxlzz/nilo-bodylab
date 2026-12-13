@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-F package and hosted active N64 lifecycle smoke stored verification accepted (1.38x hosted, actual PC pending). Next: bounded repeatable situated actuation/contact renewal mechanism screen. No new experiment or integration approved. STATE.json canonical.
+GT open; B5-F and hosted PC lifecycle smoke accepted within frozen scope, actual PC pending. Repeatable situated actuation mechanism screen complete (documentary). Next: preregister bounded native contact-renewal successor; no new native result.

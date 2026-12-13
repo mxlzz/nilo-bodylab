@@ -145,3 +145,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-13: [Hosted lifecycle PC smoke review](evidence/B5-PC-lifecycle-smoke-review.md) PASS; full archive transferred, final offline verification activated. [GT preliminary triage](evidence/GT-capability-gap-triage.md) identifies repeatable situated actuation/contact renewal as priority for mechanism screen. Actual PC/GT open; no new physics experiment yet.
 
 2026-12-13: [Hosted lifecycle final stored acceptance](evidence/B5-PC-lifecycle-smoke-stored-review.md), exact frozen active/product/aggregate PASS, zero native steps; actual PC and GT open. Next bounded mechanism screen for repeatable situated paid actuation/contact renewal; no new physics protocol yet.
+
+2026-12-13: [Repeatable actuation screen](evidence/B5-repeatable-actuation-screen.md) completed; select bounded native physical contact renewal with ledgered external perturbation, no reset or policy. Next preregistration; no new native experiment yet. Actual PC/GT open.
