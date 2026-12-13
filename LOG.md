@@ -1393,3 +1393,7 @@ CI49133680990/job151142431341 PASS, 4055 steps, 9 restores, 35 negatives; 9.14s/
 
 ## B5-C coarse evidence relay and fine activation — 2026-12-13
 CI49133926309/job151143212296 PASS, exact stored verdict, 117 files/32746928 bytes. Original gzip 21 indexed chunks committed at ca23dfeff293d4b37a9bc07e61358e539264fdd9; clean repository hash/verdict gates fine 8110 steps and paired refinement, unchanged criteria. See evidence/B5-C-coarse-archive-review.md.
+
+
+## B5-C fine native and refinement review — 2026-12-13
+CI49134655008/job151145495663 PASS, clean coarse gate then fine8110 steps, nine restores,35 negatives;20.20s/68948KiB. Both resolutions agree exactly in discrete outcomes; max position difference1.509903313490213e-13m, return gap2.220446049250313e-16m, zero velocity/ledger difference. Fine artifact relay activated, no native rerun. See evidence/B5-C-fine-review.md. Base 772885a30f8405f0508487369a7b505360bce450.

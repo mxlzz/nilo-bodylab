@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-C-cumulative-composition-fine-review",
+  "current_task": "B5-C-cumulative-composition-fine-archive",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-repeatable-situated-actuation-coarse-archive",
     "B5-repeatable-situated-actuation-fine-review",
     "B5-repeatable-situated-actuation-fine-archive",
     "B5-repeatable-situated-actuation-final-stored-review",
     "B5-C-cumulative-composition-preregistration",
     "B5-C-cumulative-composition-implementation",
     "B5-C-cumulative-composition-coarse-review",
-    "B5-C-cumulative-composition-coarse-archive"
+    "B5-C-cumulative-composition-coarse-archive",
+    "B5-C-cumulative-composition-fine-review"
   ],
   "next_action": {
-    "task": "B5-C-cumulative-composition-fine-review",
-    "deliverable": "Review clean coarse repository gate, fine native result and paired refinement; preserve original evidence",
-    "acceptance": "Both coarse hash and exact verdict gate; 8110 fine steps, nine restores, 35 negatives, all frozen criteria and paired comparison; preserve fine evidence or STOP",
+    "task": "B5-C-cumulative-composition-fine-archive",
+    "deliverable": "Persist fine artifact and verify both permanent archives with exact paired refinement",
+    "acceptance": "Fine relay original ZIP/gzip hashes/manifest, stored verdict and refinement exact; contiguous indexed chunks committed, final clean repository verification; zero native repeat",
     "read": [
-      "evidence/B5-C-coarse-archive-review.md",
-      ".github/workflows/b5-composition-fine.yml",
-      "experiments/B5/composition_refinement.py",
+      "evidence/B5-C-fine-review.md",
+      ".github/workflows/b5-composition-fine-relay.yml",
+      "experiments/B5/composition_fine_archive.py",
       "experiments/B5/composition-protocol.md"
     ],
-    "on_acceptance": "Persist fine evidence, clean final stored verification before restricted acceptance"
+    "on_acceptance": "Restricted composition acceptance and assess candidate transfer"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_c_composition_coarse_archive_committed_fine_activated",
+    "status": "b5_c_composition_both_native_pass_fine_archive_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -253,14 +253,14 @@
         "final_stored_peak_KiB": 34552
       },
       "composition": {
-        "status": "coarse_archive_committed_fine_workflow_pending",
+        "status": "fine_native_and_refinement_pass_relay_pending",
         "evidence": "evidence/B5-R-composition-gap.md",
         "depends": [
           "audits/B5-R.md",
           "audits/B5-F.md",
           "audits/B4.md"
         ],
-        "native_steps": 4055,
+        "native_steps": 12165,
         "protocol": "experiments/B5/composition-protocol.md",
         "planned_steps": 12165,
         "coarse_steps": 4055,
@@ -298,7 +298,31 @@
         "coarse_relay_job": 151143212296,
         "coarse_archive_review": "evidence/B5-C-coarse-archive-review.md",
         "fine_workflow": ".github/workflows/b5-composition-fine.yml",
-        "refinement": "experiments/B5/composition_refinement.py"
+        "refinement": "experiments/B5/composition_refinement.py",
+        "coarse_repository_pass": true,
+        "fine_run": 49134655008,
+        "fine_job": 151145495663,
+        "fine_source": "772885a30f8405f0508487369a7b505360bce450",
+        "fine_artifact": 16684474233,
+        "fine_zip_sha256": "467d9d43cbe8677c6fd0c724a46b0e2f30b3ff4371331905c5915e2de1860071",
+        "fine_gzip_sha256": "efe06c9d78f0fc5b78bfa373b73e9cbc2ce10a8484050b926853e4d381f8c0e0",
+        "fine_elapsed_s": 20.2,
+        "fine_peak_KiB": 68948,
+        "fine_negative_count": 35,
+        "fine_restores": 9,
+        "fine_review": "evidence/B5-C-fine-review.md",
+        "fine_relay": ".github/workflows/b5-composition-fine-relay.yml",
+        "fine_archive_script": "experiments/B5/composition_fine_archive.py",
+        "refinement_verdict": {
+          "pass_all": true,
+          "steps": 12165,
+          "max_deltas": {
+            "ledger_SI": 0,
+            "position_m": 1.509903313490213e-13,
+            "return_gap_m": 2.220446049250313e-16,
+            "velocity_m_s": 0
+          }
+        }
       }
     }
   },
@@ -311,10 +335,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-C-cumulative-composition-fine-review",
-          "status": "fine_workflow_pending",
+          "task": "B5-C-cumulative-composition-fine-archive",
+          "status": "fine_relay_pending",
           "depends": [
-            "B5-C-cumulative-composition-coarse-archive"
+            "B5-C-cumulative-composition-fine-review"
           ],
           "writes": [
             "experiments/B5/archive/",
@@ -334,7 +358,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Clean permanent coarse gate, then fine and paired refinement; frozen caps, one free runner"
+        "condition": "Read-only original artifact relay and stored evaluation; no native steps"
       }
     }
   },
@@ -348,13 +372,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-C-cumulative-composition-coarse-archive",
-    "parent_commit": "ca23dfeff293d4b37a9bc07e61358e539264fdd9",
+    "task": "B5-C-cumulative-composition-fine-review",
+    "parent_commit": "772885a30f8405f0508487369a7b505360bce450",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-C-coarse-archive-review.md",
-      "experiments/B5/archive/composition-coarse/index.json",
-      ".github/workflows/b5-composition-fine.yml"
+      "evidence/B5-C-fine-review.md",
+      ".github/workflows/b5-composition-fine-relay.yml",
+      "experiments/B5/composition_fine_archive.py"
     ]
   }
 }
