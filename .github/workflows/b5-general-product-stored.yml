@@ -1,0 +1,38 @@
+name: B5-GP final permanent stored verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-general-product-stored.yml']
+permissions: {}
+jobs:
+  relay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify committed original archive and product parity
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "1193c2b26c19212deaf79c2fcfa460083a84586a:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/general-product-protocol.md experiments/B5/general_product_evaluate.py experiments/B5/general_product_probe.py experiments/B5/build_general_product.py
+          cd checkout
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" rc=0; shift
+            (ulimit -v 262144; timeout 120s /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@") || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk 'NF!=2 || $1>120 || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          out="$RUNNER_TEMP/product"; g="$RUNNER_TEMP/general"; i="$RUNNER_TEMP/interaction"; c="$RUNNER_TEMP/composition"
+          timed PRODUCT python3 -B experiments/B5/general_product_archive.py stored experiments/B5/archive/general-product "$out"
+          timed GENERAL python3 -B experiments/B5/general_r02_archive.py stored experiments/B5/archive/generalization "$g"
+          timed INTERACTION python3 -B experiments/B5/interaction_coarse_archive.py stored experiments/B5/archive/interaction-coarse "$i"
+          timed COMPOSITION python3 -B experiments/B5/composition_archive.py stored experiments/B5/archive/composition-coarse "$c"
+          timed BUILD python3 -B experiments/B5/build_general_product.py build "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$out/bundle.zip" "$RUNNER_TEMP/rebuilt.zip"
+          timed READBACK python3 -B experiments/B5/general_product_readback.py "$g" "$i" "$c" "$out"

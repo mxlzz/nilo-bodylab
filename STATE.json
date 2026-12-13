@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-GP-permanent-archive-and-stored-verification",
+  "current_task": "B5-GP-final-review-and-functional-gap-selection",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-C-cumulative-composition-final-stored-review",
     "B5-C-candidate-package-transfer-screen",
     "B5-CP-final-stored-review",
     "B5-I-force-bearing-interaction-screen",
     "B5-G-generalization-protocol-and-B5-I-final-review",
     "B5-G-final-review-and-consolidated-product-protocol",
     "B5-GP-consolidated-session4-implementation-and-validation",
-    "B5-GP-grouped-product-run-review"
+    "B5-GP-grouped-product-run-review",
+    "B5-GP-permanent-archive-and-stored-verification"
   ],
   "next_action": {
-    "task": "B5-GP-permanent-archive-and-stored-verification",
-    "deliverable": "Recover exact relay chunks from completed CI, commit permanent archive and activate clean stored verification",
-    "acceptance": "Original gzip/ZIP and manifest hashes, exact rebuilt bundle, all archived parity and 210 negative reasons, zero native steps",
+    "task": "B5-GP-final-review-and-functional-gap-selection",
+    "deliverable": "Accept restricted Session/4 after clean permanent readback; select sustained situated resource acquisition and viability gap from prior evidence",
+    "acceptance": "Exact archive and stored parity pass with zero native steps; select discriminating functional advance grounded in prior mechanisms and GT limits",
     "read": [
-      ".github/workflows/b5-general-product-relay.yml",
-      "experiments/B5/general_product_archive.py",
-      "experiments/B5/general_product_readback.py",
-      "evidence/B5-GP-runner-review.md"
+      ".github/workflows/b5-general-product-stored.yml",
+      "evidence/B5-GP-archive-review.md",
+      "evidence/B5-G-product-transfer-screen.md",
+      "audits/B5-G.md"
     ],
-    "on_acceptance": "Close restricted product transfer after permanent readback; select next discriminating functional gap"
+    "on_acceptance": "Freeze next functional capability protocol before implementation"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_gp_grouped_pass_relay_pending",
+    "status": "b5_gp_archive_committed_stored_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -565,7 +565,7 @@
         "final_stored_peak_KiB": 115304
       },
       "general_product": {
-        "status": "grouped_pass_relay_pending",
+        "status": "archive_committed_stored_pending",
         "screen": "evidence/B5-G-product-transfer-screen.md",
         "base": "2238436207886e0b2529902fec5d3821ef8d14f1",
         "planned_steps": 10440,
@@ -594,7 +594,19 @@
         "review": "evidence/B5-GP-runner-review.md",
         "relay_workflow": ".github/workflows/b5-general-product-relay.yml",
         "archive_script": "experiments/B5/general_product_archive.py",
-        "readback": "experiments/B5/general_product_readback.py"
+        "readback": "experiments/B5/general_product_readback.py",
+        "relay_run": 49172621688,
+        "relay_job": 151266726708,
+        "archive": {
+          "path": "experiments/B5/archive/general-product",
+          "chunks": 11,
+          "gzip_bytes": 254752,
+          "gzip_sha256": "464ca4c38b67c45fd9981db51dfd9ac4b471d4cdb2e0a4b22abf48547dc445d3",
+          "files": 259,
+          "raw_bytes": 3316465
+        },
+        "archive_review": "evidence/B5-GP-archive-review.md",
+        "stored_workflow": ".github/workflows/b5-general-product-stored.yml"
       }
     }
   },
@@ -607,8 +619,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-GP-permanent-archive-and-stored-verification",
-          "status": "relay_pending",
+          "task": "B5-GP-final-review-and-functional-gap-selection",
+          "status": "stored_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -628,7 +640,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Zero-native archive relay and readback"
+        "condition": "Zero-native permanent readback; next capability selection"
       }
     }
   },
@@ -642,13 +654,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-GP-grouped-product-run-review",
-    "parent_commit": "1193c2b26c19212deaf79c2fcfa460083a84586a",
+    "task": "B5-GP-permanent-archive-and-stored-verification",
+    "parent_commit": "6d1aff8357bafa277aa69fe1ba323418bdb8fad4",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-GP-runner-review.md",
-      ".github/workflows/b5-general-product-relay.yml",
-      "experiments/B5/general_product_readback.py"
+      "evidence/B5-GP-archive-review.md",
+      "experiments/B5/archive/general-product/index.json",
+      ".github/workflows/b5-general-product-stored.yml"
     ]
   }
 }
