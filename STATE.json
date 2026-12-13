@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-I-coarse-review",
+  "current_task": "B5-I-fine-and-refinement-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,21 +42,21 @@
     "B5-I-force-bearing-interaction-screen"
   ],
   "next_action": {
-    "task": "B5-I-coarse-review",
-    "deliverable": "Review R02 corrective run and permanently preserve R01 relay chunks",
-    "acceptance": "Original R01 evidence retained, R02 frozen coarse criteria or classified failure; fine only after acceptance",
+    "task": "B5-I-fine-and-refinement-review",
+    "deliverable": "Review fine and cross-resolution result; commit coarse relay evidence",
+    "acceptance": "4518 fine steps, seven restores, 15 negatives, frozen refinement and original archive checks",
     "read": [
-      "evidence/B5-I-R01-failure.md",
-      ".github/workflows/b5-interaction.yml",
+      "evidence/B5-I-R02-coarse-review.md",
+      ".github/workflows/b5-interaction-fine.yml",
       "experiments/B5/interaction-protocol.md"
     ],
-    "on_acceptance": "Preserve coarse evidence and execute fine"
+    "on_acceptance": "Preserve fine evidence and final permanent stored verification"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_i_r02_corrective_coarse_pending",
+    "status": "b5_i_coarse_pass_fine_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -385,7 +385,7 @@
         "final_stored_peak_KiB": 89440
       },
       "interaction": {
-        "status": "r02_coarse_pending",
+        "status": "coarse_pass_fine_pending",
         "protocol": "experiments/B5/interaction-protocol.md",
         "base": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
         "planned_steps": 6777,
@@ -403,9 +403,33 @@
           "gzip_sha256": "4c8245f772ef50b4951f9d789982b6a070e4a43440cce00495143a87c96e78ea",
           "native_steps": 30,
           "max_constraint_N": 9.964328531261798e-12,
-          "review": "evidence/B5-I-R01-failure.md"
+          "review": "evidence/B5-I-R01-failure.md",
+          "archive": "experiments/B5/archive/interaction-r01"
         },
-        "r02_parent": "a1876d958e0147d8bb2edd19411159fb169db0e3"
+        "r02_parent": "a1876d958e0147d8bb2edd19411159fb169db0e3",
+        "r02": {
+          "source": "4d91e1796c810697a9119172ad8472ff8dcc199e",
+          "run": 49157991480,
+          "job": 151219931449,
+          "artifact": 16694234361,
+          "zip_sha256": "2cafc4b22cb16d7d31dc832160d43addcfd9d6f5335a302eb603d8ca83ed28ea",
+          "gzip_sha256": "f43c97ac97fde95fa9a1c0c462cf9eaefaa52f30fe61ede5a132b7aa57330433",
+          "steps": 2259,
+          "restores": 7,
+          "negatives": 15,
+          "impact": {
+            "active_restore": true,
+            "exchange_J": 0.004103615037183842,
+            "first_force_s": 0.172,
+            "max_pen_m": 0.0005658916132901259,
+            "peak_force_N": 9.800362976407762,
+            "end_force_N": 0
+          },
+          "capture_s": 8.25,
+          "evaluate_s": 1.14,
+          "peak_KiB": 69136
+        },
+        "fine_workflow": ".github/workflows/b5-interaction-fine.yml"
       }
     }
   },
@@ -418,9 +442,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-I-coarse-review",
+          "task": "B5-I-fine-and-refinement-review",
           "status": "ci_pending",
           "writes": [
+            "experiments/B5/archive/",
             "evidence/",
             "STATE.json",
             "LOG.md"
@@ -437,7 +462,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "One coarse runner"
+        "condition": "Coarse stored then fine on same free CPU runner"
       }
     }
   },
@@ -451,12 +476,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-I-R01-corrective-retry",
-    "parent_commit": "a1876d958e0147d8bb2edd19411159fb169db0e3",
+    "task": "B5-I-R02-coarse-review",
+    "parent_commit": "4d91e1796c810697a9119172ad8472ff8dcc199e",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-I-R01-failure.md",
-      "reference/interaction_population.py"
+      "evidence/B5-I-R02-coarse-review.md",
+      "experiments/B5/archive/interaction-r01/index.json"
     ]
   }
 }

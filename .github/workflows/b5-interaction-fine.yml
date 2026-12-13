@@ -1,0 +1,87 @@
+name: B5-I — coarse stored and fine interaction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-interaction-fine.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  fine:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Frozen native capture and independent evaluation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "e1760418e7338eedb4c354a35c9ecc28037eb7c8:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "4d91e1796c810697a9119172ad8472ff8dcc199e"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- experiments/B5/interaction-protocol.md reference ':!reference/interaction_population.py'
+          git -C checkout diff --quiet "4d91e1796c810697a9119172ad8472ff8dcc199e" "$GITHUB_SHA" -- reference experiments/B5/interaction_worker.py experiments/B5/interaction_evaluate.py
+          cd checkout
+          timeout 120 python3 experiments/B5/interaction_r01_archive.py stored experiments/B5/archive/interaction-r01 "$RUNNER_TEMP/r01"
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/mxlzz/nilo-bodylab/actions/artifacts/16694234361/zip -o "$RUNNER_TEMP/coarse.zip"
+          timeout 120 python3 experiments/B5/interaction_coarse_archive.py relay "$RUNNER_TEMP/coarse.zip" "$RUNNER_TEMP/coarse"
+          python3 -VV
+          lscpu | grep -E 'Architecture:|Model name:'
+          python3 -m venv "$RUNNER_TEMP/venv"
+          py="$RUNNER_TEMP/venv/bin/python"
+          "$py" -m pip install --require-hashes -r experiments/U3-C01/requirements.txt
+          "$py" -m pip freeze
+          stage="$RUNNER_TEMP/stage"; out="$RUNNER_TEMP/b5i"
+          mkdir -p "$stage/experiments/B5" "$out"
+          cp -r reference "$stage/"
+          for d in T01-C01 V01-A01a D01-A01 G07-A01; do
+            mkdir -p "$stage/experiments/$d"
+            cp experiments/"$d"/*.py "$stage/experiments/$d/"
+          done
+          cp experiments/T01-C01/config.json "$stage/experiments/T01-C01/"
+          cp experiments/B5/interaction_worker.py "$stage/experiments/B5/"
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2" rc=0; shift 2
+            (ulimit -v 262144; timeout "${seconds}s" /usr/bin/time -q -o "$out/$label.time" -f '%e %M' taskset -c "$cpu" "$@") || rc=$?
+            printf '%s_TIME=' "$label"; cat "$out/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$out/$label.time" || return 1
+            return "$rc"
+          }
+          "$py" -m py_compile reference/interaction_population.py experiments/B5/interaction_worker.py experiments/B5/interaction_evaluate.py
+          echo "$GITHUB_SHA" > "$out/source.txt"
+          timed PRIOR_COARSE 120 "$py" experiments/B5/composition_archive.py stored experiments/B5/archive/composition-coarse "$RUNNER_TEMP/prior-coarse"
+          timed COARSE_STORED 300 "$py" experiments/B5/interaction_evaluate.py stored .001 "$RUNNER_TEMP/coarse" "$RUNNER_TEMP/prior-coarse"
+          timed CAPTURE 300 "$py" experiments/B5/interaction_evaluate.py capture .0005 "$out" "$stage"
+          timed PRIOR_FINE 120 "$py" experiments/B5/composition_fine_archive.py stored experiments/B5/archive/composition-fine "$RUNNER_TEMP/prior"
+          timed EVALUATE 300 "$py" experiments/B5/interaction_evaluate.py stored .0005 "$out" "$RUNNER_TEMP/prior"
+          timed REFINEMENT 120 "$py" experiments/B5/interaction_refinement.py "$RUNNER_TEMP/coarse" "$out"
+      - name: Archive evidence, including failures
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/b5i"
+          test -d "$out"
+          cd "$out"
+          find . -type f -print0 | sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/b5i-manifest.sha256"
+          cp "$RUNNER_TEMP/b5i-manifest.sha256" manifest.sha256
+          timeout 120 tar -czf "$RUNNER_TEMP/b5i.tar.gz" .
+          sha256sum "$RUNNER_TEMP/b5i.tar.gz"
+      - name: Preserve lossless native evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b5i-fine-evidence
+          path: ${{ runner.temp }}/b5i.tar.gz
+          if-no-files-found: error
+          retention-days: 30

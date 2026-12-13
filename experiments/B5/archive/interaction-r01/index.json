@@ -1,0 +1,10 @@
+{
+  "chunk_bytes": 24000,
+  "chunk_sha256": [
+    "4c8245f772ef50b4951f9d789982b6a070e4a43440cce00495143a87c96e78ea"
+  ],
+  "chunks": 1,
+  "gzip_bytes": 9600,
+  "gzip_sha256": "4c8245f772ef50b4951f9d789982b6a070e4a43440cce00495143a87c96e78ea",
+  "source": "a1876d958e0147d8bb2edd19411159fb169db0e3"
+}

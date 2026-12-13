@@ -1420,3 +1420,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-I successor, independent scalar evaluator, fresh-process worker and coarse grouped workflow committed. Preserves composition source. CI pending; no scientific acceptance.
 
 - 2026-12-13: B5-I R01 validator failure at step30; original hashes and manifest verified locally. R02 correction applies frozen force significance threshold to geometry guard, retains all forces. Original evidence relay before retry. See evidence/B5-I-R01-failure.md.
+
+- 2026-12-13: B5-I R02 coarse PASS, 2259 native steps, seven restores, 15 negatives; force-bearing collision after growth and paid actions. R01 exact archive committed. Fine and refinement workflow activated.
