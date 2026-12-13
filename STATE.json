@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-A-R02-grouped-run-review",
+  "current_task": "B5-A-permanent-archive-and-stored-verification",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,33 +32,31 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-G-generalization-protocol-and-B5-I-final-review",
     "B5-G-final-review-and-consolidated-product-protocol",
     "B5-GP-consolidated-session4-implementation-and-validation",
     "B5-GP-grouped-product-run-review",
     "B5-GP-permanent-archive-and-stored-verification",
     "B5-GP-final-review-and-functional-gap-selection",
     "B5-A-acquisition-feasibility-and-frozen-protocol",
-    "B5-A-additive-implementation-and-grouped-validation"
+    "B5-A-additive-implementation-and-grouped-validation",
+    "B5-A-R02-grouped-run-review"
   ],
   "next_action": {
-    "task": "B5-A-R02-grouped-run-review",
-    "deliverable": "Verify exact R01 coarse recovery, corrected zero-step negatives, frozen independent oracle and conditional fine",
-    "acceptance": "All original coarse capture files unchanged; 6932 archived coarse steps, 13864 fine steps, 18 restores, 40 negatives and refinement; retain both failures before permanent readback",
+    "task": "B5-A-permanent-archive-and-stored-verification",
+    "deliverable": "Recover original exact archive chunks, commit permanent evidence and activate clean stored verification",
+    "acceptance": "R00/R01 original hashes, all R01 coarse capture bytes unchanged, both scalar verdicts exact, refinement, zero new native steps, permanent readback",
     "read": [
-      "experiments/B5/acquisition-protocol.md",
-      "experiments/B5/acquisition_evaluate.py",
-      ".github/workflows/b5-acquisition.yml",
-      "evidence/B5-A-R01-failure.md",
-      "experiments/B5/acquisition_r01_archive.py"
+      "evidence/B5-A-R02-runner-review.md",
+      ".github/workflows/b5-acquisition-relay.yml",
+      "experiments/B5/acquisition_r02_archive.py"
     ],
-    "on_acceptance": "Archive and verify exact permanent evidence"
+    "on_acceptance": "Accept restricted acquisition and reassess cumulative functional/GT transfer gaps"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_a_r02_ci_pending",
+    "status": "b5_a_grouped_pass_relay_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -618,7 +616,7 @@
         "final_stored_peak_KiB": 115232
       },
       "acquisition": {
-        "status": "r02_negative_harness_correction_ci_pending",
+        "status": "grouped_pass_relay_pending",
         "screen": "evidence/B5-GP-acquisition-screen.md",
         "base": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
         "selected": "bounded body-paid local bidirectional impulse acquisition; analytical screening only; no donor pulses",
@@ -655,7 +653,20 @@
           "classification": "negative test selected terminal cursor; all coarse captures completed",
           "review": "evidence/B5-A-R01-failure.md"
         },
-        "r02_parent": "88c81e97241caf00072518627a6ae6108467f2a0"
+        "r02_parent": "88c81e97241caf00072518627a6ae6108467f2a0",
+        "run": 49178317948,
+        "job": 151284924545,
+        "source": "4fb40aa400562a305a6213fb47b4c3f23759b434",
+        "artifact": 16703033000,
+        "zip_bytes": 3200257,
+        "zip_sha256": "33c7ee2c7ab7cd51c56ecda32b80fb367513da46d163859b79f3e69d815f06ce",
+        "gzip_sha256": "875d1ea85bc2ca0118b6eb1992c883f3eba7775cedb99440e10f747bea32a1ce",
+        "native_steps": 20796,
+        "restores": 18,
+        "negatives": 40,
+        "review": "evidence/B5-A-R02-runner-review.md",
+        "relay_workflow": ".github/workflows/b5-acquisition-relay.yml",
+        "archive_script": "experiments/B5/acquisition_r02_archive.py"
       }
     }
   },
@@ -668,8 +679,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-A-R02-grouped-run-review",
-          "status": "ci_pending",
+          "task": "B5-A-permanent-archive-and-stored-verification",
+          "status": "relay_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -689,7 +700,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "No coarse native rerun; corrected negatives then conditional fine"
+        "condition": "Zero-native exact archive relay and stored verification"
       }
     }
   },
@@ -703,13 +714,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-A-R01-grouped-run-review",
-    "parent_commit": "88c81e97241caf00072518627a6ae6108467f2a0",
+    "task": "B5-A-R02-grouped-run-review",
+    "parent_commit": "4fb40aa400562a305a6213fb47b4c3f23759b434",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-A-R01-failure.md",
-      "experiments/B5/acquisition_evaluate.py",
-      ".github/workflows/b5-acquisition.yml"
+      "evidence/B5-A-R02-runner-review.md",
+      ".github/workflows/b5-acquisition-relay.yml",
+      "experiments/B5/acquisition_r02_archive.py"
     ]
   }
 }
