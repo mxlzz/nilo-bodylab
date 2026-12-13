@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-C-candidate-package-transfer-screen",
+  "current_task": "B5-CP-package-implementation-and-validation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,33 +32,34 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-repeatable-situated-actuation-final-stored-review",
     "B5-C-cumulative-composition-preregistration",
     "B5-C-cumulative-composition-implementation",
     "B5-C-cumulative-composition-coarse-review",
     "B5-C-cumulative-composition-coarse-archive",
     "B5-C-cumulative-composition-fine-review",
     "B5-C-cumulative-composition-fine-archive",
-    "B5-C-cumulative-composition-final-stored-review"
+    "B5-C-cumulative-composition-final-stored-review",
+    "B5-C-candidate-package-transfer-screen"
   ],
   "next_action": {
-    "task": "B5-C-candidate-package-transfer-screen",
-    "deliverable": "Bounded candidate package transfer screen and prospective contract if feasible",
-    "acceptance": "Compare existing B5-F package/interface with B5-C runtime, identify material compatibility and GT gaps; choose minimal reusable transfer and freeze acceptance before implementation",
+    "task": "B5-CP-package-implementation-and-validation",
+    "deliverable": "Implement thin Session/3, deterministic bundle v4 and frozen transfer evaluator; run native validation",
+    "acceptance": "All B5-CP frozen criteria, 3720 steps and six restores, archived semantic parity and unchanged B5-F bytes",
     "read": [
-      "audits/B5-C.md",
-      "audits/B5-F.md",
-      "evidence/GT-capability-gap-triage.md",
-      "experiments/B5/composition-protocol.md",
-      "decisions/D007.md"
+      "experiments/B5/composition-product-protocol.md",
+      "reference/session_lifecycle.py",
+      "reference/composition_population.py",
+      "experiments/B5/build_lifecycle_product.py",
+      "experiments/B5/lifecycle_product_probe.py",
+      "experiments/B5/lifecycle_product_evaluate.py"
     ],
-    "on_acceptance": "Implement and validate cumulative executable candidate within frozen contract"
+    "on_acceptance": "Preserve evidence and accept restricted cumulative package after permanent readback"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_c_restricted_accepted_candidate_transfer_screen",
+    "status": "b5_cp_package_contract_frozen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -345,6 +346,12 @@
         "final_stored_native_steps": 0,
         "final_stored_active_s": 5.51,
         "final_stored_peak_KiB": 89444
+      },
+      "composition_product": {
+        "status": "preregistered",
+        "protocol": "experiments/B5/composition-product-protocol.md",
+        "base": "d081a415168d08cc9ed6808284a87637e37021f0",
+        "planned_steps": 3720
       }
     }
   },
@@ -357,13 +364,13 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-C-candidate-package-transfer-screen",
+          "task": "B5-CP-package-implementation-and-validation",
           "status": "ready",
           "depends": [
-            "B5-C-cumulative-composition-final-stored-review"
+            "B5-C-candidate-package-transfer-screen"
           ],
           "writes": [
-            "evidence/",
+            "reference/",
             "experiments/B5/",
             "STATE.json",
             "LOG.md"
@@ -380,7 +387,7 @@
       },
       "batch_budget": {
         "active_jobs": 0,
-        "condition": "Documentary screen before prospective contract"
+        "condition": "One free single-affinity runner after implementation"
       }
     }
   },
@@ -394,11 +401,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-C-cumulative-composition-final-stored-review",
-    "parent_commit": "94c2e48815d41baec4f4942ce47459eb7568c14f",
+    "task": "B5-C-candidate-package-transfer-screen",
+    "parent_commit": "d081a415168d08cc9ed6808284a87637e37021f0",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-C.md"
+      "experiments/B5/composition-product-protocol.md"
     ]
   }
 }
