@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-C-cumulative-composition-preregistration",
+  "current_task": "B5-C-cumulative-composition-implementation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,34 +32,34 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-repeatable-situated-actuation-screen",
     "B5-repeatable-situated-actuation-preregistration",
     "B5-repeatable-situated-actuation-implementation",
     "B5-repeatable-situated-actuation-coarse-review",
     "B5-repeatable-situated-actuation-coarse-archive",
     "B5-repeatable-situated-actuation-fine-review",
     "B5-repeatable-situated-actuation-fine-archive",
-    "B5-repeatable-situated-actuation-final-stored-review"
+    "B5-repeatable-situated-actuation-final-stored-review",
+    "B5-C-cumulative-composition-preregistration"
   ],
   "next_action": {
-    "task": "B5-C-cumulative-composition-preregistration",
-    "deliverable": "Compatibility/feasibility screen and frozen grouped cumulative reference composition protocol",
-    "acceptance": "Prospective common native lifecycle+repeatable transition and energy ledger, discriminating combined trajectory, controls, holdout, restore, resource caps and STOP; retain predecessor evidence and explicit collision limits; no new runtime before freeze",
+    "task": "B5-C-cumulative-composition-implementation",
+    "deliverable": "Versioned cumulative lifecycle+repeatable runtime, isolated worker and independent evaluator; grouped coarse validation",
+    "acceptance": "Frozen matrix/contract unchanged, preserve existing profiles, static checks and coarse only, all trace/evidence and STOP",
     "read": [
-      "audits/B5-R.md",
-      "evidence/B5-R-composition-gap.md",
+      "experiments/B5/composition-protocol.md",
       "reference/lifecycle_population.py",
       "reference/dynamic_population.py",
       "reference/repeatable_population.py",
-      "experiments/B5/lifecycle-protocol.md"
+      "experiments/B5/repeatable_evaluate.py",
+      "experiments/B5/lifecycle_evaluate.py"
     ],
-    "on_acceptance": "Implement versioned cumulative successor only within frozen feasible domain; no cross-lab integration"
+    "on_acceptance": "Durable coarse archive stored verification before fine"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_r_restricted_accepted_composition_next",
+    "status": "b5_c_composition_preregistered",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -255,14 +255,20 @@
         "final_stored_peak_KiB": 34552
       },
       "composition": {
-        "status": "documentary_priority_screen",
+        "status": "preregistered",
         "evidence": "evidence/B5-R-composition-gap.md",
         "depends": [
           "audits/B5-R.md",
           "audits/B5-F.md",
           "audits/B4.md"
         ],
-        "native_steps": 0
+        "native_steps": 0,
+        "protocol": "experiments/B5/composition-protocol.md",
+        "planned_steps": 12165,
+        "coarse_steps": 4055,
+        "fine_steps": 8110,
+        "base": "bb190e3a15f9d83a6f658d8399180113f2c5a381",
+        "selected": "single transition with local paid actions after actual growth, wear/repair, two owners and shared stock control"
       }
     }
   },
@@ -275,14 +281,14 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-C-cumulative-composition-preregistration",
+          "task": "B5-C-cumulative-composition-implementation",
           "status": "ready",
           "depends": [
-            "B5-repeatable-situated-actuation-final-stored-review"
+            "B5-C-cumulative-composition-preregistration"
           ],
           "writes": [
-            "experiments/B5/",
             "reference/",
+            "experiments/B5/",
             "evidence/",
             "STATE.json",
             "LOG.md"
@@ -299,7 +305,7 @@
       },
       "batch_budget": {
         "active_jobs": 0,
-        "condition": "Documentary feasibility and prospective freeze before native execution"
+        "condition": "Frozen protocol, implementation then one free coarse runner, no fine before stored gate"
       }
     }
   },
@@ -313,12 +319,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-repeatable-situated-actuation-final-stored-review",
-    "parent_commit": "6e09a15e24fb946a9ef68d5b270642a5973e2b27",
+    "task": "B5-C-cumulative-composition-preregistration",
+    "parent_commit": "bb190e3a15f9d83a6f658d8399180113f2c5a381",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-R.md",
-      "evidence/B5-R-composition-gap.md"
+      "experiments/B5/composition-protocol.md"
     ]
   }
 }

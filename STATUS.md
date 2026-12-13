@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open; actual PC pending. B5-R restricted acceptance, both permanent archives and paired refinement exact. Next B5-C cumulative lifecycle/repeatable composition feasibility and preregistration; no native jobs active.
+GT open; actual PC pending. B5-R restricted accepted. B5-C cumulative composition protocol frozen; 12165 planned native steps, no new execution. Implementation next.

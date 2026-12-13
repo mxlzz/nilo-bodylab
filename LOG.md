@@ -1377,3 +1377,7 @@ CI49131690422/job151136018158 PASS, exact both verdicts and paired refinement; 6
 
 ## B5-R final restricted acceptance and composition priority — 2026-12-13
 CI49132370898/job151138217240 PASS: both permanent archives, exact stored verdicts/refinement, zero native steps. Restricted acceptance after 2637 native steps, 40 negatives and 10 restores. Prior profiles and PC bundle unchanged. No repeat of isolated mechanism; next cumulative composition feasibility and preregistration. See audits/B5-R.md and evidence/B5-R-composition-gap.md. Base 6e09a15e24fb946a9ef68d5b270642a5973e2b27.
+
+
+## B5-C cumulative composition preregistration — 2026-12-13
+Static compatibility check: reuse lifecycle growth/reaction/scene and B5-R cumulative actuation and environmental work; E8 initial reserve supports two paid growths and repairs before three actions. Freeze five successor and four overlap predecessor trajectories, nine fresh-process restores per dt, 12165 planned native steps, shared-stock contrast and distinct morphology, exact phase/ledger controls and STOP. No active collision/locomotion or package transfer. No implementation or native run. See experiments/B5/composition-protocol.md. Base bb190e3a15f9d83a6f658d8399180113f2c5a381.
