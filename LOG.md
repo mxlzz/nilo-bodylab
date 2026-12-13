@@ -1349,3 +1349,7 @@ CI49118837175/job151095221038: archive hashes, exact package, active/product/agg
 
 ## B5 repeatable situated actuation screen — 2026-12-13
 Static [screen](evidence/B5-repeatable-actuation-screen.md) identifies coupled one-shot runtime/checkpoint/energy/contact guards; free separation cannot renew contact. Select bounded native axial successor with explicit finite environment return and independent analytic reference; freeze contract before code, no native step or transfer claim. Actual PC and GT open. Base dc770bae1479f0203d78c9b766fd986176aaddd6.
+
+
+## B5-R repeatable situated actuation preregistration — 2026-12-13
+Frozen experiments/B5/repeatable-actuation-protocol.md: three paid impulses with two bounded, explicitly ledgered external return waveforms, independent discrete scalar oracle, two resolutions, reserved mass/orientation, no-return/no-command/reserve controls, predecessor and restart comparisons, 2637 planned native steps. Numerical near-contact, not impact or autonomous return; no code or execution yet. GT/actual PC open. Base bfeccf51e9e74b61b08c93220192b44147313496.

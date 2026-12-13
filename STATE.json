@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-repeatable-situated-actuation-preregistration",
+  "current_task": "B5-repeatable-situated-actuation-implementation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -38,29 +38,27 @@
     "B5-PC-lifecycle-smoke-review",
     "B5-GT-capability-gap-triage",
     "B5-PC-lifecycle-smoke-stored-review",
-    "B5-repeatable-situated-actuation-screen"
+    "B5-repeatable-situated-actuation-screen",
+    "B5-repeatable-situated-actuation-preregistration"
   ],
   "next_action": {
-    "task": "B5-repeatable-situated-actuation-preregistration",
-    "deliverable": "Frozen bounded repeatable situated actuation/contact renewal feasibility protocol; exact conditions, controls and independent reference",
-    "acceptance": "Prospective physical return conditions, contact/constraint and work accounting, finite environment perturbation, no command/no return/insufficient reserve and reserved alternate mass/orientation, checkpoint and dt refinement, numeric tolerances justified from reference and prior evidence, free CPU cap, STOP; no execution before freeze",
+    "task": "B5-repeatable-situated-actuation-implementation",
+    "deliverable": "Versioned native bounded successor, isolated worker and independent evaluator for frozen B5-R matrix",
+    "acceptance": "Implement without altering accepted profiles; static checks and coarse run only under frozen protocol; preserve all traces and STOP on failure",
     "read": [
-      "evidence/B5-repeatable-actuation-screen.md",
-      "experiments/B1.1/protocol.md",
-      "audits/B4.md",
-      "experiments/B5/lifecycle-protocol.md",
-      "reference/active.py",
+      "experiments/B5/repeatable-actuation-protocol.md",
       "reference/lifecycle_population.py",
       "reference/dynamic_population.py",
-      "experiments/T01-C01/runtime.py"
+      "reference/population.py",
+      "experiments/B5/lifecycle-protocol.md"
     ],
-    "on_acceptance": "Implement versioned bounded successor and independent evaluator if feasible; otherwise document negative/reassess. Actual PC remains independently pending."
+    "on_acceptance": "Coarse stored verification, then fine and final readback per protocol; actual PC independently pending"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_repeatable_actuation_screen_complete_preregistration_next",
+    "status": "b5_repeatable_actuation_preregistered",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -177,10 +175,12 @@
         "gt": "open"
       },
       "repeatable_actuation": {
-        "status": "screened_documentary",
+        "status": "preregistered",
         "evidence": "evidence/B5-repeatable-actuation-screen.md",
         "selected": "bounded native axial recontact with explicitly ledgered environmental perturbation; freeze before implementation",
-        "native_steps": 0
+        "native_steps": 0,
+        "protocol": "experiments/B5/repeatable-actuation-protocol.md",
+        "planned_steps": 2637
       }
     }
   },
@@ -193,12 +193,13 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-repeatable-situated-actuation-preregistration",
-          "status": "ready_preregistration",
+          "task": "B5-repeatable-situated-actuation-implementation",
+          "status": "ready_implementation",
           "depends": [
-            "B5-repeatable-situated-actuation-screen"
+            "B5-repeatable-situated-actuation-preregistration"
           ],
           "writes": [
+            "reference/",
             "experiments/B5/",
             "evidence/",
             "STATE.json",
@@ -216,7 +217,7 @@
       },
       "batch_budget": {
         "active_jobs": 0,
-        "condition": "Documentary screening; no native run preregistered."
+        "condition": "Frozen B5-R; one free CPU job at a time, 300s/256MiB worker/evaluator; coarse before fine"
       }
     }
   },
@@ -230,11 +231,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-repeatable-situated-actuation-screen",
-    "parent_commit": "dc770bae1479f0203d78c9b766fd986176aaddd6",
+    "task": "B5-repeatable-situated-actuation-preregistration",
+    "parent_commit": "bfeccf51e9e74b61b08c93220192b44147313496",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-repeatable-actuation-screen.md"
+      "experiments/B5/repeatable-actuation-protocol.md"
     ]
   }
 }
