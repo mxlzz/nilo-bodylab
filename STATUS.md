@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-GP Session/4 restricted product accepted after final permanent readback. Next B5-A: body-paid local resource reacquisition, static feasibility selected; freeze contract before implementation. GT and actual PC open.
+Session/4 restricted accepted. B5-A local body-paid reacquisition protocol frozen: nine new cases, two predecessor regressions, 20796 native steps and 18 restores planned. Implementation next. GT and actual PC open.

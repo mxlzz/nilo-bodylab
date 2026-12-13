@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-A-acquisition-feasibility-and-frozen-protocol",
+  "current_task": "B5-A-additive-implementation-and-grouped-validation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,34 +32,35 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-CP-final-stored-review",
     "B5-I-force-bearing-interaction-screen",
     "B5-G-generalization-protocol-and-B5-I-final-review",
     "B5-G-final-review-and-consolidated-product-protocol",
     "B5-GP-consolidated-session4-implementation-and-validation",
     "B5-GP-grouped-product-run-review",
     "B5-GP-permanent-archive-and-stored-verification",
-    "B5-GP-final-review-and-functional-gap-selection"
+    "B5-GP-final-review-and-functional-gap-selection",
+    "B5-A-acquisition-feasibility-and-frozen-protocol"
   ],
   "next_action": {
-    "task": "B5-A-acquisition-feasibility-and-frozen-protocol",
-    "deliverable": "Derive exact valid matrix and freeze acquisition contract before code, with independent energy/material recurrence and controls",
-    "acceptance": "Native-compatible local signed actuation hypothesis, repeated intake without donor impulse, finite stock, matched controls, preserved predecessor, prospective tolerances/resources/STOP",
+    "task": "B5-A-additive-implementation-and-grouped-validation",
+    "deliverable": "Implement additive AcquisitionPopulation with signed local impulse and checkpoint replay, isolated scalar oracle, grouped coarse/conditional fine CI",
+    "acceptance": "Frozen B5-A protocol: 20796 native steps, 18 restores, exact causal/physical controls and STOP; no predecessor modifications",
     "read": [
-      "evidence/B5-GP-acquisition-screen.md",
-      "experiments/B5/repeatable-actuation-protocol.md",
-      "experiments/B5/generalization-protocol.md",
+      "experiments/B5/acquisition-protocol.md",
+      "evidence/B5-A-analytic-feasibility.md",
       "reference/general_population.py",
-      "reference/population.py",
-      "experiments/V01-A01a/run.py"
+      "reference/interaction_population.py",
+      "experiments/B5/general_evaluate.py",
+      "experiments/B5/general_worker.py",
+      ".github/workflows/b5-generalization.yml"
     ],
-    "on_acceptance": "Implement bounded additive successor and grouped coarse/conditional fine validation"
+    "on_acceptance": "Review run, preserve original evidence and verify permanent archive"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_gp_accepted_acquisition_selected",
+    "status": "b5_a_protocol_frozen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -619,10 +620,15 @@
         "final_stored_peak_KiB": 115232
       },
       "acquisition": {
-        "status": "selected_screened",
+        "status": "protocol_frozen",
         "screen": "evidence/B5-GP-acquisition-screen.md",
         "base": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
-        "selected": "bounded body-paid local bidirectional impulse acquisition; analytical screening only; no donor pulses"
+        "selected": "bounded body-paid local bidirectional impulse acquisition; analytical screening only; no donor pulses",
+        "protocol": "experiments/B5/acquisition-protocol.md",
+        "protocol_base": "a54a72bbea20a8b94f7dd62d679c03e5906bc207",
+        "feasibility": "evidence/B5-A-analytic-feasibility.md",
+        "planned_steps": 20796,
+        "planned_restores": 18
       }
     }
   },
@@ -635,11 +641,12 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-A-acquisition-feasibility-and-frozen-protocol",
-          "status": "screened",
+          "task": "B5-A-additive-implementation-and-grouped-validation",
+          "status": "protocol_frozen",
           "writes": [
-            "experiments/B5/",
             "reference/",
+            "experiments/B5/",
+            ".github/workflows/",
             "STATE.json",
             "LOG.md"
           ]
@@ -655,7 +662,7 @@
       },
       "batch_budget": {
         "active_jobs": 0,
-        "condition": "Freeze feasibility contract before native run"
+        "condition": "One grouped free runner after implementation; 20796 steps frozen"
       }
     }
   },
@@ -669,12 +676,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-GP-final-review-and-functional-gap-selection",
-    "parent_commit": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
+    "task": "B5-A-acquisition-feasibility-and-frozen-protocol",
+    "parent_commit": "a54a72bbea20a8b94f7dd62d679c03e5906bc207",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-GP.md",
-      "evidence/B5-GP-acquisition-screen.md"
+      "experiments/B5/acquisition-protocol.md",
+      "evidence/B5-A-analytic-feasibility.md"
     ]
   }
 }
