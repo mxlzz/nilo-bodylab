@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-I-fine-and-refinement-review",
+  "current_task": "B5-I-final-archive-and-diversity-screen",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,21 +42,23 @@
     "B5-I-force-bearing-interaction-screen"
   ],
   "next_action": {
-    "task": "B5-I-fine-and-refinement-review",
-    "deliverable": "Review fine and cross-resolution result; commit coarse relay evidence",
-    "acceptance": "4518 fine steps, seven restores, 15 negatives, frozen refinement and original archive checks",
+    "task": "B5-I-final-archive-and-diversity-screen",
+    "deliverable": "Persist fine relay, verify permanent archive, and screen reusable diverse morphology and integral viability successor",
+    "acceptance": "Original coarse/fine hashes and stored parity, exact refinement; select minimal cumulative held-out generalization based on B2/B3 evidence without new native work before frozen protocol",
     "read": [
-      "evidence/B5-I-R02-coarse-review.md",
-      ".github/workflows/b5-interaction-fine.yml",
-      "experiments/B5/interaction-protocol.md"
+      "evidence/B5-I-fine-and-alignment-review.md",
+      ".github/workflows/b5-interaction-relay.yml",
+      "audits/B2.md",
+      "audits/B3.md",
+      "REFERENCE_ROADMAP.md"
     ],
-    "on_acceptance": "Preserve fine evidence and final permanent stored verification"
+    "on_acceptance": "Accept restricted B5-I, freeze and implement grouped successor"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_i_coarse_pass_fine_pending",
+    "status": "b5_i_refinement_pass_permanent_archive_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -385,7 +387,7 @@
         "final_stored_peak_KiB": 89440
       },
       "interaction": {
-        "status": "coarse_pass_fine_pending",
+        "status": "refinement_pass_archive_pending",
         "protocol": "experiments/B5/interaction-protocol.md",
         "base": "091b12ecac6e5a2679ba87457336c770f9ad5bbf",
         "planned_steps": 6777,
@@ -429,7 +431,43 @@
           "evaluate_s": 1.14,
           "peak_KiB": 69136
         },
-        "fine_workflow": ".github/workflows/b5-interaction-fine.yml"
+        "fine_workflow": ".github/workflows/b5-interaction-fine.yml",
+        "coarse_archive": {
+          "path": "experiments/B5/archive/interaction-coarse",
+          "chunks": 24,
+          "gzip_bytes": 563912,
+          "gzip_sha256": "f43c97ac97fde95fa9a1c0c462cf9eaefaa52f30fe61ede5a132b7aa57330433",
+          "files": 76,
+          "raw_bytes": 16480965
+        },
+        "fine": {
+          "run": 49160353545,
+          "job": 151227539804,
+          "source": "1e729d94a67fd8ab5ce2afd656f9aca76a692397",
+          "artifact": 16695995202,
+          "zip_sha256": "fc3873e559f8edd7736f0fa7a34e73f40f1c8144fabc5bcbc2927a4a6f6ba3c2",
+          "gzip_sha256": "d2145ba2a0f8fbe9744cb2f7a6004a7f911fc54b37c45d36b21c9296ace07762",
+          "steps": 4518,
+          "restores": 7,
+          "negatives": 15,
+          "impact": {
+            "active_restore": true,
+            "exchange_J": 0.004097624491939532,
+            "first_force_s": 0.172,
+            "max_pen_m": 0.0005936151144512181,
+            "peak_force_N": 9.800362976407158,
+            "end_force_N": 0
+          },
+          "capture_s": 8.27,
+          "evaluate_s": 1.13,
+          "peak_KiB": 68672
+        },
+        "refinement": {
+          "max_velocity_delta": 0.0002855600787356749,
+          "exchange_delta": 0.00000599054524430976
+        },
+        "alignment_review": "evidence/B5-I-fine-and-alignment-review.md",
+        "relay_workflow": ".github/workflows/b5-interaction-relay.yml"
       }
     }
   },
@@ -442,8 +480,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-I-fine-and-refinement-review",
-          "status": "ci_pending",
+          "task": "B5-I-final-archive-and-diversity-screen",
+          "status": "relay_pending",
           "writes": [
             "experiments/B5/archive/",
             "evidence/",
@@ -462,7 +500,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Coarse stored then fine on same free CPU runner"
+        "condition": "Archive and stored evaluator only; zero native steps; diversity design can be screened independently"
       }
     }
   },
@@ -476,12 +514,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-I-R02-coarse-review",
-    "parent_commit": "4d91e1796c810697a9119172ad8472ff8dcc199e",
+    "task": "B5-I-fine-and-alignment-review",
+    "parent_commit": "1e729d94a67fd8ab5ce2afd656f9aca76a692397",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-I-R02-coarse-review.md",
-      "experiments/B5/archive/interaction-r01/index.json"
+      "evidence/B5-I-fine-and-alignment-review.md",
+      "experiments/B5/archive/interaction-coarse/index.json"
     ]
   }
 }
