@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-CP-permanent-archive-review",
+  "current_task": "B5-CP-final-stored-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,21 +42,21 @@
     "B5-C-candidate-package-transfer-screen"
   ],
   "next_action": {
-    "task": "B5-CP-permanent-archive-review",
-    "deliverable": "Commit verified original relay chunks and permanent readback",
-    "acceptance": "Exact original ZIP/gzip, manifest, bundle and parity evidence; no native rerun",
+    "task": "B5-CP-final-stored-review",
+    "deliverable": "Review permanent stored verification and accept restricted package",
+    "acceptance": "Original hashes, rebuilt bundle exact, prior bundle exact and stored parity pass; zero native steps",
     "read": [
-      "evidence/B5-CP-runner-review.md",
-      "experiments/B5/composition_product_archive.py",
-      ".github/workflows/b5-composition-product-relay.yml"
+      "evidence/B5-CP-permanent-archive-review.md",
+      ".github/workflows/b5-composition-product-stored.yml",
+      "audits/B4.md"
     ],
-    "on_acceptance": "Accept restricted cumulative package and proceed to force-bearing interaction screen"
+    "on_acceptance": "Accept package and select bounded force-bearing interaction successor"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_cp_native_pass_archive_pending",
+    "status": "b5_cp_archive_committed_final_stored_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -345,7 +345,7 @@
         "final_stored_peak_KiB": 89444
       },
       "composition_product": {
-        "status": "native_pass_archive_pending",
+        "status": "archive_committed_final_stored_pending",
         "protocol": "experiments/B5/composition-product-protocol.md",
         "base": "d081a415168d08cc9ed6808284a87637e37021f0",
         "planned_steps": 3720,
@@ -363,7 +363,18 @@
         "negatives": 72,
         "elapsed_s": 9.18,
         "peak_KiB": 67980,
-        "review": "evidence/B5-CP-runner-review.md"
+        "review": "evidence/B5-CP-runner-review.md",
+        "relay_run": 49154138390,
+        "relay_job": 151207605824,
+        "archive": {
+          "path": "experiments/B5/archive/composition-product",
+          "chunks": 5,
+          "gzip_bytes": 114518,
+          "gzip_sha256": "55eb9703bfa28bbfffc9acbb5a0699179c0af10cb573e21c0cc0f1321f6ec904",
+          "files": 134,
+          "raw_bytes": 1512362
+        },
+        "stored_workflow": ".github/workflows/b5-composition-product-stored.yml"
       }
     }
   },
@@ -376,10 +387,9 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-CP-permanent-archive-review",
-          "status": "relay_pending",
+          "task": "B5-CP-final-stored-review",
+          "status": "stored_pending",
           "writes": [
-            "experiments/B5/archive/",
             "evidence/",
             "STATE.json",
             "LOG.md"
@@ -396,7 +406,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Archive only; zero native steps"
+        "condition": "Clean permanent readback, zero native steps"
       }
     }
   },
@@ -410,11 +420,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-CP-package-validation-review",
-    "parent_commit": "8d491fa1f479d3d582e4a906c8dfc3fcf3fa4b4e",
+    "task": "B5-CP-permanent-archive-review",
+    "parent_commit": "8544e29f9b4b0e3a8a3739e5b07b14b39855a215",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-CP-runner-review.md"
+      "evidence/B5-CP-permanent-archive-review.md",
+      "experiments/B5/archive/composition-product/index.json"
     ]
   }
 }

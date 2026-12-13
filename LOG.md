@@ -1410,3 +1410,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: alignment review and B5-CP implementation grouped with package validation workflow. No new physics. See evidence/B5-CP-alignment-review.md. CI pending.
 
 - 2026-12-13: B5-CP native package validation passed, run 49151374154; 3720 steps, 6 restores, 72 negatives; original artifact manifest and hashes locally verified. Permanent relay activated.
+
+- 2026-12-13: B5-CP relay PASS, run 49154138390; original archive committed in five indexed chunks, permanent readback activated. Local verification assertion corrected in evidence/B5-CP-permanent-archive-review.md.

@@ -1,0 +1,41 @@
+name: B5-CP final permanent stored verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-composition-product-stored.yml']
+permissions: {}
+jobs:
+  stored:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify permanent evidence and rebuild bundle without native execution
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "8d491fa1f479d3d582e4a906c8dfc3fcf3fa4b4e:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/build_bundle.py experiments/B5/build_product.py experiments/B5/build_lifecycle_product.py experiments/B5/build_composition_product.py experiments/B5/composition-product-protocol.md experiments/B5/composition_product_evaluate.py experiments/B5/composition_product_probe.py experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01
+          cd checkout
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" rc=0; shift
+            timeout 120s /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@" || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk 'NF!=2 || $1>120 || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          out="$RUNNER_TEMP/product"; coarse="$RUNNER_TEMP/coarse"; fine="$RUNNER_TEMP/fine"; stage="$RUNNER_TEMP/stage"
+          timed PRODUCT python3 experiments/B5/composition_product_archive.py stored experiments/B5/archive/composition-product "$out"
+          timed COARSE python3 experiments/B5/composition_archive.py stored experiments/B5/archive/composition-coarse "$coarse"
+          timed FINE python3 experiments/B5/composition_fine_archive.py stored experiments/B5/archive/composition-fine "$fine"
+          timed BUILD python3 -B experiments/B5/build_composition_product.py build "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$out/bundle.zip" "$RUNNER_TEMP/rebuilt.zip"
+          python3 -m zipfile -e "$out/bundle.zip" "$stage"
+          timed VERIFY python3 -B experiments/B5/build_composition_product.py verify "$stage"
+          timed OLD python3 -B experiments/B5/build_lifecycle_product.py build "$RUNNER_TEMP/old.zip"
+          echo '23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5  '"$RUNNER_TEMP/old.zip" | sha256sum -c -
+          timed READBACK python3 -B experiments/B5/composition_product_readback.py "$out" "$coarse" "$fine"
