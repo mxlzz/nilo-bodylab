@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-repeatable-situated-actuation-fine-review",
+  "current_task": "B5-repeatable-situated-actuation-fine-archive",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-PC-lifecycle-smoke-review",
     "B5-GT-capability-gap-triage",
     "B5-PC-lifecycle-smoke-stored-review",
     "B5-repeatable-situated-actuation-screen",
     "B5-repeatable-situated-actuation-preregistration",
     "B5-repeatable-situated-actuation-implementation",
     "B5-repeatable-situated-actuation-coarse-review",
-    "B5-repeatable-situated-actuation-coarse-archive"
+    "B5-repeatable-situated-actuation-coarse-archive",
+    "B5-repeatable-situated-actuation-fine-review"
   ],
   "next_action": {
-    "task": "B5-repeatable-situated-actuation-fine-review",
-    "deliverable": "Check clean coarse repository gate, fine native CI and refinement; preserve fine original artifact",
-    "acceptance": "Coarse stored hash and exact verdict; fine 1758 steps, 20 negatives, 5 restores, paired acceptance; persist fine evidence before restricted acceptance",
+    "task": "B5-repeatable-situated-actuation-fine-archive",
+    "deliverable": "Transfer fine artifact chunks and verify permanent archive and paired stored verdict",
+    "acceptance": "Fine relay hashes/manifest, exact stored verdict and refinement; persist indexed chunks, clean repository readback; no native repeat",
     "read": [
-      "evidence/B5-R-coarse-archive-review.md",
-      ".github/workflows/b5-repeatable-fine.yml",
-      "experiments/B5/repeatable_refinement.py",
+      "evidence/B5-R-fine-review.md",
+      ".github/workflows/b5-repeatable-fine-relay.yml",
+      "experiments/B5/repeatable_fine_archive.py",
       "experiments/B5/repeatable-actuation-protocol.md"
     ],
-    "on_acceptance": "Preserve fine evidence and verify final stored verdict, then assess transfer/value marginal"
+    "on_acceptance": "Restricted B5-R acceptance, audit marginal value and remaining GT gaps"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_repeatable_actuation_coarse_archive_committed_fine_activated",
+    "status": "b5_repeatable_actuation_both_native_pass_fine_archive_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -174,10 +174,10 @@
         "gt": "open"
       },
       "repeatable_actuation": {
-        "status": "coarse_archive_committed_fine_workflow_pending",
+        "status": "fine_native_and_refinement_pass_relay_pending",
         "evidence": "evidence/B5-repeatable-actuation-screen.md",
         "selected": "bounded native axial recontact with explicitly ledgered environmental perturbation; freeze before implementation",
-        "native_steps": 879,
+        "native_steps": 2637,
         "protocol": "experiments/B5/repeatable-actuation-protocol.md",
         "planned_steps": 2637,
         "workflow": ".github/workflows/b5-repeatable.yml",
@@ -208,7 +208,28 @@
         "coarse_relay_job": 151128832047,
         "coarse_archive_review": "evidence/B5-R-coarse-archive-review.md",
         "fine_workflow": ".github/workflows/b5-repeatable-fine.yml",
-        "refinement": "experiments/B5/repeatable_refinement.py"
+        "refinement": "experiments/B5/repeatable_refinement.py",
+        "coarse_repository_pass": true,
+        "fine_run": 49131444462,
+        "fine_job": 151135221717,
+        "fine_source": "3651b82ecfa65b1c249abe7bc74e77c2f153c1cb",
+        "fine_artifact": 16683093282,
+        "fine_zip_sha256": "e3942b3c322ce9477ea20d2dfe4a06b54caa81d09d4495b08395f14c71d1add6",
+        "fine_gzip_sha256": "b586bb332a4afc4cffc23c4ce89151bb5b3708f94b11a1515c4ce4184b98895f",
+        "fine_elapsed_s": 3.77,
+        "fine_peak_KiB": 66704,
+        "fine_negative_count": 20,
+        "fine_restores": 5,
+        "fine_review": "evidence/B5-R-fine-review.md",
+        "fine_relay": ".github/workflows/b5-repeatable-fine-relay.yml",
+        "refinement_verdict": {
+          "pass_all": true,
+          "steps": 2637,
+          "max_position_delta_m": 1.3322676295501878e-15,
+          "max_velocity_delta_m_s": 0,
+          "max_ledger_delta_SI": 0,
+          "max_renewal_gap_delta_m": 0
+        }
       }
     }
   },
@@ -221,10 +242,10 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-repeatable-situated-actuation-fine-review",
-          "status": "fine_workflow_pending",
+          "task": "B5-repeatable-situated-actuation-fine-archive",
+          "status": "fine_relay_pending",
           "depends": [
-            "B5-repeatable-situated-actuation-coarse-archive"
+            "B5-repeatable-situated-actuation-fine-review"
           ],
           "writes": [
             "experiments/B5/archive/",
@@ -244,7 +265,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Clean stored coarse gate then fine native; one free CPU runner, frozen caps"
+        "condition": "Read-only fine artifact relay and stored evaluation, no new native steps"
       }
     }
   },
@@ -258,13 +279,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-repeatable-situated-actuation-coarse-archive",
-    "parent_commit": "22e669834a2927aa5df14539506b5720d77733ee",
+    "task": "B5-repeatable-situated-actuation-fine-review",
+    "parent_commit": "3651b82ecfa65b1c249abe7bc74e77c2f153c1cb",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-R-coarse-archive-review.md",
-      "experiments/B5/archive/repeatable-coarse/index.json",
-      ".github/workflows/b5-repeatable-fine.yml"
+      "evidence/B5-R-fine-review.md",
+      ".github/workflows/b5-repeatable-fine-relay.yml",
+      "experiments/B5/repeatable_fine_archive.py"
     ]
   }
 }
