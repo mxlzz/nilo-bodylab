@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-lifecycle-product-runner-review",
+  "current_task": "B5-lifecycle-product-stored-review",
   "status": "active",
   "completed_research_tasks": [
     "E0.01",
@@ -716,7 +716,9 @@
     "B5-lifecycle-opt-group-stored",
     "B5-lifecycle-opt-final-stored-review",
     "B5-lifecycle-product-preregistration",
-    "B5-lifecycle-product-implementation"
+    "B5-lifecycle-product-implementation",
+    "B5-lifecycle-product-runner-review",
+    "B5-PC-lifecycle-preregistration"
   ],
   "approved_decisions": [
     "decisions/D001.md",
@@ -765,16 +767,16 @@
   "pending_audit": null,
   "blocked_by": [],
   "next_action": {
-    "task": "B5-lifecycle-product-runner-review",
-    "deliverable": "Review clean extracted B5-F runner; archive full parity witnesses, inspect failures if any",
-    "acceptance": "All three preregistered cases exact direct/facade/restore, 3200 steps, 24 negatives, deterministic package and pinned dependencies",
-    "on_acceptance": "Archive and clean readback, then actual-PC driver update and GT gap audit"
+    "task": "B5-lifecycle-product-stored-review",
+    "deliverable": "Clean archive hash, deterministic package and exact offline parity verdict; then PC lifecycle benchmark implementation",
+    "acceptance": "Stored all three cases exact, source and bundle hashes pass, zero native steps",
+    "on_acceptance": "Accept B5-F restricted product; implement frozen active-PC benchmark, audit GT gaps"
   },
   "last_change": {
-    "task": "B5-lifecycle-product-runner-review",
-    "parent_commit": "564ff0392b8ebf4c098acb1835af0399742e1563",
+    "task": "B5-lifecycle-product-stored-review",
+    "parent_commit": "247dd8e8dda868b985fa47d6d2c00513bdf734d5",
     "log": "LOG.md",
-    "note": "B5-F explicit lifecycle facade and package probe/runner implemented and activated; no result yet"
+    "note": "B5-F runner PASS; complete archive transferred, clean verification activated; actual-PC successor protocol frozen"
   },
   "parallel_tracks": {
     "P": "main_partial_plan_D003",
@@ -785,15 +787,14 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-lifecycle-product-runner-review",
+          "task": "B5-lifecycle-product-stored-review",
           "status": "pending_runner",
-          "base": "564ff0392b8ebf4c098acb1835af0399742e1563",
+          "base": "247dd8e8dda868b985fa47d6d2c00513bdf734d5",
           "depends": [
-            "B5-lifecycle-product-implementation"
+            "B5-lifecycle-product-runner-review"
           ],
           "writes": [
             "evidence/B5*",
-            "experiments/B5/archive/lifecycle-product",
             "STATE.json"
           ],
           "cpu_job_cap_min": 12
@@ -811,7 +812,7 @@
         "aggregate_job_cap_min": 12,
         "simultaneous_jobs_max": 1,
         "active_jobs": 1,
-        "condition": "Clean extracted package parity, one free CPU, no new physical conditions"
+        "condition": "Offline product readback only; no native execution"
       }
     }
   },
@@ -4603,7 +4604,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_lifecycle_product_activated",
+    "status": "b5_lifecycle_product_stored_activated",
     "screen": "evidence/B0-component-screen.md",
     "protocol": "experiments/B1.0/protocol.md",
     "base": "a4dc34646faa00d003e83d92c1832113ed77edab",
@@ -9458,7 +9459,7 @@
       }
     },
     "b5": {
-      "status": "lifecycle_product_activated",
+      "status": "lifecycle_product_runner_pass",
       "base": "c76982b83216d3aa44ecaf2966bd852bd3753837",
       "screen": "evidence/B5-component-screen.md",
       "protocol": "experiments/B5/protocol.md",
@@ -10105,7 +10106,7 @@
         }
       },
       "lifecycle_product": {
-        "status": "activated",
+        "status": "runner_pass_stored_activated",
         "protocol": "experiments/B5/lifecycle-product-protocol.md",
         "base": "bba6bece85f7d5d454652a144bc3c562c72df5ab",
         "planned_native_steps": 3200,
@@ -10115,7 +10116,70 @@
         "probe": "experiments/B5/lifecycle_product_probe.py",
         "evaluator": "experiments/B5/lifecycle_product_evaluate.py",
         "workflow": ".github/workflows/b5-lifecycle-product.yml",
-        "implementation_base": "564ff0392b8ebf4c098acb1835af0399742e1563"
+        "implementation_base": "564ff0392b8ebf4c098acb1835af0399742e1563",
+        "run": 49115850788,
+        "job": 151085816757,
+        "source": "247dd8e8dda868b985fa47d6d2c00513bdf734d5",
+        "verdict": {
+          "bundle_sha256": "23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5",
+          "cases": {
+            "push-coarse": {
+              "actions": 2,
+              "dt": 0.001,
+              "growths": 4,
+              "negatives": 8,
+              "restores": 1,
+              "steps": 800,
+              "wear": false
+            },
+            "wear-coarse": {
+              "actions": 0,
+              "dt": 0.001,
+              "growths": 4,
+              "negatives": 8,
+              "restores": 1,
+              "steps": 800,
+              "wear": true
+            },
+            "wear-fine": {
+              "actions": 0,
+              "dt": 0.0005,
+              "growths": 4,
+              "negatives": 8,
+              "restores": 1,
+              "steps": 1600,
+              "wear": true
+            }
+          },
+          "negatives": 24,
+          "pass_all": true,
+          "restores": 3,
+          "steps": 3200
+        },
+        "times_s": {
+          "group_hash": 0.23,
+          "fine_hash": 0.21,
+          "product": 3.63,
+          "pack": 0.07
+        },
+        "peak_KiB": 69452,
+        "archive": {
+          "path": "experiments/B5/archive/lifecycle-product",
+          "chunks": 2,
+          "files": 62,
+          "gzip_sha256": "4e3d3dfc53dd09b0cb78877719c0526070779e068c8ba7b2612011798e9105fb",
+          "gzip_bytes": 85210,
+          "raw_bytes": 1515398
+        },
+        "review": "evidence/B5-F-runner-review.md",
+        "readback": "experiments/B5/lifecycle_product_readback.py"
+      },
+      "pc_lifecycle": {
+        "status": "preregistered_pending_product_stored",
+        "protocol": "experiments/B5/pc-lifecycle-protocol.md",
+        "planned_steps": 7700,
+        "actual_pc": "pending",
+        "bundle_sha256": "23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5"
       }
     }
   }

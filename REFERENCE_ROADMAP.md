@@ -137,3 +137,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 2026-12-13: [B5-E-O restricted acceptance](audits/B5-E-O.md), final clean archived verification PASS. [B5-F lifecycle package protocol](experiments/B5/lifecycle-product-protocol.md) frozen before implementation; reuse product bundle/facade and exact direct/restart parity. No further optimization absent measured need. Actual PC/GT open.
 
 2026-12-13: B5-F lifecycle package source and grouped extracted parity runner activated; existing API/runtime unchanged. No native result. Actual PC/GT open.
+
+2026-12-13: [B5-F runner review](evidence/B5-F-runner-review.md) PASS; complete archive transferred, final offline readback activated. [Actual-PC lifecycle protocol](experiments/B5/pc-lifecycle-protocol.md) frozen, reuse existing active-scale and extracted package tests. Actual PC/GT open.

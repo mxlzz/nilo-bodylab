@@ -1329,3 +1329,7 @@ CI49025331415/job150796410584 completed final clean stored verification: hashes,
 
 ## B5-F lifecycle package activation — 2026-12-13
 Explicit lifecycle Session/2 facade, deterministic extended allowlist, frozen example, isolated direct/facade/restore probe and independent package evaluator added. Earlier profiles and runtime sources unchanged. Clean extraction and parity grouped with archive hash checks, 3200 planned steps, 24 zero-step negatives, one free CPU and existing dependency pins. Static review only; no native result. Base 564ff0392b8ebf4c098acb1835af0399742e1563.
+
+
+## B5-F runner review and actual-PC successor protocol — 2026-12-13
+CI49115850788/job151085816757 all three cases passed, 3200 steps, 3 restores, 24 negatives; product 3.63s/69452KiB. Full 2-chunk archive transferred, offline verifier and exact package identity check activated. Freeze active actual-PC successor 7700 steps, existing N64 and package parity only, no new physics. GT and actual PC open. Base 247dd8e8dda868b985fa47d6d2c00513bdf734d5.

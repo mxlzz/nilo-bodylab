@@ -1,4 +1,4 @@
-name: B5-F lifecycle — extracted product parity
+name: B5-F lifecycle — final stored verification
 on:
   workflow_dispatch:
   push:
@@ -6,27 +6,20 @@ on:
     paths: ['.github/workflows/b5-lifecycle-product.yml']
 permissions: {}
 jobs:
-  product:
+  stored:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
-    env:
-      PYTHONHASHSEED: '0'
-      OMP_NUM_THREADS: '1'
-      OPENBLAS_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
     steps:
-      - name: Verify frozen inputs and clean package parity
+      - name: Clean offline package parity readback
         shell: bash
         run: |
           set -euo pipefail
           git init checkout
-          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "564ff0392b8ebf4c098acb1835af0399742e1563:refs/heads/frozen"
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "247dd8e8dda868b985fa47d6d2c00513bdf734d5:refs/heads/frozen"
           git -C checkout checkout --detach refs/heads/input
           test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
-          test -z "$(git -C checkout diff --diff-filter=MD --name-only refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5 experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py experiments/T01-K01-native/pack_evidence.py)"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/build_lifecycle_product.py experiments/B5/lifecycle_product_evaluate.py experiments/B5/lifecycle_product_probe.py experiments/B5/lifecycle-product-protocol.md experiments/B5/archive/lifecycle-opt-group experiments/B5/archive/lifecycle-opt-fine experiments/B5/build_bundle.py experiments/B5/build_product.py experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01 experiments/B1.0/verify_archive.py
           cd checkout
-          python3 -VV
-          lscpu | grep -E 'Architecture:|Model name:'
           cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
           timed() {
             local label="$1" seconds="$2" rc=0; shift 2
@@ -35,18 +28,14 @@ jobs:
             awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
             return "$rc"
           }
-          group="$RUNNER_TEMP/group"; fine="$RUNNER_TEMP/fine"; stage="$RUNNER_TEMP/stage"; out="$RUNNER_TEMP/product"
-          mkdir "$out"
+          group="$RUNNER_TEMP/group"; fine="$RUNNER_TEMP/fine"; out="$RUNNER_TEMP/product"; stage="$RUNNER_TEMP/stage"
           timed GROUP_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-opt-group "$group"
           timed FINE_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-opt-fine "$fine"
-          python3 -c 'import json,sys; from pathlib import Path; g,f=map(Path,sys.argv[1:]); p=json.loads((g/"scale/paired-verdict.json").read_text()); assert p["correctness_pass"] and p["performance_pass"] and p["candidate_median_s"]==.7169223479999971; assert json.loads((g/"coarse/verdict.json").read_text())["pass_all"] and json.loads((f/"verdict.json").read_text())["pass_all"]' "$group" "$fine"
-          python3 -B experiments/B5/build_lifecycle_product.py build "$out/bundle.zip"
-          python3 -B experiments/B5/build_lifecycle_product.py build "$RUNNER_TEMP/second.zip"
-          cmp "$out/bundle.zip" "$RUNNER_TEMP/second.zip"
+          timed PRODUCT_HASH 300 python3 experiments/B1.0/verify_archive.py experiments/B5/archive/lifecycle-product "$out"
+          python3 -B experiments/B5/build_lifecycle_product.py build "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$out/bundle.zip" "$RUNNER_TEMP/rebuilt.zip"
+          echo '23e7cb50280acd8d0f3492c2ad57d042c91f808f1aecdfa2d3908d3a61a458f5  '"$out/bundle.zip" | sha256sum -c -
           python3 -m zipfile -e "$out/bundle.zip" "$stage"
           python3 -B experiments/B5/build_lifecycle_product.py verify "$stage"
-          python3 -m venv "$RUNNER_TEMP/venv"
-          "$RUNNER_TEMP/venv/bin/python" -m pip install --require-hashes --only-binary=:all: --no-deps -r "$stage/experiments/U3-C01/requirements.txt"
-          timed PRODUCT 300 "$RUNNER_TEMP/venv/bin/python" -B experiments/B5/lifecycle_product_evaluate.py "$stage" "$group" "$fine" "$out"
-          timed PACK 120 python3 experiments/T01-K01-native/pack_evidence.py "$out" "$RUNNER_TEMP/product.tar.gz"
-          echo B5_F_PRODUCT_PASS=true
+          timed STORED 300 python3 -B experiments/B5/lifecycle_product_readback.py "$stage" "$group" "$fine" "$out"
+          echo B5_F_FINAL_STORED_PASS=true

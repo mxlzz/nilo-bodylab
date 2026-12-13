@@ -1,3 +1,3 @@
 # BodyLab status
 
-GT open. B5-E-O restricted optimization accepted. B5-F explicit lifecycle package and clean extracted parity runner activated; 3200 planned native steps, no product result yet. Actual PC pending.
+GT open. B5-F clean extracted package runner PASS (3200 steps, 3 restores, 24 negatives); full archive transferred, final offline verification activated. Active actual-PC protocol frozen; actual PC pending.
