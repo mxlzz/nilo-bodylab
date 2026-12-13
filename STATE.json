@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-GP-grouped-product-run-review",
+  "current_task": "B5-GP-permanent-archive-and-stored-verification",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-C-cumulative-composition-fine-archive",
     "B5-C-cumulative-composition-final-stored-review",
     "B5-C-candidate-package-transfer-screen",
     "B5-CP-final-stored-review",
     "B5-I-force-bearing-interaction-screen",
     "B5-G-generalization-protocol-and-B5-I-final-review",
     "B5-G-final-review-and-consolidated-product-protocol",
-    "B5-GP-consolidated-session4-implementation-and-validation"
+    "B5-GP-consolidated-session4-implementation-and-validation",
+    "B5-GP-grouped-product-run-review"
   ],
   "next_action": {
-    "task": "B5-GP-grouped-product-run-review",
-    "deliverable": "Review grouped Session/4 CI, exact bundle and archived projection; preserve failure or verified evidence",
-    "acceptance": "Frozen 10440 native steps, 12 restores and all membership, archived parity and negative criteria; permanent readback before acceptance",
+    "task": "B5-GP-permanent-archive-and-stored-verification",
+    "deliverable": "Recover exact relay chunks from completed CI, commit permanent archive and activate clean stored verification",
+    "acceptance": "Original gzip/ZIP and manifest hashes, exact rebuilt bundle, all archived parity and 210 negative reasons, zero native steps",
     "read": [
-      ".github/workflows/b5-general-product.yml",
-      "experiments/B5/general_product_probe.py",
-      "experiments/B5/general_product_evaluate.py",
-      "experiments/B5/general-product-protocol.md"
+      ".github/workflows/b5-general-product-relay.yml",
+      "experiments/B5/general_product_archive.py",
+      "experiments/B5/general_product_readback.py",
+      "evidence/B5-GP-runner-review.md"
     ],
-    "on_acceptance": "Archive grouped product evidence and verify permanent readback"
+    "on_acceptance": "Close restricted product transfer after permanent readback; select next discriminating functional gap"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_gp_implemented_ci_pending",
+    "status": "b5_gp_grouped_pass_relay_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -565,7 +565,7 @@
         "final_stored_peak_KiB": 115304
       },
       "general_product": {
-        "status": "implemented_ci_pending",
+        "status": "grouped_pass_relay_pending",
         "screen": "evidence/B5-G-product-transfer-screen.md",
         "base": "2238436207886e0b2529902fec5d3821ef8d14f1",
         "planned_steps": 10440,
@@ -577,7 +577,24 @@
         "builder": "experiments/B5/build_general_product.py",
         "facade": "reference/session_general.py",
         "probe": "experiments/B5/general_product_probe.py",
-        "evaluator": "experiments/B5/general_product_evaluate.py"
+        "evaluator": "experiments/B5/general_product_evaluate.py",
+        "run": 49169131103,
+        "job": 151255560031,
+        "source": "1193c2b26c19212deaf79c2fcfa460083a84586a",
+        "artifact": 16698718921,
+        "zip_bytes": 236002,
+        "zip_sha256": "8a3e5ca3252c019c0559972e51aa0113bcf715d47ad78221ac0351026da87186",
+        "gzip_sha256": "464ca4c38b67c45fd9981db51dfd9ac4b471d4cdb2e0a4b22abf48547dc445d3",
+        "bundle_sha256": "2da5d086b87b8c2249490f21d967f2ea206dedc70eee778c19b7653b48ce29c9",
+        "native_steps": 10440,
+        "restores": 12,
+        "negatives": 210,
+        "elapsed_s": 15.94,
+        "peak_KiB": 70508,
+        "review": "evidence/B5-GP-runner-review.md",
+        "relay_workflow": ".github/workflows/b5-general-product-relay.yml",
+        "archive_script": "experiments/B5/general_product_archive.py",
+        "readback": "experiments/B5/general_product_readback.py"
       }
     }
   },
@@ -590,8 +607,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-GP-grouped-product-run-review",
-          "status": "ci_pending",
+          "task": "B5-GP-permanent-archive-and-stored-verification",
+          "status": "relay_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -611,7 +628,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "One free standard runner; frozen grouped matrix"
+        "condition": "Zero-native archive relay and readback"
       }
     }
   },
@@ -625,14 +642,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-GP-consolidated-session4-implementation-and-validation",
-    "parent_commit": "63e45e148a064c291b43d97b937fe7ffa9b2308d",
+    "task": "B5-GP-grouped-product-run-review",
+    "parent_commit": "1193c2b26c19212deaf79c2fcfa460083a84586a",
     "log": "LOG.md",
     "evidence": [
-      "experiments/B5/general-product-protocol.md",
-      ".github/workflows/b5-general-product.yml",
-      "reference/session_general.py",
-      "experiments/B5/general_product_evaluate.py"
+      "evidence/B5-GP-runner-review.md",
+      ".github/workflows/b5-general-product-relay.yml",
+      "experiments/B5/general_product_readback.py"
     ]
   }
 }
