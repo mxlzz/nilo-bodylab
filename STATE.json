@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-repeatable-situated-actuation-final-stored-review",
+  "current_task": "B5-C-cumulative-composition-preregistration",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,33 +32,34 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-PC-lifecycle-smoke-stored-review",
     "B5-repeatable-situated-actuation-screen",
     "B5-repeatable-situated-actuation-preregistration",
     "B5-repeatable-situated-actuation-implementation",
     "B5-repeatable-situated-actuation-coarse-review",
     "B5-repeatable-situated-actuation-coarse-archive",
     "B5-repeatable-situated-actuation-fine-review",
-    "B5-repeatable-situated-actuation-fine-archive"
+    "B5-repeatable-situated-actuation-fine-archive",
+    "B5-repeatable-situated-actuation-final-stored-review"
   ],
   "next_action": {
-    "task": "B5-repeatable-situated-actuation-final-stored-review",
-    "deliverable": "Final permanent B5-R stored acceptance and capability-gap audit",
-    "acceptance": "Clean repository both archives hash, exact evaluator verdicts and paired refinement; no native steps; restricted acceptance only; assess next highest-value approved capability",
+    "task": "B5-C-cumulative-composition-preregistration",
+    "deliverable": "Compatibility/feasibility screen and frozen grouped cumulative reference composition protocol",
+    "acceptance": "Prospective common native lifecycle+repeatable transition and energy ledger, discriminating combined trajectory, controls, holdout, restore, resource caps and STOP; retain predecessor evidence and explicit collision limits; no new runtime before freeze",
     "read": [
-      "evidence/B5-R-fine-archive-review.md",
-      ".github/workflows/b5-repeatable-stored.yml",
-      "experiments/B5/repeatable-actuation-protocol.md",
-      "evidence/GT-capability-gap-triage.md",
-      "REFERENCE_ROADMAP.md"
+      "audits/B5-R.md",
+      "evidence/B5-R-composition-gap.md",
+      "reference/lifecycle_population.py",
+      "reference/dynamic_population.py",
+      "reference/repeatable_population.py",
+      "experiments/B5/lifecycle-protocol.md"
     ],
-    "on_acceptance": "Record B5-R restricted acceptance and advance to next justified deliverable within mandate"
+    "on_acceptance": "Implement versioned cumulative successor only within frozen feasible domain; no cross-lab integration"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_repeatable_actuation_both_archives_committed_final_stored_pending",
+    "status": "b5_r_restricted_accepted_composition_next",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -73,7 +74,8 @@
       "B5-D",
       "B5-E restricted correctness",
       "B5-E-O",
-      "B5-F"
+      "B5-F",
+      "B5-R"
     ],
     "latest_product_audit": "audits/B5-F.md",
     "legacy_archive": "T01–T04 retained; T04/GT open",
@@ -175,7 +177,7 @@
         "gt": "open"
       },
       "repeatable_actuation": {
-        "status": "both_archives_committed_final_stored_pending",
+        "status": "restricted_accepted",
         "evidence": "evidence/B5-repeatable-actuation-screen.md",
         "selected": "bounded native axial recontact with explicitly ledgered environmental perturbation; freeze before implementation",
         "native_steps": 2637,
@@ -243,7 +245,24 @@
         "fine_relay_run": 49131690422,
         "fine_relay_job": 151136018158,
         "fine_archive_review": "evidence/B5-R-fine-archive-review.md",
-        "final_stored_workflow": ".github/workflows/b5-repeatable-stored.yml"
+        "final_stored_workflow": ".github/workflows/b5-repeatable-stored.yml",
+        "audit": "audits/B5-R.md",
+        "final_stored_run": 49132370898,
+        "final_stored_job": 151138217240,
+        "final_stored_source": "6e09a15e24fb946a9ef68d5b270642a5973e2b27",
+        "final_stored_native_steps": 0,
+        "final_stored_active_s": 0.35,
+        "final_stored_peak_KiB": 34552
+      },
+      "composition": {
+        "status": "documentary_priority_screen",
+        "evidence": "evidence/B5-R-composition-gap.md",
+        "depends": [
+          "audits/B5-R.md",
+          "audits/B5-F.md",
+          "audits/B4.md"
+        ],
+        "native_steps": 0
       }
     }
   },
@@ -256,12 +275,14 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-repeatable-situated-actuation-final-stored-review",
-          "status": "final_stored_pending",
+          "task": "B5-C-cumulative-composition-preregistration",
+          "status": "ready",
           "depends": [
-            "B5-repeatable-situated-actuation-fine-archive"
+            "B5-repeatable-situated-actuation-final-stored-review"
           ],
           "writes": [
+            "experiments/B5/",
+            "reference/",
             "evidence/",
             "STATE.json",
             "LOG.md"
@@ -277,8 +298,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "Final clean repository readback, zero native steps"
+        "active_jobs": 0,
+        "condition": "Documentary feasibility and prospective freeze before native execution"
       }
     }
   },
@@ -292,13 +313,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-repeatable-situated-actuation-fine-archive",
-    "parent_commit": "ff7c604b3a5378b9da55345b48ac024b45061ea3",
+    "task": "B5-repeatable-situated-actuation-final-stored-review",
+    "parent_commit": "6e09a15e24fb946a9ef68d5b270642a5973e2b27",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-R-fine-archive-review.md",
-      ".github/workflows/b5-repeatable-stored.yml",
-      "experiments/B5/archive/repeatable-fine/index.json"
+      "audits/B5-R.md",
+      "evidence/B5-R-composition-gap.md"
     ]
   }
 }

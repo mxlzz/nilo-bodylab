@@ -1373,3 +1373,7 @@ CI49131444462/job151135221717 clean coarse repository gate PASS; fine 1758 nativ
 
 ## B5-R fine archive relay and final stored activation — 2026-12-13
 CI49131690422/job151136018158 PASS, exact both verdicts and paired refinement; 68 fine files, 6602905 raw bytes. Fine archive 19 chunks indexed at ff7c604b3a5378b9da55345b48ac024b45061ea3; final clean repository verification activated, zero native rerun. See evidence/B5-R-fine-archive-review.md.
+
+
+## B5-R final restricted acceptance and composition priority — 2026-12-13
+CI49132370898/job151138217240 PASS: both permanent archives, exact stored verdicts/refinement, zero native steps. Restricted acceptance after 2637 native steps, 40 negatives and 10 restores. Prior profiles and PC bundle unchanged. No repeat of isolated mechanism; next cumulative composition feasibility and preregistration. See audits/B5-R.md and evidence/B5-R-composition-gap.md. Base 6e09a15e24fb946a9ef68d5b270642a5973e2b27.
