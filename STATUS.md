@@ -1,3 +1,3 @@
 # BodyLab status
 
-Session/5 restricted accepted. B5-V additive renewable repair-substrate and fuel-energy runtime implemented, grouped native validation activated. Experimental acceptance pending; GT and actual PC open.
+B5-V grouped native validation PASS (run 49316545848); original evidence relay activated. Restricted acceptance pending permanent readback. Session/5 unchanged; GT and actual PC open.
