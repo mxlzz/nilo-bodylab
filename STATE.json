@@ -44,7 +44,7 @@
   "next_action": {
     "task": "B5-MP-grouped-product-run-review",
     "deliverable": "Review one grouped CI run: unchanged predecessor hash, archive/manifest and original verdicts, exact Session/7 transfer and caps; preserve all evidence",
-    "acceptance": "15360 steps, 9 restores, 160 intended negatives; two conditional resolutions, exact same-host parity and original projection; no new scientific claim",
+    "acceptance": "15360 steps, 9 restores, 151 intended negatives; two conditional resolutions, exact same-host parity and original projection; no new scientific claim",
     "read": [
       "experiments/B5/combined-maintenance-product-protocol.md",
       ".github/workflows/b5-combined-maintenance-product.yml",
@@ -927,7 +927,9 @@
         "probe": "experiments/B5/combined_maintenance_product_probe.py",
         "evaluator": "experiments/B5/combined_maintenance_product_evaluate.py",
         "workflow": ".github/workflows/b5-combined-maintenance-product.yml",
-        "planned_negatives": 160
+        "planned_negatives": 151,
+        "implementation_source": "2001916791d63a4104fcf43e2bf62ee0e06cf2ad",
+        "run": 49369271432
       }
     }
   },
@@ -975,16 +977,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-MP-additive-implementation",
-    "parent_commit": "eac00232b79e75e265f3e022b503782bdc47deae",
+    "task": "B5-MP-metadata-count-correction",
+    "parent_commit": "2001916791d63a4104fcf43e2bf62ee0e06cf2ad",
     "log": "LOG.md",
     "evidence": [
-      "reference/session_combined_maintenance.py",
-      "reference/COMBINED_MAINTENANCE.md",
-      "experiments/B5/build_combined_maintenance_product.py",
-      "experiments/B5/combined_maintenance_product_probe.py",
-      "experiments/B5/combined_maintenance_product_evaluate.py",
-      ".github/workflows/b5-combined-maintenance-product.yml"
+      "experiments/B5/combined-maintenance-product-protocol.md",
+      "experiments/B5/combined_maintenance_product_evaluate.py"
     ]
   }
 }
