@@ -1464,3 +1464,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-14: B5-AP additive Session/5 facade, documented explicit acquisition profile, deterministic builder, isolated probe and streaming archived projection evaluator committed without modifying previous runtimes. Grouped CI run49303958856 activated at 082a135041a19e892565f120192f6c0c1b088516; coarse then fine under frozen limits. No native result or restricted acceptance yet. GT/actual PC open.
 
 - 2026-12-14: B5-AP grouped run49303958856 PASS both dt, 22 cases, 26400 native steps, 22 restores, 322 intended negatives. Exact Session/4 rebuild and original B5-A stored verdicts preserved; new package hash and original artifact recorded. Zero-native lossless relay activated; permanent acceptance pending. GT/actual PC open.
+
+- 2026-12-14: B5-AP relay R00 run49305715016 operational KeyError (stale archive member name). Original ZIP hash and member list passed; no native step. Failure preserved; corrected only member name and activated R01 exact relay at 3f88d6c1978b8add9e54e6e3c8a2895a1bb528af. Scientific result and frozen acceptance unchanged.
