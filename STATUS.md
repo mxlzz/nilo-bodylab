@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-VP grouped transfer and exact zero-native relay PASS. Original indexed archive committed; clean permanent stored verification pending. GT/actual PC open.
+Session/6 (B5-VP) restricted accepted after final permanent verification 49358387364. B5-M combined geometry/shared resource/maintenance screened; protocol and native evidence pending. GT and actual PC open.

@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-VP-final-permanent-review-and-GT-gap-selection",
+  "current_task": "B5-M-combined-capability-feasibility-and-preregistration",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,33 +32,35 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-V-additive-implementation",
-    "B5-V-grouped-native-run-review",
     "B5-V-permanent-archive-and-stored-verification",
     "B5-V-final-permanent-review-and-product-transfer",
     "B5-VP-product-transfer-protocol",
     "B5-VP-additive-implementation",
     "B5-VP-grouped-product-run-review",
-    "B5-VP-permanent-archive-relay"
+    "B5-VP-permanent-archive-relay",
+    "B5-VP-final-permanent-review",
+    "B5-M-combined-capability-screen"
   ],
   "next_action": {
-    "task": "B5-VP-final-permanent-review-and-GT-gap-selection",
-    "deliverable": "Review final fresh stored run and accept restricted Session/6 if all frozen criteria pass; select substantive combined geometry and sustained renewal gap",
-    "acceptance": "Exact committed archive and both product readback verdicts, identical previous/current package rebuilds, zero native steps; no GT or actual-PC claim",
+    "task": "B5-M-combined-capability-feasibility-and-preregistration",
+    "deliverable": "Complete collision/recontact feasibility and freeze grouped combined capability protocol with exact matrix and independent oracle before implementation",
+    "acceptance": "Discriminating combined geometry, signed access, shared stock and maintenance, explicit force-bearing recovery feasibility or limitation; exact controls/holdout, resource caps and STOP",
     "read": [
-      "evidence/B5-VP-archive-review.md",
-      ".github/workflows/b5-viability-product-stored.yml",
-      "experiments/B5/viability-product-protocol.md",
-      "audits/B5-V.md",
-      "evidence/GT-capability-gap-triage.md"
+      "evidence/B5-M-combined-maintenance-screen.md",
+      "experiments/B5/combined-maintenance-screen.js",
+      "reference/general_population.py",
+      "reference/acquisition_population.py",
+      "reference/viability_population.py",
+      "experiments/B5/generalization-protocol.md",
+      "experiments/B5/viability-renewal-protocol.md"
     ],
-    "on_acceptance": "Preregister combined physical geometry/contact and sustained resource renewal capability, no redundant product-only campaign"
+    "on_acceptance": "Implement additive grouped capability and execute frozen native matrix"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_vp_stored_pending",
+    "status": "b5_m_screened",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -82,9 +84,10 @@
       "B5-GP",
       "B5-A",
       "B5-AP",
-      "B5-V"
+      "B5-V",
+      "B5-VP"
     ],
-    "latest_product_audit": "audits/B5-AP.md",
+    "latest_product_audit": "audits/B5-VP.md",
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "b5": {
       "pc_lifecycle": {
@@ -808,7 +811,7 @@
         "final_stored_peak_KiB": 91440
       },
       "viability_product": {
-        "status": "stored_pending",
+        "status": "restricted_accepted",
         "protocol": "experiments/B5/viability-product-protocol.md",
         "base": "0bac9fb71e389a57d6a860f444e12501385badf5",
         "planned_steps": 6400,
@@ -850,7 +853,22 @@
           "raw_bytes": 2320290
         },
         "archive_review": "evidence/B5-VP-archive-review.md",
-        "stored_workflow": ".github/workflows/b5-viability-product-stored.yml"
+        "stored_workflow": ".github/workflows/b5-viability-product-stored.yml",
+        "audit": "audits/B5-VP.md",
+        "final_stored_run": 49358387364,
+        "final_stored_job": 151898388555,
+        "final_stored_source": "492d2a2c714190e999543b1a111d1dce066c359c",
+        "final_stored_native_steps": 0,
+        "final_stored_active_s": 0.8,
+        "final_stored_peak_KiB": 91448
+      },
+      "combined_maintenance": {
+        "status": "screened",
+        "screen": "evidence/B5-M-combined-maintenance-screen.md",
+        "base": "492d2a2c714190e999543b1a111d1dce066c359c",
+        "analytic_script": "experiments/B5/combined-maintenance-screen.js",
+        "selected": "Generic bounded graph-driven symmetric geometry, multi-owner finite resource renewal and shared donor competition; assess force-bearing recovery feasibility before native protocol",
+        "native_steps": 0
       }
     }
   },
@@ -863,8 +881,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-VP-final-permanent-review-and-GT-gap-selection",
-          "status": "stored_pending",
+          "task": "B5-M-combined-capability-feasibility-and-preregistration",
+          "status": "screened",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -883,8 +901,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "One free clean zero-native stored verification"
+        "active_jobs": 0,
+        "condition": "Free CPU only; freeze combined matrix and caps before execution"
       }
     }
   },
@@ -898,13 +916,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-VP-permanent-archive-relay",
-    "parent_commit": "e4e4d4e0b4735b4a6f3eca99783848e034542839",
+    "task": "B5-VP-final-acceptance-and-B5-M-screen",
+    "parent_commit": "492d2a2c714190e999543b1a111d1dce066c359c",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-VP-archive-review.md",
-      "experiments/B5/archive/viability-product/index.json",
-      ".github/workflows/b5-viability-product-stored.yml"
+      "audits/B5-VP.md",
+      "evidence/B5-M-combined-maintenance-screen.md",
+      "experiments/B5/combined-maintenance-screen.js"
     ]
   }
 }

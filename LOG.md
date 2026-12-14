@@ -1484,3 +1484,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-14: B5-VP grouped run49340776066 PASS, six cases/6400 native steps/six restores/100 intended negatives; exact previous package and archived B5-V verdicts. Original artifact/hash recorded. Zero-native permanent relay activated; final acceptance pending. GT/actual PC open.
 
 - 2026-12-14: B5-VP exact relay run49341195847 PASS; 141 files/2320290 raw bytes, seven original indexed chunks committed atomically. Both stored product verdicts and package rebuilds passed with zero native steps. Clean permanent verification activated; GT/actual PC open.
+
+- 2026-12-14: B5-VP clean permanent run49358387364 PASS, original 141-file archive, exact Session/5 and /6 builds, both readback verdicts, zero native steps. Restricted Session/6 accepted. B5-M combined geometry/shared stock/maintenance selected; independent scalar six-cycle feasibility at two dt passes Y5 direct and Y6 relay mass3/5, Y5 mass5 denied braking negative preserved; native evidence and force-bearing recovery feasibility pending. GT/actual PC open.
