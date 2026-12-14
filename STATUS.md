@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-V grouped native validation and exact evidence relay PASS. Permanent archive committed atomically; clean zero-native verification activated. Session/5 remains accepted baseline; GT and actual PC open.
+B5-V restricted accepted after clean stored verification (49322151820). B5-VP Session/6 proportional product transfer frozen, six cases/6400 steps. GT and actual PC open.

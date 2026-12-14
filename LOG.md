@@ -1476,3 +1476,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-14: B5-V grouped run49316545848 PASS both dt, 18 cases, 14028 steps, 10 restores, 46 intended negatives, exact terminal signatures/refinement. Finite repair substrate and explicit energy-bearing fuel support wear-on paid acquisition in A/H; material closure remains in M/N; no indefinite/general viability claim. Original artifact/hash recorded, exact zero-native relay activated. GT/actual PC open.
 
 - 2026-12-14: B5-V exact relay run49321748560 PASS; 168 files/65105179 raw bytes, 72 original indexed chunks committed atomically; both byte-identical stored verdicts/refinement with zero new native steps. Clean permanent verification activated. Restricted acceptance pending; GT/actual PC open.
+
+- 2026-12-14: B5-V clean permanent run49322151820 PASS; 168-file exact archive and both byte-identical verdicts/refinement; zero new native steps. Restricted finite renewal accepted. Freeze B5-VP Session/6 proportional six-case/6400-step transfer, no full scientific rerun or source change. GT/actual PC open.
