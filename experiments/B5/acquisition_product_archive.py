@@ -38,7 +38,7 @@ def main():
     if mode=="relay":
         raw=p.read_bytes();assert len(raw)==276694 and digest(raw)==ZIP
         with zipfile.ZipFile(io.BytesIO(raw)) as z:
-            assert z.namelist()==["b5ap.tar.gz"];data=z.read("b5gp.tar.gz")
+            assert z.namelist()==["b5ap.tar.gz"];data=z.read("b5ap.tar.gz")
         unpack(data,out)
         meta,chunks=index(data)
         print("B5_AP_INDEX="+json.dumps(meta,separators=(",",":"),sort_keys=True),flush=True)
