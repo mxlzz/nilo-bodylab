@@ -49,7 +49,8 @@
       "evidence/B5-AP-runner-review.md",
       ".github/workflows/b5-acquisition-product-relay.yml",
       "experiments/B5/acquisition_product_archive.py",
-      "experiments/B5/acquisition_product_readback.py"
+      "experiments/B5/acquisition_product_readback.py",
+      "evidence/B5-AP-relay-R00-failure.md"
     ],
     "on_acceptance": "Restricted product acceptance after clean permanent readback; select next integral viability or generalization gap"
   },
@@ -57,7 +58,7 @@
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_ap_relay_pending",
+    "status": "b5_ap_relay_r01_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -690,7 +691,7 @@
         "final_stored_peak_KiB": 156524
       },
       "acquisition_product": {
-        "status": "relay_pending",
+        "status": "relay_r01_pending",
         "protocol": "experiments/B5/acquisition-product-protocol.md",
         "base": "e8ebc8a644f98cf14057158a1a06dfa05d3ac573",
         "protocol_commit": "4ce4bc37eeb3506f8f0a62807bd71711540bacae",
@@ -718,10 +719,17 @@
         "peak_KiB": 67944,
         "review": "evidence/B5-AP-runner-review.md",
         "relay_workflow": ".github/workflows/b5-acquisition-product-relay.yml",
-        "relay_source": "5642b2a35475dd7a4e79e6897eedfa84cd541e24",
-        "relay_run": 49305715016,
+        "relay_source": "3f88d6c1978b8add9e54e6e3c8a2895a1bb528af",
+        "relay_run": 49305922461,
         "archive_script": "experiments/B5/acquisition_product_archive.py",
-        "readback": "experiments/B5/acquisition_product_readback.py"
+        "readback": "experiments/B5/acquisition_product_readback.py",
+        "relay_r00": {
+          "run": 49305715016,
+          "job": 151709480745,
+          "source": "5642b2a35475dd7a4e79e6897eedfa84cd541e24",
+          "classification": "archive member name KeyError; original ZIP hash passed, zero native steps",
+          "review": "evidence/B5-AP-relay-R00-failure.md"
+        }
       }
     }
   },
@@ -769,14 +777,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-AP-grouped-product-run-review",
-    "parent_commit": "5642b2a35475dd7a4e79e6897eedfa84cd541e24",
+    "task": "B5-AP-relay-operational-correction",
+    "parent_commit": "3f88d6c1978b8add9e54e6e3c8a2895a1bb528af",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-AP-runner-review.md",
-      ".github/workflows/b5-acquisition-product-relay.yml",
+      "evidence/B5-AP-relay-R00-failure.md",
       "experiments/B5/acquisition_product_archive.py",
-      "experiments/B5/acquisition_product_readback.py"
+      ".github/workflows/b5-acquisition-product-relay.yml"
     ]
   }
 }
