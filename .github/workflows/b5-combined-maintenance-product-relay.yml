@@ -1,0 +1,46 @@
+name: B5-MP permanent evidence relay
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-combined-maintenance-product-relay.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  relay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Recover original archive and emit verified chunks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "2001916791d63a4104fcf43e2bf62ee0e06cf2ad:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/combined-maintenance-product-protocol.md experiments/B5/combined_maintenance_product_evaluate.py experiments/B5/combined_maintenance_product_probe.py experiments/B5/build_combined_maintenance_product.py
+          cd checkout
+          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/mxlzz/nilo-bodylab/actions/artifacts/16796159330/zip -o "$RUNNER_TEMP/original.zip"
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" rc=0; shift
+            (ulimit -v 262144; timeout 120s /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@") || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk 'NF!=2 || $1>120 || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          out="$RUNNER_TEMP/product"; a="$RUNNER_TEMP/combined-maintenance"
+          timed PRODUCT python3 -B experiments/B5/combined_maintenance_product_archive.py relay "$RUNNER_TEMP/original.zip" "$out"
+          timed SCIENTIFIC python3 -B experiments/B5/combined_maintenance_archive.py stored experiments/B5/archive/combined-maintenance "$a"
+          timed BUILD python3 -B experiments/B5/build_combined_maintenance_product.py build "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$out/bundle.zip" "$RUNNER_TEMP/rebuilt.zip"
+          timed OLD python3 -B experiments/B5/build_viability_product.py build "$RUNNER_TEMP/previous.zip"
+          echo 'f7cbe3ba83d1bd7214089deed50b1aa13a73b65b3396884dff8e34e7665246ac  '"$RUNNER_TEMP/previous.zip" | sha256sum -c -
+          for res in coarse fine; do
+            cmp "$out/$res-original-verdict.json" "$a/$res/verdict.json"
+            timed "READBACK_$res" python3 -B experiments/B5/combined_maintenance_product_readback.py "$a" "$out/$res" "$res"
+          done

@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-M restricted accepted. B5-MP additive Session/7 implementation and grouped parity workflow activated; CI results pending. Prior runtime and Session/6 unchanged. Force-bearing recovery, growth composition, actual PC and GT open.
+B5-MP Session/7 grouped transfer PASS (15360 steps, 9 restores, 151 negatives); exact permanent relay activated, clean stored acceptance pending. Force-bearing recovery, growth composition, actual PC and GT open.

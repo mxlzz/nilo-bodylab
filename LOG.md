@@ -1500,3 +1500,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-14: B5-MP additive Session/7 facade, deterministic builder, isolated probe, separate archived projection evaluator and grouped conditional coarse/fine workflow implemented under frozen contract. Six immutable profile mappings; prior reference bytes unchanged, 15360 planned steps, 9 restores and 160 intended negative checks. CI activated; no new accepted native results. GT/actual PC/force-bearing recovery/growth composition open.
 
 - 2026-12-14: Correct B5-MP metadata arithmetic only: 16 common negatives × 9 prefixes + 5 multi-owner checks + 2 cross-profile checks = 151, not 160. Frozen protocol, probe, evaluator, matrix and implementation source 2001916791d63a4104fcf43e2bf62ee0e06cf2ad unchanged; no acceptance criterion or test removed.
+
+- 2026-12-14: B5-MP run49369271432 PASS, 15360 steps/9 restores/151 negatives, exact predecessor and original scientific stored proof, direct/facade parity. 31.89s/71816KiB. Preserve original artifact identifiers; activate exact zero-native permanent relay. Restricted Session/7 acceptance pending.
