@@ -1,3 +1,3 @@
 # BodyLab status
 
-Session/5 B5-AP restricted accepted (final run 49306327583). B5-V finite repair-substrate/energy renewal feasibility screened and native protocol frozen; additive implementation and grouped validation next. GT and actual PC open.
+Session/5 restricted accepted. B5-V additive renewable repair-substrate and fuel-energy runtime implemented, grouped native validation activated. Experimental acceptance pending; GT and actual PC open.
