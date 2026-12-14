@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-M-combined-capability-feasibility-and-preregistration",
+  "current_task": "B5-M-additive-implementation-and-grouped-validation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,35 +32,35 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-V-permanent-archive-and-stored-verification",
     "B5-V-final-permanent-review-and-product-transfer",
     "B5-VP-product-transfer-protocol",
     "B5-VP-additive-implementation",
     "B5-VP-grouped-product-run-review",
     "B5-VP-permanent-archive-relay",
     "B5-VP-final-permanent-review",
-    "B5-M-combined-capability-screen"
+    "B5-M-combined-capability-screen",
+    "B5-M-combined-capability-feasibility-and-preregistration"
   ],
   "next_action": {
-    "task": "B5-M-combined-capability-feasibility-and-preregistration",
-    "deliverable": "Complete collision/recontact feasibility and freeze grouped combined capability protocol with exact matrix and independent oracle before implementation",
-    "acceptance": "Discriminating combined geometry, signed access, shared stock and maintenance, explicit force-bearing recovery feasibility or limitation; exact controls/holdout, resource caps and STOP",
+    "task": "B5-M-additive-implementation-and-grouped-validation",
+    "deliverable": "Implement additive combined maintenance profile, separate oracle and worker, execute grouped coarse then conditional fine matrix",
+    "acceptance": "Nine cases per dt, 26214 native steps/12 restores, frozen per-step and endpoint criteria, intended negative controls and caps; no predecessor source change",
     "read": [
-      "evidence/B5-M-combined-maintenance-screen.md",
-      "experiments/B5/combined-maintenance-screen.js",
-      "reference/general_population.py",
-      "reference/acquisition_population.py",
+      "experiments/B5/combined-maintenance-protocol.md",
+      "experiments/B5/combined-maintenance-matrix.js",
       "reference/viability_population.py",
-      "experiments/B5/generalization-protocol.md",
-      "experiments/B5/viability-renewal-protocol.md"
+      "reference/acquisition_population.py",
+      "reference/general_population.py",
+      "experiments/B5/viability_evaluate.py",
+      "experiments/B5/viability_worker.py"
     ],
-    "on_acceptance": "Implement additive grouped capability and execute frozen native matrix"
+    "on_acceptance": "Archive exact evidence, then review remaining force-bearing recovery/GT gaps"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_m_screened",
+    "status": "b5_m_protocol_frozen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -863,12 +863,18 @@
         "final_stored_peak_KiB": 91448
       },
       "combined_maintenance": {
-        "status": "screened",
+        "status": "protocol_frozen",
         "screen": "evidence/B5-M-combined-maintenance-screen.md",
         "base": "492d2a2c714190e999543b1a111d1dce066c359c",
         "analytic_script": "experiments/B5/combined-maintenance-screen.js",
         "selected": "Generic bounded graph-driven symmetric geometry, multi-owner finite resource renewal and shared donor competition; assess force-bearing recovery feasibility before native protocol",
-        "native_steps": 0
+        "native_steps": 0,
+        "protocol": "experiments/B5/combined-maintenance-protocol.md",
+        "protocol_base": "c54add86660f5bf6e5c10eef96130f3bb2d4ca3b",
+        "matrix_preflight": "experiments/B5/combined-maintenance-matrix.js",
+        "planned_steps": 26214,
+        "planned_restores": 12,
+        "force_bearing_recovery": "deferred with analytic B5-G reach limitation; no GT waiver"
       }
     }
   },
@@ -881,8 +887,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-M-combined-capability-feasibility-and-preregistration",
-          "status": "screened",
+          "task": "B5-M-additive-implementation-and-grouped-validation",
+          "status": "protocol_frozen",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -902,7 +908,7 @@
       },
       "batch_budget": {
         "active_jobs": 0,
-        "condition": "Free CPU only; freeze combined matrix and caps before execution"
+        "condition": "One free runner, coarse then conditional fine, B5-M frozen caps"
       }
     }
   },
@@ -916,13 +922,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-VP-final-acceptance-and-B5-M-screen",
-    "parent_commit": "492d2a2c714190e999543b1a111d1dce066c359c",
+    "task": "B5-M-combined-capability-feasibility-and-preregistration",
+    "parent_commit": "c54add86660f5bf6e5c10eef96130f3bb2d4ca3b",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-VP.md",
-      "evidence/B5-M-combined-maintenance-screen.md",
-      "experiments/B5/combined-maintenance-screen.js"
+      "experiments/B5/combined-maintenance-protocol.md",
+      "experiments/B5/combined-maintenance-matrix.js"
     ]
   }
 }
