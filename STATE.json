@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-V-grouped-native-run-review",
+  "current_task": "B5-V-permanent-archive-and-stored-verification",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,31 +32,31 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-A-final-review-and-cumulative-transfer-selection",
     "B5-AP-product-transfer-protocol",
     "B5-AP-additive-implementation",
     "B5-AP-grouped-product-run-review",
     "B5-AP-permanent-archive-and-stored-verification",
     "B5-AP-final-permanent-review-and-GT-gap-selection",
     "B5-V-analytic-feasibility-and-frozen-protocol",
-    "B5-V-additive-implementation"
+    "B5-V-additive-implementation",
+    "B5-V-grouped-native-run-review"
   ],
   "next_action": {
-    "task": "B5-V-grouped-native-run-review",
-    "deliverable": "Inspect grouped native run and classify results; preserve partial/full evidence; review both dt verdicts, physical and substrate balances, controls and resources",
-    "acceptance": "Frozen protocol unchanged; 18 cases, 14028 steps, 10 restores, 46 intended negative controls, exact substrate/energy and causal targets, refinement; STOP on failure",
+    "task": "B5-V-permanent-archive-and-stored-verification",
+    "deliverable": "Check relay, commit exact original archive and verify clean stored verdicts",
+    "acceptance": "Original ZIP/gzip, manifest and source binding, both byte-identical verdicts and refinement; zero new native steps, all caps",
     "read": [
-      "experiments/B5/viability-renewal-protocol.md",
-      ".github/workflows/b5-viability.yml",
-      "experiments/B5/viability_evaluate.py"
+      "evidence/B5-V-runner-review.md",
+      "experiments/B5/viability_archive.py",
+      ".github/workflows/b5-viability-relay.yml"
     ],
-    "on_acceptance": "Archive exact evidence and clean permanent readback; no scientific acceptance before verification"
+    "on_acceptance": "Restricted B5-V acceptance and additive functional transfer, preserving earlier profiles and selecting next GT limitation"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_v_native_run_pending",
+    "status": "b5_v_relay_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -752,7 +752,7 @@
         "final_stored_peak_KiB": 156652
       },
       "viability_renewal": {
-        "status": "native_run_pending",
+        "status": "relay_pending",
         "screen": "evidence/B5-V-renewal-screen.md",
         "feasibility": "evidence/B5-V-analytic-feasibility.md",
         "protocol": "experiments/B5/viability-renewal-protocol.md",
@@ -766,7 +766,22 @@
         "workflow": ".github/workflows/b5-viability.yml",
         "runtime": "reference/viability_population.py",
         "worker": "experiments/B5/viability_worker.py",
-        "evaluator": "experiments/B5/viability_evaluate.py"
+        "evaluator": "experiments/B5/viability_evaluate.py",
+        "job": 151748010934,
+        "artifact": 16766378085,
+        "zip_bytes": 1580474,
+        "zip_sha256": "24c03ac694c1e4b388c79a93cf90e45eee6a04b523696a6f455841948c72bb37",
+        "gzip_sha256": "507aac63a655afed624e11075fe9ba9226526adc95dc551e03eca47c93aa7ebc",
+        "native_steps": 14028,
+        "restores": 10,
+        "negatives": 46,
+        "elapsed_s": 26.95,
+        "peak_KiB": 68092,
+        "review": "evidence/B5-V-runner-review.md",
+        "relay_workflow": ".github/workflows/b5-viability-relay.yml",
+        "relay_source": "b78f4448c8a9b97b0fb2774c522cd6b60fb9a50d",
+        "relay_run": 49321748560,
+        "archive_script": "experiments/B5/viability_archive.py"
       }
     }
   },
@@ -779,8 +794,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-V-grouped-native-run-review",
-          "status": "run_pending",
+          "task": "B5-V-permanent-archive-and-stored-verification",
+          "status": "relay_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -800,7 +815,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Single frozen B5-V runner, coarse before fine"
+        "condition": "Single zero-native scientific archive relay"
       }
     }
   },
@@ -814,14 +829,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-V-additive-implementation-and-grouped-validation",
-    "parent_commit": "50bb43a1b96dda739d1ac385a4971e03cc035d25",
+    "task": "B5-V-grouped-native-run-review",
+    "parent_commit": "b78f4448c8a9b97b0fb2774c522cd6b60fb9a50d",
     "log": "LOG.md",
     "evidence": [
-      "reference/viability_population.py",
-      "experiments/B5/viability_worker.py",
-      "experiments/B5/viability_evaluate.py",
-      ".github/workflows/b5-viability.yml"
+      "evidence/B5-V-runner-review.md",
+      "experiments/B5/viability_archive.py",
+      ".github/workflows/b5-viability-relay.yml"
     ]
   }
 }
