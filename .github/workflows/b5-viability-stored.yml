@@ -1,0 +1,39 @@
+name: B5-V final permanent scientific verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-viability-stored.yml']
+permissions: {}
+jobs:
+  relay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify committed scientific archive and verdicts
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "50bb43a1b96dda739d1ac385a4971e03cc035d25:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/viability-renewal-protocol.md experiments/B5/viability_evaluate.py experiments/B5/viability_worker.py experiments/B5/acquisition_evaluate.py experiments/B5/general_evaluate.py experiments/B5/composition_evaluate.py experiments/B5/composition_product_evaluate.py experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01
+          cd checkout
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" rc=0; shift
+            (ulimit -v 262144; timeout 120s /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@") || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk 'NF!=2 || $1>120 || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          out="$RUNNER_TEMP/viability"
+          timed ARCHIVE python3 -B experiments/B5/viability_archive.py stored experiments/B5/archive/viability "$out"
+          for res in coarse fine; do
+            dt=.001; if [[ "$res" == fine ]]; then dt=.0005; fi
+            cp "$out/$res/verdict.json" "$RUNNER_TEMP/$res-verdict.json"
+            timed "STORED_$res" python3 -B experiments/B5/viability_evaluate.py stored "$dt" "$out/$res"
+            cmp "$out/$res/verdict.json" "$RUNNER_TEMP/$res-verdict.json"
+          done
+          timed REFINE python3 -B experiments/B5/viability_evaluate.py refine "$out/coarse" "$out/fine"
