@@ -1478,3 +1478,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-14: B5-V exact relay run49321748560 PASS; 168 files/65105179 raw bytes, 72 original indexed chunks committed atomically; both byte-identical stored verdicts/refinement with zero new native steps. Clean permanent verification activated. Restricted acceptance pending; GT/actual PC open.
 
 - 2026-12-14: B5-V clean permanent run49322151820 PASS; 168-file exact archive and both byte-identical verdicts/refinement; zero new native steps. Restricted finite renewal accepted. Freeze B5-VP Session/6 proportional six-case/6400-step transfer, no full scientific rerun or source change. GT/actual PC open.
+
+- 2026-12-14: B5-VP additive Session/6 facade, deterministic builder and isolated six-case transfer evaluator implemented by adapting Session/5; no scientific runtime changes. Grouped CI configured with prior package identity, archived verdicts, parity, negative controls and caps. Acceptance pending; GT/actual PC open.

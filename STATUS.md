@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-V restricted accepted after clean stored verification (49322151820). B5-VP Session/6 proportional product transfer frozen, six cases/6400 steps. GT and actual PC open.
+B5-V restricted accepted. B5-VP additive Session/6 implementation committed for grouped CI; validation pending. GT and actual PC open.

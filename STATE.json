@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-VP-additive-implementation-and-grouped-validation",
+  "current_task": "B5-VP-grouped-product-run-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,36 +32,31 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-AP-permanent-archive-and-stored-verification",
     "B5-AP-final-permanent-review-and-GT-gap-selection",
     "B5-V-analytic-feasibility-and-frozen-protocol",
     "B5-V-additive-implementation",
     "B5-V-grouped-native-run-review",
     "B5-V-permanent-archive-and-stored-verification",
     "B5-V-final-permanent-review-and-product-transfer",
-    "B5-VP-product-transfer-protocol"
+    "B5-VP-product-transfer-protocol",
+    "B5-VP-additive-implementation"
   ],
   "next_action": {
-    "task": "B5-VP-additive-implementation-and-grouped-validation",
-    "deliverable": "Add Session/6 facade and bundle, adapt existing isolated product probe/evaluator to wrapper and run proportional matrix",
-    "acceptance": "Six cases, 6400 steps, six restores, archived projection/parity, exact Session/5 rebuild and negative controls; no scientific source changes or full matrix rerun",
+    "task": "B5-VP-grouped-product-run-review",
+    "deliverable": "Inspect grouped Session/6 run, artifact and frozen criteria; preserve exact evidence or classify failure before correction",
+    "acceptance": "Both stored verdicts/refinement, previous exact bundle, six cases/6400 steps/six restores, intended negatives and caps",
     "read": [
       "experiments/B5/viability-product-protocol.md",
-      "audits/B5-V.md",
-      "reference/session_acquisition.py",
-      "reference/viability_population.py",
-      "experiments/B5/build_acquisition_product.py",
-      "experiments/B5/acquisition_product_probe.py",
-      "experiments/B5/acquisition_product_evaluate.py",
-      "experiments/B5/viability_archive.py"
+      ".github/workflows/b5-viability-product.yml",
+      "experiments/B5/viability_product_evaluate.py"
     ],
-    "on_acceptance": "Preserve original transfer evidence and clean readback, then prioritize combined physical geometry and maintenance capability"
+    "on_acceptance": "Archive exact original transfer artifact and perform fresh permanent readback"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_vp_protocol_frozen",
+    "status": "b5_vp_run_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -811,13 +806,19 @@
         "final_stored_peak_KiB": 91440
       },
       "viability_product": {
-        "status": "protocol_frozen",
+        "status": "run_pending",
         "protocol": "experiments/B5/viability-product-protocol.md",
         "base": "0bac9fb71e389a57d6a860f444e12501385badf5",
         "planned_steps": 6400,
         "planned_restores": 6,
         "baseline": "bodylab.session/5",
-        "target": "bodylab.session/6"
+        "target": "bodylab.session/6",
+        "implementation_parent": "320a09aef316b182e4852bbf09d8d101fcd51199",
+        "facade": "reference/session_viability.py",
+        "builder": "experiments/B5/build_viability_product.py",
+        "probe": "experiments/B5/viability_product_probe.py",
+        "evaluator": "experiments/B5/viability_product_evaluate.py",
+        "workflow": ".github/workflows/b5-viability-product.yml"
       }
     }
   },
@@ -830,8 +831,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-VP-additive-implementation-and-grouped-validation",
-          "status": "protocol_frozen",
+          "task": "B5-VP-grouped-product-run-review",
+          "status": "run_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -850,7 +851,7 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 0,
+        "active_jobs": 1,
         "condition": "Single free runner under B5-VP caps; coarse then conditional fine"
       }
     }
@@ -865,11 +866,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-V-final-acceptance-and-proportional-transfer-preregistration",
-    "parent_commit": "0bac9fb71e389a57d6a860f444e12501385badf5",
+    "task": "B5-VP-additive-implementation",
+    "parent_commit": "320a09aef316b182e4852bbf09d8d101fcd51199",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-V.md",
+      ".github/workflows/b5-viability-product.yml",
       "experiments/B5/viability-product-protocol.md"
     ]
   }
