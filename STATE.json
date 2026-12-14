@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-AP-permanent-archive-and-stored-verification",
+  "current_task": "B5-AP-final-permanent-review-and-GT-gap-selection",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,33 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-A-acquisition-feasibility-and-frozen-protocol",
     "B5-A-additive-implementation-and-grouped-validation",
     "B5-A-R02-grouped-run-review",
     "B5-A-permanent-archive-and-stored-verification",
     "B5-A-final-review-and-cumulative-transfer-selection",
     "B5-AP-product-transfer-protocol",
     "B5-AP-additive-implementation",
-    "B5-AP-grouped-product-run-review"
+    "B5-AP-grouped-product-run-review",
+    "B5-AP-permanent-archive-and-stored-verification"
   ],
   "next_action": {
-    "task": "B5-AP-permanent-archive-and-stored-verification",
-    "deliverable": "Verify relay run, preserve exact archive chunks in repository and activate clean permanent zero-native verification",
-    "acceptance": "Original ZIP/gzip and manifest, source archive, exact bundle rebuild, archived requests/negative reasons/parity and verdicts, no new native steps",
+    "task": "B5-AP-final-permanent-review-and-GT-gap-selection",
+    "deliverable": "Check final permanent zero-native run; accept bounded Session/5 if all pass and select substantive GT functional gap",
+    "acceptance": "Clean committed archive/hash/manifest, exact bundle rebuild and previous bundle hash, both stored verdicts and negative reasons, zero native steps; GT and PC remain open",
     "read": [
-      "evidence/B5-AP-runner-review.md",
-      ".github/workflows/b5-acquisition-product-relay.yml",
-      "experiments/B5/acquisition_product_archive.py",
-      "experiments/B5/acquisition_product_readback.py",
-      "evidence/B5-AP-relay-R00-failure.md"
+      "evidence/B5-AP-archive-review.md",
+      ".github/workflows/b5-acquisition-product-stored.yml",
+      "evidence/GT-capability-gap-triage.md",
+      "audits/B5-A.md"
     ],
-    "on_acceptance": "Restricted product acceptance after clean permanent readback; select next integral viability or generalization gap"
+    "on_acceptance": "Audit integral viability and composition gaps against actual runtime and GT, choose discriminating capability; no new packaging absent need"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_ap_relay_r01_pending",
+    "status": "b5_ap_stored_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -691,7 +690,7 @@
         "final_stored_peak_KiB": 156524
       },
       "acquisition_product": {
-        "status": "relay_r01_pending",
+        "status": "stored_pending",
         "protocol": "experiments/B5/acquisition-product-protocol.md",
         "base": "e8ebc8a644f98cf14057158a1a06dfa05d3ac573",
         "protocol_commit": "4ce4bc37eeb3506f8f0a62807bd71711540bacae",
@@ -729,7 +728,21 @@
           "source": "5642b2a35475dd7a4e79e6897eedfa84cd541e24",
           "classification": "archive member name KeyError; original ZIP hash passed, zero native steps",
           "review": "evidence/B5-AP-relay-R00-failure.md"
-        }
+        },
+        "relay_job": 151710217840,
+        "archive": {
+          "path": "experiments/B5/archive/acquisition-product",
+          "commit": "b8eb77f9e846626b42d6cebde63ac11c80c37355",
+          "chunks": 14,
+          "gzip_bytes": 327300,
+          "files": 461,
+          "raw_bytes": 5694138,
+          "gzip_sha256": "b404f194c914188a0f5ecb07a330cefa45485612e63fa0db867f7d35e62275fb"
+        },
+        "archive_review": "evidence/B5-AP-archive-review.md",
+        "stored_workflow": ".github/workflows/b5-acquisition-product-stored.yml",
+        "stored_source": "c24c2f139af86f1f4f5843b17f5694d87e6d9a6c",
+        "stored_run": 49306327583
       }
     }
   },
@@ -742,8 +755,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-AP-permanent-archive-and-stored-verification",
-          "status": "relay_pending",
+          "task": "B5-AP-final-permanent-review-and-GT-gap-selection",
+          "status": "stored_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -763,7 +776,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Single zero-native relay, no concurrent CPU jobs"
+        "condition": "Single clean zero-native verification"
       }
     }
   },
@@ -777,13 +790,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-AP-relay-operational-correction",
-    "parent_commit": "3f88d6c1978b8add9e54e6e3c8a2895a1bb528af",
+    "task": "B5-AP-permanent-archive-and-stored-verification",
+    "parent_commit": "c24c2f139af86f1f4f5843b17f5694d87e6d9a6c",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-AP-relay-R00-failure.md",
-      "experiments/B5/acquisition_product_archive.py",
-      ".github/workflows/b5-acquisition-product-relay.yml"
+      "evidence/B5-AP-archive-review.md",
+      "experiments/B5/archive/acquisition-product/index.json",
+      ".github/workflows/b5-acquisition-product-stored.yml"
     ]
   }
 }
