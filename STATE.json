@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "BodyLab",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-A-final-review-and-cumulative-transfer-selection",
+  "current_task": "B5-AP-additive-implementation-and-grouped-validation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,33 +32,36 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-GP-consolidated-session4-implementation-and-validation",
-    "B5-GP-grouped-product-run-review",
     "B5-GP-permanent-archive-and-stored-verification",
     "B5-GP-final-review-and-functional-gap-selection",
     "B5-A-acquisition-feasibility-and-frozen-protocol",
     "B5-A-additive-implementation-and-grouped-validation",
     "B5-A-R02-grouped-run-review",
-    "B5-A-permanent-archive-and-stored-verification"
+    "B5-A-permanent-archive-and-stored-verification",
+    "B5-A-final-review-and-cumulative-transfer-selection",
+    "B5-AP-product-transfer-protocol"
   ],
   "next_action": {
-    "task": "B5-A-final-review-and-cumulative-transfer-selection",
-    "deliverable": "Accept restricted acquisition after clean permanent readback; select next cumulative functional transfer gap grounded in GT",
-    "acceptance": "Original failure hashes, unchanged coarse traces, exact stored verdicts/refinement, zero new native steps; no overclaim of generalized locomotion or full viability",
+    "task": "B5-AP-additive-implementation-and-grouped-validation",
+    "deliverable": "Add immutable Session/5 facade and deterministic bundle with accepted acquisition profile; isolated grouped product validation coarse then fine",
+    "acceptance": "Frozen 22 cases/26400 native steps/22 restores; exact same-host facade/direct replay, archived scientific projection, zero-native negative controls, prior bundle hash; STOP on failure",
     "read": [
-      ".github/workflows/b5-acquisition-stored.yml",
-      "evidence/B5-A-archive-review.md",
-      "evidence/B5-A-R02-runner-review.md",
-      "audits/B5-GP.md",
-      "evidence/B5-GP-acquisition-screen.md"
+      "experiments/B5/acquisition-product-protocol.md",
+      "audits/B5-A.md",
+      "reference/session_general.py",
+      "reference/acquisition_population.py",
+      "experiments/B5/build_general_product.py",
+      "experiments/B5/general_product_probe.py",
+      "experiments/B5/general_product_evaluate.py",
+      "experiments/B5/acquisition_r02_archive.py"
     ],
-    "on_acceptance": "Freeze discriminating cumulative capability transfer protocol or next functional gap before implementation"
+    "on_acceptance": "Review grouped run and preserve permanent archive/readback before restricted product acceptance"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_a_archive_committed_stored_pending",
+    "status": "b5_ap_protocol_frozen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -79,7 +82,8 @@
       "B5-CP",
       "B5-I",
       "B5-G",
-      "B5-GP"
+      "B5-GP",
+      "B5-A"
     ],
     "latest_product_audit": "audits/B5-GP.md",
     "legacy_archive": "T01–T04 retained; T04/GT open",
@@ -618,7 +622,7 @@
         "final_stored_peak_KiB": 115232
       },
       "acquisition": {
-        "status": "archive_committed_stored_pending",
+        "status": "restricted_accepted",
         "screen": "evidence/B5-GP-acquisition-screen.md",
         "base": "8e66b0618b9c74c2f8a01f953f3f19cd9aa3217c",
         "selected": "bounded body-paid local bidirectional impulse acquisition; analytical screening only; no donor pulses",
@@ -680,7 +684,24 @@
           "raw_bytes": 96851628
         },
         "archive_review": "evidence/B5-A-archive-review.md",
-        "stored_workflow": ".github/workflows/b5-acquisition-stored.yml"
+        "stored_workflow": ".github/workflows/b5-acquisition-stored.yml",
+        "audit": "audits/B5-A.md",
+        "final_stored_run": 49178838035,
+        "final_stored_job": 151286611030,
+        "final_stored_source": "e8ebc8a644f98cf14057158a1a06dfa05d3ac573",
+        "final_stored_native_steps": 0,
+        "final_stored_active_s": 3.51,
+        "final_stored_peak_KiB": 156524
+      },
+      "acquisition_product": {
+        "status": "protocol_frozen",
+        "protocol": "experiments/B5/acquisition-product-protocol.md",
+        "base": "e8ebc8a644f98cf14057158a1a06dfa05d3ac573",
+        "protocol_commit": "4ce4bc37eeb3506f8f0a62807bd71711540bacae",
+        "planned_steps": 26400,
+        "planned_restores": 22,
+        "baseline": "bodylab.session/4",
+        "target": "bodylab.session/5"
       }
     }
   },
@@ -693,8 +714,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-A-final-review-and-cumulative-transfer-selection",
-          "status": "stored_pending",
+          "task": "B5-AP-additive-implementation-and-grouped-validation",
+          "status": "protocol_frozen",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -713,8 +734,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "Clean permanent zero-native verification"
+        "active_jobs": 0,
+        "condition": "One free single-affinity runner under frozen B5-AP caps; coarse pass before fine"
       }
     }
   },
@@ -728,13 +749,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-A-permanent-archive-and-stored-verification",
-    "parent_commit": "67f1d73fdb0c71431f1b2741ff4f3ed370258655",
+    "task": "B5-A-final-review-and-B5-AP-protocol",
+    "parent_commit": "4ce4bc37eeb3506f8f0a62807bd71711540bacae",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-A-archive-review.md",
-      "experiments/B5/archive/acquisition/index.json",
-      ".github/workflows/b5-acquisition-stored.yml"
+      "audits/B5-A.md",
+      "experiments/B5/acquisition-product-protocol.md"
     ]
   }
 }
