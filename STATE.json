@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-M-additive-implementation-and-grouped-validation",
+  "current_task": "B5-M-grouped-native-run-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,25 +42,22 @@
     "B5-M-combined-capability-feasibility-and-preregistration"
   ],
   "next_action": {
-    "task": "B5-M-additive-implementation-and-grouped-validation",
-    "deliverable": "Implement additive combined maintenance profile, separate oracle and worker, execute grouped coarse then conditional fine matrix",
-    "acceptance": "Nine cases per dt, 26214 native steps/12 restores, frozen per-step and endpoint criteria, intended negative controls and caps; no predecessor source change",
+    "task": "B5-M-grouped-native-run-review",
+    "deliverable": "Inspect grouped native run, exact frozen criteria and evidence; preserve negative or accepted result before correction",
+    "acceptance": "26214 native steps, 12 restores, 58 intended malformed negatives, both resolution verdicts and refinement, predecessor identity, caps",
     "read": [
       "experiments/B5/combined-maintenance-protocol.md",
-      "experiments/B5/combined-maintenance-matrix.js",
-      "reference/viability_population.py",
-      "reference/acquisition_population.py",
-      "reference/general_population.py",
-      "experiments/B5/viability_evaluate.py",
-      "experiments/B5/viability_worker.py"
+      "reference/combined_maintenance_population.py",
+      "experiments/B5/combined_maintenance_evaluate.py",
+      ".github/workflows/b5-combined-maintenance.yml"
     ],
-    "on_acceptance": "Archive exact evidence, then review remaining force-bearing recovery/GT gaps"
+    "on_acceptance": "Archive exact original evidence and fresh stored readback; assess remaining physical recovery/GT gaps"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_m_protocol_frozen",
+    "status": "b5_m_run_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -863,7 +860,7 @@
         "final_stored_peak_KiB": 91448
       },
       "combined_maintenance": {
-        "status": "protocol_frozen",
+        "status": "run_pending",
         "screen": "evidence/B5-M-combined-maintenance-screen.md",
         "base": "492d2a2c714190e999543b1a111d1dce066c359c",
         "analytic_script": "experiments/B5/combined-maintenance-screen.js",
@@ -874,7 +871,13 @@
         "matrix_preflight": "experiments/B5/combined-maintenance-matrix.js",
         "planned_steps": 26214,
         "planned_restores": 12,
-        "force_bearing_recovery": "deferred with analytic B5-G reach limitation; no GT waiver"
+        "force_bearing_recovery": "deferred with analytic B5-G reach limitation; no GT waiver",
+        "implementation_parent": "b5556aa80878169f2b22d261f3beeefc97d1181f",
+        "runtime": "reference/combined_maintenance_population.py",
+        "worker": "experiments/B5/combined_maintenance_worker.py",
+        "evaluator": "experiments/B5/combined_maintenance_evaluate.py",
+        "workflow": ".github/workflows/b5-combined-maintenance.yml",
+        "planned_negatives_per_resolution": 29
       }
     }
   },
@@ -887,8 +890,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-M-additive-implementation-and-grouped-validation",
-          "status": "protocol_frozen",
+          "task": "B5-M-grouped-native-run-review",
+          "status": "run_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -907,8 +910,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 0,
-        "condition": "One free runner, coarse then conditional fine, B5-M frozen caps"
+        "active_jobs": 1,
+        "condition": "Single free runner; conditional fine, frozen B5-M caps"
       }
     }
   },
@@ -922,12 +925,14 @@
     }
   ],
   "last_change": {
-    "task": "B5-M-combined-capability-feasibility-and-preregistration",
-    "parent_commit": "c54add86660f5bf6e5c10eef96130f3bb2d4ca3b",
+    "task": "B5-M-additive-implementation-and-grouped-validation",
+    "parent_commit": "b5556aa80878169f2b22d261f3beeefc97d1181f",
     "log": "LOG.md",
     "evidence": [
-      "experiments/B5/combined-maintenance-protocol.md",
-      "experiments/B5/combined-maintenance-matrix.js"
+      "reference/combined_maintenance_population.py",
+      "experiments/B5/combined_maintenance_worker.py",
+      "experiments/B5/combined_maintenance_evaluate.py",
+      ".github/workflows/b5-combined-maintenance.yml"
     ]
   }
 }
