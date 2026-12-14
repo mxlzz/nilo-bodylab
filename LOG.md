@@ -1458,3 +1458,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-13: B5-A R02 run49178317948 PASS all 11 cases both dt, 20796 steps, 18 restores, 40 negatives and refinement. No donor-side impulses, four local returns A/H, wear trap and predecessor parity. Exact evidence relay activated, permanent acceptance pending. GT/actual PC open.
 
 - 2026-12-13: B5-A exact archive relay run49178613656 PASS, nested original failures and unchanged coarse traces, exact stored verdicts/refinement, zero native steps. Permanent archive 144 indexed chunks committed; final verification pending. GT/actual PC open.
+
+- 2026-12-14: B5-A permanent clean readback run49178838035 PASS, original failures and unchanged coarse traces, exact stored verdicts/refinement, zero new native steps (3.51s timed, peak156524KiB). Restricted acceptance in audits/B5-A.md; B5-AP additive Session/5 protocol frozen for 26400 native steps/22 restores, preserve prior Session/4 and archived scientific scope. No new native execution; GT/actual PC open.
