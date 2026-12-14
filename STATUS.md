@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-M grouped native run and exact scientific evidence relay PASS. Original indexed archive committed; clean permanent stored verification pending. Session/6 unchanged; force-bearing recovery, growth composition, GT and actual PC open.
+B5-M restricted combined maintenance accepted after clean permanent verification (run 49363721235). B5-MP Session/7 additive transfer preregistered; implementation pending. Session/6 unchanged. Force-bearing recovery, growth composition, actual PC and GT open.
