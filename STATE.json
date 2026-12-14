@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-AP-grouped-product-run-review",
+  "current_task": "B5-AP-permanent-archive-and-stored-verification",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,31 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-GP-final-review-and-functional-gap-selection",
     "B5-A-acquisition-feasibility-and-frozen-protocol",
     "B5-A-additive-implementation-and-grouped-validation",
     "B5-A-R02-grouped-run-review",
     "B5-A-permanent-archive-and-stored-verification",
     "B5-A-final-review-and-cumulative-transfer-selection",
     "B5-AP-product-transfer-protocol",
-    "B5-AP-additive-implementation"
+    "B5-AP-additive-implementation",
+    "B5-AP-grouped-product-run-review"
   ],
   "next_action": {
-    "task": "B5-AP-grouped-product-run-review",
-    "deliverable": "Review grouped product run 49303958856, verify both resolution verdicts, counts, negative predicates and resource bounds; preserve exact evidence",
-    "acceptance": "Frozen protocol unchanged; 22 cases, 26400 native steps, 22 restores, old bundle hash, zero-native negatives, exact same-host replay and archived parity. STOP on failure, preserve originals before any corrective run.",
+    "task": "B5-AP-permanent-archive-and-stored-verification",
+    "deliverable": "Verify relay run, preserve exact archive chunks in repository and activate clean permanent zero-native verification",
+    "acceptance": "Original ZIP/gzip and manifest, source archive, exact bundle rebuild, archived requests/negative reasons/parity and verdicts, no new native steps",
     "read": [
-      "experiments/B5/acquisition-product-protocol.md",
-      ".github/workflows/b5-acquisition-product.yml",
-      "experiments/B5/acquisition_product_evaluate.py"
+      "evidence/B5-AP-runner-review.md",
+      ".github/workflows/b5-acquisition-product-relay.yml",
+      "experiments/B5/acquisition_product_archive.py",
+      "experiments/B5/acquisition_product_readback.py"
     ],
-    "on_acceptance": "Archive exact grouped evidence and perform clean permanent verification before restricted product acceptance"
+    "on_acceptance": "Restricted product acceptance after clean permanent readback; select next integral viability or generalization gap"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_ap_grouped_run_pending",
+    "status": "b5_ap_relay_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -689,7 +690,7 @@
         "final_stored_peak_KiB": 156524
       },
       "acquisition_product": {
-        "status": "grouped_run_pending",
+        "status": "relay_pending",
         "protocol": "experiments/B5/acquisition-product-protocol.md",
         "base": "e8ebc8a644f98cf14057158a1a06dfa05d3ac573",
         "protocol_commit": "4ce4bc37eeb3506f8f0a62807bd71711540bacae",
@@ -703,7 +704,24 @@
         "builder": "experiments/B5/build_acquisition_product.py",
         "facade": "reference/session_acquisition.py",
         "probe": "experiments/B5/acquisition_product_probe.py",
-        "evaluator": "experiments/B5/acquisition_product_evaluate.py"
+        "evaluator": "experiments/B5/acquisition_product_evaluate.py",
+        "job": 151703316449,
+        "artifact": 16761485332,
+        "zip_bytes": 276694,
+        "zip_sha256": "c16293f6d9550f77122dc257f2bf851637b4ecdc8cc310b283f5d18aad39007b",
+        "gzip_sha256": "b404f194c914188a0f5ecb07a330cefa45485612e63fa0db867f7d35e62275fb",
+        "bundle_sha256": "87f924ccec80b8cce65efd75149ce16e4cc329272c29d6298653918e9d146fd8",
+        "native_steps": 26400,
+        "restores": 22,
+        "negatives": 322,
+        "elapsed_s": 49.26,
+        "peak_KiB": 67944,
+        "review": "evidence/B5-AP-runner-review.md",
+        "relay_workflow": ".github/workflows/b5-acquisition-product-relay.yml",
+        "relay_source": "5642b2a35475dd7a4e79e6897eedfa84cd541e24",
+        "relay_run": 49305715016,
+        "archive_script": "experiments/B5/acquisition_product_archive.py",
+        "readback": "experiments/B5/acquisition_product_readback.py"
       }
     }
   },
@@ -716,8 +734,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-AP-grouped-product-run-review",
-          "status": "run_pending",
+          "task": "B5-AP-permanent-archive-and-stored-verification",
+          "status": "relay_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -737,7 +755,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Run 49303958856, single free CPU, no competing jobs"
+        "condition": "Single zero-native relay, no concurrent CPU jobs"
       }
     }
   },
@@ -751,16 +769,14 @@
     }
   ],
   "last_change": {
-    "task": "B5-AP-additive-implementation-and-grouped-validation",
-    "parent_commit": "082a135041a19e892565f120192f6c0c1b088516",
+    "task": "B5-AP-grouped-product-run-review",
+    "parent_commit": "5642b2a35475dd7a4e79e6897eedfa84cd541e24",
     "log": "LOG.md",
     "evidence": [
-      "reference/session_acquisition.py",
-      "reference/ACQUISITION.md",
-      "experiments/B5/build_acquisition_product.py",
-      "experiments/B5/acquisition_product_probe.py",
-      "experiments/B5/acquisition_product_evaluate.py",
-      ".github/workflows/b5-acquisition-product.yml"
+      "evidence/B5-AP-runner-review.md",
+      ".github/workflows/b5-acquisition-product-relay.yml",
+      "experiments/B5/acquisition_product_archive.py",
+      "experiments/B5/acquisition_product_readback.py"
     ]
   }
 }
