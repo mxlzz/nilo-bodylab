@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-AP-final-permanent-review-and-GT-gap-selection",
+  "current_task": "B5-V-additive-implementation-and-grouped-validation",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,35 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-A-additive-implementation-and-grouped-validation",
-    "B5-A-R02-grouped-run-review",
     "B5-A-permanent-archive-and-stored-verification",
     "B5-A-final-review-and-cumulative-transfer-selection",
     "B5-AP-product-transfer-protocol",
     "B5-AP-additive-implementation",
     "B5-AP-grouped-product-run-review",
-    "B5-AP-permanent-archive-and-stored-verification"
+    "B5-AP-permanent-archive-and-stored-verification",
+    "B5-AP-final-permanent-review-and-GT-gap-selection",
+    "B5-V-analytic-feasibility-and-frozen-protocol"
   ],
   "next_action": {
-    "task": "B5-AP-final-permanent-review-and-GT-gap-selection",
-    "deliverable": "Check final permanent zero-native run; accept bounded Session/5 if all pass and select substantive GT functional gap",
-    "acceptance": "Clean committed archive/hash/manifest, exact bundle rebuild and previous bundle hash, both stored verdicts and negative reasons, zero native steps; GT and PC remain open",
+    "task": "B5-V-additive-implementation-and-grouped-validation",
+    "deliverable": "Implement additive wear-on renewal runtime, independent event/physical evaluator and isolated worker; run frozen grouped matrix coarse then fine",
+    "acceptance": "9 cases per dt, 14028 native steps, 10 restores, exact integer substrate/energy/event conservation, frozen physical tolerances, safe paid acquisition, causal controls, unchanged predecessors; STOP on failure",
     "read": [
-      "evidence/B5-AP-archive-review.md",
-      ".github/workflows/b5-acquisition-product-stored.yml",
-      "evidence/GT-capability-gap-triage.md",
-      "audits/B5-A.md"
+      "experiments/B5/viability-renewal-protocol.md",
+      "evidence/B5-V-analytic-feasibility.md",
+      "evidence/B5-V-renewal-screen.md",
+      "reference/acquisition_population.py",
+      "experiments/B5/acquisition_evaluate.py",
+      "experiments/B5/acquisition_worker.py",
+      "experiments/V01-A01a/run.py"
     ],
-    "on_acceptance": "Audit integral viability and composition gaps against actual runtime and GT, choose discriminating capability; no new packaging absent need"
+    "on_acceptance": "Review and preserve original evidence, clean permanent verification before restricted acceptance"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_ap_stored_pending",
+    "status": "b5_v_protocol_frozen",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -79,9 +82,10 @@
       "B5-I",
       "B5-G",
       "B5-GP",
-      "B5-A"
+      "B5-A",
+      "B5-AP"
     ],
-    "latest_product_audit": "audits/B5-GP.md",
+    "latest_product_audit": "audits/B5-AP.md",
     "legacy_archive": "T01–T04 retained; T04/GT open",
     "b5": {
       "pc_lifecycle": {
@@ -690,7 +694,7 @@
         "final_stored_peak_KiB": 156524
       },
       "acquisition_product": {
-        "status": "stored_pending",
+        "status": "restricted_accepted",
         "protocol": "experiments/B5/acquisition-product-protocol.md",
         "base": "e8ebc8a644f98cf14057158a1a06dfa05d3ac573",
         "protocol_commit": "4ce4bc37eeb3506f8f0a62807bd71711540bacae",
@@ -742,7 +746,25 @@
         "archive_review": "evidence/B5-AP-archive-review.md",
         "stored_workflow": ".github/workflows/b5-acquisition-product-stored.yml",
         "stored_source": "c24c2f139af86f1f4f5843b17f5694d87e6d9a6c",
-        "stored_run": 49306327583
+        "stored_run": 49306327583,
+        "audit": "audits/B5-AP.md",
+        "final_stored_run": 49306327583,
+        "final_stored_job": 151711652256,
+        "final_stored_source": "c24c2f139af86f1f4f5843b17f5694d87e6d9a6c",
+        "final_stored_native_steps": 0,
+        "final_stored_active_s": 1.13,
+        "final_stored_peak_KiB": 156652
+      },
+      "viability_renewal": {
+        "status": "protocol_frozen",
+        "screen": "evidence/B5-V-renewal-screen.md",
+        "feasibility": "evidence/B5-V-analytic-feasibility.md",
+        "protocol": "experiments/B5/viability-renewal-protocol.md",
+        "protocol_commit": "8ee77d98221fd37f05e31f57f94ce356f968679e",
+        "base": "1c0cb90aed8fce6c29cb89c78adccffcf6ac5b0a",
+        "planned_steps": 14028,
+        "planned_restores": 10,
+        "selected": "finite local repair substrate and explicit energy-bearing fuel, with wear-on paid acquisition and separate material/energy controls"
       }
     }
   },
@@ -755,8 +777,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-AP-final-permanent-review-and-GT-gap-selection",
-          "status": "stored_pending",
+          "task": "B5-V-additive-implementation-and-grouped-validation",
+          "status": "protocol_frozen",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -775,8 +797,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "Single clean zero-native verification"
+        "active_jobs": 0,
+        "condition": "One free single-affinity runner, frozen B5-V caps, coarse before fine"
       }
     }
   },
@@ -790,13 +812,14 @@
     }
   ],
   "last_change": {
-    "task": "B5-AP-permanent-archive-and-stored-verification",
-    "parent_commit": "c24c2f139af86f1f4f5843b17f5694d87e6d9a6c",
+    "task": "B5-AP-final-acceptance-and-B5-V-preregistration",
+    "parent_commit": "8ee77d98221fd37f05e31f57f94ce356f968679e",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-AP-archive-review.md",
-      "experiments/B5/archive/acquisition-product/index.json",
-      ".github/workflows/b5-acquisition-product-stored.yml"
+      "audits/B5-AP.md",
+      "evidence/B5-V-renewal-screen.md",
+      "evidence/B5-V-analytic-feasibility.md",
+      "experiments/B5/viability-renewal-protocol.md"
     ]
   }
 }
