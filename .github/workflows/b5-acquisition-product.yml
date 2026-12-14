@@ -1,0 +1,81 @@
+name: B5-AP additive Session/5 acquisition package
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-acquisition-product.yml']
+permissions: {}
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Build and validate frozen acquisition package
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "2dc15d94f8aba8d9de58389ccd6d433fa8074530:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference ':!reference/session_acquisition.py' ':!reference/ACQUISITION.md' experiments/B5/acquisition-product-protocol.md experiments/B5/acquisition_evaluate.py experiments/B5/acquisition_r02_archive.py experiments/B5/acquisition_r01_archive.py experiments/B5/build_bundle.py experiments/B5/build_product.py experiments/B5/build_lifecycle_product.py experiments/B5/build_composition_product.py experiments/B5/build_general_product.py experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01
+          cd checkout
+          out="$RUNNER_TEMP/b5ap"; stage="$RUNNER_TEMP/stage"; mkdir "$out"
+          echo "$GITHUB_SHA" > "$out/source.txt"
+          python3 -VV | tee "$out/python.txt"
+          python3 -m venv "$RUNNER_TEMP/venv"
+          py="$RUNNER_TEMP/venv/bin/python"
+          "$py" -m pip install --require-hashes -r experiments/U3-C01/requirements.txt
+          "$py" -m pip freeze > "$out/dependencies.txt"
+          lscpu > "$out/cpu.txt"
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" seconds="$2" rc=0; shift 2
+            timeout "${seconds}s" /usr/bin/time -q -o "$out/$label.time" -f '%e %M' taskset -c "$cpu" "$@" || rc=$?
+            cat "$out/$label.time"
+            awk -v lim="$seconds" 'NF!=2 || $1>lim || $2>262144 {exit 1}' "$out/$label.time" || return 1
+            return "$rc"
+          }
+          timed PREVIOUS 120 "$py" -B experiments/B5/build_general_product.py build "$RUNNER_TEMP/previous.zip"
+          echo '2da5d086b87b8c2249490f21d967f2ea206dedc70eee778c19b7653b48ce29c9  '"$RUNNER_TEMP/previous.zip" | sha256sum -c -
+          timed BUILD 120 "$py" -B experiments/B5/build_acquisition_product.py build "$out/bundle.zip"
+          timed REBUILD 120 "$py" -B experiments/B5/build_acquisition_product.py build "$RUNNER_TEMP/rebuilt.zip"
+          cmp "$out/bundle.zip" "$RUNNER_TEMP/rebuilt.zip"
+          "$py" -m zipfile -e "$out/bundle.zip" "$stage"
+          timed VERIFY 120 "$py" -B experiments/B5/build_acquisition_product.py verify "$stage"
+          "$py" -c 'import sys,zipfile; a,b=map(zipfile.ZipFile,sys.argv[1:]); assert set(b.namelist())-set(a.namelist())=={"reference/acquisition_population.py","reference/session_acquisition.py","reference/ACQUISITION.md"}; assert set(a.namelist())<=set(b.namelist()); assert all(a.read(n)==b.read(n) for n in a.namelist() if n!="MANIFEST.json")' "$RUNNER_TEMP/previous.zip" "$out/bundle.zip"
+          archive="$RUNNER_TEMP/acquisition"
+          timed ARCHIVE 120 "$py" -B experiments/B5/acquisition_r02_archive.py stored experiments/B5/archive/acquisition "$archive"
+          cp experiments/B5/archive/acquisition/index.json "$out/acquisition-index.json"
+          for res in coarse fine; do
+            dt=.001; if [[ "$res" == fine ]]; then dt=.0005; fi
+            cp "$archive/$res/verdict.json" "$out/$res-original-verdict.json"
+            timed "STORED_$res" 120 "$py" -B experiments/B5/acquisition_evaluate.py stored "$dt" "$archive/$res"
+            cmp "$archive/$res/verdict.json" "$out/$res-original-verdict.json"
+          done
+          timed REFINE 120 "$py" -B experiments/B5/acquisition_evaluate.py refine "$archive/coarse" "$archive/fine"
+          for res in coarse fine; do
+            mkdir "$out/$res"
+            timed "PRODUCT_$res" 300 "$py" -B experiments/B5/acquisition_product_evaluate.py "$stage" "$archive" "$out/$res" "$res"
+          done
+      - name: Preserve evidence including failures
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/b5ap"
+          find . -type f -print0 | sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/b5ap-manifest.sha256"
+          cp "$RUNNER_TEMP/b5ap-manifest.sha256" manifest.sha256
+          timeout 120 tar -czf "$RUNNER_TEMP/b5ap.tar.gz" .
+          sha256sum "$RUNNER_TEMP/b5ap.tar.gz"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b5ap-evidence
+          path: ${{ runner.temp }}/b5ap.tar.gz
+          retention-days: 30
