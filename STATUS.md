@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-AP Session/5 grouped validation PASS. R00 relay failed due to stale archive member name; corrected, exact R01 relay activated. Permanent acceptance pending; GT and actual PC open.
+B5-AP Session/5 grouped validation and exact R01 relay PASS; permanent archive committed, clean zero-native verification activated. GT and actual PC open.
