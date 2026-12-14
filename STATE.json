@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-M-permanent-archive-relay-review",
+  "current_task": "B5-M-final-permanent-review-and-product-transfer-selection",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,31 +32,34 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-VP-product-transfer-protocol",
     "B5-VP-additive-implementation",
     "B5-VP-grouped-product-run-review",
     "B5-VP-permanent-archive-relay",
     "B5-VP-final-permanent-review",
     "B5-M-combined-capability-screen",
     "B5-M-combined-capability-feasibility-and-preregistration",
-    "B5-M-grouped-native-run-review"
+    "B5-M-grouped-native-run-review",
+    "B5-M-permanent-archive-relay-review"
   ],
   "next_action": {
-    "task": "B5-M-permanent-archive-relay-review",
-    "deliverable": "Verify original archive relay, commit exact indexed chunks and activate clean stored readback",
-    "acceptance": "Original ZIP/gzip/source/manifest hashes, unchanged Session/6, both original verdicts byte-identical, refinement PASS, zero new native steps; caps",
+    "task": "B5-M-final-permanent-review-and-product-transfer-selection",
+    "deliverable": "Review clean permanent readback and accept restricted combined capability if frozen criteria pass; freeze minimal cumulative product transfer",
+    "acceptance": "Original archive hash and manifest, unchanged Session/6, both original stored verdicts byte-identical and refinement PASS; zero native steps, no force-bearing recovery or GT/PC claim",
     "read": [
-      "evidence/B5-M-runner-review.md",
-      "experiments/B5/combined_maintenance_archive.py",
-      ".github/workflows/b5-combined-maintenance-relay.yml"
+      "evidence/B5-M-archive-review.md",
+      ".github/workflows/b5-combined-maintenance-stored.yml",
+      "experiments/B5/combined-maintenance-protocol.md",
+      "experiments/B5/viability-product-protocol.md",
+      "reference/session_viability.py",
+      "experiments/B5/build_viability_product.py"
     ],
-    "on_acceptance": "Fresh permanent readback then restricted B5-M acceptance and proportional product transfer"
+    "on_acceptance": "Proportional product transfer of combined capability, then substantive physical recovery and growth composition gap"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_m_relay_pending",
+    "status": "b5_m_stored_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -859,7 +862,7 @@
         "final_stored_peak_KiB": 91448
       },
       "combined_maintenance": {
-        "status": "relay_pending",
+        "status": "stored_pending",
         "screen": "evidence/B5-M-combined-maintenance-screen.md",
         "base": "492d2a2c714190e999543b1a111d1dce066c359c",
         "analytic_script": "experiments/B5/combined-maintenance-screen.js",
@@ -890,7 +893,20 @@
         "peak_KiB": 67840,
         "review": "evidence/B5-M-runner-review.md",
         "relay_workflow": ".github/workflows/b5-combined-maintenance-relay.yml",
-        "archive_script": "experiments/B5/combined_maintenance_archive.py"
+        "archive_script": "experiments/B5/combined_maintenance_archive.py",
+        "relay_source": "743e0974d3acf664b673ff48f49f0708aedf47f1",
+        "relay_run": 49363393348,
+        "relay_job": 151916349326,
+        "archive": {
+          "path": "experiments/B5/archive/combined-maintenance",
+          "chunks": 170,
+          "gzip_bytes": 4074506,
+          "gzip_sha256": "505a26354df969c68608a0dfeb2364bd36ff437727387e2e11cfd0321070d7f1",
+          "files": 179,
+          "raw_bytes": 167166127
+        },
+        "archive_review": "evidence/B5-M-archive-review.md",
+        "stored_workflow": ".github/workflows/b5-combined-maintenance-stored.yml"
       }
     }
   },
@@ -903,8 +919,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-M-permanent-archive-relay-review",
-          "status": "relay_pending",
+          "task": "B5-M-final-permanent-review-and-product-transfer-selection",
+          "status": "stored_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -924,7 +940,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "One free zero-native evidence relay under frozen caps"
+        "condition": "One free clean zero-native stored verification"
       }
     }
   },
@@ -938,13 +954,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-M-grouped-native-run-review",
-    "parent_commit": "86864d17b578d06149c38f1f1e856c7f5e1fffbb",
+    "task": "B5-M-permanent-archive-relay-review",
+    "parent_commit": "743e0974d3acf664b673ff48f49f0708aedf47f1",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-M-runner-review.md",
-      "experiments/B5/combined_maintenance_archive.py",
-      ".github/workflows/b5-combined-maintenance-relay.yml"
+      "evidence/B5-M-archive-review.md",
+      "experiments/B5/archive/combined-maintenance/index.json",
+      ".github/workflows/b5-combined-maintenance-stored.yml"
     ]
   }
 }

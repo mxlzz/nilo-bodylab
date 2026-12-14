@@ -1,0 +1,42 @@
+name: B5-M final permanent stored verification
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-combined-maintenance-stored.yml']
+permissions: {}
+jobs:
+  relay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify committed archive and scientific verdicts
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "86864d17b578d06149c38f1f1e856c7f5e1fffbb:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/combined-maintenance-protocol.md experiments/B5/combined_maintenance_evaluate.py experiments/B5/combined_maintenance_worker.py experiments/B5/acquisition_evaluate.py experiments/B5/general_evaluate.py experiments/B5/composition_evaluate.py experiments/B5/composition_product_evaluate.py experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01
+          cd checkout
+
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          timed() {
+            local label="$1" rc=0; shift
+            (ulimit -v 262144; timeout 120s /usr/bin/time -q -o "$RUNNER_TEMP/$label.time" -f '%e %M' taskset -c "$cpu" "$@") || rc=$?
+            printf '%s_TIME=' "$label"; cat "$RUNNER_TEMP/$label.time"
+            awk 'NF!=2 || $1>120 || $2>262144 {exit 1}' "$RUNNER_TEMP/$label.time" || return 1
+            return "$rc"
+          }
+          out="$RUNNER_TEMP/combined"
+          timed ARCHIVE python3 -B experiments/B5/combined_maintenance_archive.py stored experiments/B5/archive/combined-maintenance "$out"
+          timed PREVIOUS python3 -B experiments/B5/build_viability_product.py build "$RUNNER_TEMP/previous.zip"
+          echo 'f7cbe3ba83d1bd7214089deed50b1aa13a73b65b3396884dff8e34e7665246ac  '"$RUNNER_TEMP/previous.zip" | sha256sum -c -
+          for res in coarse fine; do
+            dt=.001; if [[ "$res" == fine ]]; then dt=.0005; fi
+            cp "$out/$res/verdict.json" "$RUNNER_TEMP/$res-verdict.json"
+            timed "STORED_$res" python3 -B experiments/B5/combined_maintenance_evaluate.py stored "$dt" "$out/$res"
+            cmp "$out/$res/verdict.json" "$RUNNER_TEMP/$res-verdict.json"
+          done
+          timed REFINE python3 -B experiments/B5/combined_maintenance_evaluate.py refine "$out/coarse" "$out/fine"
