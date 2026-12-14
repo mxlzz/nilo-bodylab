@@ -76,6 +76,16 @@ class ViabilityPopulation(AcquisitionPopulation):
         return events
 
     def _validate(self):
+        for st in self.states.values():
+            fields(st,"nodes E Q");count(st["E"]);count(st["Q"])
+            for n in st["nodes"].values():
+                fields(n,"fuel integrity precursor waste packet")
+                for x in n.values():count(x)
+                need(n["packet"]<=n["fuel"]<=1 and n["integrity"]<=2,"packet occupancy")
+        for s in self.stocks.values():
+            fields(s,"x z d substrate")
+            need(type(s["substrate"])==int and s["substrate"]>=0,"substrate stock")
+            for x in s.values():count(x)
         t=self._initial;count(self.cursor);need(self.cursor<=round(.40/self.dt),"horizon")
         top=self._history_topology();need(canon(top)==canon(self.topology()),"topology");self._recipe_check(top)
         need(set(self.paid)==set(self.heat)==set(self.action_status)==set(t["states"]),"ledger identities")
