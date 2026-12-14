@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-VP-permanent-archive-and-stored-verification",
+  "current_task": "B5-VP-final-permanent-review-and-GT-gap-selection",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,32 +32,33 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-V-analytic-feasibility-and-frozen-protocol",
     "B5-V-additive-implementation",
     "B5-V-grouped-native-run-review",
     "B5-V-permanent-archive-and-stored-verification",
     "B5-V-final-permanent-review-and-product-transfer",
     "B5-VP-product-transfer-protocol",
     "B5-VP-additive-implementation",
-    "B5-VP-grouped-product-run-review"
+    "B5-VP-grouped-product-run-review",
+    "B5-VP-permanent-archive-relay"
   ],
   "next_action": {
-    "task": "B5-VP-permanent-archive-and-stored-verification",
-    "deliverable": "Verify zero-native relay, commit exact original indexed chunks and activate fresh stored readback",
-    "acceptance": "Original ZIP/gzip hashes, manifest, exact prior and current rebuild, archived verdicts and complete product readback; zero new native steps",
+    "task": "B5-VP-final-permanent-review-and-GT-gap-selection",
+    "deliverable": "Review final fresh stored run and accept restricted Session/6 if all frozen criteria pass; select substantive combined geometry and sustained renewal gap",
+    "acceptance": "Exact committed archive and both product readback verdicts, identical previous/current package rebuilds, zero native steps; no GT or actual-PC claim",
     "read": [
-      "evidence/B5-VP-runner-review.md",
-      ".github/workflows/b5-viability-product-relay.yml",
-      "experiments/B5/viability_product_archive.py",
-      "experiments/B5/viability_product_readback.py"
+      "evidence/B5-VP-archive-review.md",
+      ".github/workflows/b5-viability-product-stored.yml",
+      "experiments/B5/viability-product-protocol.md",
+      "audits/B5-V.md",
+      "evidence/GT-capability-gap-triage.md"
     ],
-    "on_acceptance": "Final permanent audit then combined geometry and sustained renewal capability"
+    "on_acceptance": "Preregister combined physical geometry/contact and sustained resource renewal capability, no redundant product-only campaign"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_vp_relay_pending",
+    "status": "b5_vp_stored_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -807,7 +808,7 @@
         "final_stored_peak_KiB": 91440
       },
       "viability_product": {
-        "status": "relay_pending",
+        "status": "stored_pending",
         "protocol": "experiments/B5/viability-product-protocol.md",
         "base": "0bac9fb71e389a57d6a860f444e12501385badf5",
         "planned_steps": 6400,
@@ -836,7 +837,20 @@
         "review": "evidence/B5-VP-runner-review.md",
         "relay_workflow": ".github/workflows/b5-viability-product-relay.yml",
         "archive_script": "experiments/B5/viability_product_archive.py",
-        "readback": "experiments/B5/viability_product_readback.py"
+        "readback": "experiments/B5/viability_product_readback.py",
+        "relay_source": "e4e4d4e0b4735b4a6f3eca99783848e034542839",
+        "relay_run": 49341195847,
+        "relay_job": 151836621030,
+        "archive": {
+          "path": "experiments/B5/archive/viability-product",
+          "chunks": 7,
+          "gzip_bytes": 150949,
+          "gzip_sha256": "8fd50e1f54988aff508bc46f0be7e0d1d9ca7de193b34ead3959fab9c3cacb88",
+          "files": 141,
+          "raw_bytes": 2320290
+        },
+        "archive_review": "evidence/B5-VP-archive-review.md",
+        "stored_workflow": ".github/workflows/b5-viability-product-stored.yml"
       }
     }
   },
@@ -849,8 +863,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-VP-permanent-archive-and-stored-verification",
-          "status": "relay_pending",
+          "task": "B5-VP-final-permanent-review-and-GT-gap-selection",
+          "status": "stored_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -870,7 +884,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "One free zero-native evidence relay"
+        "condition": "One free clean zero-native stored verification"
       }
     }
   },
@@ -884,12 +898,13 @@
     }
   ],
   "last_change": {
-    "task": "B5-VP-grouped-product-run-review",
-    "parent_commit": "110c41c66886e8d55e08823263d0601afbe0dfb9",
+    "task": "B5-VP-permanent-archive-relay",
+    "parent_commit": "e4e4d4e0b4735b4a6f3eca99783848e034542839",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-VP-runner-review.md",
-      ".github/workflows/b5-viability-product-relay.yml"
+      "evidence/B5-VP-archive-review.md",
+      "experiments/B5/archive/viability-product/index.json",
+      ".github/workflows/b5-viability-product-stored.yml"
     ]
   }
 }

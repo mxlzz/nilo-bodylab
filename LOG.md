@@ -1482,3 +1482,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-14: B5-VP additive Session/6 facade, deterministic builder and isolated six-case transfer evaluator implemented by adapting Session/5; no scientific runtime changes. Grouped CI configured with prior package identity, archived verdicts, parity, negative controls and caps. Acceptance pending; GT/actual PC open.
 
 - 2026-12-14: B5-VP grouped run49340776066 PASS, six cases/6400 native steps/six restores/100 intended negatives; exact previous package and archived B5-V verdicts. Original artifact/hash recorded. Zero-native permanent relay activated; final acceptance pending. GT/actual PC open.
+
+- 2026-12-14: B5-VP exact relay run49341195847 PASS; 141 files/2320290 raw bytes, seven original indexed chunks committed atomically. Both stored product verdicts and package rebuilds passed with zero native steps. Clean permanent verification activated; GT/actual PC open.

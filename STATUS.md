@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-VP grouped Session/6 transfer PASS (49340776066); 6400 steps, six restores, 100 intended negatives. Permanent evidence relay pending. GT/actual PC open.
+B5-VP grouped transfer and exact zero-native relay PASS. Original indexed archive committed; clean permanent stored verification pending. GT/actual PC open.
