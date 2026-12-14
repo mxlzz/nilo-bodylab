@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-VP-grouped-product-run-review",
+  "current_task": "B5-VP-permanent-archive-and-stored-verification",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,31 +32,32 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-AP-final-permanent-review-and-GT-gap-selection",
     "B5-V-analytic-feasibility-and-frozen-protocol",
     "B5-V-additive-implementation",
     "B5-V-grouped-native-run-review",
     "B5-V-permanent-archive-and-stored-verification",
     "B5-V-final-permanent-review-and-product-transfer",
     "B5-VP-product-transfer-protocol",
-    "B5-VP-additive-implementation"
+    "B5-VP-additive-implementation",
+    "B5-VP-grouped-product-run-review"
   ],
   "next_action": {
-    "task": "B5-VP-grouped-product-run-review",
-    "deliverable": "Inspect grouped Session/6 run, artifact and frozen criteria; preserve exact evidence or classify failure before correction",
-    "acceptance": "Both stored verdicts/refinement, previous exact bundle, six cases/6400 steps/six restores, intended negatives and caps",
+    "task": "B5-VP-permanent-archive-and-stored-verification",
+    "deliverable": "Verify zero-native relay, commit exact original indexed chunks and activate fresh stored readback",
+    "acceptance": "Original ZIP/gzip hashes, manifest, exact prior and current rebuild, archived verdicts and complete product readback; zero new native steps",
     "read": [
-      "experiments/B5/viability-product-protocol.md",
-      ".github/workflows/b5-viability-product.yml",
-      "experiments/B5/viability_product_evaluate.py"
+      "evidence/B5-VP-runner-review.md",
+      ".github/workflows/b5-viability-product-relay.yml",
+      "experiments/B5/viability_product_archive.py",
+      "experiments/B5/viability_product_readback.py"
     ],
-    "on_acceptance": "Archive exact original transfer artifact and perform fresh permanent readback"
+    "on_acceptance": "Final permanent audit then combined geometry and sustained renewal capability"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_vp_run_pending",
+    "status": "b5_vp_relay_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -806,7 +807,7 @@
         "final_stored_peak_KiB": 91440
       },
       "viability_product": {
-        "status": "run_pending",
+        "status": "relay_pending",
         "protocol": "experiments/B5/viability-product-protocol.md",
         "base": "0bac9fb71e389a57d6a860f444e12501385badf5",
         "planned_steps": 6400,
@@ -818,7 +819,24 @@
         "builder": "experiments/B5/build_viability_product.py",
         "probe": "experiments/B5/viability_product_probe.py",
         "evaluator": "experiments/B5/viability_product_evaluate.py",
-        "workflow": ".github/workflows/b5-viability-product.yml"
+        "workflow": ".github/workflows/b5-viability-product.yml",
+        "implementation_source": "110c41c66886e8d55e08823263d0601afbe0dfb9",
+        "run": 49340776066,
+        "job": 151835126580,
+        "artifact": 16784121841,
+        "zip_bytes": 135947,
+        "zip_sha256": "6933d4a08024858b862cae80fb5b2db5c0614caaba0d7302865feb81f3ed3908",
+        "gzip_sha256": "8fd50e1f54988aff508bc46f0be7e0d1d9ca7de193b34ead3959fab9c3cacb88",
+        "bundle_sha256": "f7cbe3ba83d1bd7214089deed50b1aa13a73b65b3396884dff8e34e7665246ac",
+        "native_steps": 6400,
+        "restores": 6,
+        "negatives": 100,
+        "elapsed_s": 8.25,
+        "peak_KiB": 68496,
+        "review": "evidence/B5-VP-runner-review.md",
+        "relay_workflow": ".github/workflows/b5-viability-product-relay.yml",
+        "archive_script": "experiments/B5/viability_product_archive.py",
+        "readback": "experiments/B5/viability_product_readback.py"
       }
     }
   },
@@ -831,8 +849,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-VP-grouped-product-run-review",
-          "status": "run_pending",
+          "task": "B5-VP-permanent-archive-and-stored-verification",
+          "status": "relay_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -852,7 +870,7 @@
       },
       "batch_budget": {
         "active_jobs": 1,
-        "condition": "Single free runner under B5-VP caps; coarse then conditional fine"
+        "condition": "One free zero-native evidence relay"
       }
     }
   },
@@ -866,12 +884,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-VP-additive-implementation",
-    "parent_commit": "320a09aef316b182e4852bbf09d8d101fcd51199",
+    "task": "B5-VP-grouped-product-run-review",
+    "parent_commit": "110c41c66886e8d55e08823263d0601afbe0dfb9",
     "log": "LOG.md",
     "evidence": [
-      ".github/workflows/b5-viability-product.yml",
-      "experiments/B5/viability-product-protocol.md"
+      "evidence/B5-VP-runner-review.md",
+      ".github/workflows/b5-viability-product-relay.yml"
     ]
   }
 }
