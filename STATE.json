@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-V-additive-implementation-and-grouped-validation",
+  "current_task": "B5-V-grouped-native-run-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,35 +32,31 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-A-permanent-archive-and-stored-verification",
     "B5-A-final-review-and-cumulative-transfer-selection",
     "B5-AP-product-transfer-protocol",
     "B5-AP-additive-implementation",
     "B5-AP-grouped-product-run-review",
     "B5-AP-permanent-archive-and-stored-verification",
     "B5-AP-final-permanent-review-and-GT-gap-selection",
-    "B5-V-analytic-feasibility-and-frozen-protocol"
+    "B5-V-analytic-feasibility-and-frozen-protocol",
+    "B5-V-additive-implementation"
   ],
   "next_action": {
-    "task": "B5-V-additive-implementation-and-grouped-validation",
-    "deliverable": "Implement additive wear-on renewal runtime, independent event/physical evaluator and isolated worker; run frozen grouped matrix coarse then fine",
-    "acceptance": "9 cases per dt, 14028 native steps, 10 restores, exact integer substrate/energy/event conservation, frozen physical tolerances, safe paid acquisition, causal controls, unchanged predecessors; STOP on failure",
+    "task": "B5-V-grouped-native-run-review",
+    "deliverable": "Inspect grouped native run and classify results; preserve partial/full evidence; review both dt verdicts, physical and substrate balances, controls and resources",
+    "acceptance": "Frozen protocol unchanged; 18 cases, 14028 steps, 10 restores, 46 intended negative controls, exact substrate/energy and causal targets, refinement; STOP on failure",
     "read": [
       "experiments/B5/viability-renewal-protocol.md",
-      "evidence/B5-V-analytic-feasibility.md",
-      "evidence/B5-V-renewal-screen.md",
-      "reference/acquisition_population.py",
-      "experiments/B5/acquisition_evaluate.py",
-      "experiments/B5/acquisition_worker.py",
-      "experiments/V01-A01a/run.py"
+      ".github/workflows/b5-viability.yml",
+      "experiments/B5/viability_evaluate.py"
     ],
-    "on_acceptance": "Review and preserve original evidence, clean permanent verification before restricted acceptance"
+    "on_acceptance": "Archive exact evidence and clean permanent readback; no scientific acceptance before verification"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_v_protocol_frozen",
+    "status": "b5_v_native_run_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -756,7 +752,7 @@
         "final_stored_peak_KiB": 156652
       },
       "viability_renewal": {
-        "status": "protocol_frozen",
+        "status": "native_run_pending",
         "screen": "evidence/B5-V-renewal-screen.md",
         "feasibility": "evidence/B5-V-analytic-feasibility.md",
         "protocol": "experiments/B5/viability-renewal-protocol.md",
@@ -764,7 +760,13 @@
         "base": "1c0cb90aed8fce6c29cb89c78adccffcf6ac5b0a",
         "planned_steps": 14028,
         "planned_restores": 10,
-        "selected": "finite local repair substrate and explicit energy-bearing fuel, with wear-on paid acquisition and separate material/energy controls"
+        "selected": "finite local repair substrate and explicit energy-bearing fuel, with wear-on paid acquisition and separate material/energy controls",
+        "implementation_source": "50bb43a1b96dda739d1ac385a4971e03cc035d25",
+        "run": 49316545848,
+        "workflow": ".github/workflows/b5-viability.yml",
+        "runtime": "reference/viability_population.py",
+        "worker": "experiments/B5/viability_worker.py",
+        "evaluator": "experiments/B5/viability_evaluate.py"
       }
     }
   },
@@ -777,8 +779,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-V-additive-implementation-and-grouped-validation",
-          "status": "protocol_frozen",
+          "task": "B5-V-grouped-native-run-review",
+          "status": "run_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -797,8 +799,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 0,
-        "condition": "One free single-affinity runner, frozen B5-V caps, coarse before fine"
+        "active_jobs": 1,
+        "condition": "Single frozen B5-V runner, coarse before fine"
       }
     }
   },
@@ -812,14 +814,14 @@
     }
   ],
   "last_change": {
-    "task": "B5-AP-final-acceptance-and-B5-V-preregistration",
-    "parent_commit": "8ee77d98221fd37f05e31f57f94ce356f968679e",
+    "task": "B5-V-additive-implementation-and-grouped-validation",
+    "parent_commit": "50bb43a1b96dda739d1ac385a4971e03cc035d25",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-AP.md",
-      "evidence/B5-V-renewal-screen.md",
-      "evidence/B5-V-analytic-feasibility.md",
-      "experiments/B5/viability-renewal-protocol.md"
+      "reference/viability_population.py",
+      "experiments/B5/viability_worker.py",
+      "experiments/B5/viability_evaluate.py",
+      ".github/workflows/b5-viability.yml"
     ]
   }
 }
