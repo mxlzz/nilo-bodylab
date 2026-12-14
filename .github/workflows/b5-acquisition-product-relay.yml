@@ -1,4 +1,4 @@
-name: B5-AP permanent evidence relay
+name: B5-AP permanent evidence relay R01
 on:
   workflow_dispatch:
   push:
