@@ -150,3 +150,5 @@ B1.0 primer corte de entrega: base rígida planar ya ejecutada T01-C01, intérpr
 
 
 2026-12-13: [B5-R restricted acceptance](audits/B5-R.md), both permanent archive checks and exact refinement PASS. [Composition gap](evidence/B5-R-composition-gap.md) prioritizes bounded cumulative lifecycle/repeatable successor rather than additional isolated axial variation. GT and actual PC open.
+
+2026-12-20: [B5-MP restricted acceptance](audits/B5-MP.md), Session/7 exact permanent readback PASS. Next force-bearing recovery/growth composition mechanism screen; actual PC/GT open.

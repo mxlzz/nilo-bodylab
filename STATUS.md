@@ -1,3 +1,3 @@
 # BodyLab status
 
-B5-MP relay PASS; permanent archive committed, fresh stored verification pending. Physical recovery/growth composition, actual PC and GT open.
+B5-MP Session/7 accepted restricted; permanent stored verification PASS. Next: physical recovery/growth composition mechanism screen. Actual PC and GT open.

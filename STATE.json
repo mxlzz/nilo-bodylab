@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-MP-final-stored-review",
+  "current_task": "B5-physical-recovery-growth-gap-screen",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -32,30 +32,34 @@
     "policy": "Immutable historical v1, not current state. Future closures in LOG/evidence; search before repetition."
   },
   "recent_completed": [
-    "B5-M-combined-capability-screen",
     "B5-M-combined-capability-feasibility-and-preregistration",
     "B5-M-grouped-native-run-review",
     "B5-M-permanent-archive-relay-review",
     "B5-M-final-permanent-review-and-product-transfer-selection",
     "B5-MP-preregistration",
     "B5-MP-additive-implementation",
-    "B5-MP-grouped-product-run-review"
+    "B5-MP-grouped-product-run-review",
+    "B5-MP-final-stored-review"
   ],
   "next_action": {
-    "task": "B5-MP-final-stored-review",
-    "deliverable": "Review fresh stored verification and accept restricted Session/7 if all checks pass",
-    "acceptance": "Exact archive and bundle hashes, both stored verdicts, zero native steps",
+    "task": "B5-physical-recovery-growth-gap-screen",
+    "deliverable": "Discriminating mechanism screen for force-bearing collision recovery and growth composition using existing accepted reference mechanisms; identify minimal successor and preregister before implementation",
+    "acceptance": "Explicit causal reach limitation, alternatives, independent physical oracle, bounded controls and prospective resource caps; no package-only campaign",
     "read": [
-      ".github/workflows/b5-combined-maintenance-product-stored.yml",
-      "evidence/B5-MP-runner-review.md"
+      "audits/B5-M.md",
+      "audits/B5-MP.md",
+      "reference/combined_maintenance_population.py",
+      "evidence/B5-R-composition-gap.md",
+      "REFERENCE_ROADMAP.md",
+      "METHODOLOGY.md"
     ],
-    "on_acceptance": "Physical recovery/growth composition gap"
+    "on_acceptance": "Implement and validate selected bounded physical successor"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_mp_stored_pending",
+    "status": "b5_mp_accepted_restricted",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -913,7 +917,7 @@
         "final_stored_peak_KiB": 34232
       },
       "combined_maintenance_product": {
-        "status": "stored_pending",
+        "status": "accepted_restricted",
         "protocol": "experiments/B5/combined-maintenance-product-protocol.md",
         "base": "17c12cacf2931042d3552e0599ea81f21802fdc1",
         "planned_steps": 15360,
@@ -948,7 +952,13 @@
         "relay_job": 151943295902,
         "archive": "experiments/B5/archive/combined-maintenance-product",
         "archive_chunks": 11,
-        "stored_workflow": ".github/workflows/b5-combined-maintenance-product-stored.yml"
+        "stored_workflow": ".github/workflows/b5-combined-maintenance-product-stored.yml",
+        "stored_run": 50640611444,
+        "stored_job": 156259744560,
+        "stored_source": "4c33242e7703a077291d05421d44b60f87cf0ab0",
+        "stored_active_s": 1.08,
+        "stored_peak_KiB": 34292,
+        "audit": "audits/B5-MP.md"
       }
     }
   },
@@ -961,8 +971,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-MP-final-stored-review",
-          "status": "stored_pending",
+          "task": "B5-physical-recovery-growth-gap-screen",
+          "status": "screen_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -981,8 +991,8 @@
         ]
       },
       "batch_budget": {
-        "active_jobs": 1,
-        "condition": "One free zero-native relay runner"
+        "active_jobs": 0,
+        "condition": "No native runner active; preregistration before new execution"
       }
     }
   },
@@ -996,12 +1006,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-MP-permanent-archive-relay-review",
-    "parent_commit": "412b2d96609bd5ed6492ab31d9563163f8e2e87f",
+    "task": "B5-MP-final-stored-review",
+    "parent_commit": "4c33242e7703a077291d05421d44b60f87cf0ab0",
+    "log": "LOG.md",
     "evidence": [
-      "experiments/B5/archive/combined-maintenance-product/index.json",
-      ".github/workflows/b5-combined-maintenance-product-stored.yml",
-      "evidence/B5-MP-archive-review.md"
+      "audits/B5-MP.md"
     ]
   }
 }
