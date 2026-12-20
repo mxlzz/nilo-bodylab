@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-MP-permanent-archive-relay-review",
+  "current_task": "B5-MP-final-stored-review",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,22 +42,20 @@
     "B5-MP-grouped-product-run-review"
   ],
   "next_action": {
-    "task": "B5-MP-permanent-archive-relay-review",
-    "deliverable": "Review verified original archive relay, persist exact chunks and index, activate clean stored verification",
-    "acceptance": "Original ZIP/gzip/manifest, exact Session/6 and /7 hashes, both product verdicts including original inputs, traces, negative reasons and counts; zero native steps",
+    "task": "B5-MP-final-stored-review",
+    "deliverable": "Review fresh stored verification and accept restricted Session/7 if all checks pass",
+    "acceptance": "Exact archive and bundle hashes, both stored verdicts, zero native steps",
     "read": [
-      "evidence/B5-MP-runner-review.md",
-      ".github/workflows/b5-combined-maintenance-product-relay.yml",
-      "experiments/B5/combined_maintenance_product_archive.py",
-      "experiments/B5/combined_maintenance_product_readback.py"
+      ".github/workflows/b5-combined-maintenance-product-stored.yml",
+      "evidence/B5-MP-runner-review.md"
     ],
-    "on_acceptance": "Final clean stored acceptance then substantive physical recovery/growth composition gap"
+    "on_acceptance": "Physical recovery/growth composition gap"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
     "roadmap": "REFERENCE_ROADMAP.md",
     "active": "B5",
-    "status": "b5_mp_relay_pending",
+    "status": "b5_mp_stored_pending",
     "accepted_versions": [
       "B1.0",
       "B1.1",
@@ -915,7 +913,7 @@
         "final_stored_peak_KiB": 34232
       },
       "combined_maintenance_product": {
-        "status": "relay_pending",
+        "status": "stored_pending",
         "protocol": "experiments/B5/combined-maintenance-product-protocol.md",
         "base": "17c12cacf2931042d3552e0599ea81f21802fdc1",
         "planned_steps": 15360,
@@ -945,7 +943,12 @@
         "review": "evidence/B5-MP-runner-review.md",
         "relay_workflow": ".github/workflows/b5-combined-maintenance-product-relay.yml",
         "archive_script": "experiments/B5/combined_maintenance_product_archive.py",
-        "readback": "experiments/B5/combined_maintenance_product_readback.py"
+        "readback": "experiments/B5/combined_maintenance_product_readback.py",
+        "relay_run": 49370954378,
+        "relay_job": 151943295902,
+        "archive": "experiments/B5/archive/combined-maintenance-product",
+        "archive_chunks": 11,
+        "stored_workflow": ".github/workflows/b5-combined-maintenance-product-stored.yml"
       }
     }
   },
@@ -958,8 +961,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-MP-permanent-archive-relay-review",
-          "status": "relay_pending",
+          "task": "B5-MP-final-stored-review",
+          "status": "stored_pending",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -993,14 +996,12 @@
     }
   ],
   "last_change": {
-    "task": "B5-MP-grouped-product-run-review",
-    "parent_commit": "c9d8684b6cc58e2e9def5066bfa2315ad504e30b",
-    "log": "LOG.md",
+    "task": "B5-MP-permanent-archive-relay-review",
+    "parent_commit": "412b2d96609bd5ed6492ab31d9563163f8e2e87f",
     "evidence": [
-      "evidence/B5-MP-runner-review.md",
-      ".github/workflows/b5-combined-maintenance-product-relay.yml",
-      "experiments/B5/combined_maintenance_product_archive.py",
-      "experiments/B5/combined_maintenance_product_readback.py"
+      "experiments/B5/archive/combined-maintenance-product/index.json",
+      ".github/workflows/b5-combined-maintenance-product-stored.yml",
+      "evidence/B5-MP-archive-review.md"
     ]
   }
 }
