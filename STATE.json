@@ -6,7 +6,7 @@
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-recovery-growth-sequential-feasibility",
+  "current_task": "B5-recovery-growth-native-calibration",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -39,20 +39,19 @@
     "B5-MP-preregistration",
     "B5-MP-additive-implementation",
     "B5-MP-grouped-product-run-review",
-    "B5-MP-final-stored-review"
+    "B5-MP-final-stored-review",
+    "B5-recovery-growth-sequential-feasibility"
   ],
   "next_action": {
-    "task": "B5-recovery-growth-sequential-feasibility",
-    "deliverable": "Derive sequential single-command finite-contact recovery schedule and packet-compatible growth composition; preregister native matrix only if feasible",
-    "acceptance": "No simultaneous commands, no hidden forces, finite-contact clearance and post-braking horizon, independent oracle and frozen native caps",
+    "task": "B5-recovery-growth-native-calibration",
+    "deliverable": "Execute and review frozen N0 native calibration, preserve trace and classify outcome before native validation",
+    "acceptance": "Six cases, finite rear contact, paid local recovery, material growth, conserved invariants, terminal renewal; no product acceptance",
     "read": [
-      "evidence/B5-recovery-growth-analytic.md",
-      "experiments/B5/recovery-growth-analytic-protocol.md",
-      "reference/general_population.py",
-      "reference/combined_maintenance_population.py",
-      "reference/viability_population.py"
+      "experiments/B5/recovery-growth-native-calibration-protocol.md",
+      "experiments/B5/recovery_growth_native_calibration.py",
+      "evidence/B5-recovery-growth-sequential.md"
     ],
-    "on_acceptance": "Implement and run bounded native successor"
+    "on_acceptance": "Freeze independent native validation schedule and checkpoint profile"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
@@ -958,6 +957,18 @@
         "stored_active_s": 1.08,
         "stored_peak_KiB": 34292,
         "audit": "audits/B5-MP.md"
+      },
+      "recovery_growth": {
+        "status": "sequential_surrogate_pass_native_calibration_pending",
+        "protocol": "experiments/B5/recovery-growth-sequential-protocol.md",
+        "protocol_commit": "e77c015f7fbbd856f0043c614db2239fedbbc61e",
+        "evidence": "evidence/B5-recovery-growth-sequential.md",
+        "cases": 18,
+        "scalar_steps": 17280,
+        "native_steps": 0,
+        "native_protocol": "experiments/B5/recovery-growth-native-calibration-protocol.md",
+        "native_protocol_commit": "db18a129f3a1021d7d397860372258994957ea47",
+        "planned_native_steps": 5760
       }
     }
   },
@@ -970,8 +981,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-recovery-growth-sequential-feasibility",
-          "status": "analytic_screen_complete",
+          "task": "B5-recovery-growth-native-calibration",
+          "status": "native_calibration_preregistered_implemented",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -1005,11 +1016,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-recovery-growth-analytic-screen",
-    "parent_commit": "d4bebd8b4ed6a3eacea9843ceda5327666e3f424",
+    "task": "B5-recovery-growth-native-calibration",
+    "parent_commit": "bdc2e5f7043f1f02e7e9abd38059f6f6d6726275",
     "log": "LOG.md",
     "evidence": [
-      "evidence/B5-recovery-growth-analytic.md"
+      "evidence/B5-recovery-growth-sequential.md"
     ]
   }
 }
