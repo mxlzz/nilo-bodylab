@@ -1510,3 +1510,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-22: Freeze B5 recovery/growth analytic reach screen before calculation; no native execution or acceptance. Existing signed local actuation and growth prioritized over new law.
 
 - 2026-12-22: Execute frozen nine-case analytic recovery/growth screen; restricted ideal feasibility PASS. No native steps. Sequential compliant-contact feasibility next.
+
+- 2026-12-22: B5-RG-S frozen e77c015f7fbbd856f0043c614db2239fedbbc61e, 18/18 finite-contact proxy cases PASS, 17280 scalar steps, no native steps. Max command gap .00182313 m, maximum rear penetration .00012227 m, post-brake minimum .404 s; preserve all code/results. Growth packet adaptation reviewed. Preregister native calibration N0 db18a129f3a1021d7d397860372258994957ea47; no product or GT acceptance. Native implementation additive, compiled locally; CI pending.
