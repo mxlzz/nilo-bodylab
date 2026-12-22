@@ -1,3 +1,3 @@
 # BodyLab status
 
-Session/7 accepted restricted. Nine-case analytic recovery/growth screen executed; sequential finite-contact feasibility pending. Actual PC and GT open.
+Session/7 accepted restricted. Sequential finite-contact surrogate 18/18 PASS; native calibration N0 preregistered, no native recovery/growth acceptance yet. Actual PC and GT open.
