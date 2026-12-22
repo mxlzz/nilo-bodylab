@@ -1,0 +1,54 @@
+name: B5-RG-N0 native recovery growth calibration
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/b5-recovery-growth-calibration.yml']
+permissions: {}
+jobs:
+  calibration:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      PYTHONHASHSEED: '0'
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - name: Execute frozen native calibration
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/b5rg"
+          git init checkout
+          git -C checkout -c credential.helper= fetch --depth 1 https://github.com/mxlzz/nilo-bodylab.git "$GITHUB_SHA:refs/heads/input" "db18a129f3a1021d7d397860372258994957ea47:refs/heads/frozen"
+          git -C checkout checkout --detach refs/heads/input
+          test "$(git -C checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          git -C checkout diff --quiet refs/heads/frozen "$GITHUB_SHA" -- reference experiments/B5/recovery-growth-native-calibration-protocol.md experiments/U3-C01 experiments/T01-C01 experiments/V01-A01a experiments/D01-A01 experiments/G07-A01
+          cd checkout
+          python3 -m venv "$RUNNER_TEMP/venv"
+          py="$RUNNER_TEMP/venv/bin/python"
+          "$py" -m pip install --require-hashes -r experiments/U3-C01/requirements.txt
+          "$py" -m pip freeze > "$RUNNER_TEMP/b5rg/dependencies.txt"
+          "$py" -VV > "$RUNNER_TEMP/b5rg/python.txt"
+          lscpu > "$RUNNER_TEMP/b5rg/cpu.txt"
+          echo "$GITHUB_SHA" > "$RUNNER_TEMP/b5rg/source.txt"
+          cpu=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          (ulimit -v 262144; timeout 120s /usr/bin/time -o "$RUNNER_TEMP/b5rg/time.txt" -f '%e %M' taskset -c "$cpu" "$py" -B experiments/B5/recovery_growth_native_calibration.py "$RUNNER_TEMP/b5rg")
+      - name: Preserve partial or complete results
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/b5rg"
+          find . -type f -print0 | sort -z | xargs -0 sha256sum > "$RUNNER_TEMP/b5rg-manifest.sha256"
+          cp "$RUNNER_TEMP/b5rg-manifest.sha256" manifest.sha256
+          tar -czf "$RUNNER_TEMP/b5rg.tar.gz" .
+          sha256sum "$RUNNER_TEMP/b5rg.tar.gz"
+          cat time.txt || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: b5rg-calibration
+          path: ${{ runner.temp }}/b5rg.tar.gz
+          retention-days: 30
