@@ -1504,3 +1504,5 @@ CI49135428475/job151147976310 PASS, exact both verdicts and refinement; 121 fine
 - 2026-12-14: B5-MP run49369271432 PASS, 15360 steps/9 restores/151 negatives, exact predecessor and original scientific stored proof, direct/facade parity. 31.89s/71816KiB. Preserve original artifact identifiers; activate exact zero-native permanent relay. Restricted Session/7 acceptance pending.
 
 - 2026-12-20: B5-MP restricted acceptance, clean stored run 50640611444 PASS, zero native steps, 1.08s/34292KiB. Next substantive physical recovery/growth gap screen; GT and actual PC open.
+
+- 2026-12-22: User anticipates using GPT-6.2 Sol Instant for subsequent research turns. This is a prospective operational note, not verified model provenance or a change to scientific criteria, permissions, gates or evidence requirements. Keep deterministic checks and explicit uncertainty; record actual model only when known.
