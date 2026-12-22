@@ -1,0 +1,4 @@
+# Recovery/growth analytic screen
+2026-12-22. Frozen protocol d4bebd8b4ed6a3eacea9843ceda5327666e3f424. Nine deterministic cases executed in agent JS; no native steps. 9/9 reach, 9/9 impulse/work, 9/9 rear clearance. PASS restricted analytic feasibility.
+The simultaneous impulse idealization is not the single-owner native command schedule; finite-duration compliant contact and sequential commands remain untested. Rear clearance is checked through the first return interval; post-braking future contact is not certified. Growth mass is assumed, not simulated. No native recovery or GT acceptance. Same-author screen. Next: derive sequential schedule with finite contact and post-braking clearance, then preregister native matrix only if feasible. Preserve prior B5-G negative.
+Raw results: experiments/B5/recovery-growth-analytic-results.json; reproduction: experiments/B5/recovery-growth-analytic.js.

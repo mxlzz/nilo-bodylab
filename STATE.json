@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
   "project": "BodyLab",
-  "date": "2026-12-14",
+  "date": "2026-12-22",
   "branch": "main",
   "design": "approved",
   "phase": "T_bodylab_1_0",
   "gate": "GT_open",
-  "current_task": "B5-physical-recovery-growth-gap-screen",
+  "current_task": "B5-recovery-growth-sequential-feasibility",
   "status": "active",
   "approved_decisions": [
     "decisions/D001.md",
@@ -42,18 +42,17 @@
     "B5-MP-final-stored-review"
   ],
   "next_action": {
-    "task": "B5-physical-recovery-growth-gap-screen",
-    "deliverable": "Discriminating mechanism screen for force-bearing collision recovery and growth composition using existing accepted reference mechanisms; identify minimal successor and preregister before implementation",
-    "acceptance": "Explicit causal reach limitation, alternatives, independent physical oracle, bounded controls and prospective resource caps; no package-only campaign",
+    "task": "B5-recovery-growth-sequential-feasibility",
+    "deliverable": "Derive sequential single-command finite-contact recovery schedule and packet-compatible growth composition; preregister native matrix only if feasible",
+    "acceptance": "No simultaneous commands, no hidden forces, finite-contact clearance and post-braking horizon, independent oracle and frozen native caps",
     "read": [
-      "audits/B5-M.md",
-      "audits/B5-MP.md",
+      "evidence/B5-recovery-growth-analytic.md",
+      "experiments/B5/recovery-growth-analytic-protocol.md",
+      "reference/general_population.py",
       "reference/combined_maintenance_population.py",
-      "evidence/B5-R-composition-gap.md",
-      "REFERENCE_ROADMAP.md",
-      "METHODOLOGY.md"
+      "reference/viability_population.py"
     ],
-    "on_acceptance": "Implement and validate selected bounded physical successor"
+    "on_acceptance": "Implement and run bounded native successor"
   },
   "reference_program": {
     "decision": "decisions/D007.md",
@@ -971,8 +970,8 @@
       "active": [
         {
           "id": "P",
-          "task": "B5-physical-recovery-growth-gap-screen",
-          "status": "screen_pending",
+          "task": "B5-recovery-growth-sequential-feasibility",
+          "status": "analytic_screen_complete",
           "writes": [
             "reference/",
             "experiments/B5/",
@@ -1006,11 +1005,11 @@
     }
   ],
   "last_change": {
-    "task": "B5-MP-final-stored-review",
-    "parent_commit": "4c33242e7703a077291d05421d44b60f87cf0ab0",
+    "task": "B5-recovery-growth-analytic-screen",
+    "parent_commit": "d4bebd8b4ed6a3eacea9843ceda5327666e3f424",
     "log": "LOG.md",
     "evidence": [
-      "audits/B5-MP.md"
+      "evidence/B5-recovery-growth-analytic.md"
     ]
   }
 }
